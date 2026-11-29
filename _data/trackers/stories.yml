@@ -1,5 +1,27 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: fastfood-pricing-software-suits-2026
+  mechanism_codes: [algorithm-attribution, motive-attribution]
+  story: 'Consumer antitrust suits alleging that franchisors use shared pricing software and point-of-sale data to coordinate franchisee menu prices (McDonald''s, Wendy''s)'
+  status: Open
+  started: '2026-10-02'
+  next_milestone: Defendants' motions to dismiss in either case
+  milestone_date: null
+  why_it_matters: 'Tests whether a franchisor''s pricing engine counts as a hub coordinating independent sellers; the Wendy''s complaint cites the company''s own 2024 talk of dynamic pricing as evidence that prices are set centrally, so a seller''s words about pricing become evidence'
+  last_checked: '2026-11-29'
+  follow_up_date: '2026-12-29'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-23'
+    note: 'Proposed class action filed in federal court in Maryland by a California consumer against Wendy''s and NCR Voyix (Aloha POS), alleging coordination of franchisee prices through point-of-sale sales and pricing data, 2016-2022; cites Wendy''s 2024 dynamic-pricing announcement. No company response found'
+    source: https://www.king5.com/article/news/nation-world/wendys-lawsuit-conspiring-with-franchisees-inflate-prices/507-75027d6f-f773-4f87-ae57-3ef324d8a9e8
+  - date: '2026-10-02'
+    note: 'Thomas v. McDonald''s USA (N.D. Ill., No. 1:26-cv-12149) alleges a centralized machine-learning pricing engine has coordinated corporate and franchised restaurant prices since at least 2019, citing a company statement that average menu prices rose about 40% from 2019 to 2024. McDonald''s says franchisees, not AI, set menu prices'
+    source: https://www.classaction.org/news/mcdonalds-facing-antitrust-lawsuit-over-alleged-use-of-algorithm-to-set-optimized-menu-prices-nationwide
+  digest: '2026-11-29'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
 - case_id: mta-fare-toll-2027
   story: New York MTA's next fare and toll increase (4% yield target for March 2027)
   status: Open

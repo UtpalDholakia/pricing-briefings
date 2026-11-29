@@ -1,5 +1,23 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-11-29'
+  question_id: list-cut-cash-unchanged-who-benefits-2026
+  question: 'When a drug''s list price is halved but its cash and net prices do not move, who actually pays less, and do patients perceive it as a price cut?'
+  context: 'Novo Nordisk''s Jan 1, 2027 semaglutide list cut with self-pay prices unchanged (novo-semaglutide-list-cut-2027); suggested by Meta AI, 2026-11-28'
+  digest: '2026-11-28'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-11-29'
+  question_id: renewal-repackaging-detection-2026
+  question: 'When a vendor''s renewal increase arrives as repackaging (new edition, seat type or meter) rather than a stated uplift, do buyers detect it, and does detection depend on whether they track unit price or total spend?'
+  context: 'Cledara renewal table and Redress Compliance December 2026 brief; suggested by Meta AI, 2026-11-28; pursued by hypothesis renewal-rises-arrive-as-repackaging'
+  digest: '2026-11-28'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-11-28'
   question_id: extended-temporary-surcharge-becomes-price-2026
   question: 'When a "temporary" surcharge is extended again and again, at what point do buyers stop treating it as temporary and fold it into their reference price?'

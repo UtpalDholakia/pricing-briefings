@@ -1,5 +1,28 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: novo-semaglutide-list-cut-2027
+  mechanism_codes: [reference-price]
+  date: '2026-02-24'
+  sector: Healthcare
+  firm_or_place: Novo Nordisk (US list prices of Wegovy, Ozempic, Rybelsus)
+  change: 'US list price of semaglutide products cut to $675 a month from Jan 1, 2027 (about 50% for Wegovy, whose list is $1,349; about 35% for Ozempic). Direct-to-patient self-pay prices are unchanged (Wegovy $349 through NovoCare); net prices to plans not expected to change'
+  price_before: 1349
+  price_after: 675
+  currency: USD
+  price_basis: 'Wegovy list price, one month''s supply'
+  magnitude_pct: -50.0
+  who_pays: 'US patients whose out-of-pocket costs follow the list price (high deductibles, coinsurance); not cash buyers or most insurers'
+  explanation: 'Novo frames it as a lower list price amid competition; the company says self-pay prices do not change'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Takes effect Jan 1, 2027'
+  source: https://www.fiercepharma.com/pharma/novo-knock-down-ozempic-wegovy-list-prices-27-self-pay-channels-unaffected
+  related_source: https://www.cbsnews.com/news/wegovy-ozempic-novo-nordisk-price-cut-january-2027
+  digest: '2026-11-28'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-28 suggestion (PepVault guide). Direct page fetches were blocked in this run (session network); list figures confirmed via search-indexed text of Fierce Pharma, CBS News and Axios coverage of the Feb 24, 2026 announcement. The Medicare $274 price, Foundayo dose rises and the $50 GLP-1 Bridge in Meta AI''s note were not confirmed today and are not filed.'
+  last_checked: '2026-11-29'
+  follow_up_date: '2027-01-15'
 - case_id: college-board-trends-2026
   mechanism_codes: [reference-price]
   date: '2026-11'

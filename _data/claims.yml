@@ -13,8 +13,11 @@
   - motive-attribution
   - left-digit
   created: '2026-11-17'
-  last_updated: '2026-11-28'
+  last_updated: '2026-11-29'
   evidence_for:
+  - kind: evidence
+    ref: lee-kim-koo-precise-ai-prices-2026
+    note: 'Direct test: four airline-booking experiments (Journal of Travel Research, 2026); precise prices raised perceived price discrimination only when an AI presented them, not a human or the company; weaker among high-trust consumers. Stated responses; added 2026-11-29.'
   - kind: evidence
     ref: ai-vs-human-price-setter-fairness
     note: 'Kaplan, Minton & Lamberton (JAMS, 5 studies): AI-set prices generally judged fairer, moderated by expertise, AI attitudes and motive.'
@@ -1754,8 +1757,11 @@
   - unit-price-processing
   test: Already tested in scanner data; a field test with the change made salient would bound it.
   created: '2026-11-18'
-  last_updated: '2026-11-28'
+  last_updated: '2026-11-29'
   evidence_for:
+  - kind: evidence
+    ref: ozbilge-competitive-shrinkflation-2026
+    note: 'Context: duopoly model (SSRN, Nov 2026) in which inattentive buyers make shrinkflation the optimal response to a cost shock; theory, no sales data. Added 2026-11-29.'
   - kind: evidence
     ref: janssen-kasinger-shrinkflation-demand-2026
     note: 'Direct test: US scanner data 2010-20; sales -0.56% per 1% size cut vs -1.19% per 1% price rise.'

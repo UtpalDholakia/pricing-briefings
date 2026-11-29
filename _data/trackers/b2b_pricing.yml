@@ -2,6 +2,49 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: ibm-price-harmonization-2027
+  related_case_id: null
+  date: '2026-08-31'
+  firm: IBM
+  product: Eligible on-premises software (e.g. Planning Analytics, Cognos Analytics, SPSS), including subscriptions and S&S renewals
+  change: 'General Price Harmonization: about 9% list increase on eligible on-premises software from Jan 1, 2027, applying to trade-ups, subscriptions and support renewals as well as new licences; a partner also reports +20% for Planning Analytics as a Service. Quotes signed before the announcement are honoured'
+  old_price: null
+  new_price: null
+  effective: '2027-01-01'
+  announced: '2026-08-31'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'The 9% is a reported uniform percentage, not computed from raw prices; the mechanism value is the closest fit (licence and subscription prices; flagged misfit)'
+  source: https://2-data.com/knowledge-hub/ibm-price-increase-2027-what-passport-advantage-customers-should-do-now/
+  related_source: https://www.itjungle.com/2026/09/21/ibm-price-harmonization-increases-for-power-systems-coming-in-the-new-year/
+  digest: '2026-11-28'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-28 suggestion (Redress Compliance December brief). Direct page fetches were blocked in this run (session network); read from search-indexed text of partner and IT Jungle coverage. IBM''s own announcement not found; announcement date differs across sources (Aug 31 vs first week of September).'
+  last_checked: '2026-11-29'
+  follow_up_date: '2027-01-15'
+- case_id: cisco-list-prices-2026
+  related_case_id: null
+  date: '2026-11-07'
+  firm: Cisco
+  product: Software and select hardware (networking and security)
+  change: 'List prices raised on software and select hardware from Nov 7, 2026; Cisco notes that what customers pay depends on negotiated discounts, contracts and price protections'
+  old_price: null
+  new_price: null
+  effective: '2026-11-07'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'No percentage confirmed; mechanism is the closest fit (licence and subscription list prices; flagged misfit)'
+  source: https://www.channelinsider.com/channel-business/channel-analysis/news-cisco-software-hardware-price-increases-november-2026/
+  digest: '2026-11-28'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of Channel Insider. Size of the rise not found.'
+  last_checked: '2026-11-29'
+  follow_up_date: '2027-01-15'
 - case_id: zoom-quiet-repricing-2026
   related_case_id: null
   date: '2026-03-02'

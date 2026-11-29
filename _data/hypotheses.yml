@@ -41,6 +41,34 @@
     new_status: Graduated
     reason: 'Graduated into claim labour-cost-explanation-rated-fairer-online on the Goenka & Bagchi MSI working paper (ChatGPT audit of 3456647 (2026-11-18)). Narrow wording: stated fairness in online experiments only.'
     source: null
+- hypothesis_id: renewal-rises-arrive-as-repackaging
+  hypothesis: Enterprise renewal increases arrive through a changed unit (edition, seat type, bundled AI, a new meter) more often than as a higher price on the same unit, so buyers who track the unit price catch them and buyers who track the total do not.
+  predicts: In a sample of 2026 enterprise software renewals, more than half of the increases are delivered through a changed unit rather than a higher list price on an unchanged unit.
+  test: 'Code each 2026 vendor change in Cledara''s renewal table and Redress Compliance''s December 2026 brief (and the b2b_pricing tracker) by delivery mechanism, same unit repriced versus changed unit; a share above half supports it, a share below half counts against it.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  last_hunted: '2026-11-29'
+  hunt_count: 1
+  hunts:
+  - date: '2026-11-29'
+    agent: claude
+    outcome: miss
+    note: 'Inconclusive. Coded the 2026 rises in b2b_pricing.yml: 7 of 12 arrive through a changed unit (credits removed or metered, SKU or plan migration, usage billing) and 5 as a higher price on the same unit (IBM, Cisco, Zoom, Azure, Power Apps), ServiceNow mixed and left out. The tracker is selected by newsworthiness, which favours unit changes, and the coding is Claude''s own; Cledara''s table and Redress''s brief could not be opened. Next hunt after 2026-12-13.'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - renewal-repackaging-detection-2026
+  created: '2026-11-29'
+  agent: meta
+  history:
+  - date: '2026-11-29'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
+    source: null
 - hypothesis_id: matched-price-deals-sell-like-lows
   hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.
   predicts: Sell-through of matched-price deals is statistically indistinguishable from that of genuine year-low deals in the same category and retailer.
@@ -50,9 +78,13 @@
   lanes:
   - Practitioner craft
   - Meta-platform consumer voice
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
+  last_hunted: '2026-11-28'
+  hunt_count: 1
+  hunts:
+  - date: '2026-11-28'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched sales-rank and conversion comparisons of repeated versus genuinely new Black Friday lows; no direct matched comparison found. Next hunt after 2026-12-12 (logged by Claude from ChatGPT''s 2026-11-28 briefing).'
   evidence_for: []
   evidence_against: []
   related_claim: null
