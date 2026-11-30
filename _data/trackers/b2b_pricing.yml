@@ -2,6 +2,32 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: shopify-annual-plan-test-2026
+  related_case_id: null
+  date: '2026-10-15'
+  firm: Shopify
+  product: Grow and Advanced plans, billed yearly (US)
+  change: 'Yearly-billed Grow shown at $89 a month instead of $79 and Advanced at $359 instead of $299 from Oct 15, 2026; monthly and Basic prices unchanged. PricingSaaS recorded both back at $79 and $299 on Oct 16 and reads it as an A/B test arm; Meta AI reports the higher prices shown to US visitors through Nov 14. No Shopify statement'
+  old_price: 79
+  new_price: 89
+  price_before: 79
+  price_after: 89
+  currency: USD
+  price_basis: 'Grow plan, per month, billed yearly, US list price'
+  effective: null
+  announced: null
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 12.7
+  magnitude_note: 'Grow 89/79; Advanced 359/299 = +20.1%. A test price shown to some visitors, not a confirmed rollout'
+  source: https://pricingsaas.com/news/article/shopify-raises-annual-grow-to-89-mo-advanced-to-359-mo
+  related_source: https://www.nexitomedia.com/blog/shopify-pricing-2026-october-price-increase-grow-advanced/
+  digest: '2026-11-29'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text. PricingSaaS shows a one-day flip back (Oct 16), which conflicts with Meta AI''s source on how long the test ran; whether $89/$359 is still shown to anyone is unconfirmed.'
+  last_checked: '2026-11-30'
+  follow_up_date: '2026-12-30'
 - case_id: ibm-price-harmonization-2027
   related_case_id: null
   date: '2026-08-31'

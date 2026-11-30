@@ -3,6 +3,31 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 20 Testing.
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
+- hypothesis_id: festival-sales-accelerate-not-acquire
+  hypothesis: Festival sales such as 11.11 mostly bring forward purchases by existing buyers rather than acquiring new ones.
+  predicts: A store's festival-day GMV has a lower first-time-buyer share than its GMV in an ordinary week.
+  test: 'Compare the new-buyer share of 11.11 orders with a normal week''s for the same stores (Shopee or Lazada seller data, agency case data, platform studies); a festival share at or above the ordinary-week share counts against it. A single seller''s account is a lead, not a test.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Google-world and Asia
+  - Small business and creator economy
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - festival-sales-new-buyer-share-2026
+  created: '2026-11-30'
+  agent: meta
+  history:
+  - date: '2026-11-30'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-29 Hypothesis proposal (states a test); 20 of 20 Testing slots now in use. Neighbours post-festival-roas-cut-loses-money (ad spend after the peak), but predicts who buys during the peak.'
+    source: null
 - hypothesis_id: labour-cost-fairer-than-material
   hypothesis: A price rise blamed on labour costs is judged fairer than the same rise blamed on material costs.
   predicts: Fairness ratings for an identical rise are higher when labour costs are named than when material costs are.

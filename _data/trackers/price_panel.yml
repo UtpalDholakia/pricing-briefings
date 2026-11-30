@@ -260,8 +260,16 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Large 2025 rise and tier restructuring; a gaming reference for subscription creep"
-  next_check: "2026-11-30"
-  observations: []
+  next_check: "2026-12-27"
+  observations:
+    - date: "2026-11-30"
+      basis: "Posted terms, as reported"
+      change: "baseline"
+      posted: "USD 22.99 per month (Ultimate), after a cut from USD 29.99 effective April 21, 2026; PC Game Pass cut from USD 16.49 to USD 13.99 the same day"
+      amount: 22.99
+      note: "Second direct check failed (session network allows no page fetches); figure from coverage, labelled as reported. The October 2025 rise to USD 29.99 (from USD 19.99) was reversed in part with the cut. Coverage dated to July 2026 still lists USD 22.99; no later change found."
+      source: "https://news.xbox.com/en-us/2026/04/21/xbox-game-pass-update/"
+      primary_terms: "https://www.xbox.com/en-US/xbox-game-pass"
   note: "First check 2026-11-27 failed: Xbox's page showed '$XX.XX/month' placeholders to the fetcher."
   agent: "claude"
 - id: ps-plus-essential-12m-us
@@ -309,7 +317,7 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Annual-commitment-billed-monthly pricing and recurring intro offers"
-  next_check: "2026-11-30"
+  next_check: "2026-12-07"
   observations:
     - date: "2026-11-27"
       basis: "Posted terms"
@@ -320,6 +328,7 @@
       amount: 69.99
       note: "Rechecking on Nov 30 to see whether the intro offer ends or is extended."
       source: "https://www.adobe.com/creativecloud/plans.html"
+  note: "Check 2026-11-30 failed (no page fetches in this session). Coverage conflicts on the offer: Adobe's regional promo pages said it ended Nov 27; one report says a Cyber Monday sale continues the discount Nov 28 to Dec 6. Regular price not re-read; recheck after Dec 6."
   agent: "claude"
 - id: costco-gold-star-us
   basket: core
@@ -347,8 +356,16 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Delivery memberships against rising per-order fees"
-  next_check: "2026-11-30"
-  observations: []
+  next_check: "2026-12-27"
+  observations:
+    - date: "2026-11-30"
+      basis: "Posted terms, as reported"
+      change: "baseline"
+      posted: "USD 9.99 per month; annual plan USD 96 per year (USD 8 a month); students USD 4.99 per month"
+      amount: 9.99
+      note: "Second direct check failed (session network allows no page fetches); figure from coverage, labelled as reported. Figures are those DoorDash's own product page shows in search-indexed text; taxes extra."
+      source: "https://about.doordash.com/en/products/dashpass"
+      primary_terms: "https://www.doordash.com/dashpass/"
   note: "First check 2026-11-27 failed: DoorDash's page refused the fetcher."
   agent: "claude"
 - id: uber-one-monthly-us
@@ -405,8 +422,16 @@
   currency: "USD"
   unit: "one bag, one way"
   why: "Southwest ended free bags in 2025; follow what the new fee becomes"
-  next_check: "2026-11-30"
-  observations: []
+  next_check: "2026-12-27"
+  observations:
+    - date: "2026-11-30"
+      basis: "Posted terms, as reported"
+      change: "baseline"
+      posted: "USD 45 first checked bag, USD 55 second, for tickets booked from April 9, 2026 (raised from USD 35 and USD 45 with a fuel-cost explanation)"
+      amount: 45
+      note: "Second direct check failed (session network allows no page fetches); figure from coverage, labelled as reported. Free first bag remains for some elite tiers, co-branded cardholders and active-duty military."
+      source: "https://fortune.com/2026/04/08/southwest-hiking-baggage-fees-again-fuel-costs-iran-war-delta-jetblue-united-bags-fly-free-policy/"
+      primary_terms: "https://www.southwest.com/html/customer-service/travel-fees.html"
   note: "First check 2026-11-27 failed: Southwest's page refused the fetcher."
   agent: "claude"
 - id: bofa-overdraft-fee
@@ -417,8 +442,16 @@
   currency: "USD"
   unit: "one item"
   why: "Bank junk fees under regulatory pressure; a fee that has been cut, not raised"
-  next_check: "2026-11-30"
-  observations: []
+  next_check: "2026-12-27"
+  observations:
+    - date: "2026-11-30"
+      basis: "Posted terms, as reported"
+      change: "baseline"
+      posted: "USD 10 per overdraft item, at most two per day (USD 20); no fee when overdrawn by USD 1 or less or for items of USD 1 or less"
+      amount: 10
+      note: "Second direct check failed (session network allows no page fetches); figure from coverage, labelled as reported. Cut from USD 35 in 2022; NSF fee eliminated. Several 2026 sources agree, some of them affiliate pages."
+      source: "https://www.nerdwallet.com/banking/reviews/bank-of-america"
+      primary_terms: "https://www.bankofamerica.com/deposits/bank-fees/"
   note: "First check 2026-11-27 failed: Bank of America's page refused the fetcher."
   agent: "claude"
 - id: verizon-cheapest-unlimited-1line
@@ -533,8 +566,16 @@
   currency: "GBP"
   unit: "one stamp"
   why: "A UK counterpart to the USPS stamp; Royal Mail raises it with explicit cost explanations"
-  next_check: "2026-11-30"
-  observations: []
+  next_check: "2026-12-27"
+  observations:
+    - date: "2026-11-30"
+      basis: "Posted terms, as reported"
+      change: "baseline"
+      posted: "GBP 1.80 per First Class stamp from April 7, 2026 (up from GBP 1.70); Second Class GBP 0.91"
+      amount: 1.80
+      note: "Second direct check failed (session network allows no page fetches); figure from coverage, labelled as reported. No change after April 2026 found."
+      source: "https://www.moneysavingexpert.com/news/2026/03/royal-mail-stamp-price-rise-april/"
+      primary_terms: "https://www.royalmail.com/sending/uk/stamps-and-prices"
   note: "First check 2026-11-27 failed: Royal Mail's page refused the fetcher."
   agent: "claude"
 - id: netflix-mobile-india
@@ -571,9 +612,9 @@
   currency: "INR"
   unit: "one 28-day recharge"
   why: "Indian telecom prices moved together in 2024 and are expected to rise again; pairs with the Airtel entry"
-  next_check: "2026-11-30"
+  next_check: "2026-12-03"
   observations: []
-  note: "First check 2026-11-27 failed: Jio's plans page listed no plans to the fetcher."
+  note: "First check 2026-11-27 failed: Jio's plans page listed no plans to the fetcher. Second check 2026-11-30 failed (no page fetches in this session); coverage conflicts: a June 2026 TelecomTalk list shows Rs 249 for 1 GB a day, while an undated Cashify report says Jio withdrew its 1 GB-a-day plans online (cheapest qualifying plan then Rs 299 for 1.5 GB a day). Not logged until the plan list can be read."
   agent: "claude"
 - id: slack-pro-annual
   basket: core

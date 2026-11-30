@@ -1,5 +1,45 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: cathay-asia-miles-partner-awards-2027
+  mechanism_codes: [mental-accounting, reference-price, scarcity-urgency]
+  date: '2026-11-25'
+  kind: Loyalty currency devaluation
+  product: Cathay Pacific Asia Miles partner-airline awards and Companion Ticket Awards
+  change: 'From Jan 5, 2027, nine of 24 partner-award distance-band and cabin combinations cost more miles (reported as 7.5-20% or 8-20%); Companion Ticket Awards end. Awards issued by 23:59 Hong Kong time on Jan 4 keep current prices. Awards on Cathay''s own flights and oneworld multi-carrier awards unchanged. Second partner-award rise in under a year (May 2026 business rates rose without notice)'
+  price_before: 135000
+  price_after: 162000
+  currency: Asia Miles
+  price_basis: 'Miles for one one-way British Airways first-class award, Los Angeles to London (a loyalty currency, so no ISO code; flagged misfit)'
+  unit_price_effect: null
+  magnitude_pct: 20.0
+  magnitude_note: 'Computed from the reported example (162,000 / 135,000); other affected bands rise by less'
+  industry: Airlines (loyalty programmes)
+  geography: Global (Asia Miles members)
+  source: https://mainlymiles.com/2026/11/25/cathay-devalues-asia-miles-partner-award-chart-from-january-2027/
+  related_source: https://upgradedpoints.com/news/cathay-pacific-partner-award-change-january-2027/
+  digest: '2026-11-30'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Cathay''s own notice not opened; band count, example and deadline consistent across Mainly Miles, Upgraded Points and Points Crowd; sources differ on the lower bound (7.5% vs 8%).'
+  last_checked: '2026-11-30'
+  follow_up_date: '2027-01-06'
+- case_id: stream-auto-outlet-ftc-2026
+  mechanism_codes: [drip-pricing, partitioned-pricing]
+  date: '2026-11-09'
+  kind: Fee
+  product: Stream Auto Outlet (Long Island used-car dealer group) advertised 'Internet Special' prices
+  change: 'FTC complaint alleges online ''Internet Special'' prices that buyers could not get, with required down payments thousands of dollars above them, a $175 ''Doc Fee (State Regulated)'' presented as state-required, and added charges; after a March 11 FTC warning letter the sites added ''NO FEES. NO GAMES. JUST CARS.'' while the charges continued. Stipulated order (2-0 vote, E.D.N.Y. 2:26-cv-07217) requires ads with a price to show the total a buyer must pay, excluding government charges; no fine or refunds; no admission'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'Fee and add-on amounts vary by sale; a $2,700 LoJack charge and a $3,995 down payment appear in only one or two reports and are not filed as raw figures'
+  industry: Auto retail
+  geography: United States (New York)
+  source: https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-secures-settlement-stream-auto-outlet-advancing-price-transparency-auto-buying-consumers
+  related_source: https://theautowire.com/2026/11/13/stream-auto-outlet-ftc-order/
+  digest: '2026-11-30'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. FTC release not opened directly; terms from coverage of it (Auto Remarketing, Auto Finance News, The Auto Wire, Dealership Guy). Order needs court approval.'
+  last_checked: '2026-11-30'
+  follow_up_date: '2027-01-15'
 - case_id: zoom-quiet-repricing-2026
   mechanism_codes: [reference-price, bundling]
   date: '2026-10-23'

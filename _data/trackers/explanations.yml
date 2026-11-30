@@ -1,5 +1,27 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: cathay-asia-miles-partner-awards-2027
+  mechanism_codes: [motive-attribution]
+  date: '2026-11-25'
+  firm: Cathay Pacific (Asia Miles)
+  change: 'Partner awards up to about 20% more miles and Companion Ticket Awards withdrawn from Jan 5, 2027'
+  explanation: 'Companion Ticket Awards ended for low usage; no reason reported for the partner-award rise'
+  category: Capacity / market
+  reaction: 'Points press calls it a devaluation; the six-week grandfathering window pushes members to redeem before Jan 5'
+  outcome: Ongoing
+  outcome_note: 'Takes effect Jan 5, 2027. Category is the closest fit for a low-demand rationale (flagged misfit)'
+  outcome_date: null
+  magnitude_pct: 20.0
+  price_before: 135000
+  price_after: 162000
+  currency: Asia Miles
+  price_basis: 'Miles for one one-way British Airways first-class award, Los Angeles to London'
+  source: https://nonrevtravelnews.com/2026/11/26/cathay-pacific-raises-asia-miles-partner-award-prices-and-ends-companion-awards-from-jan-5/
+  digest: '2026-11-30'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The low-usage reason is as reported by points coverage, not read in Cathay''s notice.'
+  last_checked: '2026-11-30'
+  follow_up_date: '2027-01-06'
 - case_id: xai-grok-bot-limits-2026
   mechanism_codes: [dual-entitlement, motive-attribution, price-change-communication]
   date: '2026-11-01'
@@ -288,8 +310,8 @@
   magnitude_pct: null
   source: https://www.fool.com/earnings/call-transcripts/2026/10/29/hershey-hsy-q3-2026-earnings-call-transcript/
   digest: '2026-10-31'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-11-30'
+  last_checked: '2026-11-30'
+  follow_up_date: '2026-12-30'
 - case_id: chipotle-pricing-restraint-2026
   date: '2026-10-29'
   firm: Chipotle

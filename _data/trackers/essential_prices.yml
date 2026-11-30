@@ -1,5 +1,29 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: kenya-epra-fuel-hold-nov-2026
+  mechanism_codes: [reference-price]
+  date: '2026-11-14'
+  sector: Energy
+  firm_or_place: Kenya (EPRA regulated pump prices, Nairobi)
+  change: 'Pump prices held for Nov 15 to Dec 14, 2026 (Super Petrol KSh226.96, Diesel KSh227.76, Kerosene KSh219.87 a litre) using KSh4.6 billion from the Petroleum Development Levy Fund; without it petrol would have risen KSh8.58, diesel KSh10.54, kerosene KSh1.16'
+  price_before: 226.96
+  price_after: 226.96
+  currency: KES
+  price_basis: 'Nairobi pump price, Super Petrol, one litre'
+  magnitude_pct: 0.0
+  magnitude_note: 'Unchanged by design; the avoided petrol rise was KSh8.58 (about 3.8% of the held price)'
+  who_pays: 'Taxpayers and levy payers through the stabilisation fund, rather than motorists at the pump'
+  explanation: 'EPRA says imported product costs rose and the levy fund was used to keep pump prices stable'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Next review Dec 14, 2026'
+  source: https://capitalfm.africa/fuel-prices-remain-unchanged-as-govt-spends-ksh4-6bn-on-subsidy/
+  related_source: https://peopledaily.digital/business/epra-fuel-review-why-prices-in-kenya-remained-constant-despite-continued-fall-in-global-crude-oil-prices
+  digest: '2026-11-29'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-29 suggestion. Direct page fetches were blocked in this run (session network); prices, fund amount and avoided rises confirmed in Capital FM, Kenyans.co.ke and Business Radar coverage. One Standard report gives the window as Nov 14 to Dec 15.'
+  last_checked: '2026-11-30'
+  follow_up_date: '2026-12-15'
 - case_id: novo-semaglutide-list-cut-2027
   mechanism_codes: [reference-price]
   date: '2026-02-24'
