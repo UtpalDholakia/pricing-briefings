@@ -8,4 +8,42 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
-[]
+- id: fast-2025-q4
+  ticker: FAST
+  company: Fastenal
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-20'
+  case_id: null
+  price_metric_label: impact of product pricing on net sales
+  metric_family: price-only
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: 'The company reported a range of 310 to 340 basis points; matched-product price increase impact was approximately 3%.'
+  price_signal: raising
+  price_actions:
+    - Targeted price adjustments across select product categories in Q4 2025
+  guidance: Management expected positive pricing carryover and would pursue additional pricing, depending on input costs and customer behavior.
+  explanation_category: Cost
+  explanation: Management said the adjustments were designed to offset higher input costs while remaining competitive.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals:
+    - tariff-pass-through
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.sec.gov/Archives/edgar/data/815556/000081555626000003/ex_99112312025earningsrele.htm
+    - type: presentation
+      url: https://s25.q4cdn.com/185498701/files/doc_financials/2025/q4/Q4-2025-Investor-Presentation_Final-no-headers.pdf
+    - type: transcript
+      url: https://stockanalysis.com/stocks/fast/transcripts/366677-q4-2025/
+  verification_note: 'Backfill; the price impact is a range in basis points and is not entered as a point estimate.'
+  digest: '2026-11-30'
+  agent: chatgpt
+  last_checked: '2026-11-30'
