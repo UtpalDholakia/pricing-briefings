@@ -1,6 +1,6 @@
 # AI pricing database: subscription tiers and allowance history.
 # Every row is confirmed on the provider page at each monthly snapshot; source_checked null = not yet confirmed.
-# Two more products (e.g. Claude Pro/Max, Gemini plans) are added at the 2026-12-01 snapshot, verified.
+# Claude Pro, Max and Ultra added at the 2026-12-01 snapshot, read from claude.com/pricing. Gemini plans not added (Google pages could not be opened).
 - provider: OpenAI
   provider_slug: openai
   product: ChatGPT Pro
@@ -15,4 +15,50 @@
   source: https://openai.com/chatgpt/pricing/
   source_checked: null
   case_id: chatgpt-pro-allowance-2026
-  verification_note: Seeded from tracker facts (news coverage). Not yet checked on the provider page; source_checked stays null until the 2026-12-01 snapshot confirms it.
+  verification_note: 'Seeded from tracker facts (news coverage). 2026-12-01 snapshot: openai.com/chatgpt/pricing and chatgpt.com/pricing could not be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable in this session), so price and allowance are still unconfirmed and source_checked stays null.'
+- provider: Anthropic
+  provider_slug: anthropic
+  product: Claude Pro
+  product_slug: claude-pro
+  mechanism: flat-subscription
+  price_monthly_usd: 20
+  price_annual_usd: 200
+  allowance: More usage than Free, every 5 hours and every week; Fable paid with usage credits
+  allowance_note: 'Page: "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly." Comparison table: limit every 5 hours 1x, limit every week 1x (Pro is the base unit for Max and Ultra). Usage limits apply; no token or message counts published.'
+  allowance_previous: null
+  allowance_changed: null
+  unit: USD per month
+  source: https://claude.com/pricing
+  source_checked: '2026-12-01'
+  case_id: anthropic-claude-plans-2026
+  verification_note: Read directly from claude.com/pricing (and the identical plan block on www.anthropic.com/pricing) on 2026-12-01. Prices exclude tax.
+- provider: Anthropic
+  provider_slug: anthropic
+  product: Claude Max
+  product_slug: claude-max
+  mechanism: flat-subscription
+  price_monthly_usd: 100
+  allowance: 5x Pro usage every 5 hours and every week; Fable included, up to half the weekly limit; $100 a month in API credits
+  allowance_note: 'Page: "5x Pro usage every 5 hours and every week", "Fable included, up to half your weekly limit", "$100 a month in API credits to build on the Claude Platform", priority access at high traffic times. Billing cycle monthly only.'
+  allowance_previous: null
+  allowance_changed: null
+  unit: USD per month
+  source: https://claude.com/pricing
+  source_checked: '2026-12-01'
+  case_id: anthropic-claude-plans-2026
+  verification_note: Read directly from claude.com/pricing on 2026-12-01. Only one Max price ($100) is shown on the page. Prices exclude tax.
+- provider: Anthropic
+  provider_slug: anthropic
+  product: Claude Ultra
+  product_slug: claude-ultra
+  mechanism: flat-subscription
+  price_monthly_usd: 200
+  allowance: 10x Pro usage every week; no 5-hour limit for verified accounts; Fable up to half the weekly limit; $200 a month in API credits
+  allowance_note: 'Page: "No 5-hour limit" (footnote: for verified accounts), "10x Pro usage every week", "$200 a month in API credits, up from $100 on Max"; comparison table: Fable 50% of weekly limits. Billing cycle monthly only.'
+  allowance_previous: null
+  allowance_changed: null
+  unit: USD per month
+  source: https://claude.com/pricing
+  source_checked: '2026-12-01'
+  case_id: anthropic-claude-plans-2026
+  verification_note: Read directly from claude.com/pricing on 2026-12-01. Launch date of the Ultra tier not shown on the page and not logged. Prices exclude tax.

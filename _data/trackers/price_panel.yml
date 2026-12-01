@@ -6,7 +6,7 @@
   profile: "New annual membership for two named adults, standard public holiday offer; no add-ons or other discounts."
   currency: "USD"
   unit: "one annual membership, posted membership charge only"
-  next_check: "2026-12-01"
+  next_check: "2026-12-04"
   observations:
     - date: "2026-11-21"
       basis: "Posted terms"
@@ -18,6 +18,7 @@
       amount: 96
       note: "Not an all-in checkout quote; taxes or transaction fees, if any, not verified. Page announces 15% off December 1-January 4. At unchanged USD 120 base that implies USD 102, not an observed future price."
       source: "https://omsi.edu/become-a-member/"
+  note: "Check 2026-12-01 failed: OMSI's membership page could not be opened (session network). Search-indexed text of the page shows OMSI for 2 at USD 120 a year with no date and no holiday price, so the announced December 1-January 4 15% offer was not observed. Recheck the page."
   digest: "2026-11-21"
   agent: "chatgpt"
 - id: chewy-food
@@ -64,7 +65,7 @@
   profile: Main fare, one standard bag each way, Dec 3–6, prepaid at least 24 hours ahead, no bag waiver
   currency: USD
   unit: round-trip bag charge only
-  next_check: '2026-12-01'
+  next_check: '2026-12-02'
   observations:
     - date: '2026-11-07'
       basis: Schedule calculation
@@ -81,13 +82,14 @@
       amount: 90
       note: The Nov 7 reconstruction places these dates outside the old peak period. This date marks the last booking day before the change, not an archived checkout quote.
       source: https://quietlychanged.com/changes/2026-11-07-jetblue-checked-bags-now-50-to-85-each-and-all-of-december-is-peak/
+  note: 'Check 2026-12-01 failed: JetBlue''s fee page could not be opened (session network). Fresh search found no change after the November 3 schedule (USD 55 peak first bag, prepaid 24+ hours, winter holidays peak), but nothing newer than the Nov 7 reading that all of December is peak, so no observation logged. Last useful check is Dec 2, before the window.'
 - id: jetblue-late-december
   offer: JetBlue first checked bag
   market: U.S. domestic
   profile: Main fare, one standard bag each way, Dec 20–23, prepaid at least 24 hours ahead, no bag waiver
   currency: USD
   unit: round-trip bag charge only
-  next_check: '2026-12-01'
+  next_check: '2026-12-04'
   observations:
     - date: '2026-11-07'
       basis: Schedule calculation
@@ -104,6 +106,7 @@
       amount: 98
       note: This date marks the last booking day before the change, not an archived checkout quote.
       source: https://quietlychanged.com/changes/2026-11-07-jetblue-checked-bags-now-50-to-85-each-and-all-of-december-is-peak/
+  note: 'Check 2026-12-01 failed: JetBlue''s fee page could not be opened (session network). Fresh search found no change after the November 3 schedule (USD 55 peak first bag, prepaid 24+ hours, winter holidays peak); no observation logged.'
 - id: ttc-30-trips
   offer: TTC adult pay-as-you-go fare
   market: Toronto, Canada

@@ -151,7 +151,7 @@
   related_source: https://www.anthropic.com/claude-fable-and-mythos-5-2
   digest: '2026-11-20'
   agent: claude
-  verification_note: 'Rates read from the search-indexed text of Anthropic''s own pricing and model docs on 2026-11-20; a direct fetch was blocked, so no out-of-cycle snapshot was taken. Launch date (Nov 9) is from third-party pages. Confirm at the 2026-12-01 snapshot.'
+  verification_note: 'Rates read from the search-indexed text of Anthropic''s own pricing and model docs on 2026-11-20; a direct fetch was blocked, so no out-of-cycle snapshot was taken. Launch date (Nov 9) is from third-party pages. Confirmed 2026-12-01 on the provider page (read directly): Fable 5.2 $8 / $40, cache reads $0.20, batch $4 / $20, Fable 5.1 $10 / $50, Mythos 5.2 $8 / $40. Fast-mode rates not visible in the page text read.'
 - date: '2026-12-01'
   provider: Google
   provider_slug: google

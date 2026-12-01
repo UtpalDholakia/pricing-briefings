@@ -10,21 +10,21 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL from the spec; to be opened and confirmed at the first snapshot (2026-12-01).
+  notes: '2026-12-01: tried openai.com/api/pricing, platform.openai.com/docs/pricing and developers.openai.com/api/docs/pricing; none could be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). Not confirmed; no price recorded.'
 - provider: Anthropic
   provider_slug: anthropic
-  pricing_page: https://www.anthropic.com/pricing
-  docs_page: null
+  pricing_page: https://platform.claude.com/docs/en/about-claude/pricing
+  docs_page: https://platform.claude.com/docs/en/about-claude/models/overview
   products_tracked:
   - API models
   - Claude subscriptions
   currency: USD
   added: '2026-11-15'
-  pricing_page_verified: false
-  notes: Pricing page URL from the spec; to be opened and confirmed at the first snapshot (2026-12-01).
+  pricing_page_verified: true
+  notes: 'Verified 2026-12-01: API pricing read directly from platform.claude.com/docs/en/about-claude/pricing (HTTP 200); context windows from the models overview page; subscription plans from https://claude.com/pricing (www.anthropic.com/pricing serves the same plans, canonical claude.com/pricing).'
 - provider: Google (Gemini)
   provider_slug: google
-  pricing_page: null
+  pricing_page: https://ai.google.dev/gemini-api/docs/pricing
   docs_page: null
   products_tracked:
   - API models
@@ -32,54 +32,54 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
 - provider: Meta (Llama API)
   provider_slug: meta
-  pricing_page: null
+  pricing_page: https://llama.developer.meta.com/
   docs_page: null
   products_tracked:
   - API models
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: tried llama.developer.meta.com and www.llama.com/products/llama-api; neither could be opened (curl: proxy CONNECT 403). Whether Meta publishes a public Llama API price page is still unconfirmed; no price recorded.'
 - provider: Mistral
   provider_slug: mistral
-  pricing_page: null
+  pricing_page: https://mistral.ai/pricing
   docs_page: null
   products_tracked:
   - API models
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
 - provider: xAI
   provider_slug: xai
-  pricing_page: null
+  pricing_page: https://docs.x.ai/docs/models
   docs_page: null
   products_tracked:
   - API models
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
 - provider: DeepSeek
   provider_slug: deepseek
-  pricing_page: null
+  pricing_page: https://api-docs.deepseek.com/quick_start/pricing
   docs_page: null
   products_tracked:
   - API models
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
 - provider: Cohere
   provider_slug: cohere
-  pricing_page: null
+  pricing_page: https://cohere.com/pricing
   docs_page: null
   products_tracked:
   - API models
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: Pricing page URL to be located on the provider's own site and confirmed at the first snapshot (2026-12-01). If there is no public pricing page, say so here and do not track from press coverage.
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'

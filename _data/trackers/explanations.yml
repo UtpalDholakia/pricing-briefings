@@ -295,8 +295,8 @@
   magnitude_pct: null
   source: https://thenewstack.io/openai-token-pricing-reversal
   digest: '2026-11-01'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-01'
+  last_checked: '2026-12-01'
+  follow_up_date: '2026-12-31'
 - case_id: hershey-mondelez-cocoa-2026
   date: '2026-10-31'
   firm: Hershey; Mondelez

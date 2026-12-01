@@ -1,5 +1,43 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gap-old-navy-canada-pricing-2026
+  mechanism_codes: [reference-price, scarcity-urgency]
+  story: 'Canada''s Competition Bureau investigates Old Navy and Gap sale claims: regular prices, countdown timers, scarcity messages and past-price claims'
+  status: Open
+  started: '2026-11-18'
+  next_milestone: Bureau decision on whether to bring proceedings (no timeline announced)
+  milestone_date: null
+  why_it_matters: 'An enforcement test of the whole urgency toolkit, not only inflated reference prices: the Bureau is also examining countdown timers, limited-time offers, ''Selling Fast'' and ''Only a Few Left'' messages and ''Price Drop'' claims, the cues that make a discount feel both real and fleeting'
+  last_checked: '2026-12-01'
+  follow_up_date: '2026-12-31'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-18'
+    note: 'Bureau announces a Federal Court order requiring Old Navy and Gap to produce records and written information. It is examining whether regular prices are genuine when items are advertised on sale, urgency cues (limited-time offers, countdown timers), scarcity messages and past-price claims. No finding of wrongdoing; Gap Inc. says it is cooperating'
+    source: https://www.bnnbloomberg.ca/business/company-news/2026/11/18/investigation-into-old-navy-and-gap-marketing-practices-advances-competition-bureau/
+  digest: '2026-12-01'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of BNN Bloomberg, CP24, Global News, Retail Insider and PYMNTS coverage of the Bureau''s Nov 18 release; the release itself was not opened.'
+- case_id: canada-surveillance-pricing-study-2026
+  mechanism_codes: [personalization-fairness, algorithm-attribution]
+  story: 'Canada''s House of Commons ethics committee (ETHI) studies AI-driven algorithmic (surveillance) pricing'
+  status: Open
+  started: '2026-11-16'
+  next_milestone: Committee report or recommendations to the government
+  milestone_date: null
+  why_it_matters: 'Testimony framed personal-data pricing as a penalty on identity: shoppers whose religion or health restricts what they eat could pay more because their purchases are predictable. Canada has no confirmed case, so the debate is about a practice buyers cannot observe'
+  last_checked: '2026-12-01'
+  follow_up_date: '2026-12-31'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-16'
+    note: 'Witnesses told MPs that people with religious or health-based food restrictions could pay more under algorithmic pricing; the Montreal AI Ethics Institute urged a general ban on prices individualised from personal information or inferences; the Competition Bureau has found at least 60 firms in Canada selling algorithmic pricing services; grocers have said in-store electronic shelf labels will not be used for personalised pricing. The government says its proposed privacy bill could address the issue, though the bill does not name it'
+    source: https://www.bnnbloomberg.ca/business/politics/2026/11/16/surveillance-pricing-could-lead-to-more-expensive-groceries-for-some-mps-hear/
+  digest: '2026-12-01'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of The Canadian Press story (BNN Bloomberg, CP24, Narcity, Castanet). Committee transcript not read. Reports conflict on whether Manitoba''s surveillance-pricing bill has been enacted, so it is not recorded here.'
 - case_id: fastfood-pricing-software-suits-2026
   mechanism_codes: [algorithm-attribution, motive-attribution]
   story: 'Consumer antitrust suits alleging that franchisors use shared pricing software and point-of-sale data to coordinate franchisee menu prices (McDonald''s, Wendy''s)'

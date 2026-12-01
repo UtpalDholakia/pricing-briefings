@@ -1,5 +1,48 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-coffee-retail-passthrough-2026
+  mechanism_codes: [reference-price, dual-entitlement]
+  date: '2026-10'
+  sector: Food
+  firm_or_place: United States (BLS average price, ground roast coffee, all sizes)
+  change: 'BLS average price of ground coffee $9.249 a pound in October 2026, down from a record $9.723 in April 2026 while arabica futures fell about 36% from their February 2025 record (280.20 cents a pound on Nov 12); still about 123% above January 2020'
+  price_before: 9.723
+  price_after: 9.249
+  currency: USD
+  price_basis: 'BLS US city average, ground roast coffee, all sizes, per pound (April 2026 vs October 2026)'
+  magnitude_pct: -4.9
+  magnitude_note: 'Computed from the two BLS figures as reported by Meta AI''s source; retail fell far less than wholesale (asymmetric pass-through, or lag)'
+  who_pays: Coffee buyers at retail
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Watch whether shelf prices follow futures down in the next BLS releases'
+  source: https://originalpricing.com/coffee-prices-november-2026/
+  related_source: https://fred.stlouisfed.org/series/APU0000717311
+  digest: '2026-11-30'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-30 suggestion. Direct page fetches were blocked in this run (session network). The October figure ($9.25) is confirmed from search-indexed text reproducing the BLS series; the April $9.723 record and the futures figures are from Meta AI''s source only.'
+  last_checked: '2026-12-01'
+  follow_up_date: '2026-12-31'
+- case_id: us-rent-listing-cuts-nov-2026
+  mechanism_codes: [reference-price]
+  date: '2026-11'
+  sector: Housing
+  firm_or_place: United States (Zillow single-unit rental listings)
+  change: '30% of 503,199 single-unit listings had cut their asking rent at least once, median cut $100 (4.3%); national median one-bedroom $1,400, up 0.3% in November; Denver 49% and Seattle 43% of listings cut'
+  magnitude_pct: null
+  magnitude_note: 'The 4.3% median cut is a stated average across listings, not raw before/after figures'
+  who_pays: Renters (benefit) and landlords
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Listing-level cuts sit behind a flat national median'
+  source: https://easyrental.ai/market/reports/2026-11
+  digest: '2026-11-30'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-11-30 suggestion. The source could not be opened or confirmed in this run (session network; nothing in search results); figures as reported by Meta AI. Treat as unverified.'
+  last_checked: '2026-12-01'
+  follow_up_date: '2026-12-31'
 - case_id: kenya-epra-fuel-hold-nov-2026
   mechanism_codes: [reference-price]
   date: '2026-11-14'

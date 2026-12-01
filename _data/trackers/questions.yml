@@ -1,5 +1,23 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-01'
+  question_id: premium-tier-up-or-down-2026
+  question: 'Does adding a premium tier push buyers up the menu (decoy and compromise effects) or down it (anti-compromise), and what decides which?'
+  context: 'Lyft field experiment, NBER WP 36013 (gennaioli-list-anti-compromise-lyft-2026); suggested by Meta AI, 2026-11-30'
+  digest: '2026-11-30'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-12-01'
+  question_id: coffee-wholesale-retail-gap-2026
+  question: 'When wholesale coffee falls a third and the shelf price falls 5%, how much of the gap is lag and how much is margin?'
+  context: 'US coffee prices, October 2026 (us-coffee-retail-passthrough-2026); suggested by Meta AI, 2026-11-30'
+  digest: '2026-11-30'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-11-30'
   question_id: festival-sales-new-buyer-share-2026
   question: 'Do festival sales such as 11.11 acquire new buyers, or only bring forward purchases by existing ones?'

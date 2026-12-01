@@ -1,0 +1,67 @@
+# AI pricing database: snapshot of 2026-12-01 (first monthly snapshot). Never edit in place; see README.md.
+snapshot_date: '2026-12-01'
+checked_by: claude
+notes: 'Partial snapshot. Only Anthropic''s pricing page could be read on 2026-12-01 (platform.claude.com, fetched directly, HTTP 200). The other seven providers'' pages could not be opened from this session: curl got "CONNECT tunnel failed, response 403" from the session proxy, and WebFetch could not resolve the hosts (outside the session''s allowed network domains). No price is recorded for them; none was copied from news, search snippets or memory. Retry when the hosts are allowed. Standard (non-batch, global-inference) rates; cached_input_price is the prompt-cache read (hit) rate.'
+not_read:
+- provider: OpenAI
+  tried: [https://openai.com/api/pricing/, https://platform.openai.com/docs/pricing, https://developers.openai.com/api/docs/pricing]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable (not allowed in session network settings)'
+- provider: Google (Gemini)
+  tried: [https://ai.google.dev/gemini-api/docs/pricing]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable'
+- provider: Meta (Llama API)
+  tried: [https://llama.developer.meta.com/, https://www.llama.com/products/llama-api/]
+  failure: 'curl: proxy CONNECT 403'
+- provider: Mistral
+  tried: [https://mistral.ai/pricing]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable'
+- provider: xAI
+  tried: [https://docs.x.ai/docs/models]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable'
+- provider: DeepSeek
+  tried: [https://api-docs.deepseek.com/quick_start/pricing]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable'
+- provider: Cohere
+  tried: [https://cohere.com/pricing]
+  failure: 'curl: proxy CONNECT 403; WebFetch: host not resolvable'
+models:
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Fable 5.2
+  model_slug: claude-fable-5-2
+  mechanism: per-token
+  input_price: 8
+  output_price: 40
+  cached_input_price: 0.2
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2026-12-01'
+  case_id: claude-fable-5-2-pricing-2026
+  note: 'Cache writes $10 (5-minute) / $16 (1-hour); batch $4 / $20. Context window (1M) and max output (128K) from https://platform.claude.com/docs/en/about-claude/models/overview, read the same day. Fast mode offered; its rate table was not in the page text read, so not recorded.'
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Opus 5.5
+  model_slug: claude-opus-5-5
+  mechanism: per-token
+  input_price: 4
+  output_price: 20
+  cached_input_price: 0.2
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2026-12-01'
+  note: 'Cache writes $5 (5-minute) / $8 (1-hour); batch $2 / $10. Context window from the models overview page, read the same day.'
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Sonnet 5.5
+  model_slug: claude-sonnet-5-5
+  mechanism: per-token
+  input_price: 2
+  output_price: 10
+  cached_input_price: 0.1
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2026-12-01'
+  note: 'Cache writes $2.50 (5-minute) / $4 (1-hour); batch $1 / $5. Context window from the models overview page, read the same day. Not recorded (3-model cap): Claude Haiku 5.5 at $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 above.'

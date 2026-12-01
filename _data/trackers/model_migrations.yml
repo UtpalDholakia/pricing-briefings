@@ -49,9 +49,13 @@
   existing_customers: "Eligibility for other existing members not confirmed."
   first_bill_timing: "First six-month term; subsequent amount and renewal behavior unverified."
   status: "Announced"
-  next_check: "2026-12-01"
+  next_check: "2026-12-08"
   question: "Does the six-month option remain, and what renewal terms apply?"
   source: "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/"
+  updates:
+    - date: "2026-12-01"
+      note: "Check failed: NVIDIA's membership page could not be opened (host not reachable from this session). Fresh search found the Black Friday blog still stating 30% off the first six-month Performance or Ultimate term through November 30, while supplies last; no report of the six-month option being withdrawn or extended, and no renewal terms found. A separate Fire TV offer (90% off the first month, through December 31) is monthly, not this option. Recheck the page."
+      source: "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/"
   digest: "2026-11-20"
   agent: "chatgpt"
 - id: "hyatt-combinable-awards"
@@ -144,9 +148,13 @@
   existing_customers: "Legacy paid benefits remain until the annual term ends, then paid members must select a tier. Existing free benefits run six months from transition."
   first_bill_timing: "First charge under the new tier depends on the launch and the selected tier. The FAQ has no date."
   status: "Preview"
-  next_check: "2026-12-01"
+  next_check: "2026-12-08"
   question: "At the first affected renewal, what shares select a paid tier, default to free or take no action?"
   source: "https://www.landmarktheatres.com/new-loyalty-faq/"
+  updates:
+    - date: "2026-12-01"
+      note: "Check failed: the FAQ could not be opened (session network). Fresh search found no announcement or launch date for the Curator and Visionary tiers; Landmark's search-indexed loyalty terms still describe only the free tier and the paid Loyalty Lover tier. Recheck the FAQ."
+      source: "https://www.landmarktheatres.com/new-loyalty-faq/"
   digest: "2026-11-17"
   agent: "chatgpt"
 - id: notion-ai-credits
@@ -174,9 +182,13 @@
   existing_customers: "The change applies to purchases from November 1, including events created earlier. Tixtree says its own platform fees and existing plans are unchanged."
   first_bill_timing: "First purchase under the new fee schedule from November 1, 2026. The help article does not give an announcement date."
   status: "Terms published"
-  next_check: "2026-12-01"
+  next_check: "2026-12-08"
   question: "How do one-ticket and group orders compare when an organizer keeps the same fixed fee but charges it on each item?"
   source: "https://www.tixtree.com/help/books/organizers-faq/page/why-all-in-pricing"
+  updates:
+    - date: "2026-12-01"
+      note: "Check failed: the help article could not be opened (session network). Fresh search found no change notice or coverage; Tixtree's search-indexed pricing pages give its own platform fee as USD 0.55 per ticket (one heading shows USD 0.40 for lifetime plans), which does not bear on organizer booking fees. No one-ticket versus group order comparison observed. Recheck the article."
+      source: "https://www.tixtree.com/help/books/organizers-faq/page/why-all-in-pricing"
   digest: "2026-11-16"
   agent: "chatgpt"
 - id: lyft-pink-to-go
@@ -221,9 +233,13 @@
   existing_customers: Previously purchased certificates remain valid; points can fund membership.
   first_bill_timing: The announcement described the Oct 27 transition. Watch first cash renewal separately from enrollment funded with points.
   status: Terms published
-  next_check: '2026-12-01'
+  next_check: '2027-03-15'
   question: How many members pay cash again after trying the program with existing points?
   source: https://www.globenewswire.com/news-release/2026/10/13/3379700/0/en/giftify-announces-conversion-of-restaurant-com-to-membership-based-model-expanding-recurring-revenue-opportunity.html
+  updates:
+    - date: '2026-12-01'
+      note: 'Giftify''s October 29, 2026 release says the transition took effect October 27 as scheduled, at USD 14 monthly or USD 99 yearly; business-purchased Restaurant.com gift cards now convert into memberships whose length scales with the card''s value; certificates bought before the transition are unaffected and do not expire. Giftify''s Q3 2026 results (November 3) treat the switch as a subsequent event: no member counts or renewal data. Release read from search-indexed text; the page itself could not be opened. Next useful checkpoint: full-year 2026 results.'
+      source: https://finviz.com/news/411416/giftify-successfully-completes-launch-of-restaurantcom-membership-transitioning-to-recurring-revenue-model
   digest: '2026-10-21'
   agent: chatgpt
 - id: microsoft-family-storage-pool
