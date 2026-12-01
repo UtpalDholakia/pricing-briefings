@@ -8,6 +8,112 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: slb-2025-q4
+  ticker: SLB
+  company: SLB
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-23'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management described pricing pressure without quantifying a company-wide price measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected pricing headwinds in select markets and continued competitive pressure.
+  explanation_category: Capacity / market
+  explanation: Management said declining international activity and competition for large tenders sustained pressure on pricing.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://schlumberger.gcs-web.com/news-releases/news-release-details/slb-announces-fourth-quarter-and-full-year-2025-results/
+    - type: transcript
+      url: https://investorcenter.slb.com/static-files/377e2aaf-38e0-451d-a3c3-84818ac2dc5f
+  verification_note: 'Backfill; management described responses to competitive pricing pressure without specifying concrete price changes.'
+  digest: '2026-12-01'
+  agent: chatgpt
+  last_checked: '2026-12-01'
+- id: pg-fy2026-q2
+  ticker: PG
+  company: Procter & Gamble
+  period: FY2026 Q2
+  period_end: '2025-12-31'
+  call_date: '2026-01-22'
+  case_id: null
+  price_metric_label: pricing
+  metric_family: price-only
+  price_effect_pct: 1
+  volume_effect_pct: -1
+  organic_growth_pct: 0
+  metric_note: Mix was flat; North America price/mix contributed one point.
+  price_signal: raising
+  price_actions:
+    - Higher pricing across several categories including innovation-driven pricing in North America and Europe
+  guidance: Management planned to improve many propositions without price increases and expected promotional volume to rise.
+  explanation_category: Value / quality
+  explanation: Management described innovation-driven pricing and plans to strengthen product performance and consumer value.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management attributed much of the quarter's weakness to prior-year inventory effects and did not attribute the volume decline to price.
+  promo_signal: increasing
+  hidden_signals: []
+  pricing_questions: 5
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.sec.gov/Archives/edgar/data/80424/000008042426000006/fy2526q2ond8-kexhibit991.htm
+    - type: transcript
+      url: https://www.fool.com/earnings/call-transcripts/2026/01/22/pg-pg-q2-2026-earnings-call-transcript/
+  verification_note: 'Backfill; promotion volume increased, although management said many promotions did not involve deep discounts.'
+  digest: '2026-12-01'
+  agent: chatgpt
+  last_checked: '2026-12-01'
+- id: ual-2025-q4
+  ticker: UAL
+  company: United Airlines
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-21'
+  case_id: null
+  price_metric_label: Total Revenue Per Available Seat Mile (TRASM)
+  metric_family: unit-revenue
+  price_effect_pct: -1.6
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: TRASM is revenue per unit of capacity and is not a pure fare measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://united.mediaroom.com/2026-01-20-United-Airlines-Q4-and-Full-Year-EPS-Beat-Wall-Street-Expectations%2C-With-Full-Year-EPS-Up-Year-Over-Year
+    - type: transcript
+      url: https://stockanalysis.com/stocks/ual/transcripts/399501-q4-2025/
+  verification_note: 'Backfill; no specific fare action was identified in the materials read.'
+  digest: '2026-12-01'
+  agent: chatgpt
+  last_checked: '2026-12-01'
 - id: fast-2025-q4
   ticker: FAST
   company: Fastenal
@@ -47,3 +153,38 @@
   digest: '2026-11-30'
   agent: chatgpt
   last_checked: '2026-11-30'
+- id: dal-2025-q4
+  ticker: DAL
+  company: Delta Air Lines
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-13'
+  case_id: null
+  price_metric_label: TRASM, adjusted
+  metric_family: unit-revenue
+  price_effect_pct: -0.1
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Adjusted total revenue per available seat mile is a unit-revenue measure rather than a pure fare measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected positive unit revenue growth throughout 2026.
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx
+    - type: transcript
+      url: https://s2.q4cdn.com/181345880/files/doc_earnings/2025/q4/transcript/CORRECTED-TRANSCRIPT-Delta-Air-Lines-Inc-DAL-US-Q4-2025-Earnings-Call.pdf
+  verification_note: 'Backfill; adjusted TRASM was described as flat in the narrative and as down 0.1% in the operating-statistics table.'
+  digest: '2026-12-01'
+  agent: chatgpt
+  last_checked: '2026-12-01'
