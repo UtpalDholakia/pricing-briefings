@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: "stripe-radar-standard-trial-conversion"
+  case_id: "stripe-radar-standard-trial-conversion-2027"
+  offer: "Stripe Radar; affected pre-July-29 users on standard pricing"
+  announced: null
+  from_model: "Free Radar Standard trial from July 29, 2026 for affected Radar users."
+  to_model: "Automatic paid Standard continuation January 22, 2027; screened transactions billed."
+  new_customers: "Notice addresses users on Radar/Radar for Fraud Teams standard pricing before July 29; other cohorts not reconstructed."
+  existing_customers: "May switch to Lite for essential card protection at no additional charge; former Fraud Teams users move to Plus."
+  first_bill_timing: "Charges start January 22, 2027; individual invoice dates unverified."
+  status: "Terms published"
+  next_check: "2027-01-22"
+  question: "Do terms and first billing evidence confirm the conversion and screened-renewal scope?"
+  source: "https://support.stripe.com/questions/updates-to-radar-pricing-(january-2027)"
+  updates:
+    - date: "2026-12-01"
+      note: "Published notice checked; no invoices observed. Billing-cycle screening configurable; first payment and payment-method changes always screened."
+      source: "https://support.stripe.com/questions/updates-to-radar-pricing-(january-2027)"
+  digest: "2026-12-01"
+  agent: "chatgpt"
 - id: "flodesk-unlimited-return"
   case_id: "flodesk-unlimited-return-2026"
   offer: "Flodesk paid plans"
