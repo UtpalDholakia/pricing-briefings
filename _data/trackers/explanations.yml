@@ -1,5 +1,28 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: courts-tt-black-friday-2026
+  mechanism_codes: [reference-price, motive-attribution]
+  date: '2026-11-29'
+  firm: Courts (Unicomer Trinidad)
+  change: 'Regular ticket on a mixer raised from $349 to $499 shortly before a 40% off Black Friday promotion'
+  explanation: 'Unicomer says the $349 tag belonged to older stock and the regular price rose when newer, more expensive inventory arrived in November; it denies raising prices for the sale and says promotional buyers still paid less than the old ticket'
+  category: Cost
+  reaction: 'Customers on social media reject the explanation; the statement drew wider scrutiny of whether Black Friday savings are real. The company said it welcomed closer attention to prices'
+  outcome: Ongoing
+  outcome_note: 'No reversal, refund or regulator action reported. Trinidad''s consumer affairs regulator not reported as involved'
+  outcome_date: null
+  magnitude_pct: 43.0
+  price_before: 349
+  price_after: 499
+  currency: TTD
+  price_basis: 'Regular shelf ticket, one Black & Decker 2-in-1 mixer'
+  source: https://trinidadexpress.com/newsextra/courts-explains-349-to-499-price-change-after-viral-video/article_2da6b06d-19de-4b3b-9287-f4bd13d90e32.html
+  related_source: https://news.tringlobe.com/customers-reject-company-s-explanation-company-admits-price-adjustment-but-denies-increasing-prices-specifically-for-black-friday/
+  digest: '2026-12-02'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Currency assumed TTD.'
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-04'
 - case_id: cathay-asia-miles-partner-awards-2027
   mechanism_codes: [motive-attribution]
   date: '2026-11-25'

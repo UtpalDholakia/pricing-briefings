@@ -132,3 +132,12 @@
   - xAI (The X Subscription; Cursor)
   first_seen: '2026-10-12'
   notes: 'Bundles Grok, Grok Bot, Cursor and X Premium in one weekly usage pool; cut Grok Bot limits in November citing serving costs.'
+- firm_id: courts-unicomer
+  name: Courts (Unicomer Trinidad)
+  sector: Retail (appliances and furniture)
+  case_ids:
+  - courts-tt-black-friday-2026
+  aliases:
+  - Courts (Unicomer Trinidad)
+  first_seen: '2026-11-27'
+  notes: 'Re-ticketed a mixer from $349 to $499 before a 40% off Black Friday sale and defended it as a newer-stock cost (Dec 2026).'

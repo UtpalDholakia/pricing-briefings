@@ -5,6 +5,128 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Decided 2026-12-02 without a prior recommendation row (issues #6 and #7)
+- kind: claim
+  ref: threshold-beats-cap-low-only
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: festival-discounts-fail-after-hikes
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: apology-needs-restraint
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: personal-price-label-worse
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: account-differences-spread-fast
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: shrinkflation-draws-less-backlash
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: magic-price-points-force-shrink
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: easy-code-beats-automatic
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: regulators-split-over-own-prices
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: tolerance-is-learned
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
+- kind: claim
+  ref: new-customers-only-rises-draw-insulated-backlash
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
+- kind: claim
+  ref: subsidy-expiry-drives-premiums
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
+- kind: claim
+  ref: all-in-rules-reshuffle-fees
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
+- kind: claim
+  ref: patients-import-generics-when-gaps-large
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
+- kind: claim
+  ref: labour-cost-explanation-rated-fairer-online
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-02'
+  agent: claude
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
+
 # ---- Claim verdicts (claims.yml): 2026-11-27 review by Claude
 - kind: claim
   ref: divisible-multipacks-sell-better
@@ -12,8 +134,8 @@
   note: 'Refuted: four direct replications failed. The confidence note already limits the verdict to the multipack result.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
 - kind: claim
   ref: sellers-reverse-under-public-backlash
   recommendation: Confirm
@@ -44,8 +166,8 @@
   note: 'Confirm Contested, then split: discretionary surcharges persist (Virgin YQ, CMA CGM, ONE), index-linked ones fall with the cost (ANA, JAL). Two narrower claims would each be close to Supported.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 - kind: claim
   ref: small-surcharge-partitioning-helps
   recommendation: Confirm
@@ -60,16 +182,16 @@
   note: 'Withdrawal back to Open after the audit: the pointers measure three different benchmarks. Worth rechecking after this Black Friday with one benchmark.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #6)"
 - kind: claim
   ref: early-tuition-announcement-sells-certainty
   recommendation: Confirm
   note: 'Withdrawal from Supported to Open: the experiments test an unconditional guarantee, now its own claim (unconditional-tuition-guarantee-raises-enrollment).'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 - kind: claim
   ref: ai-attribution-changes-fairness-judgement
   recommendation: Confirm
@@ -84,32 +206,32 @@
   note: 'Open, graduated from a hypothesis with direct evidence. Likely the next claim to reach Supported; the b2b tracker''s net_disclosed field is the test.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 - kind: claim
   ref: downsizing-loses-fewer-sales-than-price-rise
   recommendation: Confirm
   note: 'Open, from the audit split of shrinkflation-draws-less-backlash. Confirming the split also confirms known-downsizing-judged-less-fair.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 - kind: claim
   ref: known-downsizing-judged-less-fair
   recommendation: Confirm
   note: 'Open, the other half of the shrinkflation split.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 - kind: claim
   ref: unconditional-tuition-guarantee-raises-enrollment
   recommendation: Confirm
   note: 'Open, created by the audit to hold the guarantee experiments separately.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-02'
+  decision: "Confirm (issue #7)"
 
 # ---- Pipeline (ideas.yml)
 - kind: idea

@@ -2,6 +2,32 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: retool-ai-credits-2026
+  related_case_id: null
+  mechanism_codes: [usage-anxiety, mental-accounting]
+  date: '2026-12-01'
+  firm: Retool
+  product: Retool Team and Business plans (pooled monthly AI credits)
+  change: 'Included AI credits cut from 1,000 to 500 a month (Team) and 3,000 to 1,000 (Business) at unchanged seat prices; paid credit packs available to all paid plans since Nov 14, 2026'
+  old_price: '1,000 (Team) / 3,000 (Business) AI credits a month included'
+  new_price: '500 (Team) / 1,000 (Business) AI credits a month included; extra via paid packs'
+  effective: '2026-12-01'
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  qty_before: 1000
+  qty_after: 500
+  qty_unit: AI credits a month (Team plan)
+  magnitude_pct: null
+  magnitude_note: 'An allowance cut (Team -50%, Business -66.7% in credits); no price change, and pack prices unknown, so no price percentage'
+  source: https://pricingsaas.com/companies/retool/diffs/2026D335
+  related_source: https://pricingsaas.com/news/article/retool-cut-ai-credits-for-team-and-business-plans
+  digest: '2026-12-02'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Single source (PricingSaaS capture of the pricing page); no Retool announcement found.'
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-04'
 - case_id: microsoft-copilot-chat-fair-use-2026
   related_case_id: microsoft-2027-prices
   date: '2026-11-04'
@@ -133,9 +159,10 @@
   related_source: https://www.salesforce.com/editions-pricing/sales-cloud/
   digest: '2026-11-26'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-11-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The $195 Core list price is confirmed on Salesforce''s pricing pages; the $115 offer, the 5,000 cap and the Nov 30 deadline could not be confirmed in any search-indexed source (the activator page was not indexed). Treat the promotion as unverified until rechecked.'
-  last_checked: '2026-11-27'
-  follow_up_date: '2026-12-02'
+  verification_note: 'Filed from Meta AI''s 2026-11-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The $195 Core list price is confirmed on Salesforce''s pricing pages; the $115 offer, the 5,000 cap and the Nov 30 deadline could not be confirmed in any search-indexed source (the activator page was not indexed). Treat the promotion as unverified until rechecked. Follow-up 2026-12-02: the Nov 30 deadline has passed; a fresh search still found no Salesforce source for a $115 first-5,000 offer. The nearest indexed promotion is a Slack Enterprise+, Sales Cloud Core and Agentforce bundle at 55% off combined list, through Jan 31, 2027; Core still lists at $195. The promotion stays unverified and nothing about take-up is public.'
+  follow_up_source: https://www.salesforce.com/small-business/slackforce-promo/
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-04'
 - case_id: github-copilot-access-2026
   related_case_id: null
   date: '2026-10-28'

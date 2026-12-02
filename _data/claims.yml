@@ -199,7 +199,7 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-02'
   evidence_for:
   - kind: tracker
     ref: cathay-asia-miles-partner-awards-2027
@@ -246,6 +246,9 @@
   - kind: tracker
     ref: anthropic-claude-plans-2026
     note: 'Context: Claude Max and Ultra are sold as multiples of Pro usage (5x, 10x) with no published token or message counts, plus monthly API credits; the unit is defined by another plan''s unpublished allowance. An instance of a vendor-defined unit, not a test of buyer misjudgement.'
+  - kind: tracker
+    ref: retool-ai-credits-2026
+    note: 'Context: Retool cut included AI credits by half (Team) and two-thirds (Business) at unchanged seat prices two weeks after opening paid packs, with pack prices not on the pricing page. An instance of a vendor changing the exchange rate silently; buyer misjudgement not measured.'
   evidence_against:
   - kind: tracker
     ref: openai-per-job-pricing-2026
@@ -369,7 +372,7 @@
     reason: Direct replications failed (verdict rule D.3).
     source: https://experts.umn.edu/en/publications/brief-commentary-is-4-for-16-better-than-4-for-1530-testing-the-r/
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: personalization-pledges-reassure
   claim: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
@@ -467,7 +470,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: metering-beats-seats-for-ai
   claim: Usage or credit metering beats seat pricing for AI products once agents do the work, because seats no longer measure use.
@@ -547,7 +550,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: tariff-refund-entitlement
   claim: When a seller justifies a price rise by naming a specific cost, buyers expect the price to fall when that cost is refunded, more than after an unspecified cost increase.
@@ -631,7 +634,7 @@
     reason: 'Seeded from Muse''s 48-candidate list under Spec F. Re-judged at seeding: LAUGFS moved from evidence against to evidence for: an apology without a concession followed by backlash is what the claim predicts; status stays Open.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: data-disclosure-backfires
   claim: Telling a buyer "your data raised this price" triggers backlash or reactance rather than being ignored.
@@ -745,7 +748,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: account-differences-spread-fast
   claim: Once buyers notice account-level price differences, perceived unfairness spreads quickly beyond the first noticers.
@@ -788,7 +791,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: algorithm-label-triggers-inferences
   claim: A label saying a price was "set by an algorithm using your personal data" triggers both fairness judgments and price-level inferences (buyers infer the price is higher).
@@ -958,7 +961,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: magic-price-points-force-shrink
   claim: When a price point cannot move (₹5, ₹10), cost pressure shows up as smaller packs rather than higher prices.
@@ -995,7 +998,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: upsizing-markup-reads-as-value
   claim: A larger pack at a higher price with a higher per-unit price is read as value, not as a price rise.
@@ -1169,7 +1172,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: most-black-friday-deals-not-discounts
   claim: Most advertised Black Friday "deals" are not discounts against the product's own price history.
@@ -1181,7 +1184,7 @@
   - transaction-utility
   test: Repeat the price-history measurement in a second market and a second year.
   created: '2026-11-17'
-  last_updated: '2026-11-25'
+  last_updated: '2026-12-02'
   evidence_for:
   - kind: tracker
     ref: shoprime-black-friday-index-2026
@@ -1213,6 +1216,9 @@
   - kind: evidence
     ref: idealo-black-friday-price-study-2024
     note: 'Direct test, measure B (second-hand): 59% of products were cheaper on at least one other November day.'
+  - kind: tracker
+    ref: courts-tt-black-friday-2026
+    note: 'Context: one Trinidad retailer raised a mixer''s regular ticket from $349 to $499 before a 40% off promotion; the seller says newer stock cost more. A single instance, not a share of deals, so not counted on any measure.'
   evidence_against:
   - kind: evidence
     ref: eu-cpc-black-friday-sweep-2025
@@ -1243,7 +1249,7 @@
     reason: 'Proposal withdrawn after ChatGPT audit of 3456647 (2026-11-18): the pointers measure three different things (below a prior benchmark; tied with or beaten outside the event; compliance with the 30-day rule), and a share of traders is not a share of products. Verdicts should be proposed per measure.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: expiring-credits-valued-less
   claim: Consumers value expiring, platform-only credits at less than an equal instant discount.
@@ -1345,7 +1351,7 @@
     reason: 'Seeded from Muse''s 48-candidate list under Spec F. Re-judged at seeding: nersa-tariff-review-2026 dropped as evidence (a consultation, no regulator split recorded); the Meta briefing pointer was replaced by the newly filed case nepra-fuel-adjustment-2026.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: tolerance-is-learned
   claim: 'Tolerance for price increases is learned and adapts: after a deflationary period, even small rises feel large, and tolerance grows with exposure.'
@@ -1385,7 +1391,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: new-customers-only-rises-draw-insulated-backlash
   claim: A price rise for new customers only still draws backlash from existing customers who are insulated from it.
@@ -1422,7 +1428,7 @@
     reason: Seeded from Muse's 48-candidate list under Spec F.
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: entitled-to-efficiency-gains
   claim: 'Consumers feel entitled to a seller''s efficiency gains: when a seller''s costs fall, buyers expect prices to fall too.'
@@ -1492,7 +1498,7 @@
     reason: 'Seeded from Muse''s 48-candidate list under Spec F. Re-judged at seeding: the ACA briefing pointer was filed as tracker case aca-2027-premiums-2026 and moved to evidence against, since its source attributes most of the rise to other causes; the claim stays Open with a lean against, not Contested, because the evidence for is tentative.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: early-tuition-announcement-sells-certainty
   claim: Announcing tuition early sells certainty itself, and changes enrolment behaviour in the announcer's favour.
@@ -1545,7 +1551,7 @@
     reason: 'Proposal withdrawn after ChatGPT audit of 3456647 (2026-11-18): the experiments test an unconditional guarantee, not announcing the same tuition earlier, so they are boundary evidence for this claim. The guarantee is now a separate claim (unconditional-tuition-guarantee-raises-enrollment).'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: solar-shifts-grid-costs
   claim: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
@@ -1616,7 +1622,7 @@
     reason: 'Graduated from hypothesis list-is-not-what-buyers-pay: Muse''s 2026-11-18 evidence backfill found evidence directly on point (checked and filed by Claude). Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: surcharges-persist-after-cost-falls
   claim: Named B2B surcharges often persist after the cost that justified them falls, kept or raised rather than removed.
@@ -1661,7 +1667,7 @@
     reason: 'Proposed after Claude''s 2026-11-18 sweep: after the 2014-15 fuel fall, index-linked airline fuel surcharges (ANA, JAL, Korea by rule) fell to zero, while discretionary ones (Virgin YQ) stayed or were folded into base fares. Credible evidence on both sides.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: all-in-rules-reshuffle-fees
   claim: When all-in pricing rules force fees into the headline price, sellers re-label the lost fee revenue as other charges rather than absorb it.
@@ -1673,7 +1679,7 @@
   - partitioned-pricing
   test: Retail product prices and free-shipping thresholds before and after an all-in rule, for the same sellers.
   created: '2026-11-18'
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-02'
   evidence_for:
   - kind: tracker
     ref: stream-auto-outlet-ftc-2026
@@ -1687,6 +1693,9 @@
   - kind: evidence
     ref: tran-airbnb-cleaning-fee-transparency
     note: 'Boundary: after EU all-in display, cleaning fees fell 2-4% and listings with no fee raised nightly prices 5-6%; not the same hosts folding their fee into the nightly price.'
+  - kind: tracker
+    ref: illinois-junk-fee-ban-2027
+    note: 'Context: Illinois''s all-in rule (HB 228) takes effect Jan 1, 2027 with carve-outs for shipping and (reported) broadband and cable; a new jurisdiction in which to watch for fees moving into base prices or into exempt categories. Not evidence until behaviour is observed.'
   evidence_against: []
   related_questions:
   - all-in-rules-response-2026
@@ -1698,7 +1707,7 @@
     reason: 'Graduated from hypothesis all-in-rules-price-response: Muse''s 2026-11-18 evidence backfill found evidence directly on point (checked and filed by Claude). Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: patients-import-generics-when-gaps-large
   claim: When drug price gaps across countries are large enough, patients themselves become the arbitrageurs, importing low-cost generics.
@@ -1726,7 +1735,7 @@
     reason: 'Graduated from hypothesis patients-become-arbitrageurs: Muse''s 2026-11-18 evidence backfill found evidence directly on point (checked and filed by Claude). Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: labour-cost-explanation-rated-fairer-online
   claim: In online experiments, a price rise explained by higher labour costs is rated slightly fairer than the same rise explained by higher material costs, and the gap depends on who is seen to benefit from the labour spending.
@@ -1754,7 +1763,7 @@
     reason: 'Graduated from hypothesis labour-cost-fairer-than-material (ChatGPT audit of 3456647 (2026-11-18)): one direct test in a working paper. Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: meta
 - claim_id: downsizing-loses-fewer-sales-than-price-rise
   claim: A smaller pack at the same price loses fewer unit sales than an equal per-unit price rise.
@@ -1802,7 +1811,7 @@
     reason: 'Proposed split of shrinkflation-draws-less-backlash (ChatGPT audit of 3456647 (2026-11-18)): purchases after a size cut. Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: known-downsizing-judged-less-fair
   claim: Once buyers know about it, a smaller pack at the same price is judged less fair than an equal per-unit price rise.
@@ -1839,7 +1848,7 @@
     reason: 'Proposed split of shrinkflation-draws-less-backlash (ChatGPT audit of 3456647 (2026-11-18)): fairness when the change is known. Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude
 - claim_id: unconditional-tuition-guarantee-raises-enrollment
   claim: An unconditional, up-front free-tuition guarantee raises low-income students' application and enrolment more than the same aid offered contingent on proving need.
@@ -1871,5 +1880,5 @@
     reason: 'Created after ChatGPT audit of 3456647 (2026-11-18): the narrower guarantee claim, evaluated separately from early announcement. Proposed for Utpal''s confirmation.'
     source: null
     proposed_by: claude
-    confirmed_by: null
+    confirmed_by: utpal
   agent: claude

@@ -65,7 +65,7 @@
   profile: Main fare, one standard bag each way, Dec 3–6, prepaid at least 24 hours ahead, no bag waiver
   currency: USD
   unit: round-trip bag charge only
-  next_check: '2026-12-02'
+  next_check: '2026-12-05'
   observations:
     - date: '2026-11-07'
       basis: Schedule calculation
@@ -82,7 +82,7 @@
       amount: 90
       note: The Nov 7 reconstruction places these dates outside the old peak period. This date marks the last booking day before the change, not an archived checkout quote.
       source: https://quietlychanged.com/changes/2026-11-07-jetblue-checked-bags-now-50-to-85-each-and-all-of-december-is-peak/
-  note: 'Check 2026-12-01 failed: JetBlue''s fee page could not be opened (session network). Fresh search found no change after the November 3 schedule (USD 55 peak first bag, prepaid 24+ hours, winter holidays peak), but nothing newer than the Nov 7 reading that all of December is peak, so no observation logged. Last useful check is Dec 2, before the window.'
+  note: 'Check 2026-12-01 failed: JetBlue''s fee page could not be opened (session network). Fresh search found no change after the November 3 schedule (USD 55 peak first bag, prepaid 24+ hours, winter holidays peak), but nothing newer than the Nov 7 reading that all of December is peak, so no observation logged. Last useful check is Dec 2, before the window. Check 2026-12-02 failed again (second failure): the fee page was not opened; search-indexed coverage still gives USD 55 for a peak first bag prepaid 24+ hours ahead (USD 70 within 24 hours) under the Nov 3 schedule, with winter holidays peak but no exact December peak dates, so no observation logged. One more failure allows a reported-price observation (tracker methods).'
 - id: jetblue-late-december
   offer: JetBlue first checked bag
   market: U.S. domestic

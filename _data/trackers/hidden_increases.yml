@@ -1,5 +1,27 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: courts-tt-black-friday-2026
+  mechanism_codes: [reference-price, transaction-utility, motive-attribution]
+  date: '2026-11-27'
+  kind: Inflated reference price
+  product: Black & Decker 2-in-1 mixer at Courts (Unicomer), Trinidad and Tobago
+  change: 'A shopper''s viral video shows a $499 regular-price tag over an older $349 tag on a mixer in a 40% off Black Friday small-appliance promotion. Unicomer says the $349 tag was older stock and the regular price was updated when newer, dearer stock arrived in November, so the discount was taken off the higher price'
+  price_before: 349
+  price_after: 499
+  currency: TTD
+  price_basis: 'Regular shelf ticket, one mixer, before and after the November re-ticketing (the reference price the 40% discount was taken from)'
+  unit_price_effect: null
+  magnitude_pct: 43.0
+  magnitude_note: 'Rise in the reference price: (499 / 349 - 1) x 100. If 40% was taken off $499 the buyer paid $299.40, about 14% below the old ticket; Unicomer did not state the sale price'
+  industry: Retail (appliances)
+  geography: Trinidad and Tobago
+  source: https://trinidadexpress.com/newsextra/courts-explains-349-to-499-price-change-after-viral-video/article_2da6b06d-19de-4b3b-9287-f4bd13d90e32.html
+  related_source: https://www.guardian.co.tt/news/courts-denies-jacking-up-prices-for-black-friday-sale-6.2.2721189.c9e128498e
+  digest: '2026-12-02'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Currency assumed TTD from the Trinidad coverage; dollar signs in the reports are not labelled. The 40% figure and the two tags are from the press; the statement itself gave neither ticket price nor the sale price.'
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-04'
 - case_id: cathay-asia-miles-partner-awards-2027
   mechanism_codes: [mental-accounting, reference-price, scarcity-urgency]
   date: '2026-11-25'

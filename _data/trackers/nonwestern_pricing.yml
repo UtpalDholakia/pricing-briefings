@@ -1,5 +1,20 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: jio-tariff-restraint-2026
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-10-16'
+  country: India
+  language: English (Indian press)
+  firm_or_place: Reliance Jio (Jio Platforms)
+  change: 'No headline mobile tariff rise since July 2024. Jio''s chairman Akash Ambani says revenue growth will come mainly from selling more services, with tariff rises kept as one lever; analysts expect a 12-15% hike in coming months'
+  context: 'Meta AI reports a Nov 27 analyst call in which management said hikes can wait, and Motilal Oswal moving its 15% hike call from Dec 2026 to March 2027; ARPU Rs 218.8 (Jio) vs Rs 264 (Airtel). The Oct 16 remarks are confirmed; the Nov 27 call, the broker date and the ARPU figures were not'
+  source: https://yourstory.com/2026/10/jios-akash-ambani-says-services-not-tariff-hikes-to-drive-revenue-as-record-ipo-nears
+  related_source: https://lite.dailyadvent.com/detail/7988ceac261101en_in?uid=68c12f003b21cca1bdb2a468283431db&country=in&language=en&category=main&page=3
+  digest: '2026-12-01'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Daily Advent source could not be opened and its Nov 27 quote was not found in search results.'
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-15'
 - case_id: kftc-delivery-mfn-fines-2026
   mechanism_codes: [reference-price]
   date: '2026-11-09'

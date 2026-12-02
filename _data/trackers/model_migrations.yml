@@ -48,11 +48,14 @@
   existing_customers: "Requests already in progress retain agreed success fees even after upgrading; other plan features remain. Automatic renegotiations end."
   first_bill_timing: "Depends on Premium+ subscription date; individual first bills not observed."
   status: "Terms published"
-  next_check: "2026-12-02"
+  next_check: "2027-01-04"
   question: "Do current terms retain subscription-only access, and are any customer savings or usage outcomes disclosed?"
   source: "https://help.rocketmoney.com/en/articles/17141357-bill-negotiations-is-moving-to-premium"
   related_source: "https://www.rocketmoney.com/terms"
   updates:
+    - date: "2026-12-02"
+      note: "Check partly failed: Rocket Money's help site could not be opened (session network). Search-indexed text of the help article still says Bill Negotiations is exclusive to Premium+ (USD 15 a month) from November 2, 2026, with no added success fee, and that requests submitted earlier complete under the old agreement. No customer savings, usage figures or coverage of reaction found."
+      source: "https://help.rocketmoney.com/en/articles/17141357-bill-negotiations-is-moving-to-premium"
     - date: "2026-11-22"
       note: "Transition notice and October 2 terms checked. Help article says automatic renegotiations end November 1; legal terms say November 2. No actual billing outcomes verified."
       source: "https://help.rocketmoney.com/en/articles/17141357-bill-negotiations-is-moving-to-premium"
@@ -186,7 +189,11 @@
   existing_customers: 'Existing Business and Enterprise workspaces moved on Nov 2, 2026; agents created before Nov 2 keep drawing on shared workspace credits; some discounted legacy arrangements (former Plus + AI) end'
   first_bill_timing: 'First full billing month under credits after Nov 2; AI Meeting Notes start drawing Standard credits on Dec 1, 2026'
   status: Terms published
-  next_check: '2026-12-02'
+  next_check: '2027-01-04'
+  updates:
+    - date: '2026-12-02'
+      note: 'Check partly failed: notion.com not reachable from this session. Search-indexed help pages say AI Meeting Notes started drawing Standard credits on Dec 1, 2026 as scheduled (about 10 credits per one-hour meeting against a 1,500 monthly allowance, no rollover; paid fallback credits off by default). No first-bill outcomes published.'
+      source: https://www.notion.com/help/standard-select-and-notion-credits-eligible-features
   question: 'Do two non-interchangeable credit balances raise perceived complexity and lower usage relative to one pool?'
   source: https://pricinginnovation.substack.com/p/notion-pricing-update
   verification_note: 'Dates from secondary sources (Nuclino, Forth); Notion help pages seen only via search index; direct fetch blocked on 2026-11-17'

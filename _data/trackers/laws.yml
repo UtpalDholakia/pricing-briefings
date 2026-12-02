@@ -1,5 +1,23 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: illinois-junk-fee-ban-2027
+  jurisdiction: Illinois
+  topic: All-in pricing (mandatory fees in the advertised price)
+  approach: Disclosure mandate
+  scope: 'HB 228 amends the Consumer Fraud and Deceptive Business Practices Act: advertising or offering a price that leaves out mandatory fees or surcharges (service, processing and convenience fees, surcharges, mandatory gratuities) is a deceptive practice. A fee is mandatory if it must be paid to complete the purchase and is not reasonably avoidable. Excluded fees must be disclosed (nature, purpose, amount) before the buyer consents'
+  carve_outs: 'Government taxes and fees; optional upgrades and voluntary tips; shipping actually incurred; broadband, cable and satellite TV providers exempted (reported)'
+  status: Enacted
+  status_note: 'Signed by Gov. Pritzker on June 25, 2026 in a consumer-protection package (with a ghost-ticketing ban, HB 4984, effective immediately); takes effect Jan 1, 2027. Separately, Public Act 104-0479 requires landlords to list all non-optional fees on the first page of new residential leases from Jan 1, 2027. Public Act number for HB 228 not confirmed'
+  effective: '2027-01-01'
+  enforcement: Illinois Attorney General under the Consumer Fraud Act
+  source: https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/junk-fees-summer-2026-roundup-part-1-illinois-nyc-and-dc
+  related_source: https://chicago.suntimes.com/springfield/2026/06/25/illinois-junk-fee-tickets-law-bots-pritzker
+  updated: '2026-12-02'
+  agent: claude
+  digest: '2026-12-02'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text on ilga.gov not opened; the ISP and cable exemption is from Broadband Breakfast coverage and was not checked in the bill text.'
+  last_checked: '2026-12-02'
+  follow_up_date: '2027-01-15'
 - case_id: kftc-delivery-mfn-fines-2026
   jurisdiction: South Korea
   topic: Platform most-favoured-nation clauses (food delivery apps)
