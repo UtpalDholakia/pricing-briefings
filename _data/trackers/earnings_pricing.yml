@@ -114,6 +114,43 @@
   digest: '2026-12-01'
   agent: chatgpt
   last_checked: '2026-12-01'
+- id: nflx-2025-q4
+  ticker: NFLX
+  company: Netflix
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-20'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: 'The company cited higher pricing as a revenue driver without quantifying its effect; it discontinued reporting average revenue per membership during 2025.'
+  price_signal: raising
+  price_actions: []
+  guidance: The 2026 revenue outlook included increases in membership and pricing.
+  explanation_category: Value / quality
+  explanation: Management linked pricing power and retention to the entertainment value delivered to members.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management said churn improved year over year but did not attribute that change to a specific price action.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000033/ex991_q425.htm
+    - type: transcript
+      url: https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/Netflix-Inc-_Earnings-Call_2026-01-20_English-1.pdf
+    - type: filing
+      url: https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm
+  verification_note: 'Backfill; no size, timing, or geography for a specific price change was stated in the earnings materials read. The interview included submitted analyst questions.'
+  digest: '2026-12-02'
+  agent: chatgpt
+  last_checked: '2026-12-02'
 - id: fast-2025-q4
   ticker: FAST
   company: Fastenal
