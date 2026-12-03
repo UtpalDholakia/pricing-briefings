@@ -106,7 +106,7 @@
   elasticity_signal: not-discussed
   elasticity_note: null
   promo_signal: not-discussed
-  hidden_signals: [credits, unbundling]
+  hidden_signals: [credits]
   pricing_questions: 0
   mechanism_codes: []
   sources:
@@ -114,7 +114,7 @@
       url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/
     - type: transcript
       url: https://stockanalysis.com/stocks/crm/transcripts/739397-q3-2027/
-  verification_note: 'Management discussed headless pricing in response to an executive question; it is not counted as an analyst question. No comparable earlier pricing level was stated.'
+  verification_note: 'Management discussed headless pricing in response to an executive question; it is not counted as an analyst question. No comparable earlier pricing level was stated. Corrected 2026-12-03 to remove the unbundling tag because prior inclusion was not established.'
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
