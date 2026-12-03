@@ -8,6 +8,151 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: dg-fy2026-q3
+  ticker: DG
+  company: Dollar General
+  period: FY2026 Q3
+  period_end: '2026-10-30'
+  call_date: '2026-12-03'
+  case_id: null
+  price_metric_label: average transaction amount
+  metric_family: ticket
+  price_effect_pct: 1.6
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Average transaction amount combines item prices and number of items; management said average unit retail increased while items per basket decreased slightly.
+  price_signal: not-discussed
+  price_actions:
+    - Expanded seasonal products at the $1 price point by approximately 40% for harvest and holiday seasons compared with last year
+  guidance: Management planned to continue investing in the $1 price point and a promotional cadence into Q4.
+  explanation_category: Value / quality
+  explanation: Management said the $1 offering helps customers stretch their budgets.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management reported continued trade-in from higher-income shoppers and 1.4% customer traffic growth; it did not attribute the slight decline in items per basket specifically to price.
+  promo_signal: increasing
+  hidden_signals: [personalized-pricing]
+  pricing_questions: 3
+  mechanism_codes: []
+  sources:
+    - type: filing
+      url: https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm
+    - type: press-release
+      url: https://investor.wedbush.com/wedbush/article/bizwire-2026-12-3-dollar-general-corporation-reports-third-quarter-2026-results
+    - type: transcript
+      url: https://stockanalysis.com/stocks/dg/transcripts/739971-q3-2027/
+  verification_note: 'Company-issued press release accessed via Business Wire syndication; the company IR announcement confirmed the call date. Transcript provider labels the call Q3 2027 but management and the release identify fiscal 2026. The release reports increased markdowns; no claim is made that all promotions increased.'
+  digest: '2026-12-03'
+  agent: chatgpt
+  last_checked: '2026-12-03'
+- id: kr-2026-q3
+  ticker: KR
+  company: Kroger
+  period: 2026 Q3
+  period_end: '2026-11-07'
+  call_date: '2026-12-03'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed price investment but did not state a company-wide price contribution.
+  price_signal: cutting
+  price_actions:
+    - Customer value plan with lower prices in over 240 stores across two major markets
+  guidance: Management planned further rollout of its customer value plan and to protect customers from cost increases where possible.
+  explanation_category: Lower list price
+  explanation: Management said it was improving affordability and customer value while funding investments through cost savings.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said the first value-plan market was outperforming the rest of the enterprise on visits and units, while attributing the response to a package of value initiatives.
+  promo_signal: decreasing
+  hidden_signals: []
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Third-Quarter-2026-Results-and-Updates-Guidance-for-2026/default.aspx
+    - type: transcript
+      url: https://www.benzinga.com/content/63827504/kroger-q3-2026-earnings-call-transcript
+  verification_note: The customer value program also includes quality, convenience and other changes, so its traffic response cannot be isolated to price.
+  digest: '2026-12-03'
+  agent: chatgpt
+  last_checked: '2026-12-03'
+- id: crm-fy2027-q3
+  ticker: CRM
+  company: Salesforce
+  period: FY2027 Q3
+  period_end: '2026-10-31'
+  call_date: '2026-12-02'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed pricing structure without stating a price effect.
+  price_signal: not-discussed
+  price_actions:
+    - Announced headless pricing on December 2 with included capacity for personal agents and Flex Credits for enterprise agents
+  guidance: null
+  explanation_category: Value / quality
+  explanation: Management said the structure gives customers flexibility and reflects the work enterprise agents perform.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: [credits, unbundling]
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/
+    - type: transcript
+      url: https://stockanalysis.com/stocks/crm/transcripts/739397-q3-2027/
+  verification_note: 'Management discussed headless pricing in response to an executive question; it is not counted as an analyst question. No comparable earlier pricing level was stated.'
+  digest: '2026-12-03'
+  agent: chatgpt
+  last_checked: '2026-12-03'
+- id: snow-fy2027-q3
+  ticker: SNOW
+  company: Snowflake
+  period: FY2027 Q3
+  period_end: '2026-10-31'
+  call_date: '2026-12-02'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed consumption-based billing for CoWork without reporting a price effect.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: Value / quality
+  explanation: Management said consumption billing with administrator-set limits helps customers avoid unexpectedly large bills.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm
+    - type: transcript
+      url: https://www.benzinga.com/content/63817563/snowflake-q3-2027-earnings-call-transcript
+  verification_note: Snowflake said CoWork has no monthly fee and customers pay for consumption; no change in price was specified.
+  digest: '2026-12-03'
+  agent: chatgpt
+  last_checked: '2026-12-03'
 - id: slb-2025-q4
   ticker: SLB
   company: SLB
