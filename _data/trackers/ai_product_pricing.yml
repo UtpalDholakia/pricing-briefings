@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: krea-compute-packs-2026
+  mechanism_codes: [reference-price, mental-accounting]
+  date: '2026-12-02'
+  kind: AI product pricing
+  title: Krea replaces its discounted compute packs with a top-up slider from 2,000 to 500,000 units
+  who: Krea (AI image and video generation)
+  finding: 'PricingSaaS''s Dec 2 capture shows Krea''s fixed compute top-up packs, which showed struck-through list prices with volume discounts of up to 29%, replaced by a single slider for one-time top-ups from 2K to 500K compute units. A Nov 23 UsagePricing capture listed packs from $4.99 (2,000 units) to $176.99 (100,000 units), discounts of 20-29% on packs of 10,000 units and up, and 90-day expiry. Whether slider prices keep the volume discount is not shown in the captures read'
+  source: https://pricingsaas.com/companies/krea/diffs/2026D336
+  related_source: https://www.usagepricing.com/blueprint/activity/krea-ai-2026-11-23-compute-top-up-prices
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Krea''s own pricing page not read; single capture source for the Dec 2 change.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
 - case_id: retool-ai-credits-2026
   mechanism_codes: [usage-anxiety, mental-accounting, reference-price]
   date: '2026-12-01'
@@ -81,8 +95,10 @@
   digest: '2026-11-26'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The original post on X was not found in search; figures agree across Notebookcheck, Neowin, Trending Topics and RuntimeWire. Announcement date given as Nov 26 in coverage (possibly Nov 25 US time). No allowance sizes published, so the effective cut cannot be computed.'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-03'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+  follow_up_note: '2026-12-03 check: no further change to the correction; coverage (InfoWorld, Nov 27) frames it as less work for the same fee. One secondary source says credit-paid GPT-6.2 usage beyond plan limits costs 3x the standard rate to Feb 28, 2027 and 6x from Mar 1; not confirmed in InfoWorld or OpenAI pages, so not logged'
+  follow_up_source: https://www.infoworld.com/article/4253883/openais-gpt-6-2-correction-means-you-get-less-ai-for-the-same-fee.html
 - case_id: google-ai-ultra-youtube-family-2026
   mechanism_codes: [bundling, reference-price]
   date: '2026-11-18'
@@ -248,8 +264,10 @@
   digest: '2026-11-21'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Help Center update date given as Oct 31 or Nov 2 in coverage. Read the subscriptions page at the Dec 1 snapshot.'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-03'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+  follow_up_note: '2026-12-03 check: coverage says the shared ChatGPT-Codex allowance applies from December for Plus, Pro and Business, Instant chats exempt; OpenAI still has not published pool sizes or the chat-to-allowance conversion. No plan price change'
+  follow_up_source: https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/
 - case_id: claude-fable-5-2-pricing-2026
   mechanism_codes: [reference-price, context-effects]
   date: '2026-11-09'

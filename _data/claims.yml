@@ -199,8 +199,11 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-03'
   evidence_for:
+  - kind: tracker
+    ref: krea-compute-packs-2026
+    note: 'Context: an AI vendor drops fixed credit packs that showed struck-through list prices and 20-29% volume discounts for a free-form top-up slider, so the buyer no longer sees a reference price per unit at purchase. An instance, not a test of whether buyers misjudge spend.'
   - kind: tracker
     ref: cathay-asia-miles-partner-awards-2027
     note: 'Context: a loyalty programme reprices awards in its own currency (up to about 20% more miles from Jan 5, 2027) with a grandfathering deadline; the issuer sets the exchange rate, as with usage credits. An instance, not a test of whether members misjudge value.'

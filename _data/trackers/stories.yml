@@ -1,5 +1,46 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: vodafone-de-change-clause-2026
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  story: 'German courts unwind the legal basis for Vodafone''s 2023 EUR 5 a month rise on older landline and cable internet contracts'
+  status: Open
+  started: '2026-09-10'
+  next_milestone: Class-action hearing on repayment at the Higher Regional Court of Hamm (reported date)
+  milestone_date: '2027-11-03'
+  why_it_matters: 'The rise was imposed on existing customers by notice, with a right to cancel as the only protection. The courts now say a right to cancel does not by itself make a mid-contract price change legitimate, which moves the fairness question from how the rise was explained to whether the customer agreed to it'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-26'
+    note: 'Higher Regional Court of Duesseldorf (I-20 U 35/24) holds Vodafone''s change clause invalid, following the CJEU; no appeal allowed. Vodafone says the court ruled only on the clause, not on whether the 2023 rises were lawful. The vzbv says customers do not get money back automatically; more than 121,000 have joined the Hamm class action'
+    source: https://www.vzbv.de/urteile/aenderungsklausel-von-vodafone-unwirksam
+  - date: '2026-09-10'
+    note: 'CJEU C-669/24 (vzbv v Vodafone): the EU telecoms code''s cancellation right is not a legal basis for unilateral contract changes'
+    source: https://www.lto.de/recht/nachrichten/n/eugh-c66924-vodafone-agb-internetvertraege-eugh-vodafone
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 121,000 figure is reported as more than 121,000, so no exact count is recorded.'
+- case_id: norway-airline-price-signalling-2026
+  mechanism_codes: [price-change-communication]
+  story: 'Norway''s competition authority raids SAS and Norwegian over public statements about future fares'
+  status: Open
+  started: '2026-12-01'
+  next_milestone: Authority's assessment of the seized material (no timeline announced)
+  milestone_date: null
+  why_it_matters: 'Price-rise announcements are usually studied as messages to customers. Here the regulator treats them as possible messages to the rival: talk about where fares are heading can coordinate prices even with no private contact'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-01'
+    note: 'Konkurransetilsynet carries out court-approved dawn raids at both airlines on suspicion of price signalling or other unlawful information exchange, prompted by media statements by the airlines about future fare levels; Sweden''s Konkurrensverket assists at SAS. No finding of wrongdoing; both say they are cooperating. A 2020 Norwegian price-signalling case ended with commitments'
+    source: https://konkurransetilsynet.no/bevissikring-hos-sas-og-norwegian/
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Read from Norwegian coverage (NRK, Finansavisen, DN, Dagbladet Boersen) and the authority''s page title; the statements that triggered the case were not identified.'
 - case_id: gap-old-navy-canada-pricing-2026
   mechanism_codes: [reference-price, scarcity-urgency]
   story: 'Canada''s Competition Bureau investigates Old Navy and Gap sale claims: regular prices, countdown timers, scarcity messages and past-price claims'

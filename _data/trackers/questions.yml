@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-03'
+  question_id: platform-fee-cut-passthrough-2026
+  question: 'When a government orders a marketplace to cut seller fees, how much of the cut reaches shoppers as lower prices, and how fast?'
+  context: 'Thailand''s Dec 2026-May 2027 rollback of Shopee, Lazada and TikTok Shop fees (thailand-platform-fee-rollback-2026); testable by comparing listed prices of eligible and ineligible sellers before and after Dec 1; suggested by Meta AI, 2026-12-02'
+  digest: '2026-12-02'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-01'
   question_id: premium-tier-up-or-down-2026
   question: 'Does adding a premium tier push buyers up the menu (decoy and compromise effects) or down it (anti-compromise), and what decides which?'

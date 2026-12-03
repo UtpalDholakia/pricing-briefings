@@ -301,13 +301,17 @@
   lanes:
   - Google-world and Asia
   - Meta-platform consumer voice
-  last_hunted: '2026-11-18'
-  hunt_count: 1
+  last_hunted: '2026-12-02'
+  hunt_count: 2
   hunts:
   - date: '2026-11-18'
     agent: meta
     outcome: miss
     note: 'Searched one-tap and biometric checkout against pain-of-paying research; found only vendor and practitioner claims that faster checkout raises conversion, no experiment comparing one-tap with manual checkout on felt payment pain or spending with offers held constant. Next hunt after 2026-12-02.'
+  - date: '2026-12-02'
+    agent: chatgpt
+    outcome: miss
+    note: Searched biometric and passkey versus manual checkout experiments measuring payment pain and spending at matched offers; found vendor checkout evidence and mobile-versus-cash studies, not the required comparison. Next hunt after 2026-12-16.
   evidence_for:
   - kind: evidence
     ref: contactless-pain-of-paying-dnb-2024
@@ -386,13 +390,17 @@
   confidence: Low
   lanes:
   - B2B and enterprise pricing
-  last_hunted: '2026-11-19'
-  hunt_count: 1
+  last_hunted: '2026-12-03'
+  hunt_count: 2
   hunts:
   - date: '2026-11-19'
     agent: claude
     outcome: miss
     note: 'Searched Broadcom/VMware churn, migration and cohort revenue for 2026; found survey claims (86% shrinking footprint, Gartner migration forecast) and a June 2026 ChannelInsider view that Broadcom still retains many customers, but no cohort accounting of uplift revenue vs revenue lost to exits; Tesco v Broadcom not before Nov 2027. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: claude
+    outcome: miss
+    note: 'Searched Broadcom/VMware and ServiceNow renewal outcomes for late 2026 (churn, migration, cohort revenue); found repeats of survey intent figures (52% considering leaving), ChannelInsider''s view that retention is holding, and Redress''s ServiceNow 8-12% unit-price analysis (already filed as servicenow-renewals-2026); no cohort accounting of uplift revenue against revenue lost to exits. Broadcom''s Q4 FY2026 results are due mid-December. Next hunt after 2026-12-17.'
   evidence_for:
   - kind: evidence
     ref: att-broadcom-vmware-settlement-2024
@@ -476,8 +484,8 @@
   lanes:
   - Small business and creator economy
   - Meta-platform consumer voice
-  last_hunted: '2026-11-21'
-  hunt_count: 2
+  last_hunted: '2026-12-02'
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: meta
@@ -487,6 +495,10 @@
     agent: meta
     outcome: hit
     note: 'Reported as a hit by Meta AI: Xero New Zealand survey (Nov 19; 517 firms) and MoneySuperMarket UK figures. Claude review: Xero NZ confirmed and filed as xero-nz-black-friday-credit-2026 (Context: firm size, not margin); the MoneySuperMarket 35% figure still not confirmed. No graduation.'
+  - date: '2026-12-02'
+    agent: meta
+    outcome: hit
+    note: 'Reported as a hit by Meta AI: MoneySuperMarket (via Binq) says 35% of UK small businesses sat out Black Friday 2026, up from 22%, and a GentooAI scan of 1,489 small Shopify stores found 56% with no seasonal offer against 38% of well-known indie brands. Claude review: neither measures margins, so this is Context at most, not a direct test; figures not independently confirmed, so no evidence entry filed. No graduation. Next hunt after 2026-12-16 (12.12 results).'
   evidence_for:
   - kind: evidence
     ref: xero-black-friday-credit-2026
@@ -556,13 +568,17 @@
   lanes:
   - B2B and enterprise pricing
   - Primary documents instead of news
-  last_hunted: '2026-11-19'
-  hunt_count: 1
+  last_hunted: '2026-12-03'
+  hunt_count: 2
   hunts:
   - date: '2026-11-19'
     agent: claude
     outcome: miss
     note: 'Searched earnings disclosures and buyer surveys comparing metered and seat pricing for matched AI products; found only benchmark write-ups repeating the Benchmarkit usage-vs-seat NRR gap (108% vs 95-98%, already filed) and noting median GRR fell from 88% to 84%; no matched AI-product comparison after agent use. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: claude
+    outcome: miss
+    note: 'Searched buyer surveys and vendor disclosures comparing metered and seat pricing for matched AI products after agent use; found only restatements of the Aleph x Benchmarkit NRR gap (108% vs 98%) and an m3ter variant (108% vs 95%), both correlational and not AI-specific, plus ICONIQ adoption shares. No matched comparison. Next hunt after 2026-12-17.'
   evidence_for:
   - kind: evidence
     ref: benchmarkit-usage-nrr-108-vs-seat-98-2026

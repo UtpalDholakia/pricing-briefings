@@ -2,6 +2,58 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: gpu-cloud-repricing-2026
+  related_case_id: null
+  mechanism_codes: [context-effects, scarcity-urgency]
+  date: '2026-12-01'
+  firm: CoreWeave
+  product: CoreWeave GPU cloud, GB200 NVL72 on-demand instance
+  change: 'On-demand price for the GB200 NVL72 instance raised from $42.00 to $55.08 an hour, captured between Nov 30 and Dec 1; one further change on the page not detailed'
+  old_price: '$42.00 an hour'
+  new_price: '$55.08 an hour'
+  price_before: 42.00
+  price_after: 55.08
+  currency: USD
+  price_basis: 'On-demand list price, one GB200 NVL72 instance, per hour'
+  effective: '2026-12-01'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 31.1
+  source: https://pricingsaas.com/companies/coreweave/diffs/2026D335
+  related_source: https://docs.coreweave.com/docs/pricing/pricing-instances
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Single source (PricingSaaS capture); a Sept 19 capture and CoreWeave''s indexed page still show $42.00, so the rise is not confirmed on CoreWeave''s own page. Reserved and committed-use prices, which most large buyers pay, are not shown.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+- case_id: gpu-cloud-repricing-2026
+  related_case_id: null
+  mechanism_codes: [context-effects]
+  date: '2026-12-02'
+  firm: Modal
+  product: Modal serverless GPU compute
+  change: 'Per-second rate for the top-end B300 GPU raised from $0.001972 to $0.002497, while T4, L4 and A10 rates were cut'
+  old_price: '$0.001972 a second (B300)'
+  new_price: '$0.002497 a second (B300)'
+  price_before: 0.001972
+  price_after: 0.002497
+  currency: USD
+  price_basis: 'List price, one B300 GPU, per second of use'
+  effective: '2026-12-02'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 26.6
+  magnitude_note: 'B300 only; the cuts on older GPUs were not captured as figures in the text read'
+  source: https://pricingsaas.com/news/article/modal-raised-rates-on-its-top-tier-gpus
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Single source (PricingSaaS); Modal''s pricing page not read.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
 - case_id: retool-ai-credits-2026
   related_case_id: null
   mechanism_codes: [usage-anxiety, mental-accounting]

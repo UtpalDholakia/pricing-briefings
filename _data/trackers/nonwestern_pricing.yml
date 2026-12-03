@@ -1,5 +1,50 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: thailand-platform-fee-rollback-2026
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-01'
+  country: Thailand
+  language: English (Thai press)
+  firm_or_place: Shopee, Lazada and TikTok Shop (Thailand), under a Ministry of Commerce agreement
+  change: 'Mandatory seller fees (commission, infrastructure and transaction fees) for eligible registered SMEs return to Jan 1, 2026 rates from Dec 1, 2026 to May 31, 2027: Shopee 8.03-13.91% (top rate was 19.26%), TikTok Shop 11.24-17.66% (was 13.38-21.94%), Lazada top rate 11.6% (was 17.5%); advertising fees excluded'
+  context: 'Government-brokered relief announced Oct 28 after fee rises squeezed small sellers; the ministry estimates about 1.2 million eligible sellers and THB 1.93bn in savings, and will use the six months to draft a Platform Economy Act covering fees and pricing structures. Whether sellers pass the saving to shoppers is not reported'
+  source: https://www.nationthailand.com/business/economy/40072839
+  related_source: https://www.pattayamail.com/latestnews/news/thailand-secures-six-month-fee-cuts-for-smes-on-shopee-lazada-and-tiktok-shop-570521
+  digest: '2026-12-02'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-02 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Rates and dates confirmed across Nation Thailand, Pattaya Mail, MLex and Relevant Audience; no official ministry release read. Sources differ on Lazada''s maximum reduction (one says 42.9%), so it is not recorded.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+- case_id: ownly-delivery-fee-2026
+  mechanism_codes: [partitioned-pricing, reference-price]
+  date: '2026-11-30'
+  country: India
+  language: English (Indian press)
+  firm_or_place: Ownly (Rapido's food delivery service), Bengaluru
+  change: 'Zero-commission challenger starts charging customers distance-based delivery fees from Nov 30: Rs 25 on orders under Rs 99 and Rs 70 for deliveries beyond 7 km (reported from the checkout page), free within 7 km above Rs 99; restaurants still pay no commission'
+  context: 'Ownly launched in 2026 with a flat Rs 30 delivery fee and no restaurant commission against Zomato and Swiggy commissions reported at roughly 16-35% of order value; Meta AI also reports restaurants'' total online-sales costs at 40-45% of sales and Swiggy''s low-commission Toing in nearly 50 cities (not confirmed here)'
+  source: https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/
+  related_source: https://www.thehindubusinessline.com/companies/ownly-starts-charging-delivery-fee-as-swiggy-zomato-lean-on-loyalty-perks/article71762158.ece/amp/
+  digest: '2026-12-02'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-02 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Fee amounts from Inc42 and NewsBytes (Nov 27 checkout page); the final post-Nov 30 schedule was not confirmed.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
+- case_id: norway-airline-price-signalling-2026
+  mechanism_codes: [price-change-communication]
+  date: '2026-12-01'
+  country: Norway
+  language: Norwegian
+  firm_or_place: SAS and Norwegian Air Shuttle
+  change: 'No price change: the competition authority raided both airlines over public statements about future ticket price levels, suspecting price signalling'
+  context: 'Norway is outside the EU but applies EEA competition rules. The case treats public price talk (outlooks on fares given to media) as a possible coordination device; a similar case in 2020 ended with commitments to stop'
+  source: https://konkurransetilsynet.no/bevissikring-hos-sas-og-norwegian/
+  related_source: https://www.nrk.no/artikkel/konkurransetilsynet-med-razzia-hos-sas-og-norwegian-1534496
+  digest: '2026-12-03'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
 - case_id: jio-tariff-restraint-2026
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-10-16'
@@ -132,8 +177,10 @@
   digest: '2026-11-21'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Meta AI''s R2.65 (petrol 93) and R0.28 (diesel) figures were not confirmed; one source projects diesel falling. Check the official Dec 2 adjustment.'
-  last_checked: '2026-11-22'
-  follow_up_date: '2026-12-03'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-06'
+  follow_up_note: '2026-12-03 check: official adjustment from Dec 2 cut both petrol grades by R3.52 a litre and wholesale diesel by 48.19c (0.05% sulphur) and 94.19c (0.005%) a litre, despite the levy relief shrinking to R1.00 (petrol) and R1.50 (diesel); the relief ends after Jan 5, 2027, so the next check is the January adjustment. Forecasts that diesel would rise were wrong'
+  follow_up_source: https://iol.co.za/mercury/news/2026-12-01-december-fuel-prices-petrol-drops-by-r352-from-wednesday/
 - case_id: karnataka-bus-fares-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-11-05'

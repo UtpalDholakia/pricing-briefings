@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: vodafone-de-change-clause-2026
+  jurisdiction: Germany (courts, applying the EU telecoms code)
+  topic: Unilateral price changes in existing telecom contracts
+  approach: 'Court ruling (standard-terms review): no stand-alone right to change contracts unilaterally'
+  scope: 'The CJEU (C-669/24, Sept 10, 2026) held that Art. 105(4) of the European Electronic Communications Code only gives customers a right to cancel when terms change; it is not a legal basis for the provider to change them. Applying that, the Higher Regional Court of Duesseldorf (I-20 U 35/24, Nov 26, 2026) struck down Vodafone''s change clause: section 57 of the German Telecommunications Act gives no independent right to unilateral changes, so such clauses must pass the ordinary standard-terms fairness review'
+  carve_outs: 'The ruling bars use of the clause; it does not decide whether the 2023 rises were lawful or order refunds. Repayment is for the vzbv class action at the Higher Regional Court of Hamm (I-12 VKl 1/23), hearing reported for Nov 3, 2027'
+  status: In force
+  status_note: 'Case law, not a statute: In force is the closest value. The Duesseldorf court did not allow an appeal; Vodafone can only file a complaint against non-admission. Earlier instance (Regional Court Duesseldorf) had upheld the clause'
+  effective: '2026-11-26'
+  enforcement: 'Verbraucherzentrale Bundesverband (injunction and class action); more than 121,000 customers registered in the Hamm class action'
+  source: https://www.vzbv.de/urteile/aenderungsklausel-von-vodafone-unwirksam
+  related_source: https://www.lto.de/recht/nachrichten/n/eugh-c66924-vodafone-agb-internetvertraege-eugh-vodafone
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  updated: '2026-12-03'
+  agent: claude
+  digest: '2026-12-03'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Judgment texts not read. A teltarif.de headline reports Vodafone dropping the 2023 EUR 5 rise for some landline customers; the detail could not be confirmed in search, so it is not recorded as a reversal.'
+  last_checked: '2026-12-03'
+  follow_up_date: '2027-01-04'
 - case_id: illinois-junk-fee-ban-2027
   jurisdiction: Illinois
   topic: All-in pricing (mandatory fees in the advertised price)
@@ -366,12 +385,12 @@
   scope: Standardise 500+ municipal electricity charge types; separate network from retail charges; how rooftop solar, wheeling and grid defection are reflected in tariffs
   carve_outs: null
   status: Proposed
-  status_note: 'Consultation published Nov 6, 2026; comments close Dec 7, 2026; hearing Dec 14; Eskom 2027/28 retail tariff decision Nov 26, 2026. 2026-11-26 check: no published decision yet; next check Dec 3'
+  status_note: 'Consultation published Nov 6, 2026; comments close Dec 7, 2026; hearing Dec 14; Eskom 2027/28 retail tariff decision Nov 26, 2026. 2026-11-26 check: no published decision yet. 2026-12-03 check: still none found in search; next check Dec 15 after the Dec 14 hearing'
   effective: null
   enforcement: null
   source: https://energybee.co.za/news/nersa-municipal-tariff-review-solar-homes-2026
   updated: '2026-11-15'
   agent: meta
   digest: '2026-11-15'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-03'
+  last_checked: '2026-12-03'
+  follow_up_date: '2026-12-15'

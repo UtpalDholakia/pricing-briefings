@@ -636,9 +636,9 @@
   currency: "INR"
   unit: "one 28-day recharge"
   why: "Indian telecom prices moved together in 2024 and are expected to rise again; pairs with the Airtel entry"
-  next_check: "2026-12-03"
+  next_check: "2026-12-10"
   observations: []
-  note: "First check 2026-11-27 failed: Jio's plans page listed no plans to the fetcher. Second check 2026-11-30 failed (no page fetches in this session); coverage conflicts: a June 2026 TelecomTalk list shows Rs 249 for 1 GB a day, while an undated Cashify report says Jio withdrew its 1 GB-a-day plans online (cheapest qualifying plan then Rs 299 for 1.5 GB a day). Not logged until the plan list can be read."
+  note: "First check 2026-11-27 failed: Jio's plans page listed no plans to the fetcher. Second check 2026-11-30 failed (no page fetches in this session); coverage conflicts: a June 2026 TelecomTalk list shows Rs 249 for 1 GB a day, while an undated Cashify report says Jio withdrew its 1 GB-a-day plans online (cheapest qualifying plan then Rs 299 for 1.5 GB a day). Not logged until the plan list can be read. Third check 2026-12-03 failed: jio.com is outside this session's network; search listings conflict again (Rs 209 for 1 GB a day, undated; Cashify says 1 GB-a-day plans were withdrawn online; a July 2026 Business Today piece cites a Rs 189 plan). Next try Dec 10."
   agent: "claude"
 - id: slack-pro-annual
   basket: core
