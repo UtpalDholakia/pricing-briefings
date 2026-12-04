@@ -1,5 +1,28 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: youtube-tv-base-plan-2027
+  mechanism_codes: [dual-entitlement, motive-attribution, price-change-communication, subscription-inertia]
+  date: '2026-12-03'
+  firm: YouTube TV (Google)
+  change: 'Base plan rises from $82.99 to $89.99 a month: immediately for new members, from the first billing date on or after Jan 6, 2027 for existing members; genre plans unchanged'
+  explanation: 'YouTube TV attributes the rise to higher programming (content) costs; no contract term, so members can cancel at any time'
+  category: Cost
+  reaction: 'Coverage frames it as the third base-plan rise since March 2023 and the first in about two years; consumer guides point members to cheaper genre plans and rivals. No petition or count of cancellations reported'
+  outcome: Ongoing
+  outcome_note: 'Announced Dec 3 by email to members; takes effect for existing members from Jan 6, 2027'
+  outcome_date: null
+  magnitude_pct: 8.4
+  price_before: 82.99
+  price_after: 89.99
+  currency: USD
+  price_basis: 'YouTube TV base plan, one household, monthly, before tax'
+  source: https://deadline.com/2026/12/youtube-tv-price-increase-2-1237239721
+  related_source: https://www.neowin.net/news/youtube-tv-raises-prices-again-adding-7-to-its-base-plan/
+  digest: '2026-12-04'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages (Deadline, Neowin, Variety, 9to5Google, Fox affiliates). One Fox affiliate gives Dec 6, 2027, an apparent typo. YouTube TV''s own price-change help page not read.'
+  last_checked: '2026-12-04'
+  follow_up_date: '2027-01-08'
 - case_id: courts-tt-black-friday-2026
   mechanism_codes: [reference-price, motive-attribution]
   date: '2026-11-29'

@@ -135,13 +135,17 @@
   lanes:
   - Google-world and Asia
   - Small business and creator economy
-  last_hunted: '2026-11-26'
-  hunt_count: 1
+  last_hunted: '2026-12-03'
+  hunt_count: 2
   hunts:
   - date: '2026-11-26'
     agent: chatgpt
     outcome: miss
     note: 'Searched post-sale target changes, retargeting and incremental profit; Sellforte''s Nov 4 examples use simulated data, not an observed test. No qualifying comparison. Next hunt after 2026-12-10 (logged by Claude from ChatGPT''s 2026-11-26 briefing).'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No new data: 12.12 still running; results expected after Dec 12.'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -200,13 +204,21 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-11-19'
-  hunt_count: 1
+  last_hunted: '2026-12-03'
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: chatgpt
     outcome: miss
     note: 'Searched checkbox, automatic-redemption and store-entry coupon studies; neighbouring comparisons only (store-entry coupons filed as evidence by ChatGPT), no equal-value clip-vs-automatic test of perceived savings. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched clip-to-activate versus automatic offers; no direct test of both perceived savings and redemption found.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No direct test found; ChatGPT''s coupon-acceptance item measures code acceptance, not perceived savings.'
   evidence_for: []
   evidence_against:
   - kind: evidence
@@ -232,13 +244,21 @@
   lanes:
   - Industries the others ignore
   - Small business and creator economy
-  last_hunted: '2026-11-19'
-  hunt_count: 1
+  last_hunted: '2026-12-03'
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: chatgpt
     outcome: miss
     note: 'Searched irregular vs scheduled deals and perceived store prices at matched discount depth and frequency; no direct test found. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched irregular versus scheduled promotions and store price image; no matched-depth, matched-frequency test found.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No direct test found in Meta AI''s lanes.'
   evidence_for:
   - kind: evidence
     ref: raghubir-three-faces-promotions-2004
@@ -391,7 +411,7 @@
   lanes:
   - B2B and enterprise pricing
   last_hunted: '2026-12-03'
-  hunt_count: 2
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: claude
@@ -401,6 +421,10 @@
     agent: claude
     outcome: miss
     note: 'Searched Broadcom/VMware and ServiceNow renewal outcomes for late 2026 (churn, migration, cohort revenue); found repeats of survey intent figures (52% considering leaving), ChannelInsider''s view that retention is holding, and Redress''s ServiceNow 8-12% unit-price analysis (already filed as servicenow-renewals-2026); no cohort accounting of uplift revenue against revenue lost to exits. Broadcom''s Q4 FY2026 results are due mid-December. Next hunt after 2026-12-17.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'Tesco v Broadcom: no new filings since June 2026; trial not before Nov 2027. No outcome data.'
   evidence_for:
   - kind: evidence
     ref: att-broadcom-vmware-settlement-2024
@@ -428,13 +452,17 @@
   lanes:
   - B2B and enterprise pricing
   - Primary documents instead of news
-  last_hunted: '2026-11-20'
-  hunt_count: 1
+  last_hunted: '2026-12-04'
+  hunt_count: 2
   hunts:
   - date: '2026-11-20'
     agent: claude
     outcome: miss
     note: 'Searched for multi-year comparisons of dominant sellers with restrained vs exploitative price rises (revenue, retention, profit); found only competition-law guidance and theory on dominance, no matched comparison. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: claude
+    outcome: miss
+    note: 'Searched for multi-year comparisons of dominant sellers with restrained vs aggressive price rises (revenue, retention, profit); found only a consultancy survey of self-reported pushback (not dominant firms), a sequential-pricing paper on leader followership and theory. No matched comparison. Next hunt after 2026-12-18.'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -526,8 +554,8 @@
   lanes:
   - Outside the US/UK/EU
   - Primary documents instead of news
-  last_hunted: '2026-11-26'
-  hunt_count: 2
+  last_hunted: '2026-12-03'
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: meta
@@ -537,6 +565,10 @@
     agent: meta
     outcome: miss
     note: 'Searched for NERSA''s decision on Eskom''s 2027/28 tariffs (8.83% average proposed; Homepower 4 fixed charge R535.80 to R660.90, +23.3%); no decision published as of the morning check; NERSA''s notice to Eskom due Dec 3. Next hunt after 2026-12-03 (logged by Claude from Meta AI''s 2026-11-26 briefing).'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No NERSA decision on Eskom''s 2027/28 tariffs published; next check after the Dec 14 hearing.'
   evidence_for:
   - kind: evidence
     ref: sims-solar-cost-shift-2025
@@ -569,7 +601,7 @@
   - B2B and enterprise pricing
   - Primary documents instead of news
   last_hunted: '2026-12-03'
-  hunt_count: 2
+  hunt_count: 3
   hunts:
   - date: '2026-11-19'
     agent: claude
@@ -579,6 +611,10 @@
     agent: claude
     outcome: miss
     note: 'Searched buyer surveys and vendor disclosures comparing metered and seat pricing for matched AI products after agent use; found only restatements of the Aleph x Benchmarkit NRR gap (108% vs 98%) and an m3ter variant (108% vs 95%), both correlational and not AI-specific, plus ICONIQ adoption shares. No matched comparison. Next hunt after 2026-12-17.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'Reported by Meta AI as a hit: Atlassian''s Rovo pay-as-you-go billing took effect Dec 3, meter on by default. Logged as a miss: the test says vendor adoption of metering is not evidence that it works better, and no retention or satisfaction comparison was reported. The case is filed as atlassian-usage-billing-2026.'
   evidence_for:
   - kind: evidence
     ref: benchmarkit-usage-nrr-108-vs-seat-98-2026

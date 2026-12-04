@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: perplexity-credits-2026
+  mechanism_codes: [mental-accounting, usage-anxiety, reference-price]
+  date: '2026-11-25'
+  kind: AI product pricing
+  title: 'Perplexity gives Pro a weekly Computer allowance, drops recurring bonus credits and changes Max from Unlimited usage to Maximum usage'
+  who: Perplexity (Pro $20 and Max $200 a month)
+  finding: 'On Nov 25, 2026 Perplexity added a weekly included Computer (agent) allowance to paid Pro, used before any credits; its size is not published. PricingSaaS captures of the pricing page show, between Nov 23 and Nov 30, the itemised bonus-credit lines removed (Pro 4,000, Max 35,000), Max left with 10,000 monthly credits, the Max signup bonus in Computer credits cut from $450 to $350 (Pro''s $40 unchanged) and the Max tagline changed from Unlimited usage to Maximum usage. Plan prices unchanged'
+  source: https://pricingsaas.com/companies/perplexity/diffs/2026W49
+  related_source: https://perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage
+  digest: '2026-12-04'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text. The weekly Pro allowance is from Perplexity''s own blog and help center; the bonus and tagline changes are from PricingSaaS captures only, and sources disagree on whether the 35,000 Max bonus was recurring or one-time (Perplexity''s help page called it one-time). Perplexity is not one of the eight AI pricing database providers, so nothing was logged in price_changes.yml.'
+  last_checked: '2026-12-04'
+  follow_up_date: '2027-01-04'
 - case_id: krea-compute-packs-2026
   mechanism_codes: [reference-price, mental-accounting]
   date: '2026-12-02'

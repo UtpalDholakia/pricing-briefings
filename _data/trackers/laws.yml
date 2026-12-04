@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: thailand-platform-fee-rules-2026
+  jurisdiction: Thailand (Trade Competition Commission, TCCT)
+  topic: Service fees charged by ride-hailing and on-demand delivery platforms to restaurants, drivers and other business users
+  approach: 'Prior notice and justification of fee rises; regulator review (no fee caps)'
+  scope: 'Draft TCCT notification on service fee structures: covers five kinds of platform charges (service fees, revenue shares, waiting fees and other benefits). Platforms with at least 10% market share must notify the TCCT and affected business users at least 90 days before a fee rise, with a policy statement and preliminary market-impact assessment; dominant platforms must apply for approval at least 180 days ahead with an economic justification, a full impact assessment and a TCCT public consultation. The TCCT can suspend, stop or modify a rise within 120 days of its effective date'
+  carve_outs: 'Does not set fee rates or GP rates; platforms below 10% share not covered; consumer-facing delivery fees not clearly covered in the reports read'
+  status: Proposed
+  status_note: 'Approved in draft Oct 19, 2026 and put to public consultation (end date reported as Nov 19 or Dec 3). Reports said the chairman would sign by Dec 4 and it would take effect by Dec 18 after Royal Gazette publication; signing not confirmed as of Dec 4. Follows an August 2026 six-month TCCT freeze on fee rises by six operators, after fees were found to have risen by up to 400% in five years. Related: the separate e-commerce fee rollback, thailand-platform-fee-rollback-2026'
+  effective: null
+  enforcement: 'Trade Competition Commission of Thailand under the Trade Competition Act'
+  source: https://www.nationthailand.com/business/economy/40072533
+  related_source: https://www.tilleke.com/insights/thailand-proposes-new-fee-structure-rules-for-ride-hailing-and-on-demand-delivery
+  mechanism_codes: [price-change-communication, dual-entitlement, motive-attribution]
+  updated: '2026-12-04'
+  agent: claude
+  digest: '2026-12-04'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Nation Thailand, Tilleke & Gibbins, Lexbangkok and The Thaiger. The deemed-approval rule (no TCCT action within 30 days) is in one source only and not recorded as fact. Final text and Royal Gazette publication not seen.'
+  last_checked: '2026-12-04'
+  follow_up_date: '2026-12-19'
 - case_id: vodafone-de-change-clause-2026
   jurisdiction: Germany (courts, applying the EU telecoms code)
   topic: Unilateral price changes in existing telecom contracts

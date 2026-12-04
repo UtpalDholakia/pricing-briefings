@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-04'
+  question_id: default-on-meter-invoice-surprise-2026
+  question: 'When overage billing for an AI meter is on by default, what share of customers first learn they are paying for usage from the invoice, and does that share predict seat downgrades or disputes?'
+  context: 'Atlassian Rovo pay-as-you-go billing on by default from Dec 3, 2026 (atlassian-usage-billing-2026); testable with admin surveys or billing-dispute counts after the first invoices in January 2027; suggested by Meta AI, 2026-12-03'
+  digest: '2026-12-03'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-03'
   question_id: platform-fee-cut-passthrough-2026
   question: 'When a government orders a marketplace to cut seller fees, how much of the cut reaches shoppers as lower prices, and how fast?'

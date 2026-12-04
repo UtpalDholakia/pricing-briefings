@@ -1,5 +1,30 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: games-workshop-glue-2026
+  mechanism_codes: [quantity-insensitivity, unit-price-processing]
+  date: '2026-12-01'
+  kind: Shrinkflation
+  product: Games Workshop plastic glue (Citadel Plastic Glue renamed Warhammer Colour Plastic Glue)
+  change: 'With the Warhammer Colour rebrand, the plastic glue bottle went from 0.7 fl oz (labelled 20 g) to 15 ml (0.5 fl oz) in a near-identical bottle, still $8 in the US. Games Workshop announced the paint rebrand in March 2026 but did not mention the glue'
+  price_before: 8
+  price_after: 8
+  currency: USD
+  qty_before: 0.7
+  qty_after: 0.5
+  qty_unit: fl oz
+  price_basis: 'US list price, one bottle of plastic glue, as reported'
+  unit_price_effect: 'About 40% more per fluid ounce'
+  magnitude_pct: 40.0
+  magnitude_note: 'Change in price per fl oz: (8 / 0.5) / (8 / 0.7) - 1 = 40.0%. The source also gives about 29% less glue'
+  industry: Hobby supplies
+  geography: United States
+  source: https://spikeybits.com/gws-stealth-price-increase-shrinkflation-is-flying-under-the-radar/
+  related_source: https://www.miniaturemarket.com/Warhammer-Colour-Plastic-Glue-15ml/GW-66-53-2026
+  digest: '2026-12-04'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text. Single hobby-press source (Spikey Bits, Dec 1); a Reddit user reportedly noticed the change months earlier, so the shrink predates the report. The $8 price is from Spikey Bits; a retailer lists the 15 ml bottle at $8.00 regular. No Games Workshop statement found.'
+  last_checked: '2026-12-04'
+  follow_up_date: '2027-01-04'
 - case_id: courts-tt-black-friday-2026
   mechanism_codes: [reference-price, transaction-utility, motive-attribution]
   date: '2026-11-27'

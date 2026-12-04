@@ -134,7 +134,7 @@
   - motive-attribution
   - price-change-communication
   created: '2026-11-17'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-04'
   evidence_for:
   - kind: evidence
     ref: kahneman-knetsch-thaler-dual-entitlement-1986
@@ -151,6 +151,9 @@
   - kind: evidence
     ref: stangl-cost-structure-appeals-fairness-2026
     note: Naming customer-facing costs raised fairness and voluntary payments (2 field + 6 lab); mostly pay-what-you-want, not list-price rises.
+  - kind: tracker
+    ref: youtube-tv-base-plan-2027
+    note: 'Context: YouTube TV names higher programming costs for an 8.4% base-plan rise (Dec 3, 2026), applied to existing members from Jan 6, 2027. An instance of a named-cost explanation; no backlash measure yet, so not a test.'
   evidence_against:
   - kind: tracker
     ref: damavandi-justification-study

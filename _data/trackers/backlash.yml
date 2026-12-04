@@ -145,14 +145,15 @@
   framing: '''Price depends on your account (dynamic pricing)'' label'
   backlash: Players compare screenshots; boycott talk
   reversed: 'No'
-  reversal_note: Sony silent
+  reversal_note: 'Sony silent. 2026-12-04 check: coverage of the Black Friday sale (e.g. Beebom) reports account-dependent prices such as Astro Bot at $33.59-$39.59; trackers say the test has grown to over 150 games in 68 regions; still no Sony statement and no regulator action found'
   days_to_reversal: null
   outcome_date: null
   magnitude_pct: null
   source: https://www.pushsquare.com/news/2026/11/ps5-dynamic-pricing-impacts-new-ps-store-black-friday-offers-roughly-usd5-variations-in-prices
+  follow_up_source: https://beebom.com/playstation-store-black-friday-deals-sony-dynamic-pricing/amp/
   digest: '2026-11-05'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-04'
+  last_checked: '2026-12-04'
+  follow_up_date: '2027-01-03'
 - case_id: carnival-crew-love-2026
   date: '2026-11-04'
   firm: Carnival
@@ -175,14 +176,14 @@
   framing: Connected features
   backlash: Stated WTP for connected services fell 86% to 68% in a year
   reversed: 'No'
-  reversal_note: null
+  reversal_note: '2026-12-04 check: no new reversal or automaker announcement found; searches return only the 2022-23 BMW heated-seat episode and a Feb 2026 Irish Times retrospective'
   days_to_reversal: null
   outcome_date: null
   magnitude_pct: null
   source: https://fortune.com/2026/11/04/car-subscriptions-automakers-drivers-pushback/
   digest: '2026-11-11'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-04'
+  last_checked: '2026-12-04'
+  follow_up_date: '2027-01-03'
 - case_id: openai-per-job-pricing-2026
   date: '2026-11-01'
   firm: OpenAI
