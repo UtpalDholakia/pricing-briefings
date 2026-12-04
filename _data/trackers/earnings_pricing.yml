@@ -8,6 +8,43 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: ulta-fy2026-q3
+  ticker: ULTA
+  company: Ulta Beauty
+  period: FY2026 Q3
+  period_end: '2026-10-31'
+  call_date: '2026-12-03'
+  case_id: null
+  price_metric_label: average ticket
+  metric_family: ticket
+  price_effect_pct: 1.7
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Average ticket reflects spending per transaction, including changes in purchase mix and quantity.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected a consistent average unit retail and planned purposeful promotions for the holiday quarter.
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Comparable transactions increased 4.0%; management attributed performance to several factors rather than a specific price change.
+  promo_signal: increasing
+  hidden_signals: [personalized-pricing]
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001104659-26-134325/0001104659-26-134325.pdf
+    - type: filing
+      url: https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001104659-26-134326/0001104659-26-134326.pdf
+    - type: transcript
+      url: https://www.benzinga.com/content/63859771/ulta-beauty-q3-2026-earnings-call-transcript
+  verification_note: The quarterly average ticket figure is stated in the 10-Q; management said promotions were up slightly year over year.
+  digest: '2026-12-04'
+  agent: chatgpt
+  last_checked: '2026-12-04'
 - id: dg-fy2026-q3
   ticker: DG
   company: Dollar General
@@ -153,6 +190,76 @@
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
+- id: sbux-fy2026-q1
+  ticker: SBUX
+  company: Starbucks
+  period: FY2026 Q1
+  period_end: '2025-12-28'
+  call_date: '2026-01-28'
+  case_id: null
+  price_metric_label: average ticket
+  metric_family: ticket
+  price_effect_pct: 1
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Global comparable average ticket reflects spending per visit and is not a pure price measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Global and US comparable transactions each increased 3%; management did not link this change to a specific price action.
+  promo_signal: decreasing
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q1-Fiscal-Year-2026-Results/default.aspx
+    - type: transcript
+      url: https://s203.q4cdn.com/326826266/files/doc_financials/2026/q1/SBUX-1Q26-CORRECTED-TRANSCRIPT.pdf
+  verification_note: 'Backfill; management described redirecting some spending from discounts to marketing, without quantifying the change.'
+  digest: '2026-12-04'
+  agent: chatgpt
+  last_checked: '2026-12-04'
+- id: nue-2025-q4
+  ticker: NUE
+  company: Nucor
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-27'
+  case_id: null
+  price_metric_label: External Average Sales Price per Ton
+  metric_family: unit-revenue
+  price_effect_pct: 6
+  volume_effect_pct: 2
+  organic_growth_pct: null
+  metric_note: Consolidated external average sales price per ton and external sales tonnage are year-over-year changes and can reflect product mix.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.nucor.com/news/news-details/2026/Nucor-Reports-Results-for-the-Fourth-Quarter-of-2025/default.aspx
+    - type: transcript
+      url: https://www.fool.com/earnings/call-transcripts/2026/04/21/nucor-nue-q4-2025-earnings-call-transcript/
+  verification_note: 'Backfill; an analyst mentioned plate price announcements but management did not confirm their details in the response.'
+  digest: '2026-12-04'
+  agent: chatgpt
+  last_checked: '2026-12-04'
 - id: slb-2025-q4
   ticker: SLB
   company: SLB
