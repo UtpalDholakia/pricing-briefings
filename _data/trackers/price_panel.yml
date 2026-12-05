@@ -86,8 +86,16 @@
   profile: Main fare, one standard bag each way, Dec 3–6, prepaid at least 24 hours ahead, no bag waiver
   currency: USD
   unit: round-trip bag charge only
-  next_check: '2026-12-05'
+  next_check: null
   observations:
+    - date: '2026-12-05'
+      basis: Posted terms, as reported
+      change: break
+      posted: 'USD 50 per direction off-peak or USD 55 peak (prepaid 24+ hours, tickets bought from Nov 3); reports disagree on whether Dec 3–6 is peak'
+      amount: null
+      note: 'Third failed attempt to open the fee page, so reported terms are used (tracker methods). Airways Magazine gives an off-peak first bag at USD 50 prepaid and peak periods of Nov 19–30 and Dec 17–Jan 18, which would make this window off-peak (USD 100 round trip); the Nov 7 reconstruction said all of December is peak (USD 110). Amount left blank because the peak calendar for these dates could not be confirmed on JetBlue''s page. Marked break, not comparable, because the earlier row rests on the all-December-peak reading. Travel window has passed; next_check set to null.'
+      source: https://airwaysmag.com/new-post/jetblue-raises-checked-bag-fees-50-november-2026
+      primary_terms: https://www.jetblue.com/legal/fees
     - date: '2026-11-07'
       basis: Schedule calculation
       change: comparable

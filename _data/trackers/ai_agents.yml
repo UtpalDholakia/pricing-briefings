@@ -1,5 +1,19 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: meta-muse-agent-2026
+  mechanism_codes: [subscription-inertia]
+  date: '2026-09-24'
+  kind: Firm policy
+  title: Meta's Muse agent cancels little-used subscriptions, and sellers start to block agents
+  who: Meta (Muse personal assistant, launched Sept 8, 2026); Amazon; subscription sellers
+  finding: 'Axios (Sept 24) reports that Muse is effective at finding redundant or soon-to-renew subscriptions and cancelling them, and that subscription-linked stocks fell after its launch. Amazon blocked Muse from shopping on Amazon.com from Sept 20, saying it does not identify itself as an agent and bypasses Amazon''s own experience. Meta AI (Dec 4, citing Quartz Nov 21) adds that no law requires a seller to accept an agent''s cancellation and that first retention readings show no impact yet; those points were not confirmed here'
+  source: https://axios.com/2026/09/24/meta-muse-subscription-stocks
+  related_source: https://techrepublic.com/article/news-amazon-blocks-meta-muse
+  digest: '2026-12-04'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-04 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Quartz piece Meta AI cited (qzusa.org) did not appear in search, so its claims (Venable''s legal point, Antenna and NYT retention readings) are not verified. Related bank policies: pricing_evidence.yml (Hunton alert row).'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-04'
 - case_id: ai-pricing-tools-black-friday-2026
   mechanism_codes: [reference-price, transaction-utility, algorithm-attribution]
   date: '2026-11-23'

@@ -1,5 +1,51 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: priority-pass-2027
+  mechanism_codes: [usage-anxiety, dual-entitlement, motive-attribution, subscription-inertia]
+  date: '2026-12-02'
+  firm: Priority Pass (Collinson)
+  change: 'For memberships bought directly, from Jan 6, 2027: Prestige annual fee $469 to $499 and unlimited member visits replaced by 20 member visits plus one guest visit; Standard Plus $329 to $349, keeping 10 visits and adding one guest visit; per-visit fee $35 to $38 (Standard stays $99 a year). Buying or renewing before Jan 6 keeps current terms, including unlimited Prestige visits, until the next renewal'
+  explanation: 'Priority Pass says the cap is about managing lounge capacity and quality, and that 20 visits will be plenty for most travellers'
+  category: Capacity / market
+  reaction: 'Travel-blog coverage frames it as raising prices and cutting perks; no petition or count of cancellations reported'
+  outcome: Ongoing
+  outcome_note: 'Takes effect Jan 6, 2027; memberships held through premium credit cards are not affected'
+  outcome_date: null
+  magnitude_pct: 6.4
+  price_before: 469
+  price_after: 499
+  currency: USD
+  price_basis: 'Priority Pass Prestige, direct annual membership, US dollar price'
+  source: https://upgradedpoints.com/news/priority-pass-raising-prices-cutting-perks-2027/
+  related_source: https://milelion.com/2026/12/02/priority-pass-raising-visit-fees-to-us38-from-january-2027-removing-unlimited-visits-for-paid-memberships/
+  digest: '2026-12-05'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The per-visit fee and the Jan 6 date are on Priority Pass''s own FAQ (prioritypass.com/en/visitfeeincrease, search text); the Prestige fee, 20-visit cap and capacity explanation come from Upgraded Points, InsideFlyer, MilesMate and The Points Party, which agree. The magnitude is for the Prestige fee alone; it does not price the lost unlimited access.'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-08'
+- case_id: jetbrains-subscriptions-2027
+  mechanism_codes: [dual-entitlement, price-change-communication, reference-price]
+  date: '2026-12-02'
+  firm: JetBrains
+  change: 'From Feb 1, 2027, subscriptions for IDEs, .NET tools, dotUltimate and the All Products Pack rise roughly 8-11%; IntelliJ IDEA Ultimate for organisations $719 to $785 a user a year, for individuals $199 to $219; second rise in about 16 months (the last took effect Oct 1, 2025)'
+  explanation: 'JetBrains cites inflation and rising infrastructure and service costs, and says the money funds continued product work; buyers can lock in current prices for up to three years by buying or renewing before Feb 1'
+  category: Cost
+  reaction: 'Reported reactions largely negative; commenters question paying for an IDE when AI coding agents are doing more of the work. No count reported'
+  outcome: Ongoing
+  outcome_note: 'Announced about Dec 2, 2026; takes effect Feb 1, 2027'
+  outcome_date: null
+  magnitude_pct: 9.2
+  price_before: 719
+  price_after: 785
+  currency: USD
+  price_basis: 'IntelliJ IDEA Ultimate, organisation subscription, one user, first year, billed annually'
+  source: https://thenewstack.io/jetbrains-ide-subscription-price-hikes/
+  related_source: https://www.neowin.net/news/jetbrains-is-raising-prices-on-its-developer-tools-next-year/
+  digest: '2026-12-05'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Figures agree between The New Stack (annual) and Neowin (monthly equivalents, $71.90 to $78.50); JetBrains'' own announcement was not read.'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-02-05'
 - case_id: youtube-tv-base-plan-2027
   mechanism_codes: [dual-entitlement, motive-attribution, price-change-communication, subscription-inertia]
   date: '2026-12-03'
@@ -296,8 +342,8 @@
   magnitude_pct: null
   source: https://www.salon.com/2026/11/02/the-strange-new-math-behind-the-price-of-your-groceries/
   digest: '2026-11-05'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-05'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-04'
 - case_id: ticketmaster-au-in-demand-2026
   date: '2026-11-05'
   firm: Ticketmaster / Ticketek (Australia)
@@ -311,8 +357,8 @@
   magnitude_pct: null
   source: https://michaelwest.com.au/ticketing-giants-dealt-booby-prize-for-dynamic-pricing
   digest: '2026-11-05'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-05'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-04'
 - case_id: damavandi-justification-study
   date: '2026-11-03'
   firm: 'Research: Damavandi, Antia & Kopalle (J. Marketing)'

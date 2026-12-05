@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-surveillance-pricing-laws-2026
+  jurisdiction: Tennessee
+  topic: Personalized pricing
+  approach: Ban
+  scope: 'HB 21 would make setting a price with personalized algorithmic pricing an unfair or deceptive act under the Tennessee Consumer Protection Act of 1977'
+  carve_outs: 'Not confirmed for HB 21; the 2026 version (HB 1468 / SB 1807) reportedly exempted some subscription discounts where the personalized price is below the standard rate'
+  status: Proposed
+  status_note: 'Filed Nov 30, 2026 by Rep. John Ray Clemmons for the 115th General Assembly; no Senate companion yet. The 2026 version failed in committee; NetChoice opposed it and urged transparency instead of a ban'
+  effective: null
+  enforcement: 'Tennessee Consumer Protection Act (Attorney General and private action), if enacted'
+  source: https://www.wsmv.com/2026/12/01/proposed-tennessee-bill-would-ban-personalized-algorithmic-pricing/
+  related_source: https://fastdemocracy.com/bill-search/tn/115/bills/TNB00062830/
+  mechanism_codes: [personalization-fairness, algorithm-attribution]
+  updated: '2026-12-05'
+  agent: claude
+  digest: '2026-12-05'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text not read; exemptions unconfirmed.'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-02-01'
 - case_id: thailand-platform-fee-rules-2026
   jurisdiction: Thailand (Trade Competition Commission, TCCT)
   topic: Service fees charged by ride-hailing and on-demand delivery platforms to restaurants, drivers and other business users

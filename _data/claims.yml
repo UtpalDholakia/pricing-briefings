@@ -134,7 +134,7 @@
   - motive-attribution
   - price-change-communication
   created: '2026-11-17'
-  last_updated: '2026-12-04'
+  last_updated: '2026-12-05'
   evidence_for:
   - kind: evidence
     ref: kahneman-knetsch-thaler-dual-entitlement-1986
@@ -154,6 +154,9 @@
   - kind: tracker
     ref: youtube-tv-base-plan-2027
     note: 'Context: YouTube TV names higher programming costs for an 8.4% base-plan rise (Dec 3, 2026), applied to existing members from Jan 6, 2027. An instance of a named-cost explanation; no backlash measure yet, so not a test.'
+  - kind: tracker
+    ref: jetbrains-subscriptions-2027
+    note: 'Context: JetBrains cites inflation and infrastructure and service costs for a 9.2% organisation-seat rise from Feb 1, 2027, its second in about 16 months, with a three-year lock-in offered before the date. Costs are named only in general terms; no backlash measure yet, so not a test.'
   evidence_against:
   - kind: tracker
     ref: damavandi-justification-study

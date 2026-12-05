@@ -273,7 +273,7 @@
   change: 'From Dec 3, 2026, use beyond each organisation''s pooled monthly allowance is billed (Rovo credits $0.01 each), with extra usage on by default up to an admin spending cap; follows cloud list-price rises on Oct 13'
   unit_price_effect: null
   magnitude_pct: null
-  magnitude_note: 'Per-user allowance (Meta AI: 25 credits on Standard) not confirmed; a third-party example implies 70 per Premium user'
+  magnitude_note: 'Per-user allowance of 25 credits on Jira Standard confirmed in Atlassian support docs (Dec 5); a third-party example implies 70 per Premium user'
   industry: B2B software
   geography: Global
   source: https://www.atlassian.com/licensing/usage-based-pricing
@@ -281,8 +281,10 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Dec 3 start, $0.01 per credit, default-on extra usage and pooled non-rollover allowances confirmed via Atlassian pages and partners; the $0.50 per 1,000 automation steps rate is from a secondary source; the 25-credit Standard allowance is not confirmed.'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-05'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-05'
+  follow_up_note: 'Dec 5: Atlassian support docs confirm billing began Dec 3 for most meters and give 25 Rovo credits per Jira Standard user per month (example 10 users = 250), unused allowance not rolling over; no reports yet of first overage invoices. Next check after January bills.'
+  follow_up_source: https://support.atlassian.com/subscriptions-and-billing/docs/usage-charges-and-billing/
 - case_id: progress-residential-fees-2026
   mechanism_codes: [drip-pricing, partitioned-pricing]
   date: '2026-11-06'

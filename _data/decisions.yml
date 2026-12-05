@@ -5,6 +5,360 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Decided 2026-12-03/04 (issues #9, #10, #11; #8 was empty), applied 2026-12-05. Rows without a prior recommendation.
+- kind: idea
+  ref: ai-agent-shopper-cost
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Lower priority (issue #9): priority set to Medium"
+- kind: idea
+  ref: nyc-fairness-line
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Start (issue #9): status set to outlining"
+- kind: dive
+  ref: 2026-12-credits-as-a-currency
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Approve (issue #9): status set to published"
+- kind: question
+  ref: festival-sales-new-buyer-share-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: renewal-repackaging-detection-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: zero-seat-ai-spend-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: ai-price-setter-fairness-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: tariff-refund-expectations-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: one-tap-pain-of-paying-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: expiring-credits-value-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: nyc-fairness-line-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: clip-coupons-savings-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: churn-pause-downgrade-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: irregular-deals-price-image-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: personal-price-label-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: price-rise-tolerance-learned-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: personalization-pledges-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: fare-breakdown-trust-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: all-in-rules-response-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: account-price-unfairness-spread-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: data-raised-price-disclosure-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: new-customer-only-rise-backlash-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: efficiency-gains-entitlement-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: personalization-worst-hit-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: protect-price-endings-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: partitioning-drip-boundary-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: algorithm-label-inferences-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: agent-set-reference-prices-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Mark in progress (issues #9 and #11): status set to In progress"
+- kind: question
+  ref: bnpl-justification-couples-spending-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as bnpl-raises-couples-spending (Deferred, Testing full); question In progress"
+- kind: question
+  ref: unlock-owned-hardware-fairness-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as unlock-fees-feel-less-fair (Deferred, Testing full); question In progress"
+- kind: question
+  ref: surcharges-tips-mental-account-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as surcharges-cannibalise-tips (Deferred, Testing full); question In progress"
+- kind: question
+  ref: esl-price-changes-trust-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as frequent-esl-changes-erode-trust (Deferred, Testing full); question In progress"
+- kind: question
+  ref: capacity-justification-near-monopoly-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as capacity-reasons-fail-for-monopolists (Deferred, Testing full); question In progress"
+- kind: question
+  ref: left-digit-hidden-fee-welfare-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as checkout-fees-underweighted (Deferred, Testing full); question In progress"
+- kind: question
+  ref: blame-platform-or-price-setter-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as visible-platform-takes-blame (Deferred, Testing full); question In progress"
+- kind: question
+  ref: visible-tipping-prepayment-reactance-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as visible-tipping-raises-prepayment (Deferred, Testing full); question In progress"
+- kind: question
+  ref: dynamic-pricing-fairness-limits-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as essentialness-limits-dynamic-pricing (Deferred, Testing full); question In progress"
+- kind: question
+  ref: partitioning-fairness-vs-obfuscation-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as auditable-units-read-as-fair (Deferred, Testing full); question In progress"
+- kind: question
+  ref: reference-price-after-cost-reversal-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): folded into the existing Testing hypothesis tariff-refund-expectations (same prediction); question In progress"
+- kind: question
+  ref: basic-economy-fences-bait-switch-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as fences-turn-anchor-into-bait (Deferred, Testing full); question In progress"
+- kind: question
+  ref: honest-smaller-pack-vs-slack-fill-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as slack-fill-read-as-deception (Deferred, Testing full); question In progress"
+- kind: question
+  ref: price-cuts-unnoticed-dynamic-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as dynamic-cuts-go-unnoticed (Deferred, Testing full); question In progress"
+- kind: question
+  ref: base-plus-fee-vs-hidden-markup-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as disclosed-markup-favours-visible-fee (Deferred, Testing full); question In progress"
+- kind: question
+  ref: menu-price-threshold-jnd-or-fairness-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-05'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issues #9 and #11): filed as menu-threshold-is-fairness (Deferred, Testing full); question In progress"
+
 # ---- Decided 2026-12-02 without a prior recommendation row (issues #6 and #7)
 - kind: claim
   ref: threshold-beats-cap-low-only
@@ -240,8 +594,8 @@
   note: 'The best-evidenced High idea: its claim (sellers-reverse-under-public-backlash) already has 11 pointers for and 3 against. Move to outlining; it would be the January deep dive.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-05'
+  decision: "Start (issue #9): status set to outlining"
 
 # ---- Hypothesis slots (hypotheses.yml): 3 of 20 Testing slots free
 - kind: hypothesis
@@ -250,5 +604,5 @@
   note: 'Its reopen trigger is due now: FTC 6(b) responses on surveillance pricing are expected in December 2026. Leave the other two slots free.'
   date: '2026-11-27'
   agent: claude
-  decided: null
-  decision: null
+  decided: '2026-12-05'
+  decision: "Open slot (issues #9 and #10): not yet applied, because Testing is at 20 of 20; queued to take the next free slot (reopen_when updated)"

@@ -1,6 +1,26 @@
 # Substack pipeline for The Pricing Conundrum. Newest first by created.
 # status: idea / outlining / drafting / ready / published / parked / dead. priority: High / Medium / Low (Utpal sets High).
 # 'published' only with a real Substack URL. Never delete a dead idea; give the reason in notes. See AGENTS.md section 10.
+- created: '2026-12-05'
+  idea: 'The retreat from unlimited: why sellers are capping their most popular promise'
+  idea_slug: retreat-from-unlimited
+  theme: Subscriptions
+  source_type: briefing
+  source_ref: _briefings/2026-12-05-claude.md
+  question: 'When a seller replaces an unlimited offer with a cap (and keeps or raises the price), how do buyers react, and which framing (capacity, quality, fairness to light users) softens it?'
+  question_ref: null
+  case_ids:
+  - priority-pass-2027
+  - perplexity-credits-2026
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on Why Every Pricing Structure is Vulnerable (Aug 1, 2026, https://thepricingconundrum.substack.com/p/why-every-pricing-structure-is-vulnerable), which argues that the feature buyers like most (unlimited) is the one heavy users exploit. New: two cases in one week of sellers withdrawing it. Perplexity renamed Max from Unlimited usage to Maximum usage (late Nov 2026), and Priority Pass caps Prestige at 20 visits while raising the fee 6.4% from Jan 6, 2027, with a capacity explanation and a lock-in for those who renew first. Watch renewal and complaint evidence after January.'
 - created: '2026-11-26'
   idea: 'The missing number: what mandatory unit pricing would do to American retail'
   idea_slug: eu-unit-pricing-us-retail
@@ -802,7 +822,7 @@
   - openai-per-job-pricing-2026
   - starlink-congestion-2026
   - chatgpt-pro-allowance-2026
-  status: idea
+  status: outlining
   priority: High
   owner: null
   outline: null
@@ -827,7 +847,7 @@
   - chatgpt-wallet-2026
   - jpmorgan-agent-cards-2026
   status: idea
-  priority: High
+  priority: Medium
   owner: null
   outline: null
   draft_url: null
@@ -845,7 +865,7 @@
   question_ref: questions.yml (2026-11-15)
   case_ids:
   - us-surveillance-pricing-laws-2026
-  status: idea
+  status: outlining
   priority: High
   owner: null
   outline: null

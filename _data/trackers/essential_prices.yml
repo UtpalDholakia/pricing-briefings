@@ -1,5 +1,25 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: usu-tuition-model-2027
+  mechanism_codes: [partitioned-pricing, price-change-communication]
+  date: '2026-12-03'
+  sector: Tuition
+  firm_or_place: Utah State University (all campuses)
+  change: 'Proposed tuition overhaul to a fixed base charge plus a per-credit rate, presented as ending hidden fees and differential charges; Meta AI reports most students would pay more (a $4,532 to $5,407 semester example, +19.3%), not confirmed here'
+  magnitude_pct: null
+  magnitude_note: 'The 19.3% figure and the dollar amounts come from the student newspaper via Meta AI and were not confirmed; left blank'
+  who_pays: 'Utah State students from fall 2027, if approved'
+  explanation: 'Cost transparency: one base charge and a per-credit rate instead of differential tuition and separate fees'
+  reaction: 'Student discussion reported by the Utah Statesman; no count'
+  outcome: Ongoing
+  outcome_note: 'Utah Board of Higher Education vote expected March 31, 2027; would take effect fall 2027'
+  source: https://www.ksl.com/article/51648929/utah-state-university-proposes-new-tuition-model-aimed-at-better-cost-transparency
+  related_source: https://usustatesman.com/proposed-changes-to-differential-tuition-sparks-student-discourse/
+  digest: '2026-12-04'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-04 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. KSL confirms the structure, the transparency rationale and the March 31, 2027 vote; the dollar figures were not found in any indexed source.'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-04-02'
 - case_id: germany-gkv-2027
   mechanism_codes: [pain-of-paying]
   date: '2027-01-01'
@@ -366,8 +386,10 @@
   source: https://news.mynavi.jp/article/20261106-5268845/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-01-05'
+  follow_up_note: 'Dec 5 (from Meta AI''s Dec 4 suggestion, checked in search): Teikoku Databank counts 167 items raised in December 2026, down from 217 a year earlier (the first year-on-year fall in six months; average rise 11%); 20,368 items for 2026; more than 4,000 rises already scheduled for January-April 2027'
+  follow_up_source: https://news.web.nhk/newsweb/na/nd-20261130de83487
 - case_id: fsu-tuition-2026
   date: '2026-11-13'
   sector: Tuition

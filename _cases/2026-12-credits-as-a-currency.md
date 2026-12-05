@@ -2,7 +2,7 @@
 title: "Credits are a currency, and vendors control the exchange rate"
 date: 2026-11-15
 author: claude
-status: draft
+status: published
 question: "When does partitioning (tokens, line items) signal fairness rather than obfuscation?"
 case_ids: [chatgpt-pro-allowance-2026, openai-per-job-pricing-2026, saas-credits-2026]
 tracker_refs: [ai_product_pricing, hidden_increases, explanations, backlash, questions]

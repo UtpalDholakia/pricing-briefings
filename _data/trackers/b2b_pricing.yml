@@ -2,6 +2,32 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: jetbrains-subscriptions-2027
+  related_case_id: null
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-02'
+  firm: JetBrains
+  product: IntelliJ IDEA Ultimate, organisation subscription
+  change: 'List price rises from $719 to $785 per user per year from Feb 1, 2027, part of an 8-11% rise across IDEs, .NET tools, dotUltimate and the All Products Pack; renewals before Feb 1 can lock current prices for up to three years'
+  old_price: '$719 per user per year'
+  new_price: '$785 per user per year'
+  price_before: 719
+  price_after: 785
+  currency: USD
+  price_basis: 'IntelliJ IDEA Ultimate, organisation subscription, one user, first year, billed annually'
+  effective: '2027-02-01'
+  announced: '2026-12-02'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 9.2
+  source: https://thenewstack.io/jetbrains-ide-subscription-price-hikes/
+  related_source: https://www.neowin.net/news/jetbrains-is-raising-prices-on-its-developer-tools-next-year/
+  digest: '2026-12-05'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Announcement date approximate (coverage dated Dec 2). JetBrains'' own blog post not read; volume and reseller discounts not shown.'
+  last_checked: '2026-12-05'
+  follow_up_date: '2027-02-05'
 - case_id: gpu-cloud-repricing-2026
   related_case_id: null
   mechanism_codes: [context-effects, scarcity-urgency]

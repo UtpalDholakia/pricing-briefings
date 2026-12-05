@@ -167,13 +167,17 @@
   lanes:
   - Outside the US/UK/EU
   - Meta-platform consumer voice
-  last_hunted: '2026-11-20'
-  hunt_count: 1
+  last_hunted: '2026-12-04'
+  hunt_count: 2
   hunts:
   - date: '2026-11-20'
     agent: meta
     outcome: miss
     note: 'Searched DoorDash''s Nov 16-18 defence of personalised discounts, the FTC personalised-pricing inquiry and the Groundwork/Consumer Reports Instacart audit; no experiment varying whether the median or the worst case is highlighted. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.'
   evidence_for:
   - kind: evidence
     ref: zhang-cheng-algorithm-human-price-discrimination
@@ -286,13 +290,17 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-11-20'
-  hunt_count: 1
+  last_hunted: '2026-12-04'
+  hunt_count: 2
   hunts:
   - date: '2026-11-20'
     agent: chatgpt
     outcome: miss
     note: 'Searched pause and downgrade experiments after matched price rises with paid retention at 90 days; vendor observations and surveys only. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.'
   evidence_for:
   - kind: evidence
     ref: churnkey-offer-durability-2025
@@ -371,13 +379,17 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-11-20'
-  hunt_count: 1
+  last_hunted: '2026-12-04'
+  hunt_count: 2
   hunts:
   - date: '2026-11-20'
     agent: chatgpt
     outcome: miss
     note: 'Searched Landmark renewal outcomes and active-choice comparisons; published tier terms only, no paid renewal or complaint results against the earlier baseline. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: meta
+    outcome: miss
+    note: 'Landmark Theatres'' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.'
   evidence_for:
   - kind: evidence
     ref: sophisticated-consumers-inertia-field-experiment-2026
@@ -484,13 +496,17 @@
   lanes:
   - Google-world and Asia
   - Meta-platform consumer voice
-  last_hunted: '2026-11-20'
-  hunt_count: 1
+  last_hunted: '2026-12-04'
+  hunt_count: 2
   hunts:
   - date: '2026-11-20'
     agent: claude
     outcome: miss
     note: 'Searched for retention or churn data after agent cancellation tools (Meta Muse, Axios Oct 2026 coverage); found forecasts, an Accenture attitude survey and vendor churn claims, but no measured retention change against a control. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: meta
+    outcome: miss
+    note: 'Searched AI agent subscription cancellation (Quartz Nov 21, Rocket Money, Bundled); the tools exist and sellers respond (Amazon barred Meta''s Muse agent), but first retention readings show no impact yet (Antenna September, NYT Q3 remarks), so no retention fall has been measured. Next hunt after 2026-12-18.'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -715,6 +731,7 @@
   related_claim: null
   related_questions:
   - tariff-refund-expectations-2026
+  - reference-price-after-cost-reversal-2026
   from_claim: tariff-refund-entitlement
   created: '2026-11-17'
   agent: claude
@@ -871,7 +888,7 @@
     new_status: Deferred
     reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
     source: null
-  reopen_when: A survey or experiment on pledges is published, or FTC 6(b) responses (due December 2026) report on them.
+  reopen_when: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10). Testing is at 20 of 20, so it moves to Testing at the next free slot, ahead of other reserve ideas.'
 - hypothesis_id: fare-breakdown-trust-test
   hypothesis: Showing a fare's cost breakdown builds trust rather than inviting disputes over each line.
   predicts: After India's fare-component rule takes effect, fare complaints per booking do not rise and trust measures improve.
@@ -1253,6 +1270,392 @@
     reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
     source: null
   reopen_when: A vignette study or a case where a seller's efficiency gains became public and buyers asked for a cut.
+- hypothesis_id: bnpl-raises-couples-spending
+  hypothesis: 'Using buy now, pay later to justify a purchase to a partner raises a couples actual household spending, not only how easy the purchase feels to justify.'
+  predicts: 'Couples in which one partner starts using BNPL for discretionary purchases show higher total monthly household spending than matched couples paying by card.'
+  test: 'Linked household transaction or open-banking data comparing couples before and after first BNPL use against matched non-users, or a field follow-up of the Amozegar, Lynch and Barasch lab result measuring real spending.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - bnpl-justification-couples-spending-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question bnpl-justification-couples-spending-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: unlock-fees-feel-less-fair
+  hypothesis: 'Drivers judge a fee to unlock hardware already built into their car as less fair than an equal fee for capability that is genuinely added.'
+  predicts: 'Fairness ratings are lower, and stated or observed backlash higher, for an unlock fee than for an equal-priced add-on capability.'
+  test: 'A between-subjects vignette with the same fee framed as unlocking installed hardware versus adding new capability, or a comparison of complaint and backlash counts across real cases (car-feature-subscriptions-2026).'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - unlock-owned-hardware-fairness-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question unlock-owned-hardware-fairness-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: surcharges-cannibalise-tips
+  hypothesis: 'Restaurant surcharges and tips share one mental account, so adding a surcharge lowers the tip by part of the surcharge.'
+  predicts: 'Tip percentage on the pre-surcharge bill falls after a restaurant adds a service or kitchen surcharge, relative to comparable restaurants without one.'
+  test: 'Point-of-sale data from restaurants before and after adding a surcharge, against restaurants without one (difference in differences), or a published study using such data.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - surcharges-tips-mental-account-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question surcharges-tips-mental-account-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: frequent-esl-changes-erode-trust
+  hypothesis: 'Frequent shelf-price changes through electronic shelf labels erode price trust even when average prices do not rise.'
+  predicts: 'Shoppers in stores with frequent ESL price changes report lower price trust and less certain reference prices than shoppers in stores with stable prices at the same average level.'
+  test: 'A field survey or experiment across stores that differ in ESL change frequency with average prices held constant, or a retailer or academic study of price-trust measures before and after an ESL rollout.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - esl-price-changes-trust-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question esl-price-changes-trust-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: capacity-reasons-fail-for-monopolists
+  hypothesis: 'A market or capacity justification for a price rise loses its churn-reducing effect when the seller is a near-monopoly, because buyers read it as exploitation rather than necessity.'
+  predicts: 'In a near-monopoly setting a capacity justification does not lower churn, downgrades or complaints relative to no justification, unlike the competitive setting in Damavandi, Antia and Kopalle.'
+  test: 'A replication of the Damavandi, Antia and Kopalle justification field experiment with a near-monopoly seller (rural broadband, a utility, Starlink where it is the only option), or a comparison of complaint rates after justified and unjustified rises by such sellers.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - capacity-justification-near-monopoly-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question capacity-justification-near-monopoly-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: checkout-fees-underweighted
+  hypothesis: 'If left-digit bias is an attention threshold, taxes and fees added at checkout are underweighted, and the shortfall is a measurable welfare cost.'
+  predicts: 'Demand responds less to a tax or fee added after the posted price than to an equal rise in the posted price, and the gap is larger when the add-on does not change the left digit of the posted price.'
+  test: 'Scanner or transaction data comparing demand responses to posted-price changes and to checkout-added taxes or fees of the same size, extending the Patel threshold model (arXiv 2611.05342) to fees.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - left-digit-hidden-fee-welfare-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question left-digit-hidden-fee-welfare-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: visible-platform-takes-blame
+  hypothesis: 'Consumers blame the visible ticketing platform for a high price even when they are told the organiser set it.'
+  predicts: 'When told the organiser set the price, consumers still assign most of the blame, and lower fairness ratings, to the platform.'
+  test: 'A vignette varying who is said to have set the price (organiser or platform) and measuring blame allocation, or a count of complaints and social posts naming the platform versus the organiser for organiser-set dynamic prices (ticketmaster-au-in-demand-2026).'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Meta-platform consumer voice
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - blame-platform-or-price-setter-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question blame-platform-or-price-setter-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: visible-tipping-raises-prepayment
+  hypothesis: 'Making crew tipping visible at booking raises prepaid gratuities more than it provokes reactance.'
+  predicts: 'After visible tipping is introduced, the share of passengers prepaying or keeping gratuities rises and requests to remove them do not rise.'
+  test: 'Cruise or hospitality data before and after a visibility change such as Carnivals Crew Love programme, on prepayment rates and gratuity-removal requests, or a field experiment varying visibility.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - visible-tipping-prepayment-reactance-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question visible-tipping-prepayment-reactance-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: essentialness-limits-dynamic-pricing
+  hypothesis: 'How essential a product is sets the fairness limit for dynamic pricing more than how often it is bought or how risky it is.'
+  predicts: 'In a study crossing these features for the same surge, essentialness explains more of the variance in fairness ratings than purchase frequency or risk.'
+  test: 'A survey experiment crossing essentialness, purchase frequency and risk for an identical surge, or a meta-analysis of dynamic-pricing fairness studies coded on these features.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - Outside the US/UK/EU
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - dynamic-pricing-fairness-limits-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question dynamic-pricing-fairness-limits-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: auditable-units-read-as-fair
+  hypothesis: 'A price split into units (tokens, credits, line items) reads as fair when buyers can audit each unit against the work it buys, and as obfuscation when the seller sets and moves the conversion rate.'
+  predicts: 'At the same total price, fairness and trust are higher when the unit-to-work rate is published and stable than when it is unpublished or changed.'
+  test: 'An experiment varying the auditability of a credit or token rate at a fixed total, or a comparison of backlash for AI credit repricings with published versus unpublished rates in ai_product_pricing.yml (see the deep dive 2026-12-credits-as-a-currency).'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - partitioning-fairness-vs-obfuscation-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question partitioning-fairness-vs-obfuscation-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: fences-turn-anchor-into-bait
+  hypothesis: 'As basic-economy fences grow, the advertised basic fare stops working as an anchor and is read as bait-and-switch.'
+  predicts: 'Buyers shown a basic fare with more restrictions rate the advertised fare as more misleading and trust it less as a reference price, even when the upgrade premium is disclosed.'
+  test: 'An experiment varying the number of basic-economy restrictions behind the same advertised fare, or DOT complaint counts about misleading fares against the timeline of fence additions.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - basic-economy-fences-bait-switch-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question basic-economy-fences-bait-switch-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: slack-fill-read-as-deception
+  hypothesis: 'A visibly smaller pack is read as a price change, while a pack built to look as full as before is read as deception.'
+  predicts: 'At the same unit-price rise, consumers rate slack fill as less fair and more deceptive than a visibly smaller pack.'
+  test: 'An experiment comparing visibly smaller packs with same-size packs holding less product at an equal unit-price change, or survey data such as Macromills Japan panel that separates the two cases.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Google-world and Asia
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - honest-smaller-pack-vs-slack-fill-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question honest-smaller-pack-vs-slack-fill-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: dynamic-cuts-go-unnoticed
+  hypothesis: 'Under dynamic pricing, buyers notice and remember increases more than equal decreases, so they believe prices are rising even when changes are symmetric.'
+  predicts: 'Shoppers perceived direction of recent price changes is biased upward relative to the actual distribution of changes for the same products.'
+  test: 'Scraped price-change data (such as Decodos) matched with a survey of shoppers perceived changes for the same products, or an experiment with symmetric price paths measuring recall.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - price-cuts-unnoticed-dynamic-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question price-cuts-unnoticed-dynamic-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: disclosed-markup-favours-visible-fee
+  hypothesis: 'Once a hidden menu markup is disclosed, consumers prefer an honest base price plus a visible fee to the markup model.'
+  predicts: 'At equal totals, disclosing the markup lowers its fairness rating and shifts choice toward the visible-fee option.'
+  test: 'An experiment with delivery-app offers of equal total cost, varying markup versus visible fee and whether the markup is disclosed, or choice data from an app that switched models (the Olo case).'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - base-plus-fee-vs-hidden-markup-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question base-plus-fee-vs-hidden-markup-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: menu-threshold-is-fairness
+  hypothesis: 'The roughly 5% menu-price backlash threshold is a fairness threshold, not a just-noticeable difference.'
+  predicts: 'At a given rise, backlash varies with the stated reason (cost versus none) while detection does not.'
+  test: 'An experiment crossing rise size (3, 5, 7%) with justification and measuring both detection and fairness or complaints, or restaurant data comparing reactions to equal rises with and without a cost explanation.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - menu-price-threshold-jnd-or-fairness-2026
+  created: '2026-12-05'
+  agent: claude
+  history:
+  - date: '2026-12-05'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question menu-price-threshold-jnd-or-fairness-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
 - hypothesis_id: list-is-not-what-buyers-pay
   hypothesis: Published B2B list prices systematically overstate what enterprise buyers pay after negotiation.
   predicts: In a dataset of actual deals, net prices sit materially below list in one software category.
