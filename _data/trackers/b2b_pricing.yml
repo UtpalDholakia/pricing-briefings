@@ -2,6 +2,84 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: atlassian-jira-premium-2026
+  related_case_id: null
+  mechanism_codes: [reference-price]
+  date: '2026-10-13'
+  firm: Atlassian
+  product: Jira Premium (Cloud)
+  change: 'List price per user per month rose from $9.25 to $9.90 on Oct 13, 2026 (VendorBenchmark DevOps index, Dec 4); $7.80 in January 2024, so +26.9% since then. VendorBenchmark also reports that Atlassian applies a 3-8% default increase at renewal unless challenged'
+  old_price: '$9.25 per user per month'
+  new_price: '$9.90 per user per month'
+  price_before: 9.25
+  price_after: 9.9
+  currency: USD
+  price_basis: 'Jira Premium, one user, monthly list price'
+  effective: '2026-10-13'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 7.0
+  magnitude_note: '(9.90 / 9.25 - 1) x 100 = 7.0% for the October step; +26.9% against the January 2024 list of $7.80'
+  source: https://vendorbenchmark.com/blog-next/devops-tools-price-index
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of VendorBenchmark''s index pages, which report published list prices. The $9.25 prior price and the 3-8% renewal band rest on VendorBenchmark alone; Atlassian''s own page not read.'
+  last_checked: '2026-12-06'
+  follow_up_date: null
+- case_id: postman-team-2026
+  related_case_id: null
+  mechanism_codes: [reference-price]
+  date: '2026-03'
+  firm: Postman
+  product: Postman Team plan
+  change: 'Team plan at $19 per user per month, billed annually, from March 2026, when Team replaced Basic at $14 (+35.7%)'
+  old_price: '$14.00 per user per month'
+  new_price: '$19.00 per user per month'
+  price_before: 14
+  price_after: 19
+  currency: USD
+  price_basis: 'Team (formerly Basic), one user, monthly, billed annually'
+  effective: '2026-03'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 35.7
+  magnitude_note: '(19 / 14 - 1) x 100 = 35.7%; the plan was renamed as well as repriced'
+  source: https://vendorbenchmark.com/blog-next/devops-tools-price-index
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of VendorBenchmark''s index pages, which report published list prices. A DEV Community post also gives $19 per user per month.'
+  last_checked: '2026-12-06'
+  follow_up_date: null
+- case_id: microsoft-dynamics-sales-2024
+  related_case_id: null
+  mechanism_codes: [reference-price]
+  date: '2024-10'
+  firm: Microsoft
+  product: Dynamics 365 Sales Premium
+  change: 'List price per user per month rose from $135 to $150 in October 2024 (+11.1%); Sales Enterprise $95 to $105 (+10.5%). Cited in VendorBenchmark''s CRM List Price Index (106.8 on Dec 4, 2026, January 2024 = 100), whose largest move this is'
+  old_price: '$135.00 per user per month'
+  new_price: '$150.00 per user per month'
+  price_before: 135
+  price_after: 150
+  currency: USD
+  price_basis: 'Dynamics 365 Sales Premium, one user, monthly, paid yearly'
+  effective: '2024-10'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 11.1
+  magnitude_note: '(150 / 135 - 1) x 100 = 11.1%'
+  source: https://vendorbenchmark.com/blog-next/crm-price-index
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of VendorBenchmark''s index pages, which report published list prices. Old change (October 2024), filed now as part of the index.'
+  last_checked: '2026-12-06'
+  follow_up_date: null
 - case_id: jetbrains-subscriptions-2027
   related_case_id: null
   mechanism_codes: [dual-entitlement, price-change-communication]

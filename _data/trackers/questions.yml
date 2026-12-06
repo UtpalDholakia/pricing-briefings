@@ -1,5 +1,23 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-06'
+  question_id: renewal-uplift-list-anchor-2026
+  question: 'When a renewal clause compounds at 7-10% a year on the net price, does the list price still anchor what enterprise buyers think they pay?'
+  context: 'VendorBenchmark CRM and DevOps price indices (Dec 4, 2026): list prices up 6.8% and 13.7% since January 2024 while renewal uplifts are applied to net prices (b2b_pricing.yml, atlassian-jira-premium-2026; claim list-price-overstates-net-price); suggested by Meta AI, 2026-12-05'
+  digest: '2026-12-05'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-12-06'
+  question_id: algorithmic-overcharge-spillover-2026
+  question: 'When a shopper catches one platform overcharging by algorithm, does the distrust spread to other platforms, and does explaining the algorithm contain it?'
+  context: 'Niu, Ren & Qiao, cascading retaliation effect of algorithmic price discrimination (Chinese-language preprint on sinoxiv; journal version cited by Meta AI not confirmed); filed with hypothesis explanation-confines-retaliation; suggested by Meta AI, 2026-12-05'
+  digest: '2026-12-05'
+  agent: meta
+  status: In progress
+  priority: Medium
+  answered_by: null
 - date: '2026-12-05'
   question_id: pre-tax-cut-price-rise-capture-2026
   question: 'When food makers raise prices just before a consumption-tax cut on food, how much of the cut reaches shoppers?'
@@ -260,7 +278,7 @@
   question: Do price-ending effects work mainly through fairness when a product already raises value concerns (small plates)?
   context: Yu, Liu, Kandampully & Huang
   digest: '2026-11-14'
-  status: Open
+  status: In progress
   priority: Medium
   answered_by: null
 - date: '2026-11-13'

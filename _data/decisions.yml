@@ -231,6 +231,14 @@
   decided: '2026-12-05'
   decision: "Mark in progress (issues #9 and #11): status set to In progress"
 - kind: question
+  ref: price-endings-fairness-small-plates-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-06'
+  agent: claude
+  decided: '2026-12-05'
+  decision: "Turn into hypothesis (issue #12): filed as price-endings-work-through-fairness (Deferred, Testing full); question In progress"
+- kind: question
   ref: bnpl-justification-couples-spending-2026
   recommendation: null
   note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'

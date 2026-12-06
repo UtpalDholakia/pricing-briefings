@@ -1,5 +1,24 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: google-ai-ultra-quota-2026
+  mechanism_codes: [usage-anxiety, price-change-communication]
+  date: '2026-12-01'
+  firm: Google (Google AI Ultra)
+  change: 'Weekly usage allowance on Google AI Ultra reportedly cut by about 40% at the Dec 1 reset, with no announcement and no change in price'
+  framing: 'No framing: Google made no statement; its help page describes compute-based limits refreshing every 5 hours up to an unpublished weekly limit'
+  backlash: 'Subscriber threads on Google''s developer forum (one titled as needing an official explanation) and coverage in Android Authority and TechRadar'
+  reversed: Pending
+  reversal_note: 'No reversal or confirmation as of Dec 6; a one-off quota reset for Antigravity users (around Dec 5) did not change the weekly limits'
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/
+  related_source: https://discuss.ai.google.dev/t/ultra-dramatic-quota-reduction-after-update-this-needs-an-official-explanation/135526
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The cut is measured by users, not stated by Google, so magnitude_pct is null. No countable reaction measure found, so reaction_count is not recorded.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
 - case_id: courts-tt-black-friday-2026
   mechanism_codes: [reference-price, motive-attribution]
   date: '2026-11-27'

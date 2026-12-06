@@ -1,5 +1,24 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: ticketmaster-canada-dynamic-pricing-2026
+  mechanism_codes: [algorithm-attribution, motive-attribution, personalization-fairness]
+  date: '2026-12-01'
+  firm: Ticketmaster Canada
+  change: 'Not a price change: testimony on how ticket prices move. Ticketmaster told the House of Commons ethics committee it allows dynamic pricing but does not use algorithmic pricing'
+  explanation: 'Prices can change when market conditions change, but only if the event organiser signs off; neither Ticketmaster staff nor its systems make those decisions independently. It could not say whether organisers use AI tools to set prices'
+  category: Deflect to third party
+  reaction: 'An MP alleged Ticketmaster works with organisers to use dynamic pricing to raise its own profits; TicketNews points to 2022 internal documents in a US Senate staff report describing a Pricemaster tool able to make automated adjustments within set limits (not shown to be in use in Canada now)'
+  outcome: Ongoing
+  outcome_note: 'Committee study continues; Air Canada, Amazon, Walmart and the Retail Council of Canada also denied using surveillance pricing on Nov 30 (story canada-surveillance-pricing-study-2026)'
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.ticketnews.com/2026/12/ticketmaster-canada-pricing-testimony-internal-documents/
+  related_source: https://www.cambridgetoday.ca/local-news/ticketmaster-reveals-how-it-helps-event-organizers-set-dynamic-prices-13086135
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Hearing date reported as Dec 1 (one source says Monday, which would be Nov 30); committee transcript not read. Internal-document claims are TicketNews''s reading of the Senate staff report.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
 - case_id: priority-pass-2027
   mechanism_codes: [usage-anxiety, dual-entitlement, motive-attribution, subscription-inertia]
   date: '2026-12-02'

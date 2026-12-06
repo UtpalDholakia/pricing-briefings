@@ -7,6 +7,7 @@
   name: Microsoft
   sector: Enterprise software and cloud
   case_ids:
+  - microsoft-dynamics-sales-2024
   - microsoft-2027-prices
   - microsoft-power-apps-2027
   - microsoft-azure-2027
@@ -50,6 +51,7 @@
   name: Ticketmaster (Live Nation)
   sector: Live events ticketing
   case_ids:
+  - ticketmaster-canada-dynamic-pricing-2026
   - ticketmaster-drip-ftc-2026
   - ticketmaster-au-in-demand-2026
   aliases:
@@ -94,6 +96,7 @@
   name: Google
   sector: AI products and app platforms
   case_ids:
+  - google-ai-ultra-quota-2026
   - gemini-argon-intro-2026
   - gemini-carbon-intro-2026
   - gemini-flash-jan-2027
@@ -143,3 +146,13 @@
   - Courts (Unicomer Trinidad)
   first_seen: '2026-11-27'
   notes: 'Re-ticketed a mixer from $349 to $499 before a 40% off Black Friday sale and defended it as a newer-stock cost (Dec 2026).'
+- firm_id: atlassian
+  name: Atlassian
+  sector: Enterprise software
+  case_ids:
+  - atlassian-usage-billing-2026
+  - atlassian-jira-premium-2026
+  aliases:
+  - Atlassian
+  first_seen: '2026-10-13'
+  notes: 'Raised Jira Premium list price in October 2026 and switched on pay-as-you-go Rovo AI credit billing by default from Dec 3, 2026.'

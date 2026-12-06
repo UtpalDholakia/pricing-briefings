@@ -1,5 +1,18 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: simon-kucher-holiday-2026
+  mechanism_codes: [reference-price]
+  date: '2026-11'
+  kind: Consumer survey
+  title: Only 16% of US holiday shoppers would let AI complete a purchase, and 22% fully trust advertised savings
+  who: Simon-Kucher (8th annual Holiday Shopping Study, more than 1,500 US adults)
+  finding: 'Shoppers plan to spend 5.5% less this holiday season; they cope by drawing on savings, hunting deals and using AI to manage costs, but only 16% would let AI complete the transaction. Only 22% fully trust that advertised discounts reflect true savings; 62% are shopping earlier to spread costs'
+  source: https://www.simon-kucher.com/en/insights/2026-holiday-shopping-study
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Survey dates and question wording not seen. A secondary summary says trust fell from 46% in 2025; that figure was not found in Simon-Kucher''s own text and is not recorded.'
+  last_checked: '2026-12-06'
+  follow_up_date: null
 - case_id: meta-muse-agent-2026
   mechanism_codes: [subscription-inertia]
   date: '2026-09-24'

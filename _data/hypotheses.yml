@@ -1656,6 +1656,58 @@
     reason: 'Filed from question menu-price-threshold-jnd-or-fairness-2026 on Utpal''s decision ''Turn into hypothesis'' (issues #9 and #11). Testing is at 20 of 20, so it starts in reserve.'
     source: https://github.com/UtpalDholakia/pricing-briefings/issues/11
   reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: price-endings-work-through-fairness
+  hypothesis: 'When a product already raises value concerns, such as a small plate, a just-below price ending works mainly by easing perceived unfairness rather than by making the price look lower.'
+  predicts: 'Price-ending effects on choice are larger for small-portion items than for regular portions, and perceived fairness, not perceived price level, carries the effect.'
+  test: 'A menu experiment crossing portion size (small versus regular) with price ending (.99 versus round), measuring perceived price, perceived fairness and choice; or restaurant POS data comparing sales responses to ending changes on small-plate versus standard items.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Small business and creator economy
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - price-endings-fairness-small-plates-2026
+  created: '2026-12-06'
+  agent: claude
+  history:
+  - date: '2026-12-06'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed from question price-endings-fairness-small-plates-2026 on Utpal''s decision ''Turn into hypothesis'' (issue #12). Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/12
+  reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: explanation-confines-retaliation
+  hypothesis: 'Explaining how an algorithm set a price confines a shopper''s retaliation to the platform that set it, instead of letting distrust spread to other platforms.'
+  predicts: 'After a detected algorithmic price gap, shoppers shown an explanation retaliate only against the offending platform, while shoppers shown none also lower trust in and use of other platforms.'
+  test: 'An experiment varying explanation versus no explanation after a detected algorithmic price gap, measuring retaliation against the offending platform and against unrelated platforms; or panel data on platform switching after publicised price-discrimination incidents with and without company explanations.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Other disciplines
+  - Meta-platform consumer voice
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - algorithmic-overcharge-spillover-2026
+  created: '2026-12-06'
+  agent: meta
+  history:
+  - date: '2026-12-06'
+    old_status: null
+    new_status: Deferred
+    reason: 'Proposed by Meta AI (2026-12-05 briefing) with a test. Testing is at 20 of 20, so it starts in reserve. The source study (Niu, Ren & Qiao) could not be confirmed as an empirical test, so no evidence pointer is filed.'
+    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-12-05-meta/
+  reopen_when: 'A free Testing slot, if Utpal picks it, or a confirmed experiment on explanation and cross-platform retaliation.'
 - hypothesis_id: list-is-not-what-buyers-pay
   hypothesis: Published B2B list prices systematically overstate what enterprise buyers pay after negotiation.
   predicts: In a dataset of actual deals, net prices sit materially below list in one software category.

@@ -1,5 +1,33 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: google-ai-ultra-quota-2026
+  mechanism_codes: [usage-anxiety, quantity-insensitivity, price-change-communication]
+  date: '2026-12-01'
+  kind: AI product pricing
+  title: Google AI Ultra subscribers report a silent cut of about 40% in their weekly allowance after the Dec 1 reset
+  who: Google (Google AI Ultra; Gemini in Antigravity)
+  finding: 'One subscriber who logged usage in API-equivalent units before and after Dec 1 found the weekly allowance on the top Ultra tier fell from about 2,200 to about 1,300 units, and other users report the same; the 5-hour limit reportedly now smooths load rather than capping a single task, and some users say background safety checks count against their limits. Google''s help page describes compute-based limits that refresh every 5 hours up to a weekly limit but publishes no unit counts. Google has not confirmed a general cut; around Dec 5 it reset Gemini quotas for Antigravity users without changing the ongoing limits'
+  source: https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/
+  related_source: https://www.techradar.com/ai-platforms-assistants/it-is-unacceptable-google-ai-ultra-users-just-spotted-a-silent-usage-quota-drop-after-the-december-1-reset
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 40% figure and unit counts are user telemetry, not a Google statement, so nothing is logged in price_changes.yml and the subscriptions.yml allowance is not changed. TechRadar says it asked Google for comment. Sources disagree on whether the Antigravity reset was Dec 1 or Dec 5.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
+- case_id: ai-tax-tracker-2026
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-11-13'
+  kind: AI product pricing
+  title: A public tracker counts list-price rises on existing software plans that vendors themselves tied to AI
+  who: gravity.fast (AI Tax Tracker); Microsoft, Canva, Intuit, Salesforce and other vendors
+  finding: 'The tracker logs list-price increases on existing plans where the vendor attributed the rise to AI, from 9 vendors since September 2024. Copilot is the most-cited feature, all from Microsoft. Counts differ between versions of the page: Meta AI read 49 rises with a median of 13.3% (updated Nov 13); the indexed blog version reads 45 rises with a median of 15.4% (16.7% counting each vendor once) and Copilot in 17 of 45. All figures are published list prices'
+  source: https://gravity.fast/data/saas-ai-price-increases/
+  related_source: https://gravity.fast/blog/saas-ai-price-increases/
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 45 versus 49 discrepancy is unresolved, so no single count is recorded here. Individual rows (Canva Teams +316.7%, QuickBooks Online Advanced $275 to $340) were not checked one by one.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
 - case_id: perplexity-credits-2026
   mechanism_codes: [mental-accounting, usage-anxiety, reference-price]
   date: '2026-11-25'

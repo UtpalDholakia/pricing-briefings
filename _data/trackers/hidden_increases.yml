@@ -1,5 +1,41 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: woolworths-prices-dropped-2026
+  mechanism_codes: [reference-price, transaction-utility]
+  date: '2026-12-04'
+  kind: Inflated reference price
+  product: Woolworths 'Prices Dropped' promotions (Australia; 12 sample products tested in court)
+  change: 'Federal Court (Justice O''Bryan) finds all 12 sample Prices Dropped tickets misleading: the ''was'' price had not applied for a reasonable period before the promotion. The ACCC alleged that about 266 products had their prices raised by at least 15% for a short period and were then promoted as Prices Dropped at a price the same as or higher than before. The court treated about 12 weeks at the higher price as the benchmark for a genuine ''was'' price on these facts; some rises lasted two to six weeks'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'Only "at least 15%" is reported for the rises, a floor, not a raw figure; no before and after prices for a named product were found'
+  industry: Retail (supermarkets)
+  geography: Australia
+  source: https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396
+  related_source: https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The ACCC release (reported as 134/26) and the judgment were not opened. Reports give 266 or 260 products. Woolworths told the ASX it is reviewing the judgment and that the court found the price rises commercially justified. Penalties are to be set later (further case management reported for February 2027). Prices Dropped was phased out in 2024.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-02-15'
+- case_id: nps-nonresident-fee-2026
+  mechanism_codes: [bundling, partitioned-pricing, personalization-fairness]
+  date: '2026-12-04'
+  kind: Unbundling
+  product: America the Beautiful Non-Resident Annual Pass and the $100 nonresident fee at 11 US national parks
+  change: 'From Jan 1, 2027 the $250 non-resident annual pass is sold only to private nonresident travellers and no longer covers the $100 per-person nonresident fee for visitors on road-based commercial tours. Nonresidents aged 16 and over entering one of the 11 designated parks on such a tour pay the $100 fee on top of the commercial tour entrance fee'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'A pass-holder on a coach tour goes from no nonresident fee to $100 per person per designated park; no before and after price for the same bundle, so no percentage'
+  industry: Public recreation (national parks)
+  geography: United States
+  source: https://www.doi.gov/node/68416
+  related_source: https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Interior Department announcement dated Dec 4, 2026; older versions of the NPS FAQ still say the pass covers the fee for tour groups, so the FAQ may lag the announcement. No reason for the change was found in the indexed text.'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-08'
 - case_id: games-workshop-glue-2026
   mechanism_codes: [quantity-insensitivity, unit-price-processing]
   date: '2026-12-01'

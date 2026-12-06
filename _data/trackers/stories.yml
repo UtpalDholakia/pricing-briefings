@@ -1,5 +1,65 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: woolworths-prices-dropped-2026
+  mechanism_codes: [reference-price, transaction-utility]
+  story: 'ACCC cases against Australia''s two big supermarkets over discounts taken from briefly raised ''was'' prices (Coles Down Down, Woolworths Prices Dropped)'
+  status: Open
+  started: '2024-09-23'
+  next_milestone: Penalty hearings in both cases
+  milestone_date: null
+  why_it_matters: 'The Federal Court has now said in both cases that a discount is measured against a price that held for a reasonable period (about 12 weeks on Woolworths'' facts), even when the rise itself was commercially justified. That turns a consumer-psychology idea, the internal reference price, into a legal test of how long a price must last before it can anchor a discount'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-02-15'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-04'
+    note: 'Federal Court finds all 12 sample Woolworths Prices Dropped tickets misleading because the was price had not applied for a reasonable period; penalties to be fixed later. Woolworths is reviewing the judgment and says the court found the rises commercially justified (hidden_increases.yml)'
+    source: https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396
+  - date: '2026-05-14'
+    note: 'Federal Court ([2026] FCA 598) finds 13 of 14 tested Coles Down Down tickets misleading, across a case covering 245 products from February 2022 to May 2023; penalty still undetermined as of August 2026'
+    source: https://www.accc.gov.au/media-release/court-finds-that-coles-misled-customers-over-down-down-claims
+  digest: '2026-12-06'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Start date is the ACCC filing against both supermarkets (reported September 2024; not re-checked today). Judgments not opened.'
+- case_id: turkey-price-fixing-2026
+  mechanism_codes: []
+  story: 'US direct-purchaser antitrust case alleging turkey processors and Agri Stats restricted production and inflated turkey prices since at least 2010'
+  status: Open
+  started: '2026-11-24'
+  next_milestone: Trial or settlement with remaining defendants
+  milestone_date: null
+  why_it_matters: 'An information-sharing service (Agri Stats) sits at the centre of the allegations, as pricing software does in the rent and fast-food cases: the question is when shared data becomes a shared price'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-24'
+    note: 'Judge Sunil R. Harjani (N.D. Ill.) gives final approval to $90.2 million in settlements (Butterball $34 million, Hormel/Jennie-O $37.5 million, House of Raeford and Prestage $18.7 million) plus Agri Stats; no objections. Recoveries now total $130.7 million with earlier Cargill, Cooper Farms, Farbest and Tyson settlements'
+    source: https://www.feedstuffs.com/agribusiness-news/court-grants-final-approval-to-90m-in-turkey-price-fixing-settlements
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Sources disagree on Perdue and Foster Farms: Feedstuffs lists them among settling defendants, PYMNTS says a July ruling dismissed claims against them. The three settlement amounts sum to $90.2 million.'
+- case_id: yardi-rent-pricing-2026
+  mechanism_codes: [algorithm-attribution]
+  story: 'Duffy v. Yardi Systems (W.D. Wash.): renters allege landlords used Yardi''s Revenue IQ (formerly RENTmaximizer) to exchange sensitive data and inflate rents'
+  status: Open
+  started: '2023-09-08'
+  next_milestone: Ruling on Yardi's summary judgment motion and on the amended complaint
+  milestone_date: null
+  why_it_matters: 'A second rent-software case beside RealPage; whether software that recommends prices from pooled data counts as an agreement is the same question raised by franchise pricing tools'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-30'
+    note: '99-page amended complaint adds 46 property managers as defendants and claims Yardi collects extensive landlord data with no pro-competitive benefit; Yardi says it never uses confidential competitor data for rent recommendations'
+    source: https://www.multifamilydive.com/news/more-landlords-named-yardi-algorithmic-rent-lawsuit/876423/
+  digest: '2026-12-05'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-05 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Nov 30 filing date and the inclusion of Greystar, Asset Living and Willow Bridge among the 46 new defendants could not be confirmed from the truncated search text.'
 - case_id: vodafone-de-change-clause-2026
   mechanism_codes: [dual-entitlement, price-change-communication]
   story: 'German courts unwind the legal basis for Vodafone''s 2023 EUR 5 a month rise on older landline and cable internet contracts'
@@ -68,11 +128,14 @@
   next_milestone: Committee report or recommendations to the government
   milestone_date: null
   why_it_matters: 'Testimony framed personal-data pricing as a penalty on identity: shoppers whose religion or health restricts what they eat could pay more because their purchases are predictable. Canada has no confirmed case, so the debate is about a practice buyers cannot observe'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-06'
+  follow_up_date: '2027-01-05'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-01'
+    note: 'Firms testify: on Nov 30 Air Canada, Amazon, Walmart Canada and the Retail Council of Canada told the committee they do not use surveillance pricing (Air Canada called it wrong; an MP asked why Walmart holds patents that could support it). Ticketmaster Canada said it allows dynamic pricing but not algorithmic pricing and that organisers approve every price change (explanations.yml, ticketmaster-canada-dynamic-pricing-2026). The privacy commissioner said people should be warned when targeted and promised guidance; the Competition Bureau said algorithmic pricing is not in itself anticompetitive'
+    source: https://www.bnnbloomberg.ca/business/company-news/2026/11/30/air-canada-amazon-walmart-among-companies-denying-use-of-surveillance-pricing/
   - date: '2026-11-16'
     note: 'Witnesses told MPs that people with religious or health-based food restrictions could pay more under algorithmic pricing; the Montreal AI Ethics Institute urged a general ban on prices individualised from personal information or inferences; the Competition Bureau has found at least 60 firms in Canada selling algorithmic pricing services; grocers have said in-store electronic shelf labels will not be used for personalised pricing. The government says its proposed privacy bill could address the issue, though the bill does not name it'
     source: https://www.bnnbloomberg.ca/business/politics/2026/11/16/surveillance-pricing-could-lead-to-more-expensive-groceries-for-some-mps-hear/
@@ -87,11 +150,14 @@
   next_milestone: Defendants' motions to dismiss in either case
   milestone_date: null
   why_it_matters: 'Tests whether a franchisor''s pricing engine counts as a hub coordinating independent sellers; the Wendy''s complaint cites the company''s own 2024 talk of dynamic pricing as evidence that prices are set centrally, so a seller''s words about pricing become evidence'
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-06'
   follow_up_date: '2026-12-29'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-01'
+    note: 'Cavallaro v. The Wendy''s Company filed Dec 1 (reported as S.D. Ohio, No. 2:26-cv-01771); it targets the franchise Relationship Agreement''s brand-recommended pricing rather than the POS software, alleging pooled restaurant data and an outside pricing consultant were used to coordinate menu prices. No ruling'
+    source: https://www.claimdepot.com/cases/wendys-class-action-alleges-price-fixing-scheme-across-nearly-6000-restaurants
   - date: '2026-11-23'
     note: 'Proposed class action filed in federal court in Maryland by a California consumer against Wendy''s and NCR Voyix (Aloha POS), alleging coordination of franchisee prices through point-of-sale sales and pricing data, 2016-2022; cites Wendy''s 2024 dynamic-pricing announcement. No company response found'
     source: https://www.king5.com/article/news/nation-world/wendys-lawsuit-conspiring-with-franchisees-inflate-prices/507-75027d6f-f773-4f87-ae57-3ef324d8a9e8
@@ -100,7 +166,7 @@
     source: https://www.classaction.org/news/mcdonalds-facing-antitrust-lawsuit-over-alleged-use-of-algorithm-to-set-optimized-menu-prices-nationwide
   digest: '2026-11-29'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. 2026-12-06: Cavallaro update filed from Meta AI''s 2026-12-05 suggestion; only ClaimDepot (search text) confirms the filing, and the court and docket number rest on Meta AI''s sources (Revscale Media). Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
 - case_id: mta-fare-toll-2027
   story: New York MTA's next fare and toll increase (4% yield target for March 2027)
   status: Open
