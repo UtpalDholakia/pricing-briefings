@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: openai-private-inference-2026
+  mechanism_codes: [price-quality-inference, partitioned-pricing]
+  date: '2026-12'
+  kind: AI product pricing
+  title: OpenAI's API pricing page adds a 40% surcharge on standard token rates for Private Inference
+  who: OpenAI (API, Private Inference)
+  finding: 'Between Nov 30 and Dec 7, 2026 the OpenAI API pricing page added a line saying requests served under Private Inference (confidential-computing processing, offered in alpha to selected API customers through the account team) are billed at a 40% uplift on standard token rates. Earlier coverage of the alpha said pricing was undisclosed. The same capture says a GPT-5.6 Sol promotional note was removed'
+  source: https://pricingsaas.com/companies/openai.api/diffs/2026W50
+  related_source: https://developers.openai.com/api/docs/pricing
+  digest: '2026-12-07'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network). The 40% uplift is read from PricingSaaS Pulse''s capture of the OpenAI pricing page and from search-indexed text of developers.openai.com; OpenAI''s page itself was not opened, so nothing is logged in price_changes.yml. Verify at the January 1 snapshot.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-01'
 - case_id: google-ai-ultra-quota-2026
   mechanism_codes: [usage-anxiety, quantity-insensitivity, price-change-communication]
   date: '2026-12-01'

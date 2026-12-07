@@ -256,15 +256,16 @@
   category: Cost
   reaction: null
   outcome: Ongoing
-  outcome_note: 'Amounts not yet published as of Nov 15-18; check the page and customer notices in December'
+  outcome_note: 'Amounts not yet published as of Nov 15-18. 2026-12-07 check: CableTV.com reports the rises take effect Dec 11, average about USD 5-6 a month, fall mainly on TV and home-phone customers, and include the TV box rental fee rising from USD 14 to 16 a month (+14.3%); internet-only accounts reportedly unaffected. Single outlet; Xfinity''s own page not read'
   outcome_date: null
   magnitude_pct: null
   source: https://www.xfinity.com/billchanges
   related_source: https://www.modemguides.com/blogs/modemguides-blog/xfinity-price-increase
+  follow_up_source: https://www.cabletv.com/news/xfinity-price-increase-december-2026
   digest: '2026-11-18'
-  verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-10'
+  verification_note: 'Direct page fetches were blocked in this run and on 2026-12-07 (session network); details read from search-indexed text of the cited pages. The Dec 11 date and the box-fee figures rest on one outlet. The case magnitude stays null because the rises differ by service; the box fee is one component.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-06'
 - case_id: laugfs-lpg-2026
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-11-14'
@@ -340,14 +341,15 @@
   category: Capacity / market
   reaction: Backlash, especially from captive rural customers
   outcome: Ongoing
-  outcome_note: null
+  outcome_note: '2026-12-07 check: no change to the explanation or the policy found; discounts handed out case by case through the Grok support chat (reported in Canada) mitigate for some customers who ask, not for all.'
   outcome_date: null
   magnitude_pct: 20
   source: https://www.satelliteinternet.com/resources/starlink-introduces-dynamic-pricing/
+  follow_up_source: https://www.iphoneincanada.ca/2026/11/09/starlink-existing-customers-grok-30-percent/
   digest: '2026-11-07'
   magnitude_note: up to ~20%
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-07'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-06'
 - case_id: walmart-nga-pledge-2026
   date: '2026-11-05'
   firm: Walmart (and the National Grocers Association)

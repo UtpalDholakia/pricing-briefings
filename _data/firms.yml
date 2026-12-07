@@ -32,6 +32,7 @@
   - openai-gpt-6-2-speed-tiers-2026
   - openai-gpt56-sol-promo-2026
   - openai-gpt-6-2-billing-fix-2026
+  - openai-private-inference-2026
   aliases:
   - OpenAI
   - OpenAI (ChatGPT Pro)

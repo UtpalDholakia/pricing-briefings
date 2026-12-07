@@ -118,8 +118,16 @@
   profile: Main fare, one standard bag each way, Dec 20–23, prepaid at least 24 hours ahead, no bag waiver
   currency: USD
   unit: round-trip bag charge only
-  next_check: '2026-12-07'
+  next_check: null
   observations:
+    - date: '2026-12-07'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 55 per direction, peak first bag prepaid 24+ hours ahead (tickets bought from Nov 3); USD 70 if not prepaid per one report
+      amount: 110
+      note: 'Third failed attempt to open the fee page (host blocked in this session), so reported terms are used (tracker methods). Both peak calendars in coverage (all of December; or Dec 17-Jan 18) put Dec 20-23 in peak, so the scenario matches the Nov 7 row; amount unchanged at USD 110. Marked comparable on amount and scenario, but the basis is reported terms, not a schedule read from JetBlue. Late-payment price conflicts across reports (USD 60 vs 70) and is outside this profile. Travel window starts Dec 20; next_check set to null.'
+      source: https://www.moneytalksnews.com/jetblues-first-checked-bag-now-costs-up-to-at-the-holidays-ways-to-pay-less/
+      primary_terms: https://www.jetblue.com/legal/fees
     - date: '2026-11-07'
       basis: Schedule calculation
       change: comparable
@@ -349,7 +357,7 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Annual-commitment-billed-monthly pricing and recurring intro offers"
-  next_check: "2026-12-07"
+  next_check: "2026-12-10"
   observations:
     - date: "2026-11-27"
       basis: "Posted terms"
@@ -360,7 +368,7 @@
       amount: 69.99
       note: "Rechecking on Nov 30 to see whether the intro offer ends or is extended."
       source: "https://www.adobe.com/creativecloud/plans.html"
-  note: "Check 2026-11-30 failed (no page fetches in this session). Coverage conflicts on the offer: Adobe's regional promo pages said it ended Nov 27; one report says a Cyber Monday sale continues the discount Nov 28 to Dec 6. Regular price not re-read; recheck after Dec 6."
+  note: "Check 2026-11-30 failed (no page fetches in this session). Coverage conflicts on the offer: Adobe's regional promo pages said it ended Nov 27; one report says a Cyber Monday sale continues the discount Nov 28 to Dec 6. Regular price not re-read; recheck after Dec 6. Check 2026-12-07 failed (second failure): adobe.com could not be resolved in this session; search-indexed Adobe offer terms still give USD 69.99 a month for the annual plan billed monthly and a USD 29.99 first-year intro rate, but the page and the offer's current end date were not read, so no observation logged. One more failure allows a reported-price observation."
   agent: "claude"
 - id: costco-gold-star-us
   basket: core

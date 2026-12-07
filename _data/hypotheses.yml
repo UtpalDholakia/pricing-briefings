@@ -1682,6 +1682,32 @@
     reason: 'Filed from question price-endings-fairness-small-plates-2026 on Utpal''s decision ''Turn into hypothesis'' (issue #12). Testing is at 20 of 20, so it starts in reserve.'
     source: https://github.com/UtpalDholakia/pricing-briefings/issues/12
   reopen_when: 'A free Testing slot, if Utpal picks it.'
+- hypothesis_id: price-lock-makes-rise-fairer
+  hypothesis: 'Offering a paid lock on the current price before a rise makes the later rise feel fairer, because customers who declined the lock see the rise as a risk they chose not to insure against.'
+  predicts: 'Customers offered a price lock before an announced rise rate the rise as fairer, and complain or churn less, than comparable customers who were never offered one; the effect holds among those who declined the lock.'
+  test: 'An experiment varying a price-lock offer versus no offer before a stated rise, measuring fairness ratings and intended switching; or field data comparing complaints and churn after a rise between markets or cohorts with and without a prior lock offer (for example Jio Prime holders and non-holders if Jio raises tariffs before Sept 2027).'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Meta-platform consumer voice
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - price-lock-signals-rise-2026
+  created: '2026-12-07'
+  agent: meta
+  history:
+  - date: '2026-12-07'
+    old_status: null
+    new_status: Deferred
+    reason: 'Proposed by Meta AI (2026-12-06 briefing) with a test. Testing is at 20 of 20, so it starts in reserve.'
+    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-12-06-meta/
+  reopen_when: 'A free Testing slot, if Utpal picks it, or a Jio tariff rise before Sept 5, 2027 that lets lock holders and non-holders be compared.'
 - hypothesis_id: explanation-confines-retaliation
   hypothesis: 'Explaining how an algorithm set a price confines a shopper''s retaliation to the platform that set it, instead of letting distrust spread to other platforms.'
   predicts: 'After a detected algorithmic price gap, shoppers shown an explanation retaliate only against the offending platform, while shoppers shown none also lower trust in and use of other platforms.'

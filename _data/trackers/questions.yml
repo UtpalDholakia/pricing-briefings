@@ -1,5 +1,23 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-07'
+  question_id: price-lock-signals-rise-2026
+  question: 'When a seller sells a lock on its own current price before any rise is announced, does the lock''s price and take-up predict whether and when the rise comes?'
+  context: 'Jio Prime: INR 300 locks the current plan price until Sept 5, 2027 with no tariff rise announced (nonwestern_pricing.yml, jio-tariff-restraint-2026); suggested by Meta AI, 2026-12-06'
+  digest: '2026-12-06'
+  agent: meta
+  status: In progress
+  priority: Medium
+  answered_by: null
+- date: '2026-12-07'
+  question_id: disclosure-deepens-naive-exploitation-2026
+  question: 'When a rule makes a hidden charge easier to notice, do sellers respond by charging the consumers who still miss it more, so that the average consumer gains but the inattentive lose?'
+  context: 'Balzer and Young, The Depth and Reach of Exploitation (arXiv 2609.25509, Sept 2026): with endogenous naivete, consumer-protection rules can induce deeper exploitation of those who stay naive. Testable on all-in pricing rules: compare fee levels and fee dispersion before and after, split by how often buyers compare totals (laws.yml all-in rules; claim all-in-rules-reshuffle-fees)'
+  digest: '2026-12-07'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-06'
   question_id: renewal-uplift-list-anchor-2026
   question: 'When a renewal clause compounds at 7-10% a year on the net price, does the list price still anchor what enterprise buyers think they pay?'

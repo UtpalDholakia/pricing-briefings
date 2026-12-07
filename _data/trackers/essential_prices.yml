@@ -1,5 +1,25 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: cscu-tuition-2027
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-03'
+  sector: Tuition
+  firm_or_place: Connecticut State Colleges and Universities (CSCU)
+  change: 'A Board of Regents committee unanimously advanced a budget with tuition rises of 3% in fiscal 2028 and another 3% in fiscal 2029; the full board votes December 10'
+  magnitude_pct: 3.0
+  magnitude_note: 'Stated by the source as 3% a year; Meta AI reports USD 144-240 more per student, not confirmed here'
+  who_pays: 'Students at CSCU''s state universities and community college from 2027-28, if approved'
+  explanation: 'Budget gap: CSCU''s CFO said the legislature would have to provide an additional USD 22 million to keep tuition level'
+  reaction: 'Students and faculty spoke against the rise and asked the board to press the state for more funding instead; no count'
+  outcome: Ongoing
+  outcome_note: 'Full Board of Regents vote scheduled for Dec 10, 2026'
+  source: https://www.wfsb.com/2026/12/03/cscu-subcommittee-approves-tuition-increase/
+  related_source: https://ctmirror.org/2026/11/19/potential-tuition-hike-program-cuts-rattle-cscu-students-and-faculty/
+  digest: '2026-12-06'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of WFSB and CT Mirror. The deficit figure (USD 204.7 million), the state-share figures and the per-student dollar amounts in Meta AI''s note were not found. Western Illinois''s freeze, in the same suggestion, was not filed.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2026-12-11'
 - case_id: usu-tuition-model-2027
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-12-03'

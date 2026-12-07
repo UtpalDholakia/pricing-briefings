@@ -1,5 +1,20 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: jio-tariff-restraint-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-08'
+  country: India
+  language: English (Indian press)
+  firm_or_place: Reliance Jio (Jio Prime)
+  change: 'Jio relaunched Jio Prime in August 2026: a one-time INR 300 fee locks the plan a customer is on at its current price until September 5, 2027, even if tariffs rise, plus INR 300 vouchers and priority support. Jio has announced no tariff rise; Equirus Securities (Dec 3-4) expects 12-15% across the three operators in the second half of FY27'
+  context: 'The seller prices insurance against its own unannounced rise, so the lock price is a market signal of how likely the rise is. Meta AI also reports Airtel withdrawing its INR 299 plan in August and restoring it in November, and its 84-day plan moving from INR 859 to 899; not checked here'
+  source: https://www.jio.com/en-in/jio-prime-mrp-300/
+  related_source: https://www.geekman.in/jio-airtel-vi-recharge-price-hike/
+  digest: '2026-12-06'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); the INR 300 fee and the Sept 5, 2027 lock were confirmed in search-indexed text of Jio''s Prime page and Business Today (Aug 18, 2026). The Equirus forecast and the Airtel plan changes were not confirmed.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-15'
 - case_id: thailand-platform-fee-rollback-2026
   mechanism_codes: [partitioned-pricing]
   date: '2026-12-01'

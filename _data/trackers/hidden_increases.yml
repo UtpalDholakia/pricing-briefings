@@ -244,8 +244,8 @@
   related_source: https://www.socialmediatoday.com/news/facebook-pages-get-charged-for-link-posts/
   digest: '2026-11-20'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Two-link limit and $49.99 Advanced price confirmed in several sources; Advanced link count disputed.'
-  last_checked: '2026-11-21'
+  verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Two-link limit and $49.99 Advanced price confirmed in several sources; Advanced link count disputed. 2026-12-07 (from Meta AI''s 2026-12-06 suggestion): Metricool''s 2026 study of 317.6 million posts reports Facebook link clicks per post down 52% while interactions per post rose 34% (confirmed in one German-language report, onlinemarketing.de; causality to the link limit not shown). A report that deleted link posts still count against the allowance was not confirmed.'
+  last_checked: '2026-12-07'
   follow_up_date: '2026-12-21'
 - case_id: harvest-usage-billing-2026
   mechanism_codes: [partitioned-pricing, usage-anxiety, subscription-inertia]

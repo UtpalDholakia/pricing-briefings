@@ -2,6 +2,51 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: qawolf-run-credits-2026
+  related_case_id: null
+  mechanism_codes: [mental-accounting, price-change-communication]
+  date: '2026-12'
+  firm: QA Wolf
+  product: QA Wolf test runs (credits)
+  change: 'A mobile or desktop test run now costs 3 credits, up from 2; web runs stay at 1 credit (PricingSaaS capture, Nov 30-Dec 7, 2026). The price of a credit was not shown as changed, so the run price in credits rises 50% while the price list in dollars may not move'
+  old_price: '2 credits per mobile or desktop run'
+  new_price: '3 credits per mobile or desktop run'
+  effective: null
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'In credits per run the change is (3 / 2 - 1) x 100 = 50%; left null because the dollar price of a credit was not read'
+  source: https://pricingsaas.com/companies/qawolf/diffs/2026W50
+  digest: '2026-12-07'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from the search-indexed headline of PricingSaaS Pulse''s capture. A search of qawolf.com did not show the new rate: the indexed pricing page and a Nov 10 third-party listing still price runs in dollars (web USD 1, mobile and desktop USD 2 per 5-minute run). Unconfirmed on the vendor page.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-06'
+- case_id: kipwise-agent-pricing-2026
+  related_case_id: null
+  mechanism_codes: [pain-of-paying, price-change-communication]
+  date: '2026-12'
+  firm: Kipwise
+  product: Kipwise Agent plan
+  change: 'Third pricing model in about three months: a USD 1,000 one-time setup fee was replaced in late September by USD 10 per user per month (USD 108 per user per year, minimum 3 users); in October the Agent and standalone knowledge-base plans merged into one Agent plan; by Dec 7 the plan is USD 29 a month per workspace, with no seats and no minimum'
+  old_price: '$10 per user per month, minimum 3 users'
+  new_price: '$29 per month per workspace'
+  effective: null
+  announced: null
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Not comparable: a per-seat price became a per-workspace price. At the 3-user minimum the old price was USD 30 a month, so the new flat price is about the same for the smallest team and cheaper for every larger one'
+  source: https://pricingsaas.com/companies/kipwise/diffs/2026W50
+  related_source: https://pricingsaas.com/companies/kipwise/diffs/2026W40
+  digest: '2026-12-07'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of PricingSaaS Pulse captures for weeks 40, 44 and 50. Kipwise''s own pricing page was not opened.'
+  last_checked: '2026-12-07'
+  follow_up_date: '2027-01-06'
 - case_id: atlassian-jira-premium-2026
   related_case_id: null
   mechanism_codes: [reference-price]

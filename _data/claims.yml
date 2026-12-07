@@ -205,8 +205,11 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-12-03'
+  last_updated: '2026-12-07'
   evidence_for:
+  - kind: tracker
+    ref: qawolf-run-credits-2026
+    note: 'Context: a testing vendor reportedly raises the credits charged per mobile or desktop run from 2 to 3 while its credit price stays put, a 50% rise in run price that never appears as a price change. An instance (unconfirmed on the vendor page), not a test of whether buyers notice.'
   - kind: tracker
     ref: krea-compute-packs-2026
     note: 'Context: an AI vendor drops fixed credit packs that showed struck-through list prices and 20-29% volume discounts for a free-form top-up slider, so the buyer no longer sees a reference price per unit at purchase. An instance, not a test of whether buyers misjudge spend.'
