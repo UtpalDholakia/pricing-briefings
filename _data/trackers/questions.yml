@@ -1,5 +1,32 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-08'
+  question_id: app-coupon-access-rule-2027
+  question: 'When a law requires a no-app route to digital-only coupons, does the share of shoppers who get the discount rise, or do retailers move deals behind loyalty enrolment or into fewer app-only offers?'
+  context: 'Illinois Public Act 104-0476 (laws.yml, illinois-digital-promotions-2027), reported effective Jan 1, 2027, with a carve-out for promotions that require loyalty enrolment. Bears on the hypothesis clip-coupons-lower-perceived-savings and the hassle-screening view of digital coupons'
+  digest: '2026-12-08'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-12-08'
+  question_id: used-seat-cost-ai-commitment-2026
+  question: 'Does showing buyers the cost per used seat, rather than per licensed seat, change how many AI seats they commit to?'
+  context: 'LicenseQ telemetry on Microsoft 365 Copilot: about $33 a month per used seat across 4,067 seats, $92 per Word user (b2b_pricing.yml, microsoft-copilot-standalone-2026); suggested by Meta AI, 2026-12-07'
+  digest: '2026-12-07'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-12-08'
+  question_id: content-licence-as-price-2026
+  question: 'When a platform takes a licence to sellers'' content instead of a cash fee, do sellers treat it as a price rise, and does it change exit rates the way a fee rise would?'
+  context: 'Etsy Terms of Use from Dec 16, 2026: perpetual, royalty-free licence for AI training on listing content, no US opt-out; some long-standing shops closed in protest (DEV / Store Tool Guide, Dec 6; Value Added Resource). Not filed as a tracker entry because no price or fee changed; suggested by Meta AI, 2026-12-07'
+  digest: '2026-12-07'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-07'
   question_id: price-lock-signals-rise-2026
   question: 'When a seller sells a lock on its own current price before any rise is announced, does the lock''s price and take-up predict whether and when the rise comes?'
@@ -280,7 +307,7 @@
   question: Does a mandated maximum-price disclosure in dynamic ticketing dampen or inflate willingness to pay?
   context: EU Digital Fairness Act
   digest: '2026-11-15'
-  status: Open
+  status: In progress
   priority: Medium
   answered_by: null
 - date: '2026-11-14'

@@ -1,5 +1,23 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: leader-automotive-ftc-2024
+  mechanism_codes: [drip-pricing, partitioned-pricing]
+  date: '2026-12-03'
+  kind: Fees
+  product: Car purchases at ten Leader Automotive Group dealerships, Illinois (March 2021 to December 2024)
+  change: 'The FTC began mailing 37,193 refund checks totalling more than $19.6 million on Dec 3, 2026, from the $20 million stipulated judgment (December 2024, with the Illinois Attorney General) against Leader and its parent AutoCanada. The complaint said the dealers advertised low vehicle prices and then added charges of hundreds to thousands of dollars for add-ons such as protective coatings and GPS tracking that buyers did not want, were told were required, or never received. The company did not admit wrongdoing; checks must be cashed within 90 days'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'No before and after price for a named vehicle; the average refund of about $527 is a division of the totals, not a stated figure'
+  industry: Auto retail (dealerships)
+  geography: United States (Illinois)
+  source: https://www.ftc.gov/legal-library/browse/cases-proceedings/leader-automotive-group-ftc-v
+  related_source: https://www.autoremarketing.com/subprime/ftc-distributing-nearly-20m-through-settlement-with-leader-automotive-group/
+  digest: '2026-12-07'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-07 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Totals, recipients, dates and the 90-day window confirmed in FTC-indexed text and trade coverage. Meta AI suggested laws.yml; filed here because it is an enforcement payout over added fees, not a new law.'
+  last_checked: '2026-12-08'
+  follow_up_date: null
 - case_id: woolworths-prices-dropped-2026
   mechanism_codes: [reference-price, transaction-utility]
   date: '2026-12-04'

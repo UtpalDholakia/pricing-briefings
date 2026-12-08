@@ -1607,7 +1607,7 @@
   - reference-price
   test: Net and list prices for matched deals in a second software category or from a second source.
   created: '2026-11-18'
-  last_updated: '2026-11-27'
+  last_updated: '2026-12-08'
   evidence_for:
   - kind: tracker
     ref: tropic-ai-renewal-uplift-2026
@@ -1624,8 +1624,14 @@
   - kind: tracker
     ref: salesforce-core-first-5000-2026
     note: 'Context: Meta AI reports a $115 promotional Core seat against a $195 list for the first 5,000 SMB buyers (promotion unconfirmed by Claude); a posted promotional price, not a negotiated net price, so it does not measure the list-net gap.'
+  - kind: tracker
+    ref: microsoft-365-e3-list-vs-net-2026
+    note: 'Context: VendorBenchmark benchmark readings (Dec 4, 2026), via Meta AI: Microsoft 365 E3 net up about 21% against list up about 8% as the typical discount thinned from about 22% to 13%; consistent with a narrowing list-net gap, but the E3 figures were not seen by Claude in the indexed source, so it is not counted as a direct test.'
+  - kind: tracker
+    ref: salesforce-renewal-stacking-2026
+    note: 'Context: Redress worked example (Dec 3, 2026), a 6% list rise on a 7% renewal uplift gives a 13% renewal; shows list changes passing into net renewal prices, not the size of the list-net gap.'
   evidence_against: []
-  related_questions: []
+  related_questions: [renewal-uplift-list-anchor-2026]
   related_dives: []
   status_history:
   - date: '2026-11-18'

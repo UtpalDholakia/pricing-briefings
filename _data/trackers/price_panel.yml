@@ -27,7 +27,7 @@
   profile: "New annual membership for two named adults, standard public holiday offer; no add-ons or other discounts."
   currency: "USD"
   unit: "one annual membership, posted membership charge only"
-  next_check: "2026-12-08"
+  next_check: "2027-01-05"
   observations:
     - date: "2026-11-21"
       basis: "Posted terms"
@@ -39,7 +39,7 @@
       amount: 96
       note: "Not an all-in checkout quote; taxes or transaction fees, if any, not verified. Page announces 15% off December 1-January 4. At unchanged USD 120 base that implies USD 102, not an observed future price."
       source: "https://omsi.edu/become-a-member/"
-  note: "Check 2026-12-01 failed: OMSI's membership page could not be opened (session network). Search-indexed text of the page shows OMSI for 2 at USD 120 a year with no date and no holiday price, so the announced December 1-January 4 15% offer was not observed. Recheck the page. Check 2026-12-04 failed (second failure): the page was not opened; fresh search found no indexed December 2026 holiday price (only past 15% promotions and a First Tech member 10% offer through May 31, 2027), so no observation logged. One more failure allows a reported-price observation (tracker methods)."
+  note: "Check 2026-12-01 failed: OMSI's membership page could not be opened (session network). Search-indexed text of the page shows OMSI for 2 at USD 120 a year with no date and no holiday price, so the announced December 1-January 4 15% offer was not observed. Recheck the page. Check 2026-12-04 failed (second failure): the page was not opened; fresh search found no indexed December 2026 holiday price (only past 15% promotions and a First Tech member 10% offer through May 31, 2027), so no observation logged. One more failure allows a reported-price observation (tracker methods). Check 2026-12-08 failed (third failure): omsi.edu does not resolve from this session. Search-indexed text of OMSI's membership page lists a holiday sale of 15% off memberships December 1-January 4 but shows no year and no dollar price for OMSI for 2, and no dated coverage of the 2026 offer was found, so there is still no reported price to log. Recheck after the offer ends; the Jan 5 check should record the post-holiday price."
   digest: "2026-11-21"
   agent: "chatgpt"
 - id: chewy-food

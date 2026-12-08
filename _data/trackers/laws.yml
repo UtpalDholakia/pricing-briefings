@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: illinois-digital-promotions-2027
+  jurisdiction: Illinois
+  topic: 'Digital-only (app) promotions at grocery and drug retailers; store-credit-only refunds'
+  approach: 'Access requirement (no ban): retailers must offer a practical in-store route to app-only discounts'
+  scope: 'Public Act 104-0476 (HB 45) amends the Sale Price Ad Act (new Section 3.7). A retail establishment that runs a mobile or computer app through which it offers or redeems in-store digital promotions, and whose gross sales are at least 55% food, beverages, nonprescription medicines and similar goods, must make the promotion available to eligible consumers through a practical means of redemption in an ordinary transaction (examples given: automatic discounts, cashier-assisted discounts, barcodes or QR codes, post-purchase receipt submission). Dorsey''s Dec 1, 2026 alert groups it with the Jan 1, 2027 all-in price rule and the Consumer Product Return Act (from July 1, 2027), which bars store-credit-only refunds for covered returns of unused products'
+  carve_outs: 'Retailers need not extend a promotion to people who are not enrolled in a required loyalty programme; does not apply to online, delivery, pickup or other remote transactions'
+  status: Enacted
+  status_note: 'Enacted as Public Act 104-0476; reported effective Jan 1, 2027. Narrower than the digital-coupon bans proposed in Illinois, Pennsylvania and Rhode Island. As introduced the bill allowed private suits for injunctive relief and barred fines without a 15-day notice to cure; the enacted enforcement wording was not read'
+  effective: '2027-01-01'
+  enforcement: 'Sale Price Ad Act remedies; enacted enforcement terms not confirmed'
+  source: https://www.dorsey.com/insights/refunds-promotions-and-price-tags-three-new-illinois-consumer-laws-your-business-must-prepare-for-in-2027
+  related_source: https://ilga.gov/legislation/PublicActs/View/104-0476
+  mechanism_codes: [transaction-utility, impatience-self-selection, personalization-fairness]
+  updated: '2026-12-08'
+  agent: claude
+  digest: '2026-12-08'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The public act on ilga.gov could not be reached; scope and carve-outs are from search-indexed text of the act and Dorsey''s alert. The effective date is as reported by Dorsey and secondary summaries. Related: the Illinois all-in price rule, illinois-junk-fee-ban-2027.'
+  last_checked: '2026-12-08'
+  follow_up_date: '2027-01-15'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Tennessee
   topic: Personalized pricing

@@ -2,6 +2,75 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-copilot-standalone-2026
+  related_case_id: microsoft-365-copilot-metered-2027
+  mechanism_codes: [bundling, partitioned-pricing]
+  date: '2026-12-01'
+  firm: Microsoft
+  product: Microsoft 365 Copilot Business and Microsoft 365 Copilot (standalone purchase)
+  change: 'From Dec 1, 2026 Copilot can be bought without a Microsoft 365 subscription. Prices unchanged: Copilot Business $21 per user per month on an annual contract ($25.20 paid monthly; $18 under a 15% promotion to Dec 31) for up to 300 users; Microsoft 365 Copilot $30 for larger organisations. Work IQ grounding still needs a Microsoft 365 licence; Cowork and Autopilot are billed by usage on top of the seat'
+  old_price: 'Copilot sold only as an add-on to a qualifying Microsoft 365 subscription'
+  new_price: 'Copilot Business $21 / Microsoft 365 Copilot $30 per user per month, with or without Microsoft 365'
+  effective: '2026-12-01'
+  announced: '2026-12-01'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Unbundling of the gate, not a price change. LicenseQ reports a cost per used seat of $33 a month across 4,067 seats in five tenants ($92 per Word user); one consultant''s telemetry, not recorded as a price'
+  source: https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077
+  related_source: https://licenseq.com/microsoft-copilot-license-cost/
+  digest: '2026-12-07'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-07 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Launch date, $21/$30 and the $18 promotion confirmed in Microsoft''s indexed announcement and pricing pages and in TechRadar and Neowin coverage. Microsoft is not one of the eight AI pricing database providers, so nothing is logged in price_changes.yml.'
+  last_checked: '2026-12-08'
+  follow_up_date: '2027-01-07'
+- case_id: microsoft-365-e3-list-vs-net-2026
+  related_case_id: null
+  mechanism_codes: [reference-price]
+  date: '2026-12-04'
+  firm: Microsoft
+  product: Microsoft 365 E3 (enterprise seat; VendorBenchmark IT Price Index)
+  change: 'VendorBenchmark''s IT Price Index (Dec 4, 2026; 20 categories, January 2024 = 100, same product, edition and unit) reports a 6.4% average list-price rise, 16 of 20 categories higher, end-user and data-centre hardware +32.0% and generative AI 87.1 (-12.9% per unit). It reports that the net price of a Microsoft 365 E3 seat rose about 21% while its list price rose about 8%, because the typical discount thinned from about 22% to about 13% off list'
+  old_price: null
+  new_price: null
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: net
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'About 21% net versus about 8% list, both VendorBenchmark benchmark readings, not raw figures'
+  source: https://vendorbenchmark.com/blog-next/it-price-index
+  related_source: https://vendorbenchmark.com/blog-next/generative-ai-price-index
+  digest: '2026-12-07'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-07 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 6.4% average, the 16 of 20 count, hardware +32.0% and the generative AI index of 87.1 are confirmed in VendorBenchmark''s indexed text; the E3 net-versus-list figures are as Meta AI reported them and were not seen in the indexed excerpt. Net prices are VendorBenchmark benchmark readings, not vendor disclosures, so net_disclosed is false.'
+  last_checked: '2026-12-08'
+  follow_up_date: null
+- case_id: salesforce-renewal-stacking-2026
+  related_case_id: salesforce-core-first-5000-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-03'
+  firm: Salesforce
+  product: Salesforce Enterprise and Unlimited editions (renewals)
+  change: 'Redress Compliance (Dec 3, 2026) shows how a list rise stacks on the order-form renewal uplift: a 6% list rise (August 2025) on a 7% uplift gives a 13% renewal, 13.4% if compounded. Its benchmarks put renewals 9-18% above the prior term before negotiation; Salesforce formalised renewal increases of up to 9% in October 2023. A renewal cap that also covers list changes was worth $86,400 a year on a $1.44 million renewal in its example'
+  old_price: null
+  new_price: null
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'The 13% and 13.4% are an illustrative calculation, not a published rate; Redress''s uplift figures vary across its pages (7%, 8-10%, 9.5%)'
+  source: https://redresscompliance.com/salesforce-price-increase
+  related_source: https://redresscompliance.com/salesforce-price-increase-history.html
+  digest: '2026-12-07'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-07 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The stacking example and the $86,400 figure are confirmed in Redress''s indexed text. Redress sells Salesforce negotiation services; no independent source for the August 2025 6% rise was found, and the $150 to $195 list history Meta AI cited compares Enterprise with the newer Core edition, so it is not recorded as a raw figure.'
+  last_checked: '2026-12-08'
+  follow_up_date: null
 - case_id: qawolf-run-credits-2026
   related_case_id: null
   mechanism_codes: [mental-accounting, price-change-communication]

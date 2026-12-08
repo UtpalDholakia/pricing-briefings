@@ -5,6 +5,16 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Decided 2026-12-07 (issue #13), applied 2026-12-08.
+- kind: question
+  ref: max-price-disclosure-dynamic-tickets-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-08'
+  agent: claude
+  decided: '2026-12-08'
+  decision: "Turn into hypothesis (issue #13): filed max-price-cap-anchors-dynamic-tickets as Deferred (Testing is full at 20); question set to In progress"
+
 # ---- Decided 2026-12-03/04 (issues #9, #10, #11; #8 was empty), applied 2026-12-05. Rows without a prior recommendation.
 - kind: idea
   ref: ai-agent-shopper-cost

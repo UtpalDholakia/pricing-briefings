@@ -798,6 +798,32 @@
     new_status: Testing
     reason: 'Filed from Meta AI''s 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.'
     source: null
+- hypothesis_id: max-price-cap-anchors-dynamic-tickets
+  hypothesis: 'A mandated display of the maximum price a dynamically priced ticket can reach acts as an anchor, so buyers who see it pay more on average than buyers who do not, even though it protects them from the highest prices.'
+  predicts: 'Where a maximum price must be shown before purchase, the average price paid and the share of tickets bought in the top part of the range rise relative to comparable events without the disclosure, and buyers rate prices below the cap as better deals.'
+  test: 'An experiment showing a dynamic ticket price with versus without a stated maximum, measuring willingness to pay and deal ratings; or sales data from events before and after a maximum-price disclosure rule (for example the EU Digital Fairness Act, once adopted) against events not covered.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - Industries the others ignore
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - max-price-disclosure-dynamic-tickets-2026
+  created: '2026-12-08'
+  agent: claude
+  history:
+  - date: '2026-12-08'
+    old_status: null
+    new_status: Deferred
+    reason: 'Filed on Utpal''s decision (issue #13, Turn into hypothesis) from question max-price-disclosure-dynamic-tickets-2026. Testing is at 20 of 20, so it starts in reserve.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/13
+  reopen_when: 'A free Testing slot, if Utpal picks it, or a maximum-price disclosure rule for dynamic ticketing taking effect (the EU Digital Fairness Act or a US state ticketing law) that allows a before-and-after comparison.'
 - hypothesis_id: less-accurate-ai-buyer-better-off
   hypothesis: A less accurate AI buyer can leave consumers better off than a fully accurate one, because sellers respond to how buyers process prices.
   predicts: Consumer surplus is higher in a market of less accurate AI buyers than of fully accurate ones.

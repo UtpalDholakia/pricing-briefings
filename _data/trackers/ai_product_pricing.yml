@@ -1,5 +1,43 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: captions-max-price-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-01'
+  kind: AI product pricing
+  title: Captions raises its cheapest paid plan, Max, 20% from $24.99 to $29.99 a month with no added feature
+  who: Captions (AI video-editing app; Max plan)
+  finding: 'Between the Nov 30 and Dec 1, 2026 captures of the Captions pricing page, the Max plan rose from $24.99 to $29.99 a month (+20.0%); Frontier is listed at $69.99. Trackers report no new feature attached to Max and no announcement from Captions. Max is the cheapest paid plan, so the entry price of the product rose'
+  price_before: 24.99
+  price_after: 29.99
+  currency: USD
+  price_basis: 'Max plan, one month, list price on the web pricing page'
+  magnitude_pct: 20.0
+  source: https://pricingsaas.com/companies/captions/diffs/2026D335
+  related_source: https://pricingsaas.com/news/article/captions-raised-its-max-plan-price
+  digest: '2026-12-08'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Read from PricingSaaS Pulse captures and the week-50 roll-up; Captions'' own page (captions.ai/pricing) was not opened. One guide notes Captions'' pages have shown both prices and app-store prices differ by region, so the web price is the one recorded.'
+  last_checked: '2026-12-08'
+  follow_up_date: '2027-01-07'
+- case_id: groq-gpt-oss-price-rise-2026
+  mechanism_codes: [reference-price, dual-entitlement, price-change-communication]
+  date: '2026-12-01'
+  kind: AI product pricing
+  title: Groq more than doubles input prices for the open-weight GPT-OSS models, its first price rise on record
+  who: Groq (GroqCloud API; GPT-OSS-120B and GPT-OSS-20B)
+  finding: 'Effective Dec 1, 2026, GPT-OSS-120B rose from $0.15 to $0.33 per million input tokens (+120.0%) and from $0.60 to $0.71 per million output tokens; GPT-OSS-20B rose from $0.075 to $0.17 input and from $0.30 to $0.36 output. Coverage calls it the first price rise since PricingSaaS began tracking Groq in November 2024. No reason from Groq was found. Commentary notes other hosts of the same open-weight models have been cutting prices, so buyers can compare the identical model across hosts'
+  price_before: 0.15
+  price_after: 0.33
+  currency: USD
+  price_basis: 'GPT-OSS-120B, per million input tokens, standard on-demand API'
+  magnitude_pct: 120.0
+  source: https://pricingsaas.com/news/article/groq-raised-gpt-oss-120b-and-20b-token-prices
+  related_source: https://github.com/theopenco/llmgateway/pull/5169
+  digest: '2026-12-08'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Groq''s pricing page (groq.com/pricing) could not be reached. Sources disagree on the old output prices: a gateway pull request lists $0.75 (120B) and $0.50 (20B) where PricingSaaS and a pricing-history page give $0.60 and $0.30, so only the input price is recorded as raw figures. Groq is not one of the eight providers in the AI pricing database, so nothing is logged in price_changes.yml.'
+  last_checked: '2026-12-08'
+  follow_up_date: '2027-01-07'
 - case_id: openai-private-inference-2026
   mechanism_codes: [price-quality-inference, partitioned-pricing]
   date: '2026-12'
