@@ -125,3 +125,7 @@ Add this to Meta AI's daily task: "Before researching, read `_data/hypotheses.ym
 - **Muse can't sign in to GitHub or has no connector.** Use step 5.4: Muse gives you the file content, and you or Claude post it.
 - **The page doesn't appear.** It's almost always the front matter: a missing quote, an unquoted colon, or a tag not in `_data/tags.yml`. Ask Claude to check the file.
 - **It starts repeating the other agents.** Remind it of the novelty check in Step 3 and the "different lens" role.
+
+## Price pulse suggestions
+
+Add this to the daily task: "The price pulse (`_data/pulse/`, AGENTS.md section 18) records fast-moving prices weekly: fast food, groceries, Amazon and fuel. When your briefing finds a promotion, a value-deal launch, a pack-size change, a delivery-app price gap, or a retail event (Black Friday, Prime Day) that bears on a pulse item, add one line per finding: `Pulse suggestion: <series_id or item> — <price, promotion or event, as the source states it> — <source URL> — checked <date>`. To report a pulse route that no longer works, use the same line with what failed. Don't edit `_data/pulse/`; Claude checks and files your suggestions."

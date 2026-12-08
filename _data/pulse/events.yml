@@ -1,0 +1,5 @@
+# Price pulse events (AGENTS.md section 18, Spec H section 2.5): dated events that event
+# studies are anchored to, filed when they are announced or happen, each with a source.
+# type: retail-event / competitor-deal / cost-shock / policy / earnings
+# affects: modules (fast-food / grocery / algorithmic / reference)
+[]

@@ -69,3 +69,7 @@ Some plans or connector versions only allow reading. If so:
 To bring briefings over from the old ChatGPT site, ask ChatGPT:
 
 > "Re-post each briefing from the Pricing Psychology briefing site to `UtpalDholakia/pricing-briefings`, one file per briefing, named `_briefings/<original-date>-chatgpt.md` and following AGENTS.md."
+
+## Price pulse suggestions
+
+Add this to the daily task: "The price pulse (`_data/pulse/`, AGENTS.md section 18) records fast-moving prices weekly: fast food, groceries, Amazon and fuel. When your briefing finds a promotion, a value-deal launch, a pack-size change, a delivery-app price gap, or a retail event (Black Friday, Prime Day) that bears on a pulse item, add one line per finding: `Pulse suggestion: <series_id or item> — <price, promotion or event, as the source states it> — <source URL> — checked <date>`. To report a pulse route that no longer works, use the same line with what failed. Don't edit `_data/pulse/`; Claude checks and files your suggestions."
