@@ -25,6 +25,10 @@ Checks (AGENTS.md sections 2, 6, 8, 10, 11):
   * decisions (_data/decisions.yml, AGENTS.md section 14): kinds, refs resolve, recommendations allowed
   * earnings pricing watch (AGENTS.md section 15): company registry complete, rows use registered tickers and
     allowed values, numbers are numbers, sources typed, quotes at most 20 words
+  * price pulse (_data/pulse/, AGENTS.md section 18): registry fields and vocabularies, series_id built from its
+    parts, locations resolve; weekly observation files named by ISO week, never in the future, entries for
+    registered active series only, observed inside the week, prices and promotions consistent, unit_price
+    arithmetic; events; every 'pulse' pointer in claims and hypotheses resolves
 Needs only Python 3 and PyYAML.
 """
 import datetime
@@ -182,7 +186,8 @@ records_by_file = {}
 for path, d in data.items():
     if path in ("_data/tags.yml", "_data/mechanisms.yml", "_data/firms.yml", "_data/claims.yml",
                 "_data/hypotheses.yml", "_data/research/bibliography.yml", "_data/decisions.yml",
-                "_data/earnings/companies.yml", "_data/substack/published.yml"):
+                "_data/earnings/companies.yml", "_data/substack/published.yml") \
+            or (path.startswith("_data/pulse/") and path != "_data/pulse/registry.yml"):
         continue
     recs = as_list(d)
     records_by_file[path] = recs
@@ -221,6 +226,224 @@ for path, d in data.items():
             for k in ("last_checked", "follow_up_date"):
                 if k not in r:
                     warn(where, f"missing {k}")
+
+# ---------------------------------------------------------------- 2b. price pulse (AGENTS.md section 18)
+PULSE_MODULES = {"fast-food": "ff", "grocery": "gr", "algorithmic": "al", "reference": "rf"}
+PULSE_CHANNELS = {"in-store": "str", "chain-app": "app", "delivery-platform": "dlv", "online-retail": "web",
+                  "marketplace": "mkt", "official-series": "off", "price-check": "pck"}
+PULSE_MODES = {"agent", "script"}
+PULSE_PROVIDERS = {"eia", "bls"}
+PULSE_PROMO_TYPES = {"none", "tpr", "multi-buy", "bogo", "bundle", "app-deal", "loyalty-price", "coupon",
+                     "lightning-deal", "other"}
+PULSE_PROMO_CONDITIONS = {"app-only", "loyalty-member", "min-quantity", "min-spend", "first-order", "time-window"}
+PULSE_EVENT_TYPES = {"retail-event", "competitor-deal", "cost-shock", "policy", "earnings"}
+WEEKDAYS = {"mon", "tue", "wed", "thu", "fri", "sat", "sun"}
+ISO_WEEK = re.compile(r"^(\d{4})-W(\d{2})$")
+PULSE_REQUIRED = ("series_id", "module", "item", "product", "location_id", "channel", "unit", "currency",
+                  "source_tier", "collection_mode", "source_route", "source_url", "observe_on", "added", "active",
+                  "excluded")
+
+
+def week_monday(w):
+    """ISO week string -> its Monday, or None if not a valid ISO week."""
+    m = ISO_WEEK.match(str(w))
+    if not m:
+        return None
+    try:
+        return datetime.date.fromisocalendar(int(m.group(1)), int(m.group(2)), 1)
+    except ValueError:
+        return None
+
+
+def parse_dt(v):
+    if isinstance(v, datetime.datetime):
+        return v
+    try:
+        return datetime.datetime.fromisoformat(str(v))
+    except ValueError:
+        return None
+
+
+pulse_series = {}          # series_id -> registry entry
+pulse_obs = defaultdict(set)   # series_id -> {week}
+pulse_report = {"weeks": [], "latest": None, "observed": 0, "missing2": [], "unavailable3": [], "shrinks": []}
+pulse_locations = {l.get("location_id") for l in as_list(data.get("_data/pulse/locations.yml")) if isinstance(l, dict)}
+for i, l in enumerate(as_list(data.get("_data/pulse/locations.yml"))):
+    where = f"_data/pulse/locations.yml[{i}] {l.get('location_id')}"
+    if not SLUG.match(str(l.get("location_id"))):
+        err(where, "location_id is not a lowercase slug")
+    if l.get("kind") not in ("official-area", "store-area"):
+        err(where, "kind must be official-area or store-area")
+reg = data.get("_data/pulse/registry.yml")
+for i, r in enumerate(as_list(reg)):
+    sid = r.get("series_id")
+    where = f"_data/pulse/registry.yml[{i}] {sid}"
+    for k in PULSE_REQUIRED:
+        if r.get(k) is None:
+            err(where, f"missing {k}")
+    mod, ch = r.get("module"), r.get("channel")
+    if mod not in PULSE_MODULES:
+        err(where, f"module {mod!r} not in {sorted(PULSE_MODULES)}")
+    if ch not in PULSE_CHANNELS:
+        err(where, f"channel {ch!r} not in {sorted(PULSE_CHANNELS)}")
+    if r.get("collection_mode") not in PULSE_MODES:
+        err(where, f"collection_mode {r.get('collection_mode')!r} not in {sorted(PULSE_MODES)}")
+    if r.get("source_tier") not in (1, 2, 3):
+        err(where, "source_tier must be 1, 2 or 3")
+    if r.get("observe_on") not in WEEKDAYS:
+        err(where, f"observe_on {r.get('observe_on')!r} not a weekday (mon..sun)")
+    if r.get("location_id") not in pulse_locations:
+        err(where, f"location_id {r.get('location_id')!r} is not in _data/pulse/locations.yml")
+    if week_monday(r.get("added")) is None:
+        err(where, f"added {r.get('added')!r} is not an ISO week (YYYY-Www)")
+    if mod in PULSE_MODULES and ch in PULSE_CHANNELS and r.get("item"):
+        expect = f"{PULSE_MODULES[mod]}-{r['item']}-{r.get('location_id')}-{PULSE_CHANNELS[ch]}"
+        if sid != expect:
+            err(where, f"series_id should be {expect!r} (module code-item-location-channel code)")
+    if not sid or not SLUG.match(str(sid)):
+        err(where, "series_id is not a lowercase slug")
+    elif sid in pulse_series:
+        err(where, "duplicate series_id")
+    pulse_series[sid] = r
+    if r.get("excluded") and not r.get("exclusion_reason"):
+        err(where, "excluded: true needs exclusion_reason")
+    if mod == "grocery" and not r.get("reference_size"):
+        err(where, "grocery series need reference_size")
+    if mod in ("fast-food", "grocery") and not r.get("store_ref"):
+        err(where, "fast-food and grocery series need store_ref")
+    if r.get("collection_mode") == "script":
+        src = r.get("script_source") or {}
+        if src.get("provider") not in PULSE_PROVIDERS or not src.get("series"):
+            err(where, f"script mode needs script_source with provider in {sorted(PULSE_PROVIDERS)} and a series")
+        if ch != "official-series":
+            err(where, "script mode is for official series only (AGENTS.md 18)")
+    for h in r.get("registry_history") or []:
+        if not all(h.get(k) for k in ("date", "field", "reason", "approved_by")):
+            err(where, "registry_history entries need date, field, reason and approved_by")
+
+today = datetime.date.today()
+history = defaultdict(list)     # series_id -> [(week, entry)]
+for path in sorted(glob.glob("_data/pulse/observations/*.yml")):
+    name = os.path.basename(path)[:-4]
+    monday = week_monday(name)
+    if monday is None:
+        err(path, "file name must be an ISO week, YYYY-Www.yml")
+        continue
+    if monday > today:
+        err(path, "observation file for a future week")
+        continue
+    doc = data.get(path) or {}
+    if str(doc.get("week")) != name:
+        err(path, f"week {doc.get('week')!r} does not match the file name")
+    pulse_report["weeks"].append(name)
+    seen = set()
+    for i, e in enumerate(doc.get("entries") or []):
+        sid = e.get("series_id")
+        where = f"{path}[{i}] {sid}"
+        s = pulse_series.get(sid)
+        if s is None:
+            err(where, "series_id is not in _data/pulse/registry.yml")
+            continue
+        if sid in seen:
+            err(where, "series observed twice in one week")
+        seen.add(sid)
+        pulse_obs[sid].add(name)
+        history[sid].append((name, e))
+        if not s.get("active") or s.get("excluded"):
+            err(where, "series is retired or excluded")
+        if week_monday(s.get("added")) and monday < week_monday(s["added"]):
+            err(where, f"observed before the series was added ({s['added']})")
+        t = parse_dt(e.get("observed_at"))
+        if t is None or t.tzinfo is None:
+            err(where, "observed_at must be an ISO date-time with a UTC offset")
+        elif not (monday <= t.date() <= monday + datetime.timedelta(days=6)):
+            err(where, f"observed_at {e.get('observed_at')} is outside week {name}")
+        if not e.get("source"):
+            err(where, "missing source")
+        avail = e.get("available")
+        if avail not in (True, False):
+            err(where, "available must be true or false")
+        rp, pp = e.get("regular_price"), e.get("promo_price")
+        if avail is True and not _num(rp):
+            err(where, "regular_price is required (a number) when available")
+        if pp is not None and not _num(pp):
+            err(where, "promo_price must be a number or null")
+        if _num(rp) and _num(pp) and pp >= rp:
+            err(where, "promo_price must be lower than regular_price")
+        pt = e.get("promo_type", "none")
+        if pt not in PULSE_PROMO_TYPES:
+            err(where, f"promo_type {pt!r} not in allowed values")
+        if (pp is None) != (pt in ("none", None)):
+            err(where, "promo_price and promo_type go together (promo_type: none when there is no promotion)")
+        if e.get("promo_condition") is not None and e["promo_condition"] not in PULSE_PROMO_CONDITIONS:
+            err(where, f"promo_condition {e['promo_condition']!r} not in allowed values")
+        nc = e.get("net_content")
+        if s.get("module") == "grocery" and avail and nc is None and not e.get("note"):
+            err(where, "grocery entries need net_content, or a note saying the listing did not state it")
+        if nc is not None:
+            if not isinstance(nc, dict) or not _num(nc.get("value")) or not nc.get("unit"):
+                err(where, "net_content must be {value: number, unit: ...}")
+            elif e.get("unit_price") is not None:
+                base = pp if (pp is not None and e.get("promo_condition") is None) else rp
+                if _num(base) and abs(round(base / nc["value"], 3) - e["unit_price"]) > 0.0005:
+                    err(where, f"unit_price should be {round(base / nc['value'], 3)} (AGENTS.md 18)")
+        if s.get("channel") == "official-series":
+            rper = e.get("reference_period")
+            if rper is None:
+                err(where, "official series need reference_period")
+            elif t is not None and str(rper) > t.date().isoformat():
+                err(where, "reference_period is after observed_at")
+
+# Reports: coverage of the latest week, gaps, unavailability, shrink events.
+weeks = sorted(pulse_report["weeks"])
+if weeks:
+    latest = weeks[-1]
+    pulse_report["latest"] = latest
+    due = [sid for sid, s in pulse_series.items() if s.get("active") and not s.get("excluded")
+           and week_monday(s.get("added")) and week_monday(s["added"]) <= week_monday(latest)]
+    pulse_report["due"] = len(due)
+    pulse_report["observed"] = sum(1 for sid in due if latest in pulse_obs[sid])
+    if len(weeks) >= 2:
+        pulse_report["missing2"] = [sid for sid in due if pulse_series[sid].get("module") != "reference"
+                                    and not ({weeks[-1], weeks[-2]} & pulse_obs[sid])]
+    for sid, rows in history.items():
+        rows.sort(key=lambda x: x[0])
+        if len(rows) >= 3 and all(r[1].get("available") is False for r in rows[-3:]):
+            pulse_report["unavailable3"].append(sid)
+        for (w0, a), (w1, b) in zip(rows, rows[1:]):
+            na, nb = a.get("net_content"), b.get("net_content")
+            if isinstance(na, dict) and isinstance(nb, dict) and _num(na.get("value")) and _num(nb.get("value")) \
+                    and nb["value"] < na["value"] and w1 == latest:
+                pulse_report["shrinks"].append(f"{sid} {na['value']}->{nb['value']} {nb.get('unit')}")
+
+events = data.get("_data/pulse/events.yml")
+event_ids = set()
+for i, ev in enumerate(events if isinstance(events, list) else []):
+    where = f"_data/pulse/events.yml[{i}] {ev.get('event_id')}"
+    if not SLUG.match(str(ev.get("event_id"))) or ev.get("event_id") in event_ids:
+        err(where, "event_id must be a unique lowercase slug")
+    event_ids.add(ev.get("event_id"))
+    if ev.get("type") not in PULSE_EVENT_TYPES:
+        err(where, f"type {ev.get('type')!r} not in {sorted(PULSE_EVENT_TYPES)}")
+    if not ev.get("start") or not ev.get("source"):
+        err(where, "events need start and source")
+    if ev.get("end") and ev.get("start") and str(ev["end"]) < str(ev["start"]):
+        err(where, "end is before start")
+    for m in ev.get("affects") or []:
+        if m not in PULSE_MODULES:
+            err(where, f"affects {m!r} is not a module")
+
+
+class PulseRefs:
+    """'YYYY-Www:series_id' (one observation) or 'series_id:YYYY-Www..YYYY-Www' (a range)."""
+
+    def __contains__(self, ref):
+        a, _, b = str(ref).partition(":")
+        if week_monday(a):
+            return a in pulse_obs.get(b, set())
+        lo, _, hi = b.partition("..")
+        return a in pulse_series and bool(week_monday(lo)) and bool(week_monday(hi)) and lo <= hi
+
 
 # ---------------------------------------------------------------- 3. briefings
 tags = set(data.get("_data/tags.yml") or [])
@@ -336,6 +559,7 @@ REF_KINDS = {
     "case": (case_slugs, "_cases/ slug"),
     "question": (question_ids, "question_id in questions.yml"),
     "briefing": (briefing_slugs, "_briefings/ file name"),
+    "pulse": (PulseRefs(), "YYYY-Www:series_id observed that week, or series_id:YYYY-Www..YYYY-Www"),
 }
 claims = data.get("_data/claims.yml")
 claim_ids = set()
@@ -676,6 +900,15 @@ if "--hypotheses" in sys.argv and hyps is not None:
     order = sorted(hyp_report["unhunted"], key=lambda x: (x[0] != "never", x[0]))
     print("  longest unhunted:", ", ".join(f"{hid} ({d})" for d, hid in order[:5]) or "none")
     print("  due a 3-hunt review:", ", ".join(hyp_report["review"]) or "none")
+if "--pulse" in sys.argv:
+    if pulse_report["latest"]:
+        print(f"Price pulse: week {pulse_report['latest']}, {pulse_report['observed']} of {pulse_report['due']} "
+              f"active series observed; {len(pulse_series)} series registered")
+    else:
+        print(f"Price pulse: no observations yet; {len(pulse_series)} series registered")
+    print("  missing two weeks running:", ", ".join(pulse_report["missing2"]) or "none")
+    print("  unavailable three weeks running:", ", ".join(pulse_report["unavailable3"]) or "none")
+    print("  shrink events this week:", ", ".join(pulse_report["shrinks"]) or "none")
 for w in warnings:
     print("WARNING", w)
 for e in errors:

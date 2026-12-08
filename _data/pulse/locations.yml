@@ -1,0 +1,29 @@
+# Price pulse locations (AGENTS.md section 18, Spec H section 3.1).
+# kind: official-area = an area an official series reports on (no store);
+#       store-area    = a place where named stores are read (chosen by Utpal, kept fixed).
+# The four store areas (two large metros in different regions, one mid-size city,
+# one small town) are added once Utpal chooses them. Never delete or rename a location_id.
+- location_id: us
+  kind: official-area
+  name: 'United States (national average)'
+  note: null
+- location_id: padd1
+  kind: official-area
+  name: 'East Coast (PADD 1)'
+  note: 'EIA petroleum administration district'
+- location_id: padd2
+  kind: official-area
+  name: 'Midwest (PADD 2)'
+  note: 'EIA petroleum administration district'
+- location_id: padd3
+  kind: official-area
+  name: 'Gulf Coast (PADD 3)'
+  note: 'EIA petroleum administration district'
+- location_id: padd4
+  kind: official-area
+  name: 'Rocky Mountain (PADD 4)'
+  note: 'EIA petroleum administration district'
+- location_id: padd5
+  kind: official-area
+  name: 'West Coast (PADD 5)'
+  note: 'EIA petroleum administration district'

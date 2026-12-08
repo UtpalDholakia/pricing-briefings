@@ -205,7 +205,7 @@ The path from a tracker question to a published Pricing Conundrum piece. File: `
 
 These files connect the trackers, the evidence file and the database so the repository accumulates knowledge rather than only logging events. Claude owns them; other agents suggest changes in their briefings.
 
-- **Validation (`scripts/validate.py`).** Checks that every `_data/` YAML file parses, every controlled-vocabulary field in sections 6, 8 and 10 uses an allowed value, briefing front matter is complete with tags from `_data/tags.yml`, `case_id`s are lowercase slugs, `mechanism_codes` exist, and the firm registry resolves. Run `python3 scripts/validate.py` before every commit to `_data/` or `_briefings/`; 0 errors is required. A GitHub Action (`.github/workflows/validate.yml`) runs it on every push to `main` and every pull request; a red check means the last commit needs fixing. When AGENTS.md adds or changes an allowed value, update the script in the same commit.
+- **Validation (`scripts/validate.py`).** Checks that every `_data/` YAML file parses, every controlled-vocabulary field in sections 6, 8 and 10 uses an allowed value, briefing front matter is complete with tags from `_data/tags.yml`, `case_id`s are lowercase slugs, `mechanism_codes` exist, the firm registry resolves, and the price pulse files follow section 18 (`--pulse` prints the weekly pulse report). Run `python3 scripts/validate.py` before every commit to `_data/` or `_briefings/`; 0 errors is required. A GitHub Action (`.github/workflows/validate.yml`) runs it on every push to `main` and every pull request; a red check means the last commit needs fixing. When AGENTS.md adds or changes an allowed value, update the script in the same commit.
 - **Mechanism codes (`_data/mechanisms.yml`).** A shared list of consumer-psychology mechanisms (reference prices, partitioned pricing, dual entitlement, mental accounting and so on). Any tracker entry or evidence row may carry `mechanism_codes: [code, ...]` using only these codes; Claude adds them to its new entries and to every new `pricing_evidence.yml` row. This field is separate from `mechanism` in `b2b_pricing.yml` and the AI pricing database, which records how a price is charged. Add a code only when nothing fits and at least two entries need it, and say so in that day's digest. Never rename or delete a code.
 - **Firm registry (`_data/firms.yml`).** One row per firm with `firm_id`, `name`, `sector`, `case_ids` (every case about the firm), `aliases` (exact strings used for the firm in `firm`, `firm_or_place`, `provider`, `who` or `offer` fields), `first_seen` and a one-line `notes`. `case_ids` must list every case about the firm; the validator warns when a row that matches an alias belongs to a case not on the list. An **entry** is one row in an event tracker, `price_panel.yml`, `model_migrations.yml`, `price_changes.yml` or `subscriptions.yml` whose `case_id` or `related_case_id` is in `case_ids` or whose firm field matches an alias; registries (`providers.yml`) and questions are not entries, and one case usually has several entries. A firm enters when it reaches 3 entries, counted by `python3 scripts/validate.py --firms` (which reports entries and cases separately). When a new spelling of a firm appears, add it as an alias; never rename the tracker entry. The dossiers at https://utpaldholakia.github.io/pricing-briefings/firms/ (`firms.html`) are generated from this registry and the trackers at every build, using the same matching rule; never maintain a dossier by hand, and correct the tracker entry instead. In the monthly digest, Claude lists firms added and firms one entry short of the threshold.
 
@@ -335,3 +335,44 @@ Everything Utpal has published, so agents build on it instead of repeating it. F
 - **Full text.** Utpal uploads a Substack export every few months; `python3 scripts/substack_import.py --export <folder>` replaces each stub with the full text and never shortens an existing file. Never edit post files by hand; never import drafts or the subscriber list. In the first briefing of each month, Claude states how many catalogued pieces still lack full text, and asks for an export when it is more than four.
 - **Pipeline link.** When an idea in `ideas.yml` is published, set `published_url` (section 10) to the catalogue's `url` for that piece. In the monthly pipeline review, Claude uses the coverage table on /writing/ to point out themes with ideas waiting and nothing published recently.
 
+
+## 17. (Reserved: staples panel)
+
+Reserved for the staples panel (`_data/staples/`, Spec G), which is specified but not yet built. Nothing in the repository uses this section yet.
+
+## 18. Price pulse: weekly fast-moving prices
+
+The core basket (section 7) measures posted offers that firms reprice rarely. The price pulse measures prices that move week to week: promotions, app-only deals, delivery-app markups, shrinking packs, algorithmic repricing and commodity pass-through. Files: `_data/pulse/`. Full design: Spec H in the Claude project ("Price pulse", v1.1). The pulse is a separate layer: never merge it with the core basket or the staples panel, and never copy a price between them; cross-link with `case_id`.
+
+| File | Contents |
+|---|---|
+| `registry.yml` | One entry per **series**: one item, at one location, through one channel |
+| `locations.yml` | `official-area` (an area an official series covers) or `store-area` (a fixed place where named stores are read; chosen by Utpal) |
+| `observations/YYYY-Www.yml` | One file per ISO week: one entry per series observed that week |
+| `events.yml` | Dated events that event studies are anchored to (`retail-event` / `competitor-deal` / `cost-shock` / `policy` / `earnings`), each with a source |
+
+### 18.1 Series
+
+- **`series_id`** = `<module code>-<item>-<location_id>-<channel code>`, stable forever, never reused. Module codes: `ff` fast-food, `gr` grocery, `al` algorithmic, `rf` reference (official and price-check benchmark series). Channel codes: `str` in-store, `app` chain-app, `dlv` delivery-platform, `web` online-retail, `mkt` marketplace, `off` official-series, `pck` price-check. The validator checks that the ID matches its parts.
+- **`item`** is shared across locations and channels (and with reference series where the product matches, e.g. `eggs-dozen`), which is what makes dispersion, channel premiums and pass-through computable.
+- **A product is its brand and line, not its pack size.** A cereal that shrinks from 18 oz to 16 oz stays the same series: the shrink is the finding. A different store, channel or product is a registry change (`registry_history`, approved by Utpal), never a silent substitution.
+- **`collection_mode`:** `script` only for official data published for automated use (EIA, BLS), read by `scripts/pulse_collect.py`; `agent` for everything else.
+- **Entry rule:** a series enters only when every field is filled and its route passed the feasibility test (one reading a week, without a login, within the site's terms). A route that cannot be read on those terms is not a route: the series is excluded (`excluded: true` with `exclusion_reason`) or replaced. Never delete a series; retire it with `active: false`.
+
+### 18.2 Weekly observations
+
+Each entry: `series_id`, `observed_at` (local date-time with UTC offset, inside the file's week), `regular_price` (the price with no condition attached), `promo_price` and `promo_type` (`none` / `tpr` / `multi-buy` / `bogo` / `bundle` / `app-deal` / `loyalty-price` / `coupon` / `lightning-deal` / `other`), `promo_condition` (`app-only` / `loyalty-member` / `min-quantity` / `min-spend` / `first-order` / `time-window`, or null), `net_content` (`{value, unit}`, required for grocery), `unit_price` (lowest unconditional price ÷ `net_content.value`, 3 dp), `available`, `reference_period` (official series: the date or month the figure describes), `source` (the exact page read) and `note`.
+
+- **Weekly, on the series' `observe_on` day** (default Thursday, 10:00–14:00 store local time). A series missed that day may be read later the same week with `note: 'late'`; never in another week.
+- **Never copy forward.** A series not observed this week is absent this week. An official series that has not published a new period gets no entry.
+- **Promotions are recorded as seen on the route**, never from adverts or press. A multi-buy or BOGO is recorded as the effective per-unit price, with how in `note`.
+- **A closed week's file is never edited.** Corrections go in the next week's file with a `note`, and are logged in the digest.
+
+### 18.3 Who does what
+
+- **Script series:** `.github/workflows/pulse.yml` runs every Thursday, appends new official readings to the week's file on a branch and opens a pull request. Claude reviews and merges it in that day's run. Series collect only from their `added` week (pilot: `2027-W01`). The workflow can be run by hand with `dry_run` to test the sources.
+- **Agent series:** Claude reads them in Thursday's daily run and reports in the digest: series observed of active, series missing two weeks running, series unavailable three weeks running, and shrink events (`python3 scripts/validate.py --pulse`).
+- **Suggestions:** Meta AI and ChatGPT may suggest series, events and source failures in their briefings, one line each, starting `Pulse suggestion:` and naming the series or item, the price or event, the source URL and the date checked. Claude files them after checking. Neither edits `_data/pulse/`.
+- **Utpal** chooses locations and items and approves every registry change.
+- **Pointers.** Claims and hypotheses may cite pulse data with pointer kind `pulse`: `YYYY-Www:series_id` (one observation) or `series_id:YYYY-Www..YYYY-Www` (a range). A pulse series is one kind of evidence (a measurement series) for the verdict rules in section 12, and never a verdict on its own.
+- **Metrics and page.** No metric (change frequency, promotion depth, channel premium, shrink log, pass-through, price endings) is shown on fewer than 8 weeks of a series. The `/pulse/` page and `scripts/pulse_metrics.py` are built once four weeks of observations exist.

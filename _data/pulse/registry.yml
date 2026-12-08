@@ -1,0 +1,288 @@
+# Price pulse registry (AGENTS.md section 18, Spec H section 2.2).
+# One entry per series: one item, at one location, through one channel.
+# series_id = <module code>-<item>-<location_id>-<channel code>, stable forever.
+#   module codes: ff fast-food, gr grocery, al algorithmic, rf reference
+#   channel codes: str in-store, app chain-app, dlv delivery-platform, web online-retail,
+#                  mkt marketplace, off official-series, pck price-check
+# A series enters only when every field is filled and its route passed the feasibility
+# test (Spec H section 7). Never delete an entry: retire with active: false.
+# Changes of route, store, channel or product append to registry_history, approved by Utpal.
+#
+# Pilot, reference module: official series read by scripts/pulse_collect.py from 2027-W01.
+# Fast-food, grocery and algorithmic series join once Utpal chooses locations and their
+# routes pass the feasibility test.
+- series_id: rf-gasoline-regular-us-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, U.S. average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_NUS_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-gasoline-regular-padd1-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, East Coast (PADD 1) average'
+  brand: null
+  seller: null
+  location_id: padd1
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_R10_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R10_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-gasoline-regular-padd2-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, Midwest (PADD 2) average'
+  brand: null
+  seller: null
+  location_id: padd2
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_R20_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R20_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-gasoline-regular-padd3-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, Gulf Coast (PADD 3) average'
+  brand: null
+  seller: null
+  location_id: padd3
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_R30_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R30_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-gasoline-regular-padd4-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, Rocky Mountain (PADD 4) average'
+  brand: null
+  seller: null
+  location_id: padd4
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_R40_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R40_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-gasoline-regular-padd5-off
+  module: reference
+  item: gasoline-regular
+  product: 'Regular gasoline, all formulations, retail, West Coast (PADD 5) average'
+  brand: null
+  seller: null
+  location_id: padd5
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMM_EPMR_PTE_R50_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_R50_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-diesel-us-off
+  module: reference
+  item: diesel
+  product: 'On-highway diesel, all types, retail, U.S. average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, including taxes'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: eia, series: EMD_EPD2D_PTE_NUS_DPG, frequency: weekly}
+  source_route: 'EIA Gasoline and Diesel Fuel Update, weekly retail price (Monday reading)'
+  source_url: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W
+  observe_on: thu
+  case_id: null
+  note: null
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-eggs-dozen-us-off
+  module: reference
+  item: eggs-dozen
+  product: 'Eggs, grade A, large, U.S. city average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 dozen, excluding sales tax'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: bls, series: APU0000708111, frequency: monthly}
+  source_route: 'BLS CPI average price data, monthly, published with the CPI (about mid-month for the previous month)'
+  source_url: https://data.bls.gov/timeseries/APU0000708111
+  observe_on: thu
+  case_id: null
+  note: 'Monthly series: a new entry only when a new reference month is published; filed in the week it is read.'
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-milk-gallon-us-off
+  module: reference
+  item: milk-gallon
+  product: 'Milk, fresh, whole, fortified, U.S. city average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 gallon, excluding sales tax'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: bls, series: APU0000709112, frequency: monthly}
+  source_route: 'BLS CPI average price data, monthly, published with the CPI (about mid-month for the previous month)'
+  source_url: https://data.bls.gov/timeseries/APU0000709112
+  observe_on: thu
+  case_id: null
+  note: 'Monthly series: a new entry only when a new reference month is published; filed in the week it is read.'
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-ground-beef-lb-us-off
+  module: reference
+  item: ground-beef-lb
+  product: 'Ground beef, 100% beef, U.S. city average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 lb, excluding sales tax'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: bls, series: APU0000703112, frequency: monthly}
+  source_route: 'BLS CPI average price data, monthly, published with the CPI (about mid-month for the previous month)'
+  source_url: https://data.bls.gov/timeseries/APU0000703112
+  observe_on: thu
+  case_id: null
+  note: 'Monthly series: a new entry only when a new reference month is published; filed in the week it is read.'
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []
+- series_id: rf-coffee-lb-us-off
+  module: reference
+  item: coffee-lb
+  product: 'Coffee, 100%, ground roast, all sizes, U.S. city average'
+  brand: null
+  seller: null
+  location_id: us
+  store_ref: null
+  channel: official-series
+  unit: '1 lb, excluding sales tax'
+  reference_size: null
+  currency: USD
+  source_tier: 1
+  collection_mode: script
+  script_source: {provider: bls, series: APU0000717311, frequency: monthly}
+  source_route: 'BLS CPI average price data, monthly, published with the CPI (about mid-month for the previous month)'
+  source_url: https://data.bls.gov/timeseries/APU0000717311
+  observe_on: thu
+  case_id: null
+  note: 'Monthly series: a new entry only when a new reference month is published; filed in the week it is read.'
+  added: '2027-W01'
+  active: true
+  excluded: false
+  exclusion_reason: null
+  registry_history: []

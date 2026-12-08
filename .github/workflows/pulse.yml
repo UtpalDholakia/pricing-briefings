@@ -1,0 +1,53 @@
+name: Price pulse (script-mode series)
+# AGENTS.md section 18: weekly collection of the official series in _data/pulse/registry.yml.
+# Writes this ISO week's observations to a branch and opens a pull request for Claude to review.
+# Series collect only from their 'added' week (pilot: 2027-W01), so earlier runs write nothing.
+on:
+  schedule:
+    - cron: '23 15 * * 4'   # Thursdays 15:23 UTC (09:23 US Central); EIA publishes Monday's reading by Tuesday
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Fetch and print only; write nothing'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml xlrd
+      - name: Collect
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/pulse_collect.py --all
+          else
+            python3 scripts/pulse_collect.py
+          fi
+      - run: python3 scripts/validate.py --pulse
+      - name: Open pull request
+        if: ${{ inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain _data/pulse)" ]; then echo "Nothing new"; exit 0; fi
+          week=$(date -u +%G-W%V)
+          branch="pulse/$week-$(date -u +%Y%m%d%H%M)"
+          git config user.name "price-pulse-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add _data/pulse
+          git commit -m "Price pulse: script-mode observations for $week"
+          git push -u origin "$branch"
+          gh pr create --title "Price pulse: script-mode observations for $week" \
+            --body "Automated weekly collection (AGENTS.md section 18). Claude reviews and merges." \
+            || echo "Branch pushed; open the pull request by hand if Actions may not create one."
