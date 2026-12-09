@@ -8,6 +8,79 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: chwy-fy2026-q3
+  ticker: CHWY
+  company: Chewy
+  period: FY2026 Q3
+  period_end: '2026-11-01'
+  call_date: '2026-12-09'
+  case_id: null
+  price_metric_label: net sales per active customer
+  metric_family: per-customer
+  price_effect_pct: 2.2
+  volume_effect_pct: null
+  organic_growth_pct: 6.4
+  metric_note: 'Net sales per active customer is a trailing customer spending measure and reflects purchase frequency and mix as well as prices.'
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management saw some value sensitivity but said it was not broadly seeing trade-down.
+  promo_signal: not-discussed
+  hidden_signals:
+    - membership
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Third-Quarter-2026-Financial-Results/default.aspx
+    - type: transcript
+      url: https://www.benzinga.com/content/63990417/chewy-q3-2026-earnings-call-transcript
+  verification_note: 'The call discussed the revamped paid Chewy Plus membership without specifying its fee; the transcript question count includes the analyst question about cautious purchasing and premium mix.'
+  digest: '2026-12-09'
+  agent: chatgpt
+  last_checked: '2026-12-09'
+- id: lulu-fy2026-q3
+  ticker: LULU
+  company: Lululemon
+  period: FY2026 Q3
+  period_end: '2026-11-01'
+  call_date: '2026-12-08'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed markdowns and premium pricing without reporting a percentage price measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected fourth-quarter markdowns to increase approximately 60 basis points year over year and planned to rebuild premium positioning through product and guest experience.
+  explanation_category: Value / quality
+  explanation: Management said improved product, storytelling and store experience should earn a premium price.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: increasing
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350
+    - type: presentation
+      url: https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/results-center/q3-2026-financial-supplement.pdf
+    - type: transcript
+      url: https://www.fool.com/earnings/call-transcripts/2026/12/09/lululemon-lulu-q3-2026-earnings-call-transcript/
+  verification_note: 'Quarterly markdowns increased 30 basis points year over year; this margin impact is not entered as a percentage price effect. The tariff refund was discussed without a linked price action.'
+  digest: '2026-12-09'
+  agent: chatgpt
+  last_checked: '2026-12-09'
 - id: ulta-fy2026-q3
   ticker: ULTA
   company: Ulta Beauty
