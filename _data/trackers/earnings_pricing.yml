@@ -190,6 +190,77 @@
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
+- id: dow-2025-q4
+  ticker: DOW
+  company: Dow
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-29'
+  case_id: null
+  price_metric_label: Local Price & Product Mix
+  metric_family: price-mix
+  price_effect_pct: -8
+  volume_effect_pct: -2
+  organic_growth_pct: null
+  metric_note: 'The sales variance table combines local price and product mix; the release narrative calls the same figure local price. This differs from the watch-list hint of local price alone.'
+  price_signal: raising
+  price_actions:
+    - Announced polyethylene price increases for January and February 2026
+  guidance: Management expected announced price increases and lower feedstock costs to improve Packaging & Specialty Plastics margins in the first quarter.
+  explanation_category: Capacity / market
+  explanation: Management said lower industry inventory and resilient polyethylene demand supported the announced increases.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.dow.com/en/news/news-details/2026/Dow-reports-fourth-quarter-2025-results/default.aspx
+    - type: transcript
+      url: https://s23.q4cdn.com/981382065/files/doc_financials/2025/q4/Dow-Inc-_4Q25-Earnings-Call_Transcript_FINAL.pdf
+  verification_note: 'Backfill; analyst questions about feedstock input prices and integrated margins were excluded from the pricing-question count.'
+  digest: '2026-12-08'
+  agent: chatgpt
+  last_checked: '2026-12-08'
+- id: msft-fy2026-q2
+  ticker: MSFT
+  company: Microsoft
+  period: FY2026 Q2
+  period_end: '2025-12-31'
+  call_date: '2026-01-28'
+  case_id: null
+  price_metric_label: ARPU
+  metric_family: per-customer
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Microsoft reported commercial and consumer Microsoft 365 ARPU growth without stating a percentage; commercial growth was led by E5 and Microsoft 365 Copilot.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected commercial ARPU growth to continue as Copilot momentum and E5 adoption increased.
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.microsoft.com/en-us/investor/earnings/FY-2026-Q2/press-release-webcast
+    - type: transcript
+      url: https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2
+  verification_note: 'Backfill; management discussed changes in memory costs paid by customers, not a specific Microsoft price action.'
+  digest: '2026-12-08'
+  agent: chatgpt
+  last_checked: '2026-12-08'
 - id: sbux-fy2026-q1
   ticker: SBUX
   company: Starbucks
