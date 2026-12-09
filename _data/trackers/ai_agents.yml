@@ -1,5 +1,19 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: reusens-agentic-demand-curves-2026
+  mechanism_codes: [reference-price, algorithm-attribution]
+  date: '2026-12'
+  kind: Agent research
+  title: LLM shoppers replacing 2,058 human respondents produce demand curves that differ from humans', and personalising them helps only partly
+  who: Manon Reusens, Sofie Goethals, Nathalie Dens and David Martens (arXiv 2612.11150, cs.AI)
+  finding: 'Using a 40-product pricing study from the Twin-2k-500 dataset, the authors replace 2,058 human respondents with LLM agents and compare aggregate and product-level demand curves, classed as price-invariant, non-monotonic or monotonic. Agentic demand differs from human demand; one summary reports higher buy rates and more violations of downward-sloping demand. Different models give different purchase decisions and willingness-to-pay estimates under identical prompts. Giving agents a persona (personalisation) partly reduces the irrational behaviour and makes curves more human-like, with model-dependent effects'
+  source: https://arxiv.org/abs/2612.11150
+  related_source: https://arxivsignals.io/papers/2612.11150
+  digest: '2026-12-09'
+  agent: claude
+  verification_note: 'Unreviewed preprint, posted about Dec 7, 2026. Direct page fetches were blocked in this run (session network); read from search-indexed text of the arXiv abstract and aggregator summaries. Effect sizes, the models tested and the exact share of non-monotonic curves were not seen.'
+  last_checked: '2026-12-09'
+  follow_up_date: null
 - case_id: simon-kucher-holiday-2026
   mechanism_codes: [reference-price]
   date: '2026-11'

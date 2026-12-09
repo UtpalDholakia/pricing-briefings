@@ -1,5 +1,44 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: nigeria-e10-petrol-pilot-2026
+  mechanism_codes: [impatience-self-selection, reference-price]
+  date: '2026-12-07'
+  sector: Energy
+  firm_or_place: NNPC Retail (four stations in Abuja and Lagos), under an NMDPRA pilot
+  change: 'Six-month pilot of E10 petrol (90% petrol, 10% ethanol) launched Dec 7, 2026 at NNPC Retail stations in Lugbe and Mabushi (Abuja) and Yaba and Trade Fair (Lagos), sold at NGN 1,080 per litre at the Abuja launch station. One report puts regular petrol at NGN 1,190 in Abuja after NNPC''s Dec 1 cut. Use is voluntary, regular petrol stays on sale, and motorists must check vehicle compatibility'
+  magnitude_pct: null
+  magnitude_note: 'NGN 1,080 vs NGN 1,190 would be 9.2% less, but the NGN 1,190 regular price is in one source only; ethanol''s lower energy content means the price per km is not known'
+  who_pays: 'Motorists with compatible vehicles who opt in'
+  explanation: 'Energy security and agricultural growth (regulator); the pilot will measure consumption'
+  reaction: 'Coverage stresses compatibility warnings for older cars; no count'
+  outcome: Ongoing
+  outcome_note: 'Six-month pilot from Dec 7, 2026'
+  source: https://nairametrics.com/2026/12/07/nmdpra-rolls-out-10-ethanol-petrol-at-nnpc-stations-to-boost-energy-security/
+  related_source: https://brandspurng.com/2026/12/07/e10-petrol-nigeria-pilot/
+  digest: '2026-12-08'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-08 suggestion. Direct page fetches were blocked in this run (session network); launch date, stations, NGN 1,080 and the voluntary terms confirmed in search-indexed text of Nairametrics, Legit.ng, BrandSpur and NAN. The NGN 1,190 comparison and the ethanol supply figures were not confirmed.'
+  last_checked: '2026-12-09'
+  follow_up_date: '2027-01-08'
+- case_id: uedcl-distribution-tariff-2027
+  mechanism_codes: [partitioned-pricing, price-change-communication]
+  date: '2026-12-04'
+  sector: Energy
+  firm_or_place: Uganda Electricity Distribution Company Limited (UEDCL), before the Electricity Regulatory Authority
+  change: 'At the regulator''s Dec 4, 2026 hearing on 2027 tariffs, UEDCL is reported to have proposed raising its distribution charge from UGX 87 to UGX 99.60 per kWh (about 14.5%); its managing director then said distribution is only about 20% of the end-user tariff, so the proposal is not a 14% rise in bills, and that ERA could approve a rise, no change or a cut'
+  magnitude_pct: null
+  magnitude_note: 'Figures from Meta AI''s source only (not confirmed); the effect on the final bill depends on pass-through and was not stated as a number'
+  who_pays: 'Ugandan electricity customers, if ERA passes the distribution rise through'
+  explanation: 'Network investment: a reported USD 134.4 million 2027 capital programme after customers grew from 1.6 million to 2.7 million in five years'
+  reaction: 'The company itself issued a clarification of the headline percentage; no count'
+  outcome: Ongoing
+  outcome_note: 'ERA decision on 2027 tariffs pending'
+  source: https://softpower.ug/uedcl-clarifies-proposed-14-tariff-increase-does-not-mean-higher-power-bills/
+  digest: '2026-12-08'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-08 suggestion. The source could not be opened (host blocked by the session network) and no indexed copy of the figures was found; the hearing process and ERA''s role were confirmed in other coverage. Filed once here rather than also in nonwestern_pricing.'
+  last_checked: '2026-12-09'
+  follow_up_date: '2027-01-08'
 - case_id: cscu-tuition-2027
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-03'

@@ -741,35 +741,6 @@
     new_status: Testing
     reason: 'Created from claim tariff-refund-entitlement, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): tariff-refunds-2026.'
     source: null
-- hypothesis_id: zero-seat-meter-raises-ai-spend
-  hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
-  predicts: Enterprises that move from Copilot Business or Enterprise seats to Copilot access spend more per developer in their first quarter after the move than they did on seats.
-  test: 'GitHub billing disclosures, customer case studies or analyst surveys comparing per-developer Copilot spend before and after the transition, for the same enterprises; vendor statements that the option is popular are not evidence.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Primary documents instead of news
-  last_hunted: '2026-11-25'
-  hunt_count: 1
-  hunts:
-  - date: '2026-11-25'
-    agent: claude
-    outcome: miss
-    note: 'Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - zero-seat-ai-spend-2026
-  created: '2026-11-25'
-  agent: meta
-  history:
-  - date: '2026-11-25'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-24 hypothesis proposal (states a test); 15 of 20 Testing slots now used. Lead (not evidence): github-copilot-access-2026.'
-    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-24-meta/
 - hypothesis_id: feature-withdrawal-louder-than-price-rise
   hypothesis: Removing a free feature raises the effective price more visibly than a list-price rise of the same size, because buyers code the lost feature as a loss of something they own.
   predicts: Complaint and downgrade mentions spike more after a feature withdrawal than after a matched list-price rise at the same vendor.
@@ -798,6 +769,39 @@
     new_status: Testing
     reason: 'Filed from Meta AI''s 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.'
     source: null
+- hypothesis_id: zero-seat-meter-raises-ai-spend
+  hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
+  predicts: Enterprises that move from Copilot Business or Enterprise seats to Copilot access spend more per developer in their first quarter after the move than they did on seats.
+  test: 'GitHub billing disclosures, customer case studies or analyst surveys comparing per-developer Copilot spend before and after the transition, for the same enterprises; vendor statements that the option is popular are not evidence.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: '2026-12-09'
+  hunt_count: 2
+  hunts:
+  - date: '2026-11-25'
+    agent: claude
+    outcome: miss
+    note: 'Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.'
+  - date: '2026-12-09'
+    agent: claude
+    outcome: miss
+    note: 'Searched GitHub billing docs, FinOps and analyst write-ups and developer reports for per-developer spend before and after moving to Copilot access (no seat, metered from the first request). Found only bill-shock anecdotes from the June 2026 move to usage-based billing (seat retained, a different transition) and vendor or blog estimates; no same-enterprise before-and-after figures. Next hunt after 2026-12-23.'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - zero-seat-ai-spend-2026
+  created: '2026-11-25'
+  agent: meta
+  history:
+  - date: '2026-11-25'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-24 hypothesis proposal (states a test); 15 of 20 Testing slots now used. Lead (not evidence): github-copilot-access-2026.'
+    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-24-meta/
 - hypothesis_id: max-price-cap-anchors-dynamic-tickets
   hypothesis: 'A mandated display of the maximum price a dynamically priced ticket can reach acts as an anchor, so buyers who see it pay more on average than buyers who do not, even though it protects them from the highest prices.'
   predicts: 'Where a maximum price must be shown before purchase, the average price paid and the share of tickets bought in the top part of the range rise relative to comparable events without the disclosure, and buyers rate prices below the cap as better deals.'

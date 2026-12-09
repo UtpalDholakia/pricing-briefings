@@ -2,6 +2,29 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: wisprflow-seat-split-2026
+  related_case_id: null
+  mechanism_codes: [context-effects, impatience-self-selection]
+  date: '2026-12-01'
+  firm: Wispr Flow
+  product: Wispr Flow Growth plan (AI dictation and notetaker, team seats)
+  change: 'Between the Nov 30 and Dec 1, 2026 captures of the pricing page, the single per-user Growth price was split into a Limited seat at $18 and a Full seat at $26 per user per month, billed annually, chosen in a "Choose seats" picker. Trackers report the Limited seat keeps Notetaker with 30 days of note history, while the Full seat adds unlimited history and connectors. Enterprise (custom price) adopted the same Limited/Full labels'
+  old_price: 'Growth at $18 per user per month, billed annually (one seat type)'
+  new_price: 'Limited seat $18 / Full seat $26 per user per month, billed annually'
+  effective: '2026-12-01'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Versioning within a plan, not a price change for the Limited seat; the Full seat is 44.4% above it ($26 vs $18), but no seat was repriced in place'
+  source: https://pricingsaas.com/news/article/wisprflow-split-its-growth-plan-into-separate-seat-tiers
+  related_source: https://www.usagepricing.com/blueprint/activity/wisprflow-2026-12-01-growth-limited-full-seats
+  digest: '2026-12-09'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of PricingSaaS and UsagePricing captures. Wispr Flow''s own page (wisprflow.ai/pricing) shows $18 and $26 in indexed text but not the Limited/Full labels, so the feature split rests on the trackers. What existing Growth customers were moved to was not found.'
+  last_checked: '2026-12-09'
+  follow_up_date: '2027-01-08'
 - case_id: microsoft-copilot-standalone-2026
   related_case_id: microsoft-365-copilot-metered-2027
   mechanism_codes: [bundling, partitioned-pricing]

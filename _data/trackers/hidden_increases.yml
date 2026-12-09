@@ -1,5 +1,41 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: dc-rental-junk-fees-2026
+  mechanism_codes: [drip-pricing, partitioned-pricing]
+  date: '2026-12-01'
+  kind: Fee
+  product: Apartment rentals in Washington, DC (Mid-America Apartment Communities, Brookfield Properties / LyvWell Apartments, Real Property Management)
+  change: 'DC Attorney General Brian Schwalb announced settlements totalling $434,000 with three landlords over junk fees and misrepresented rent. The April 2026 suit against MAA (1499 Massachusetts Avenue NW, 269 units) alleged a $385 lease-application "processing fee" and "starting at" rents that left out mandatory fees; Brookfield was alleged to have charged junk fees, misstated the true cost of rent and been slow to disclose utility charges. The companies must change advertising and billing, pay penalties and reimburse overcharged tenants; a separate $1.1 million class settlement for more than 2,400 tenants awaits court approval'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'No before and after rent for a named unit; the settlement amounts are not prices'
+  industry: Rental housing
+  geography: United States (District of Columbia)
+  source: https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc
+  related_source: https://www.multifamilydive.com/news/maa-brookfield-rpm-dc-junk-fee-settlement/876260/
+  digest: '2026-12-09'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the DC OAG release title, Multifamily Dive, CRE Daily and the April OAG suit. The split of the $434,000 among the three firms and the settlement texts were not read. Related: progress-residential-fees-2026 (FTC and Arizona).'
+  last_checked: '2026-12-09'
+  follow_up_date: null
+- case_id: japan-christmas-cake-2026
+  mechanism_codes: [quantity-insensitivity, unit-price-processing]
+  date: '2026-12-04'
+  kind: Shrinkflation
+  product: Strawberry Christmas cakes, size 5 (about 15 cm), Japan (Teikoku Databank survey of 97 sellers)
+  change: 'Teikoku Databank reports the average size-5 strawberry cake at JPY 4,857 before tax, up JPY 117 (2.5%) from 2025, the smallest rise since 2022; 63 of 97 sellers raised prices, 36 of them by under JPY 300, and others held prices by lowering sponge height, using fewer strawberries and simplifying decoration (as summarised by KETCHUPs). The 2025 average of JPY 4,740 is confirmed in other coverage'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'The 2026 average and the 2.5% are from one secondary summary and were not confirmed; size reductions are not quantified per product'
+  industry: Food (bakeries, convenience stores, department stores)
+  geography: Japan
+  source: https://ketchups.co/japan-market-pulse/japan-christmas-cake-price-index-2026/
+  related_source: https://www.zaikei.co.jp/releases/3215922/
+  digest: '2026-12-08'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-08 suggestion. Direct page fetches were blocked in this run (session network). The JPY 4,857 figure was not found in any indexed source; Teikoku Databank''s 2025 figure (JPY 4,740, +3.9%) was confirmed, and 4,857 is 2.5% above it. Teikoku''s own 2026 release was not read.'
+  last_checked: '2026-12-09'
+  follow_up_date: null
 - case_id: leader-automotive-ftc-2024
   mechanism_codes: [drip-pricing, partitioned-pricing]
   date: '2026-12-03'

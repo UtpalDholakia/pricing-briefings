@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-02'
+  provider: OpenAI
+  provider_slug: openai
+  product_or_model: ChatGPT Plus, Pro and Business (Dots agents); ChatGPT Enterprise
+  case_id: openai-dots-plus-2026
+  change_type: other
+  what_changed: 'Dots (persistent proactive agents, previously Pro only) added to Plus, Pro, Business Standard and Business Premium worldwide at unchanged plan prices, with "temporarily extended usage" of unstated size and end date; one secondary report says Enterprise use is free to Jan 13, 2027 and billed from Jan 14'
+  old_value: Dots available on Pro only (from September 2026)
+  new_value: Dots on Plus, Pro and Business tiers, temporarily extended usage
+  magnitude_pct: null
+  magnitude_note: 'Feature moved down a tier; no price or allowance number published'
+  mechanism: flat-subscription
+  announced: true
+  announced_date: '2026-12-02'
+  source: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+  related_source: https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-month-plus-tier/
+  digest: '2026-12-09'
+  agent: claude
+  verification_note: 'Announced by OpenAI on Dec 2 (blog title and date confirmed in search-indexed text); the page itself could not be opened (direct fetch blocked). The Enterprise billing date rests on one secondary source. No price changed, so no snapshot was taken.'
 - date: '2026-11-01'
   provider: xAI
   provider_slug: xai

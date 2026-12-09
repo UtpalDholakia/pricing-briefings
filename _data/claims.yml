@@ -732,7 +732,7 @@
   - motive-attribution
   test: The same personalised price shown labelled, unlabelled, and uniform, measuring fairness and purchase intention.
   created: '2026-11-17'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-09'
   evidence_for:
   - kind: tracker
     ref: sony-ps-store-pricing-2026
@@ -746,6 +746,9 @@
   - kind: evidence
     ref: priester-personalized-dynamic-pricing-fairness
     note: Individual prices less fair than segment prices; granularity, not label visibility.
+  - kind: evidence
+    ref: nazari-segmentation-basis-fairness-tehran
+    note: 'Context: Tehran survey (n=384) ranks price fences attached to the buyer as least fair and fences attached to product features as fairest; no label manipulation and no purchases, so not a test of this claim. Suggested by Meta AI, 2026-12-08.'
   evidence_against:
   - kind: evidence
     ref: oecd-personalised-pricing-disclosure-experiment-2021

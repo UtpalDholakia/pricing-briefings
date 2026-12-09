@@ -1,5 +1,22 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: openai-dots-plus-2026
+  mechanism_codes: [usage-anxiety, subscription-inertia, reference-price]
+  date: '2026-12-02'
+  kind: AI product pricing
+  title: OpenAI moves its Dots agents down to the $20 Plus plan with 'temporarily extended usage' and no stated end date
+  who: OpenAI (ChatGPT Plus, Pro, Business; Enterprise)
+  finding: 'Dots, the persistent proactive agents launched in September for Pro, became available on Plus, Pro, Business Standard and Business Premium worldwide (including the EEA, UK and Switzerland) from Dec 2, 2026, rolling out gradually on Plus, at no change in plan price. OpenAI describes the usage as temporarily extended and has not said when or to what level it reverts; work dots run through Codex or ChatGPT Work count toward the plan allowance. One secondary report says Enterprise workspaces can use dots free to Jan 13, 2027, with billing from Jan 14'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+  related_source: https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-month-plus-tier/
+  digest: '2026-12-09'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); OpenAI''s announcement could not be opened, so terms are from search-indexed coverage (Engadget, TestingCatalog, Small Business Trends, DEV). The Enterprise free period and Jan 14 billing date come from one secondary source only. The size of the extended allowance was not found anywhere.'
+  last_checked: '2026-12-09'
+  follow_up_date: '2027-01-14'
 - case_id: captions-max-price-2026
   mechanism_codes: [reference-price, price-change-communication]
   date: '2026-12-01'

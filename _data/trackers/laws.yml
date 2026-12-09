@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: malaysia-ehailing-commission-cap-2026
+  jurisdiction: Malaysia (Transport Ministry; Land Public Transport Agency, APAD)
+  topic: Commission caps on e-hailing platforms (share of fare taken from drivers)
+  approach: 'Cap: at most 20% of each fare for private-car e-hailing (10% for taxis), now under review'
+  scope: 'The Transport Ministry told parliament (November 2026) that the 20% cap is under review, drawing on stakeholder sessions and studies by the Transport and Human Resources ministries on gig-worker pay; Meta AI reports a Dec 8 reply that APAD will also study fare regulation and a lower cap, and that Indonesia is the only regional government to have cut caps by regulation (20% to 8%, two-wheelers only)'
+  carve_outs: 'Under Grab''s flexible-fee trial the cap is reportedly applied to the weekly or monthly average (an average fee of 18% was reported), not to each trip'
+  status: In force
+  status_note: 'Cap in force; review announced November 2026, no proposal yet. Related: grab-malaysia-service-fee-2026'
+  effective: null
+  enforcement: 'APAD licensing'
+  source: https://malaymail.com/news/malaysia/2026/11/06/govt-reviewing-e-hailing-platforms-20pc-commission-cap-says-transport-ministry-as-170944-drivers-opt-into-new-fee/242155
+  related_source: https://topcarnews.net/en/indonesia-the-only-country-in-region-to-cut-e-hailing-commission-cap-and-only-for-bikes-mot-s95081.html
+  mechanism_codes: [partitioned-pricing, dual-entitlement]
+  updated: '2026-12-09'
+  agent: meta
+  digest: '2026-12-08'
+  verification_note: 'Filed from Meta AI''s 2026-12-08 suggestion. Direct page fetches were blocked in this run (session network); the review, the 20% and 10% caps and the opt-in figures confirmed in search-indexed text of Malay Mail (Nov 6) and Berita Harian. The Dec 8 reply, the Indonesian comparison and the 18% average were not confirmed.'
+  last_checked: '2026-12-09'
+  follow_up_date: '2027-01-08'
 - case_id: illinois-digital-promotions-2027
   jurisdiction: Illinois
   topic: 'Digital-only (app) promotions at grocery and drug retailers; store-credit-only refunds'

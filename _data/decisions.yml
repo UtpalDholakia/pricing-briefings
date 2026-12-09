@@ -5,6 +5,16 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Decided 2026-12-08 (issue #14), applied 2026-12-09.
+- kind: question
+  ref: renewal-uplift-list-anchor-2026
+  recommendation: null
+  note: 'No recommendation was on file; Utpal decided it directly from the Decisions page.'
+  date: '2026-12-09'
+  agent: claude
+  decided: '2026-12-09'
+  decision: "Mark in progress (issue #14): question status set to In progress"
+
 # ---- Decided 2026-12-07 (issue #13), applied 2026-12-08.
 - kind: question
   ref: max-price-disclosure-dynamic-tickets-2026
