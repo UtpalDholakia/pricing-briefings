@@ -8,6 +8,44 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: adbe-fy2026-q4
+  ticker: ADBE
+  company: Adobe
+  period: FY2026 Q4
+  period_end: '2026-11-27'
+  call_date: '2026-12-09'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management described a broad-based pricing impact in FY2026 without stating a quarterly price-effect percentage or ARPU measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: The FY2027 outlook did not assume a broad-based pricing action.
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management reported weaker individual acquisition and smaller enterprise expansions without attributing them to a price change.
+  promo_signal: not-discussed
+  hidden_signals:
+    - credits
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf
+    - type: prepared-remarks
+      url: https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/c3w546yjthg.pdf
+    - type: transcript
+      url: https://stockanalysis.com/stocks/adbe/transcripts/742318-q4-2026/
+  verification_note: 'Credit plans were included in the company definition of AI-first revenue; the call did not describe a credit price change. Pricing questions include one on monetizing third-party agents and one on consumption and outcome-based pricing.'
+  digest: '2026-12-10'
+  agent: chatgpt
+  last_checked: '2026-12-10'
 - id: chwy-fy2026-q3
   ticker: CHWY
   company: Chewy
@@ -263,6 +301,43 @@
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
+- id: whr-2025-q4
+  ticker: WHR
+  company: Whirlpool
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-29'
+  case_id: null
+  price_metric_label: price/mix
+  metric_family: price-mix
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: -0.9
+  metric_note: Price/mix combines prices and product mix; management did not state a consolidated quarterly percentage contribution.
+  price_signal: raising
+  price_actions:
+    - Announced and implemented promotional pricing changes in North America effective early January 2026
+  guidance: Management expected a less promotional environment and positive price/mix contribution to 2026 margins from new products and previously announced actions.
+  explanation_category: Cost
+  explanation: Management described the actions in the context of tariff costs and a previously intense promotional environment.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management said new products gained share but did not attribute this to a specific price action.
+  promo_signal: decreasing
+  hidden_signals:
+    - tariff-pass-through
+  pricing_questions: 7
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.whirlpoolcorp.com/news-and-events/news/news-details/2026/Whirlpool-Corporation-Announces-Fourth-Quarter-and-Full-Year-Results-Provides-2026-Guidance/default.aspx
+    - type: transcript
+      url: https://s202.q4cdn.com/229739679/files/doc_financials/2025/q4/CORRECTED-TRANSCRIPT_-Whirlpool-Corp-WHR-US-Q4-2025-Earnings-Call-29-January-2026-8_00-AM-ET.pdf
+  verification_note: 'Backfill; the seven questions cover price/mix, promotion or competitor discounts. The January actions were described without a specific percentage; management expected tariffs to be reflected in industry prices.'
+  digest: '2026-12-10'
+  agent: chatgpt
+  last_checked: '2026-12-10'
 - id: dow-2025-q4
   ticker: DOW
   company: Dow
