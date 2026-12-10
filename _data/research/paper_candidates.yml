@@ -20,13 +20,13 @@
   expires_on: '2027-03-10'
   status: noted
 # From mailbox issue #17 (Meta AI shortlist, relayed 2026-12-10). Tiers re-assessed against stored tests (AGENTS.md 19.5).
-# SSRN download links redirect to the abstract page for automated readers, so SSRN-only papers are waiting-text until Utpal uploads the PDF.
+# SSRN download links redirect to the abstract page for automated readers. Utpal downloaded all ten SSRN PDFs on 2026-12-10 (kept in his Downloads folder), so they are access_route: uploaded; notes from uploads are written in a chat session, not the weekly run.
 - candidate_id: fabrizi-2026-within-cart-increases
   title: 'The Effects of Within-Cart Price Increases on Consumer Behavior: Evidence from Field Experiments'
   authors: [Domenico Fabrizi, Serkan Mehder, Jiankun Sun, Ovunc Yilmaz, Zifeng Zhao]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7508619
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: claim, ref: tolerance-is-learned}
   - {kind: hypothesis, ref: silent-rise-backlash}
@@ -35,13 +35,13 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: porat-2026-bargaining-with-algorithms
   title: 'Bargaining with Algorithms: An Experiment on Algorithmic Price Discrimination and Consumer and Data Protection Laws'
   authors: [Haggai Porat]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5235056
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: hypothesis, ref: data-price-disclosure-reactance}
   - {kind: claim, ref: personal-price-label-worse}
@@ -50,13 +50,13 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: hao-2026-autonomous-delivery-promotions
   title: 'Incentivizing Adoption of Autonomous Delivery: A Randomized Field Experiment'
   authors: [Shuai Hao, Zhanzhi Zheng, Yuqian Xu, Anindya Ghose]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7650978
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: hypothesis, ref: discounts-teach-waiting}
   tier: B
@@ -64,7 +64,7 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: egan-2026-competition-generative-ai
   title: 'Competition in Generative AI: Evidence from Consumer Demand'
   authors: [Mark L. Egan, Dominic Russel, Claire Shi, Vincent Yao]
@@ -84,20 +84,20 @@
   authors: [TaeHwan Oh]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7535900
-  access_route: abstract-only
+  access_route: uploaded
   touches: []
   tier: C
   reason: 'Two App Store storefront audits: standard and high-usage AI tiers barely vary with income, while capped entry tiers (e.g. ChatGPT Go) are about 40% cheaper in lower-income storefronts. Central to AI product pricing and non-Western pricing, but no stored claim or hypothesis test matches; Utpal can raise it to tier A, or a hypothesis on where AI price localization stops could be proposed.'
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: hernandez-atienza-2026-caps-never-bound
   title: 'Caps That Never Bound: The Expected Bite of Consumer Price Regulation'
   authors: [Fernando Hernandez-Atienza]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7673138
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: claim, ref: all-in-rules-reshuffle-fees}
   - {kind: hypothesis, ref: surcharge-bans-shift-costs}
@@ -106,13 +106,13 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: teh-2026-ai-delegated-search
   title: 'AI-Delegated Search: Pricing, Search Quality, and Business Model Implications'
   authors: [Tat-How Teh, Hajime Shimao, Warut Khern-Am-Nuai]
   doi: null
   url: https://papers.ssrn.com/abstract=7152098
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: hypothesis, ref: metering-beats-seats-ai}
   - {kind: claim, ref: credits-obscure-true-price}
@@ -121,13 +121,13 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: hankins-2026-negotiation-skill-prices
   title: 'Driving a Bargain: Negotiation Skill and Price Dispersion'
   authors: [Kristine Watson Hankins, Tong Liu, Denis Sosyura]
   doi: null
   url: https://ssrn.com/abstract=5218988
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: claim, ref: list-price-overstates-net-price}
   tier: C
@@ -135,13 +135,13 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: burland-2026-degrees-of-mobility
   title: 'Degrees of Mobility: Shifting Low-Income Students to Higher Quality Colleges'
   authors: [Elizabeth Burland, Nora Delaney, Susan M. Dynarski, Katherine Leu, CJ Libassi, Katherine Michelmore, Stephanie Owen, Mary Quiroga, Elizabeth Salinas]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7245407
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: claim, ref: unconditional-tuition-guarantee-raises-enrollment}
   tier: C
@@ -149,26 +149,26 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: accornero-2026-proof-before-price
   title: 'Proof Before Price: Pre-Registered Behavioral Tests of Proof-Based Pricing on Language-Model Buying Agents'
   authors: [Paul F. Accornero]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7666200
-  access_route: abstract-only
+  access_route: uploaded
   touches: []
   tier: C
   reason: 'Pre-registered tests on four language-model buying agents: checkable claims and executable price schedules were chosen more often than identical prose claims at the same price. No stored claim or hypothesis on agent-facing price presentation yet; a candidate for a new hypothesis rather than a note.'
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
 - candidate_id: ding-2026-agentic-shopping-hurts
   title: 'Competitive Agentic Shopping May Hurt Consumers'
   authors: [Ziqian Ding, Runshan Fu, Zhaohui Jiang, Kannan Srinivasan]
   doi: null
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7765659
-  access_route: abstract-only
+  access_route: uploaded
   touches:
   - {kind: hypothesis, ref: agents-kill-inertia-pricing}
   tier: C
@@ -176,4 +176,4 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: waiting-text
+  status: candidate
