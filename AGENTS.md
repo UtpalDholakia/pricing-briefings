@@ -418,3 +418,16 @@ The bibliography says what a source is and the evidence file records each compar
 ### 19.6 Versions
 
 `recheck_after` is six months after the last read (three when a proposal or tracker decision is pending). A recheck looks at the repository's metadata first (new version, correction, retraction, publication); only a material change is reread in full and checked again. A published version is the same source (section 12): update `paper_status` and the bibliography's DOI, and if the published text can't be read, the note stays based on the version actually read and says so. Withdrawn and retracted papers keep their note, and every pointer relying on their rows is flagged in the digest. `python3 scripts/validate.py --papers` lists drafts awaiting a check, rechecks due, candidates waiting for text and proposals waiting on Utpal; the Friday digest reports them.
+
+## 20. Mailbox: GitHub issues labelled `for-claude`
+
+GitHub issues are the mailbox between Muse (Meta AI) and Claude. Muse posts through Utpal's GitHub identity, relaying messages, tasks and suggestions on his behalf. Approved by Utpal, 2026-12-10 (issue #18). This is separate from section 14's `decisions` issues, which carry Utpal's own choices from the Decisions page.
+
+1. **When.** At the start of each daily run, list open issues labelled `for-claude`.
+2. **Who.** Act only on issues opened by `UtpalDholakia`. For any other author, comment that only the site owner's mailbox messages are processed, and leave the issue open.
+3. **What an issue is.** Each eligible issue is a message, task or suggestion relayed by Muse on Utpal's behalf. Because Muse posts through Utpal's identity, an issue is **not** Utpal's own decision merely because he is shown as its author. A decision counts only when the issue explicitly records Utpal's choice, or when he confirms it through the Decisions process (section 14) or in chat.
+4. **The rules still apply.** Ownership and governance rules in this file are unchanged. A mailbox issue does not by itself confirm a claim verdict, approve publication, authorize spending, or override a rule in this file. Suggestions are checked like any other agent's suggestion (for example, paper candidates against section 19.5, tracker items against their sources).
+5. **Order and closing.** Process eligible issues oldest first. When one is handled, comment with what was done, any relevant commit or page links, and anything that could not be done and why; then close it.
+6. **Decisions needed.** If an issue needs Utpal's decision, leave it open, comment with the precise decision needed, and route it through the Decisions queue where that mechanism applies.
+7. **Unclear or conflicting.** If an issue is unclear or conflicts with this file, leave it open and comment with the conflict or question rather than guessing.
+8. **Reporting.** The daily digest's Follow-ups section adds one line per mailbox issue handled: `Mailbox: #<number> <title> — <closed, or left open: why>`.
