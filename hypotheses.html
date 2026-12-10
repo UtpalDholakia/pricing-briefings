@@ -33,7 +33,7 @@ permalink: /hypotheses/
       <td><strong>{{ h.hypothesis }}</strong>
         <div class="small">Predicts: {{ h.predicts }}</div>
         <div class="small muted">{{ h.hypothesis_id }} · prior {{ h.confidence }}{% if h.from_claim %} · from claim <a href="{{ claims_base }}#{{ h.from_claim }}">{{ h.from_claim }}</a>{% endif %}{% for q in h.related_questions %}{% assign qq = Q | where: "question_id", q | first %} · question: {% if qq %}<span title="{{ qq.question | escape }}">{{ q }}</span>{% else %}{{ q }}{% endif %}{% endfor %}</div>
-        {% assign evn = h.evidence_for.size | plus: h.evidence_against.size %}{% if evn > 0 %}<div class="small">Evidence: {% for p in h.evidence_for %}<span class="chip yes">for</span> {{ p.ref }} {% endfor %}{% for p in h.evidence_against %}<span class="chip no">against</span> {{ p.ref }} {% endfor %}</div>{% endif %}
+        {% assign evn = h.evidence_for.size | plus: h.evidence_against.size %}{% if evn > 0 %}<div class="small">Evidence: {% for p in h.evidence_for %}<span class="chip yes">for</span> {{ p.ref }}{% if p.kind == "evidence" %}{% include paper-note-link.html ref=p.ref %}{% endif %} {% endfor %}{% for p in h.evidence_against %}<span class="chip no">against</span> {{ p.ref }}{% if p.kind == "evidence" %}{% include paper-note-link.html ref=p.ref %}{% endif %} {% endfor %}</div>{% endif %}
       </td>
       <td class="small">{{ h.test }}</td>
       <td class="small">{{ h.lanes | join: "; " }}</td>

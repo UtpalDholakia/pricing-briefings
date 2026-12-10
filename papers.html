@@ -1,0 +1,55 @@
+---
+layout: default
+title: Paper notes
+permalink: /papers/
+---
+{% assign P = site.papers | where_exp: "p", "p.bib_id" | sort: "written_on" | reverse %}
+{% assign BIB = site.data.research.bibliography %}
+{% assign outcomes = "observed-behaviour,incentivized-choice,stated-intention,stated-attitude-or-belief,market-data,model-output" | split: "," %}
+{% assign stakes = "hypothetical,incentivized,real-transactions,model,mixed" | split: "," %}
+{% assign ptags = "" | split: "" %}{% for p in P %}{% for t in p.tags %}{% assign ptags = ptags | push: t %}{% endfor %}{% endfor %}{% assign ptags = ptags | uniq | sort_natural %}
+
+<h1 class="page-title">Paper notes</h1>
+<p class="muted">New research read in full: what each paper shows as a whole, how far it can be trusted, and what it changes in the <a href="{{ '/claims/' | relative_url }}">claims</a>, <a href="{{ '/hypotheses/' | relative_url }}">hypotheses</a> and <a href="{{ '/trackers/' | relative_url }}">trackers</a>. Every note is written from the full text and checked by a second session before it appears here. Notes never decide a verdict: claims still point at the evidence rows, and proposals wait on the <a href="{{ '/decisions/' | relative_url }}#papers">Decisions</a> page. Rules: AGENTS.md section 19.</p>
+
+<div class="stat-row">
+  <div class="stat"><span class="big">{{ P.size }}</span><span class="lbl">notes</span></div>
+  {% assign wp = P | where: "paper_status", "working-paper" %}<div class="stat"><span class="big">{{ wp.size }}</span><span class="lbl">working papers</span></div>
+  {% assign beh = 0 %}{% for p in P %}{% if p.outcome_type contains "observed-behaviour" or p.outcome_type contains "incentivized-choice" %}{% assign beh = beh | plus: 1 %}{% endif %}{% endfor %}<div class="stat"><span class="big">{{ beh }}</span><span class="lbl">measure behaviour or incentivised choice</span></div>
+</div>
+
+{% if P.size == 0 %}
+<p>No notes published yet. The first is drafted and waiting for its independent check.</p>
+{% else %}
+<p class="filters small" id="paper-filters">
+  <label>Outcome <select data-f="outcome"><option value="">any</option>{% for o in outcomes %}<option>{{ o }}</option>{% endfor %}</select></label>
+  <label>Stakes <select data-f="stakes"><option value="">any</option>{% for s in stakes %}<option>{{ s }}</option>{% endfor %}</select></label>
+  <label>Tag <select data-f="tag"><option value="">any</option>{% for t in ptags %}<option>{{ t }}</option>{% endfor %}</select></label>
+</p>
+<div class="table-wrap"><table id="paper-list">
+  <thead><tr><th>Paper</th><th>Source</th><th>Design and outcomes</th><th>Touches</th></tr></thead>
+  <tbody>{% for p in P %}{% assign B = BIB | where: "bib_id", p.bib_id | first %}{% assign v = p.versions | last %}
+  <tr data-outcome="|{{ p.outcome_type | join: '|' }}|" data-stakes="{{ p.stakes }}" data-tag="|{{ p.tags | join: '|' }}|">
+    <td><a href="{{ p.url | relative_url }}"><strong>{{ B.title | default: B.citation | default: p.bib_id }}</strong></a>
+      <div class="small muted">{% if B.authors %}{{ B.authors | join: ", " }}{% endif %}{% if B.year %} · {{ B.year }}{% endif %}</div></td>
+    <td class="small">{{ p.repository }} · {{ p.paper_status }}<div class="muted">version {{ v.version_date }}</div></td>
+    <td class="small">{{ p.design | join: ", " }}<div class="muted">{{ p.outcome_type | join: ", " }} · {{ p.stakes }}</div></td>
+    <td class="small">{% for l in p.links.claims %}<a href="{{ '/claims/' | relative_url }}#{{ l.ref }}">{{ l.ref }}</a> <span class="muted">({{ l.role }})</span><br>{% endfor %}{% for l in p.links.hypotheses %}<a href="{{ '/hypotheses/' | relative_url }}#{{ l.ref }}">{{ l.ref }}</a> <span class="muted">({{ l.role }})</span><br>{% endfor %}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+<script>
+(function () {
+  var sel = document.querySelectorAll('#paper-filters select');
+  function apply() {
+    var f = {}; sel.forEach(function (s) { f[s.dataset.f] = s.value; });
+    document.querySelectorAll('#paper-list tbody tr').forEach(function (r) {
+      var ok = (!f.outcome || r.dataset.outcome.indexOf('|' + f.outcome + '|') > -1)
+        && (!f.stakes || r.dataset.stakes === f.stakes)
+        && (!f.tag || r.dataset.tag.indexOf('|' + f.tag + '|') > -1);
+      r.hidden = !ok;
+    });
+  }
+  sel.forEach(function (s) { s.addEventListener('change', apply); });
+})();
+</script>
+{% endif %}

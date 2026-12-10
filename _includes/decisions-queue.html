@@ -30,4 +30,6 @@
   {% if q.question_id and linked contains key %}{% assign q_linked = q_linked | push: q %}
   {% else %}{% capture q_s %}{{ q.date | date: '%s' }}{% endcapture %}{% assign age = now_s | minus: q_s | divided_by: 86400 %}{% if age >= 21 %}{% assign q_old = q_old | push: q %}{% endif %}{% endif %}
 {% endif %}{% endfor %}
-{% assign total = pending_claims.size | plus: dives.size | plus: ideas_ready.size | plus: ideas_high.size | plus: ideas_parked_due.size | plus: hyp_review.size | plus: hyp_recs.size | plus: q_linked.size | plus: q_old.size %}
+{% comment %} Paper-note proposals that wait on Utpal (AGENTS.md section 19): only notes that are on the site (checked or published). {% endcomment %}
+{% assign paper_n = 0 %}{% for p in site.papers %}{% for pr in p.proposals %}{% if pr.action == "decision" and pr.status == "waiting" %}{% assign paper_n = paper_n | plus: 1 %}{% endif %}{% endfor %}{% endfor %}
+{% assign total = pending_claims.size | plus: dives.size | plus: ideas_ready.size | plus: ideas_high.size | plus: ideas_parked_due.size | plus: hyp_review.size | plus: hyp_recs.size | plus: q_linked.size | plus: q_old.size | plus: paper_n %}

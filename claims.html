@@ -46,7 +46,7 @@ permalink: /claims/
         <ul>{% for p in ev %}<li>
           {% if p.kind == "briefing" %}<a href="{{ brief_base }}{{ p.ref }}/">{{ p.ref }}</a>
           {% elsif p.kind == "case" %}<a href="{{ case_base }}{{ p.ref }}/">{{ p.ref }}</a>
-          {% elsif p.kind == "evidence" %}{% assign row = E | where: "id", p.ref | first %}{% if row.source %}<a href="{{ row.source }}">{{ p.ref }}</a>{% else %}{{ p.ref }}{% endif %}
+          {% elsif p.kind == "evidence" %}{% assign row = E | where: "id", p.ref | first %}{% if row.source %}<a href="{{ row.source }}">{{ p.ref }}</a>{% else %}{{ p.ref }}{% endif %}{% include paper-note-link.html ref=p.ref %}
           {% else %}<span class="case">{{ p.ref }}</span>{% endif %}
           <span class="muted">({{ p.kind }})</span> {{ p.note }}</li>{% endfor %}</ul>
       </td>

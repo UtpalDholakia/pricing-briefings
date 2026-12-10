@@ -1,0 +1,21 @@
+# Paper candidates (AGENTS.md section 19, Spec J section 4.3): papers that may get a paper note.
+# One entry per paper. Deduplicate by DOI where there is one, otherwise by normalised title.
+# status: candidate / waiting-text / selected / declined / expired / noted. tier: A / B / C.
+# Claude files candidates; ChatGPT and Meta AI suggest them with "Paper candidate:" lines in their briefings.
+- candidate_id: blanchard-2026-ny-disclosure
+  title: '"This Price Was Set by an Algorithm Using Your Personal Data": The Effects of Exposure to Mandated Disclosures About Personalized Pricing'
+  authors: [Simon J. Blanchard]
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808223
+  access_route: uploaded
+  touches:
+  - {kind: hypothesis, ref: algorithm-label-price-inference}
+  - {kind: hypothesis, ref: pledge-reassures-shoppers}
+  - {kind: claim, ref: personal-price-label-worse}
+  - {kind: tracker, ref: ny-algorithmic-pricing-label-2026}
+  tier: A
+  reason: 'Utpal supplied it. First test we have found of New York''s statutory label text, with the Second Circuit appeal pending; bears on three deferred hypotheses and an open claim.'
+  proposed_by: utpal
+  proposed_on: '2026-12-10'
+  expires_on: '2027-03-10'
+  status: selected

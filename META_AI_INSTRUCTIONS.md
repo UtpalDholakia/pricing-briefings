@@ -129,3 +129,7 @@ Add this to Meta AI's daily task: "Before researching, read `_data/hypotheses.ym
 ## Price pulse suggestions
 
 Add this to the daily task: "The price pulse (`_data/pulse/`, AGENTS.md section 18) records fast-moving prices weekly: fast food, groceries, Amazon and fuel. When your briefing finds a promotion, a value-deal launch, a pack-size change, a delivery-app price gap, or a retail event (Black Friday, Prime Day) that bears on a pulse item, add one line per finding: `Pulse suggestion: <series_id or item> — <price, promotion or event, as the source states it> — <source URL> — checked <date>`. To report a pulse route that no longer works, use the same line with what failed. Don't edit `_data/pulse/`; Claude checks and files your suggestions."
+
+## Paper candidates
+
+Add this to the daily task: "Paper notes (`_papers/`, AGENTS.md section 19) are full-text readings of research that could change a claim, a hypothesis or a live tracker case. When your lanes turn up a study or a research report with data and methods (non-Western, consumer-voice, energy, tuition, healthcare and the like) that tests a claim's or hypothesis's stored `test`, or bears on a live tracker case, add one line to Tracker suggestions: `Paper candidate: <title> — <authors or organisation> — <link> — <how the full text can be read> — touches <claim_id, hypothesis_id, question_id or case_id> — tier <A/B/C> — <what decision it could change, and why now>`. Don't edit `_papers/` or `_data/research/paper_candidates.yml`; Claude files candidates."
