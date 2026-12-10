@@ -988,3 +988,13 @@
   - unal-park-one-click-buying-2023
   added: '2026-11-18'
   agent: claude
+- bib_id: blanchard-2026-ny-disclosure
+  citation: 'Blanchard (2026), "This Price Was Set by an Algorithm Using Your Personal Data": The Effects of Exposure to Mandated Disclosures About Personalized Pricing, SSRN working paper 7808223'
+  title: '"This Price Was Set by an Algorithm Using Your Personal Data": The Effects of Exposure to Mandated Disclosures About Personalized Pricing'
+  authors: [Simon J. Blanchard]
+  year: 2026
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808223
+  evidence_ids: [blanchard-label-exit-intent-2026, blanchard-label-own-data-belief-2026, blanchard-label-prices-elsewhere-2026, blanchard-label-fairness-2026, blanchard-no-raise-explanation-2026, blanchard-advance-notice-2026, blanchard-label-wording-components-2026, blanchard-discount-wording-2026]
+  added: '2026-12-10'
+  agent: claude

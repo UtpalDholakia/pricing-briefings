@@ -39,7 +39,7 @@ proposals: []               # {id, kind, ref, action: routine | decision, status
 note_status: draft          # draft / checked / published
 written_by: claude
 written_on: '2026-01-01'
-check: {by: null, on: null, version_checked: null, result: null, corrections: []}
+check: {by: null, checked_on: null, version_checked: null, result: null, corrections: []}
 recheck_after: null
 ---
 

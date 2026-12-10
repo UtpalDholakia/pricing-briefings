@@ -729,13 +729,13 @@
   claim: A "your price is personal" label on a price tag is worse for fairness judgments than hidden variation.
   status: Open
   confidence: Low
-  confidence_note: One labelled case drew comparison and boycott talk; no hidden-variation comparison.
+  confidence_note: 'One labelled case drew comparison and boycott talk; one working paper (Blanchard 2026) finds a forced-to-be-seen label raises stated exits and lowers fairness at a fixed price, while OECD (2021) found disclosures often went unnoticed. No hidden-variation or uniform-price comparison yet.'
   mechanism_codes:
   - personalization-fairness
   - motive-attribution
   test: The same personalised price shown labelled, unlabelled, and uniform, measuring fairness and purchase intention.
   created: '2026-11-17'
-  last_updated: '2026-12-09'
+  last_updated: '2026-12-10'
   evidence_for:
   - kind: tracker
     ref: sony-ps-store-pricing-2026
@@ -752,6 +752,12 @@
   - kind: evidence
     ref: nazari-segmentation-basis-fairness-tehran
     note: 'Context: Tehran survey (n=384) ranks price fences attached to the buyer as least fair and fences attached to product features as fairest; no label manipulation and no purchases, so not a test of this claim. Suggested by Meta AI, 2026-12-08.'
+  - kind: evidence
+    ref: blanchard-label-exit-intent-2026
+    note: 'Partial test: New York''s statutory label vs no label at the same price raised stated intent to go to another retailer in six online studies (e.g. 7.1% to 16.9%); no uniform-price arm, prices not actually personalised, hypothetical. Same source as the fairness row (Blanchard 2026, paper note in _papers/).'
+  - kind: evidence
+    ref: blanchard-label-fairness-2026
+    note: 'Partial test: the same label lowered price-fairness ratings in five studies (exploratory, measured after the choice). Same source as the exit-intent row; counts once.'
   evidence_against:
   - kind: evidence
     ref: oecd-personalised-pricing-disclosure-experiment-2021

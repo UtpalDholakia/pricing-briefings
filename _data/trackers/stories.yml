@@ -421,6 +421,9 @@
   - date: '2026-10-19'
     note: Oral argument; panel seemed skeptical of retailers
     source: https://www.courthousenews.com/retailers-slam-surveillance-pricing-warning-label-in-second-circuit-appeal/
+  - date: '2026-12-10'
+    note: 'New evidence: a working paper (Blanchard, dated Dec 9, 2026) tests the statutory label text in online experiments; seeing it raised stated intent to shop elsewhere and the belief that one''s data raised the price, at a fixed offer. Paper note: /papers/blanchard-2026-ny-disclosure/'
+    source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808223
 - case_id: ticketmaster-drip-ftc-2026
   story: FTC v. Live Nation/Ticketmaster drip pricing
   status: Open

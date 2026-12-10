@@ -11,7 +11,7 @@ layout: default
 <article class="briefing case paper">
   <a class="back" href="{{ '/papers/' | relative_url }}">← All paper notes</a>
   {% if page.note_status != "published" %}
-  <div class="draft-banner"><strong>Note status: {{ page.note_status }}.</strong> {% if page.note_status == "checked" %}Numbers and interpretation checked by {{ page.check.by }} on {{ page.check.on }}. Proposals below wait for Utpal where marked.{% else %}Not yet independently checked.{% endif %}</div>
+  <div class="draft-banner"><strong>Note status: {{ page.note_status }}.</strong> {% if page.note_status == "checked" %}Numbers and interpretation checked by {{ page.check.by }} on {{ page.check.checked_on }}. Proposals below wait for Utpal where marked.{% else %}Not yet independently checked.{% endif %}</div>
   {% endif %}
   <div class="meta"><span class="badge" style="--c: {{ site.agents[page.written_by].color | default: '#666' }}">Paper note · {{ site.agents[page.written_by].name | default: page.written_by }}</span>
     <time datetime="{{ page.written_on }}">{{ page.written_on | date: "%B %-d, %Y" }}</time></div>
@@ -22,7 +22,7 @@ layout: default
     <tr><th>Design</th><td>{{ page.design | join: ", " }}; {{ page.total_analysed_n }} analysed; {{ page.population }}</td></tr>
     <tr><th>Outcomes</th><td>{{ page.outcome_type | join: ", " }} · stakes: {{ page.stakes }}</td></tr>
     <tr><th>Preregistered</th><td>{{ page.preregistered }} · data and code: {{ page.data_code }} · funding and conflicts: {{ page.funding_conflicts }}</td></tr>
-    <tr><th>Check</th><td>{% if page.check.result %}{{ page.check.result }} · {{ page.check.by }} · {{ page.check.on }} · version {{ page.check.version_checked }}{% else %}<span class="muted">pending</span>{% endif %}</td></tr>
+    <tr><th>Check</th><td>{% if page.check.result %}{{ page.check.result }} · {{ page.check.by }} · {{ page.check.checked_on }} · version {{ page.check.version_checked }}{% else %}<span class="muted">pending</span>{% endif %}</td></tr>
     <tr><th>Links checked</th><td>{{ page.links_checked_on }}{% if page.recheck_after %} · next recheck {{ page.recheck_after }}{% endif %}</td></tr>
     {% if page.proposals.size > 0 %}<tr><th>Proposals</th><td>{% for p in page.proposals %}<span class="nowrap"><code>{{ p.id }}</code> <span class="chip{% if p.status == 'done' or p.status == 'accepted' %} yes{% elsif p.status == 'declined' %} no{% endif %}">{{ p.status }}</span>{% if p.action == "decision" %} <span class="muted">(Utpal)</span>{% endif %}</span>{% unless forloop.last %} · {% endunless %}{% endfor %}</td></tr>{% endif %}
   </tbody></table></div>

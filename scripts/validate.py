@@ -1079,7 +1079,7 @@ for path in sorted(glob.glob("_papers/*.md")):
     if chk.get("result") is not None and chk.get("result") not in CHECK_RESULTS:
         err(path, f"check result {chk.get('result')!r} not in {sorted(CHECK_RESULTS)}")
     if status in ("checked", "published"):
-        for k in ("by", "on", "version_checked", "result"):
+        for k in ("by", "checked_on", "version_checked", "result"):
             if not chk.get(k):
                 err(path, f"a {status} note needs check.{k}")
         if chk.get("result") == "open-mismatches":

@@ -995,7 +995,10 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: blanchard-label-exit-intent-2026
+    note: 'Boundary: the statutory label raised stated intent to leave the retailer in six online studies (Blanchard 2026), the direction this predicts; but these are stated intentions in hypothetical orders, not the complaints, opt-outs or purchases the test asks for. Filed from a paper note, not a hunt.'
   evidence_against:
   - kind: evidence
     ref: oecd-personalised-pricing-disclosure-experiment-2021
