@@ -6,6 +6,7 @@ Usage:
     python3 scripts/validate.py --firms    # also print the firm registry report
     python3 scripts/validate.py --hypotheses   # also print the hypothesis hunt report
     python3 scripts/validate.py --gaps     # also print the raw-figure gap report (AGENTS.md 6.5)
+    python3 scripts/validate.py --papers   # also print the paper-notes report (AGENTS.md section 19)
 
 Checks (AGENTS.md sections 2, 6, 8, 10, 11):
   * every YAML file under _data/ parses
@@ -29,6 +30,10 @@ Checks (AGENTS.md sections 2, 6, 8, 10, 11):
     parts, locations resolve; weekly observation files named by ISO week, never in the future, entries for
     registered active series only, observed inside the week, prices and promotions consistent, unit_price
     arithmetic; events; every 'pulse' pointer in claims and hypotheses resolves
+  * paper notes (_papers/, AGENTS.md section 19): front matter vocabularies, bib_id resolves (bibliography, or the
+    candidate queue for drafts), links resolve with a pointer role, proposals well formed, a checked or
+    published note has a complete independent check and an evidence mapping matching the bibliography,
+    body headings in order; candidate queue (_data/research/paper_candidates.yml) vocabularies and duplicates
 Needs only Python 3 and PyYAML.
 """
 import datetime
@@ -186,7 +191,8 @@ records_by_file = {}
 for path, d in data.items():
     if path in ("_data/tags.yml", "_data/mechanisms.yml", "_data/firms.yml", "_data/claims.yml",
                 "_data/hypotheses.yml", "_data/research/bibliography.yml", "_data/decisions.yml",
-                "_data/earnings/companies.yml", "_data/substack/published.yml") \
+                "_data/earnings/companies.yml", "_data/substack/published.yml",
+                "_data/research/paper_candidates.yml") \
             or (path.startswith("_data/pulse/") and path != "_data/pulse/registry.yml"):
         continue
     recs = as_list(d)
@@ -852,6 +858,246 @@ if published is not None:
             if c not in {x.get("idea_slug") for x in as_list(data.get("_data/substack/ideas.yml")) if isinstance(x, dict)}:
                 err(where, f"related_ideas {c!r} is not an idea_slug")
 
+
+# ---------------------------------------------------------------- 6b. paper notes (AGENTS.md section 19, Spec J)
+POINTER_ROLES = {"Direct test", "Partial test", "Boundary", "Context"}
+PAPER_VOCAB = {
+    "repository": {"ssrn", "arxiv", "nber", "journal", "author-site", "institutional-repository", "conference",
+                   "regulator", "research-institute", "other"},
+    "paper_status": {"working-paper", "accepted", "published", "withdrawn", "retracted"},
+    "stakes": {"hypothetical", "incentivized", "real-transactions", "model", "mixed"},
+    "preregistered": {"yes", "partial", "no", "not-applicable"},
+    "data_code": {"public", "on-request", "withheld-in-review", "none", "not-checked"},
+    "funding_conflicts": {"disclosed", "none-disclosed", "not-checked"},
+    "selection_tier": {"A", "B", "C"},
+    "note_status": {"draft", "checked", "published"},
+}
+PAPER_LISTS = {
+    "design": {"lab-experiment", "online-experiment", "field-experiment", "natural-experiment", "audit",
+               "observational", "survey", "qualitative", "structural-model", "computational-simulation",
+               "theory", "review", "meta-analysis"},
+    "outcome_type": {"observed-behaviour", "incentivized-choice", "stated-intention", "stated-attitude-or-belief",
+                     "market-data", "model-output"},
+}
+TEXT_ROUTES = {"repository-download", "uploaded", "author-site", "open-access-journal"}
+PROPOSAL_KINDS = {"evidence-rows", "bibliography", "tracker-update", "new-question", "claim-pointer", "claim-verdict",
+                  "claim-new", "hypothesis-graduation", "hypothesis-status", "hypothesis-new", "testing-slot"}
+PROPOSAL_ACTIONS = {"routine", "decision"}
+PROPOSAL_STATUS = {"waiting", "accepted", "declined", "done"}
+CHECK_RESULTS = {"all-match", "fixed", "open-mismatches"}
+PAPER_HEADINGS = ["In brief", "What they did", "What they found", "Evidence mapping", "Limits",
+                  "How it connects", "Proposals", "Version log"]
+CANDIDATE_STATUS = {"candidate", "waiting-text", "selected", "declined", "expired", "noted"}
+CANDIDATE_BY = {"claude", "chatgpt", "meta", "utpal"}
+CANDIDATE_TOUCH = {"claim", "hypothesis", "question", "tracker"}
+
+bib_by_id = {b.get("bib_id"): b for b in as_list(data.get("_data/research/bibliography.yml")) if isinstance(b, dict)}
+hyp_ids = {h.get("hypothesis_id") for h in as_list(data.get("_data/hypotheses.yml")) if isinstance(h, dict)}
+paper_report = {"recheck": [], "waiting_text": [], "decisions": [], "drafts": []}
+paper_proposal_refs = set()
+
+
+def norm_title(t):
+    return re.sub(r"[^a-z0-9]+", " ", str(t or "").lower()).strip()
+
+
+candidates = data.get("_data/research/paper_candidates.yml")
+candidate_ids = set()
+if candidates is not None:
+    seen_doi, seen_title = set(), set()
+    for i, c in enumerate(as_list(candidates)):
+        if not isinstance(c, dict):
+            err("_data/research/paper_candidates.yml", f"entry {i} is not a mapping")
+            continue
+        cid = c.get("candidate_id")
+        where = f"_data/research/paper_candidates.yml {cid}"
+        if not cid or not SLUG.match(str(cid)):
+            err(where, "candidate_id must be a lowercase slug")
+        if cid in candidate_ids:
+            err(where, "duplicate candidate_id")
+        candidate_ids.add(cid)
+        for k in ("title", "url", "access_route", "reason", "proposed_on", "expires_on"):
+            if not c.get(k):
+                err(where, f"missing {k}")
+        if c.get("status") not in CANDIDATE_STATUS:
+            err(where, f"status {c.get('status')!r} not in {sorted(CANDIDATE_STATUS)}")
+        if c.get("tier") not in PAPER_VOCAB["selection_tier"]:
+            err(where, f"tier {c.get('tier')!r} not in A / B / C")
+        if c.get("proposed_by") not in CANDIDATE_BY:
+            err(where, f"proposed_by {c.get('proposed_by')!r} not in {sorted(CANDIDATE_BY)}")
+        for t in c.get("touches") or []:
+            kind, ref = t.get("kind"), t.get("ref")
+            ok = {"claim": claim_ids, "hypothesis": hyp_ids, "question": question_ids,
+                  "tracker": set(all_case_ids)}.get(kind)
+            if ok is None:
+                err(where, f"touches kind {kind!r} not in {sorted(CANDIDATE_TOUCH)}")
+            elif ref not in ok:
+                err(where, f"touches {kind} {ref!r} does not resolve")
+        doi = str(c.get("doi") or "").lower().strip()
+        if doi:
+            if doi in seen_doi:
+                err(where, f"duplicate DOI {doi}")
+            seen_doi.add(doi)
+        nt = norm_title(c.get("title"))
+        if nt in seen_title:
+            err(where, "duplicate title (normalised)")
+        seen_title.add(nt)
+        if c.get("status") == "waiting-text":
+            paper_report["waiting_text"].append(cid)
+
+
+def row_matches(file_rows, case_id, row):
+    rows = [r for r in file_rows if isinstance(r, dict) and r.get("case_id") == case_id]
+    if not rows:
+        return "no row with that case_id"
+    if row is None:
+        return None if len(rows) == 1 else f"{len(rows)} rows share this case_id: name the row"
+    for r in rows:
+        if any(str(v) == str(row) for v in r.values() if isinstance(v, (str, int, datetime.date))):
+            return None
+    return f"no {case_id} row matches {row!r}"
+
+
+today = datetime.date.today()
+for path in sorted(glob.glob("_papers/*.md")):
+    name = os.path.basename(path)[:-3]
+    if name == "TEMPLATE":
+        continue
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    parts = text.split("---", 2)
+    if not text.startswith("---") or len(parts) < 3:
+        err(path, "no front matter")
+        continue
+    try:
+        fm = yaml.safe_load(parts[1]) or {}
+    except yaml.YAMLError as exc:
+        err(path, f"front matter does not parse: {str(exc).splitlines()[0]}")
+        continue
+    body = parts[2]
+    bid = fm.get("bib_id")
+    status = fm.get("note_status")
+    if bid != name:
+        err(path, f"file name must equal bib_id ({bid!r})")
+    if bid not in bib_by_id:
+        if status in ("checked", "published"):
+            err(path, f"bib_id {bid!r} not in bibliography.yml (required once the note is checked)")
+        elif bid not in candidate_ids:
+            err(path, f"bib_id {bid!r} is in neither bibliography.yml nor paper_candidates.yml")
+    for k, allowed in PAPER_VOCAB.items():
+        if fm.get(k) not in allowed:
+            err(path, f"{k} {fm.get(k)!r} not in {sorted(allowed)}")
+    for k, allowed in PAPER_LISTS.items():
+        v = fm.get(k)
+        if not isinstance(v, list) or not v:
+            err(path, f"{k} must be a non-empty list")
+        else:
+            for x in v:
+                if x not in allowed:
+                    err(path, f"{k} value {x!r} not in {sorted(allowed)}")
+    if fm.get("text_read") != "full":
+        err(path, "text_read must be full: notes are written from the full text only")
+    if fm.get("written_by") not in agents:
+        err(path, "written_by missing or not in _config.yml agents")
+    t = fm.get("tags") or []
+    if not t:
+        err(path, "tags are required")
+    for tag in t:
+        if tag not in tags:
+            err(path, f"tag {tag!r} not in _data/tags.yml")
+    for code in fm.get("mechanism_codes") or []:
+        if code not in mechanisms:
+            err(path, f"mechanism code {code!r} is not in _data/mechanisms.yml")
+    vers = fm.get("versions") or []
+    if not vers:
+        err(path, "versions is empty")
+    for v in vers:
+        for k in ("version_date", "read_on", "text_route", "change"):
+            if not v.get(k):
+                err(path, f"version entry missing {k}")
+        if v.get("text_route") not in TEXT_ROUTES:
+            err(path, f"text_route {v.get('text_route')!r} not in {sorted(TEXT_ROUTES)}")
+        if v.get("text_route") == "uploaded" and not v.get("file_sha256"):
+            err(path, "an uploaded PDF needs file_sha256")
+    rc = as_date(fm.get("recheck_after"))
+    if fm.get("paper_status") in ("working-paper", "accepted") and rc is None:
+        err(path, "working papers need recheck_after")
+    if rc and rc <= today:
+        paper_report["recheck"].append(f"{bid} (due {rc})")
+    # body headings, in order
+    heads = re.findall(r"^## (.+?)\s*$", body, flags=re.M)
+    if heads != PAPER_HEADINGS:
+        err(path, f"body headings must be exactly {PAPER_HEADINGS}; found {heads}")
+    # links
+    links = fm.get("links") or {}
+    if not fm.get("links_checked_on"):
+        err(path, "links_checked_on is missing")
+    for kind, ids in (("claims", claim_ids), ("hypotheses", hyp_ids)):
+        for l in links.get(kind) or []:
+            if l.get("ref") not in ids:
+                err(path, f"{kind} link {l.get('ref')!r} does not resolve")
+            if l.get("role") not in POINTER_ROLES:
+                err(path, f"{kind} link {l.get('ref')!r}: role {l.get('role')!r} not in {sorted(POINTER_ROLES)}")
+    for l in links.get("questions") or []:
+        if l.get("ref") not in question_ids:
+            err(path, f"question link {l.get('ref')!r} does not resolve")
+    for l in links.get("trackers") or []:
+        f = f"_data/trackers/{l.get('file')}.yml"
+        if f not in data:
+            err(path, f"tracker link file {l.get('file')!r} not found in _data/trackers/")
+            continue
+        problem = row_matches(as_list(data[f]), l.get("case_id"), l.get("row"))
+        if problem:
+            err(path, f"tracker link {l.get('file')}:{l.get('case_id')}: {problem}")
+    for b in links.get("related_bib") or []:
+        if b not in bib_by_id:
+            err(path, f"related_bib {b!r} not in bibliography.yml")
+    # proposals
+    seen_p = set()
+    for pr in fm.get("proposals") or []:
+        pid = pr.get("id")
+        if not pid or not SLUG.match(str(pid)):
+            err(path, f"proposal id {pid!r} must be a lowercase slug")
+        if pid in seen_p:
+            err(path, f"duplicate proposal id {pid!r}")
+        seen_p.add(pid)
+        if pr.get("kind") not in PROPOSAL_KINDS:
+            err(path, f"proposal {pid}: kind {pr.get('kind')!r} not in allowed values")
+        if pr.get("action") not in PROPOSAL_ACTIONS:
+            err(path, f"proposal {pid}: action must be routine or decision")
+        if pr.get("status") not in PROPOSAL_STATUS:
+            err(path, f"proposal {pid}: status {pr.get('status')!r} not in {sorted(PROPOSAL_STATUS)}")
+        if pr.get("status") in ("accepted", "declined") and not pr.get("decided_on"):
+            err(path, f"proposal {pid}: decided_on is required once accepted or declined")
+        if not pr.get("ref"):
+            err(path, f"proposal {pid}: ref is missing")
+        paper_proposal_refs.add(f"{bid}#{pid}")
+        if pr.get("action") == "decision" and pr.get("status") == "waiting":
+            paper_report["decisions"].append(f"{bid}#{pid}")
+    # check and publication
+    chk = fm.get("check") or {}
+    if chk.get("result") is not None and chk.get("result") not in CHECK_RESULTS:
+        err(path, f"check result {chk.get('result')!r} not in {sorted(CHECK_RESULTS)}")
+    if status in ("checked", "published"):
+        for k in ("by", "on", "version_checked", "result"):
+            if not chk.get(k):
+                err(path, f"a {status} note needs check.{k}")
+        if chk.get("result") == "open-mismatches":
+            err(path, "a note with open mismatches cannot be checked or published")
+        if chk.get("by") == fm.get("written_by") and "session" not in str(chk.get("by")):
+            warn(path, "check.by equals written_by: name the separate session that checked it")
+    if fm.get("published") is not False and status not in ("checked", "published"):
+        err(path, "a draft note must carry published: false")
+    if status == "draft":
+        paper_report["drafts"].append(bid)
+    # evidence mapping against the bibliography (once checked)
+    if status in ("checked", "published") and bid in bib_by_id:
+        m = re.search(r"^## Evidence mapping\s*$(.*?)^## ", body, flags=re.M | re.S)
+        mapped = set(re.findall(r"^\|\s*`([a-z0-9-]+)`", m.group(1), flags=re.M)) if m else set()
+        listed = set(bib_by_id[bid].get("evidence_ids") or [])
+        if mapped != listed:
+            err(path, f"evidence mapping lists {sorted(mapped)} but bibliography lists {sorted(listed)}")
+
 # ---------------------------------------------------------------- 7. decisions (AGENTS.md section 14)
 DECISION_KINDS = {
     "claim": claim_ids,
@@ -859,9 +1105,10 @@ DECISION_KINDS = {
     "idea": {i.get("idea_slug") for i in as_list(data.get("_data/substack/ideas.yml")) if isinstance(i, dict)},
     "dive": case_slugs,
     "hypothesis": {h.get("hypothesis_id") for h in (hyps or []) if isinstance(h, dict)},
+    "paper": paper_proposal_refs,
 }
 RECOMMENDATIONS = {"Confirm", "Change", "Approve", "Revise", "Promote", "Start", "Park", "Kill", "Keep",
-                   "Mark in progress", "Dead end", "Open slot", "Defer"}
+                   "Mark in progress", "Dead end", "Open slot", "Defer", "Accept", "Decline"}
 decisions = data.get("_data/decisions.yml")
 if decisions is not None:
     open_refs = set()
@@ -909,6 +1156,12 @@ if "--pulse" in sys.argv:
     print("  missing two weeks running:", ", ".join(pulse_report["missing2"]) or "none")
     print("  unavailable three weeks running:", ", ".join(pulse_report["unavailable3"]) or "none")
     print("  shrink events this week:", ", ".join(pulse_report["shrinks"]) or "none")
+if "--papers" in sys.argv:
+    print(f"Paper notes: {len(glob.glob('_papers/*.md')) - 1} notes; drafts awaiting the independent check: "
+          f"{', '.join(paper_report['drafts']) or 'none'}")
+    print("  rechecks due:", ", ".join(paper_report["recheck"]) or "none")
+    print("  candidates waiting for full text:", ", ".join(paper_report["waiting_text"]) or "none")
+    print("  proposals waiting on Utpal:", ", ".join(paper_report["decisions"]) or "none")
 for w in warnings:
     print("WARNING", w)
 for e in errors:

@@ -21,6 +21,7 @@ permalink: /decisions/
   <div class="stat"><span class="big">{{ dives.size | plus: ideas_ready.size | plus: ideas_high.size | plus: ideas_parked_due.size }}</span><span class="lbl">deep dives and pipeline ideas</span></div>
   <div class="stat"><span class="big">{{ q_linked.size | plus: q_old.size }}</span><span class="lbl">questions to tidy</span></div>
   <div class="stat"><span class="big">{{ free_slots }}</span><span class="lbl">free hypothesis slots</span></div>
+  <div class="stat"><span class="big">{{ paper_n }}</span><span class="lbl">paper-note proposals</span></div>
 </div>
 
 {% comment %} ---------------------------------------------------------- 1. claims {% endcomment %}
@@ -103,6 +104,20 @@ permalink: /decisions/
     <thead><tr><th>Question</th><th>Raised</th><th>Your decision</th></tr></thead>
     <tbody>{% for q in q_old %}{% assign rec = D | where: "kind", "question" | where: "ref", q.question_id | first %}{% assign qref = q.question_id | default: q.date %}<tr><td>{{ q.question }}{% if q.question_id %}<div class="small muted">{{ q.question_id }}</div>{% endif %}</td><td class="nowrap small">{{ q.date }}</td>
       <td class="small">{% if rec %}{{ rec.note }}{% endif %}{% include decide.html kind="question" ref=qref title=q.question opts="Keep|Turn into hypothesis|Dead end" star=rec.recommendation %}</td></tr>{% endfor %}</tbody>
+  </table></div>{% endif %}
+</section>
+
+{% comment %} ---------------------------------------------------------- 5. paper proposals {% endcomment %}
+<section class="tracker" id="papers">
+  <h2>5. Paper-note proposals <small class="muted">{{ paper_n }}</small></h2>
+  <p class="muted small">Proposals from checked <a href="{{ '/papers/' | relative_url }}">paper notes</a> that would change what the research base believes: a new or narrower claim, a hypothesis graduating or changing status, a Testing slot. Read the note's "How it connects" and "Proposals" sections first. <strong>Accept</strong> applies the proposal as written (or as your note says), <strong>Decline</strong> leaves things as they are, <strong>Discuss</strong> asks Claude to explain in the next briefing. Routine filing (evidence rows, tracker updates, new questions) doesn't come here.</p>
+  {% if paper_n == 0 %}<p>Nothing waiting.</p>{% else %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Proposal</th><th>Paper</th><th>Your decision</th></tr></thead>
+    <tbody>{% for p in site.papers %}{% assign B = site.data.research.bibliography | where: "bib_id", p.bib_id | first %}{% for pr in p.proposals %}{% if pr.action == "decision" and pr.status == "waiting" %}{% capture pref %}{{ p.bib_id }}#{{ pr.id }}{% endcapture %}
+    <tr><td><a href="{{ p.url | relative_url }}#proposals"><strong>{{ pr.id }}</strong></a><div class="small muted">{{ pr.kind }} · {{ pr.ref }}</div></td>
+      <td class="small">{{ B.title | default: B.citation | default: p.bib_id | truncate: 120 }}</td>
+      <td class="small">{% include decide.html kind="paper" ref=pref title=pr.id opts="Accept|Decline|Discuss" star="" %}</td></tr>{% endif %}{% endfor %}{% endfor %}</tbody>
   </table></div>{% endif %}
 </section>
 

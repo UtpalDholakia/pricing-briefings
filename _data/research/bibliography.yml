@@ -1,6 +1,7 @@
 # Bibliography: one entry per source behind the evidence file. AGENTS.md section 12.
 # The evidence itself (finding, design, boundary) lives in _data/trackers/pricing_evidence.yml; this file only holds the citation and points at the rows (evidence_ids).
 # One source can back several rows (one row per comparison). Context-only sources have evidence_ids: [] and a note.
+# New entries also carry structured title, authors (list), year and doi (null if none); papers with a note in _papers/ must (AGENTS.md section 19).
 - bib_id: duani-barasch-morwitz-2024
   citation: Duani, Barasch & Morwitz (2024), "Demographic Pricing in the Digital Age", *JACR* 9(3)
   url: https://business.columbia.edu/faculty/research/demographic-pricing-digital-age-assessing-fairness-perceptions-algorithmic-versus
