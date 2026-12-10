@@ -866,7 +866,7 @@ PAPER_VOCAB = {
                    "regulator", "research-institute", "other"},
     "paper_status": {"working-paper", "accepted", "published", "withdrawn", "retracted"},
     "stakes": {"hypothetical", "incentivized", "real-transactions", "model", "mixed"},
-    "preregistered": {"yes", "partial", "no", "not-applicable"},
+    "preregistered": {"yes", "partial", "no", "not-stated", "not-applicable"},
     "data_code": {"public", "on-request", "withheld-in-review", "none", "not-checked"},
     "funding_conflicts": {"disclosed", "none-disclosed", "not-checked"},
     "selection_tier": {"A", "B", "C"},

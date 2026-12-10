@@ -22,7 +22,7 @@ stakes: hypothetical        # hypothetical / incentivized / real-transactions / 
 total_analysed_n: null
 population: ''
 country: []                 # ISO alpha-2, lowercase
-preregistered: no           # yes / partial / no / not-applicable
+preregistered: 'no'         # yes / partial / no / not-stated (the paper says nothing either way) / not-applicable
 data_code: not-checked      # public / on-request / withheld-in-review / none / not-checked
 funding_conflicts: not-checked   # disclosed / none-disclosed / not-checked
 selection_tier: A           # A / B / C

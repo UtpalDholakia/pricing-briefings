@@ -998,3 +998,13 @@
   evidence_ids: [blanchard-label-exit-intent-2026, blanchard-label-own-data-belief-2026, blanchard-label-prices-elsewhere-2026, blanchard-label-fairness-2026, blanchard-no-raise-explanation-2026, blanchard-advance-notice-2026, blanchard-label-wording-components-2026, blanchard-discount-wording-2026]
   added: '2026-12-10'
   agent: claude
+- bib_id: fabrizi-2026-within-cart-increases
+  citation: 'Fabrizi, Mehder, Sun, Yılmaz & Zhao (2026), "The Effects of Within-Cart Price Increases on Consumer Behavior: Evidence from Field Experiments", SSRN working paper 7508619'
+  title: 'The Effects of Within-Cart Price Increases on Consumer Behavior: Evidence from Field Experiments'
+  authors: [Domenico Fabrizi, Serkan Mehder, Jiankun Sun, Övünç Yılmaz, Zifeng Zhao]
+  year: 2026
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7508619
+  evidence_ids: [fabrizi-pass-through-purchase-2026, fabrizi-rise-size-cart-value-2026, fabrizi-removal-pathway-2026, fabrizi-later-purchasing-2026, fabrizi-prior-exposure-2026, fabrizi-revision-vs-price-level-2026, fabrizi-selective-absorption-2026]
+  added: '2026-12-10'
+  agent: claude

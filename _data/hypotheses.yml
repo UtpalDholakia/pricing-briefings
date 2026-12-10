@@ -1095,7 +1095,10 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: fabrizi-pass-through-purchase-2026
+    note: 'Boundary: Fabrizi et al. (2026) field experiment: passing a product-price rise on after selection, versus absorbing it, cut new customers'' 48-hour purchase from 45.9% to 35.9%. A product price revised after selection, not a fee; fairness not measured. Filed from a paper note, not a hunt.'
   evidence_against: []
   related_claim: null
   related_questions:
@@ -1252,7 +1255,10 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: fabrizi-revision-vs-price-level-2026
+    note: 'Boundary: Fabrizi et al. (2026) field experiment compares a visible within-cart rise with none, not silent with announced rises. A suggestive decomposition (untestable assumption, rises up to 7.4% of cart value) attributes most of the 48-hour purchase loss to seeing the price revised rather than to the higher price. Reopen condition not met. Filed from a paper note, not a hunt.'
   evidence_against: []
   related_claim: null
   related_questions: []
@@ -1675,7 +1681,10 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: fabrizi-rise-size-cart-value-2026
+    note: 'Context: in Fabrizi et al. (2026), within-cart rises below €1 (about 2.7% of the median cart) showed no detected effect on purchase, and losses grew above that; detection and fairness not measured, so it cannot separate the two explanations. Filed from a paper note, not a hunt.'
   evidence_against: []
   related_claim: null
   related_questions:

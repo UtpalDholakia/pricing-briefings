@@ -35,7 +35,7 @@
   proposed_by: meta
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
-  status: candidate
+  status: noted
 - candidate_id: porat-2026-bargaining-with-algorithms
   title: 'Bargaining with Algorithms: An Experiment on Algorithmic Price Discrimination and Consumer and Data Protection Laws'
   authors: [Haggai Porat]

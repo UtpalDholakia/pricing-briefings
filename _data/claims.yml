@@ -1390,7 +1390,7 @@
   - dual-entitlement
   test: The same rise framed in Japan versus a high-inflation market, measuring backlash; or tolerance tracked across successive Japanese rises.
   created: '2026-11-17'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-10'
   evidence_for:
   - kind: tracker
     ref: japan-food-price-rises-2026
@@ -1407,6 +1407,9 @@
   - kind: evidence
     ref: watanabe-japan-tolerance-survey-2022
     note: 'Share who would keep shopping after a 10% rise: 43% (Aug 2021) to 56% (Apr 2022). Second-hand report of the survey.'
+  - kind: evidence
+    ref: fabrizi-prior-exposure-2026
+    note: 'Boundary: Italian online-pharmacy field experiment (Fabrizi et al. 2026). Recurring customers who had earlier bought through the platform''s own cart rises lost 10.44 pp less conversion when a new rise was passed on (p = .049). The current rise is randomized; past exposure is not, so familiarity and selection cannot be separated. Consistent with tolerance growing with exposure to one explained mechanism; not the stored test. Paper note in _papers/.'
   evidence_against: []
   related_questions:
   - price-rise-tolerance-learned-2026
