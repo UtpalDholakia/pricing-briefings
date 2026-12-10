@@ -52,8 +52,8 @@ proposals:
 - {id: ny-tracker, kind: tracker-update, ref: ny-algorithmic-pricing-label-2026, action: routine, status: done, decided_on: null}
 - {id: ct-tracker, kind: tracker-update, ref: us-surveillance-pricing-laws-2026, action: routine, status: waiting, decided_on: null}
 - {id: discount-wording-question, kind: new-question, ref: discount-wording-disclosure-2026, action: routine, status: done, decided_on: null}
-- {id: graduate-algorithm-label, kind: hypothesis-graduation, ref: algorithm-label-price-inference, action: decision, status: waiting, decided_on: null}
-- {id: pledge-slot, kind: testing-slot, ref: pledge-reassures-shoppers, action: decision, status: waiting, decided_on: null}
+- {id: graduate-algorithm-label, kind: hypothesis-graduation, ref: algorithm-label-price-inference, action: decision, status: waiting, decided_on: null, options: [Keep deferred, Graduate narrow claim, Discuss], recommended: Keep deferred}
+- {id: pledge-slot, kind: testing-slot, ref: pledge-reassures-shoppers, action: decision, status: waiting, decided_on: null, options: [Wait for free slot, Swap in now, Graduate as Contested, Discuss], recommended: Wait for free slot, options_need_note: [Swap in now]}
 note_status: checked
 written_by: claude
 written_on: '2026-12-10'
@@ -301,14 +301,14 @@ Routine (Claude files after the check):
 For Utpal to decide:
 
 - **`graduate-algorithm-label`**: two options.
-  **(a) Don't graduate yet (recommended).** File the rows as partial
+  **(a) Don't graduate yet (recommended; button "Keep deferred").** File the rows as partial
   evidence on `algorithm-label-price-inference` and leave it Deferred.
   The stored test's core arms (label × price level, guessed prices)
   haven't been run, all eight rows count as one source, and the
   price-attractiveness rating (K23) gives no support for the "infer
   the price is higher" half (no detected change, not evidence of
   none).
-  **(b) Graduate a narrow claim, status Open:** "In hypothetical online
+  **(b) Graduate a narrow claim, status Open (button "Graduate narrow claim"):** "In hypothetical online
   grocery orders at a fixed price, participants shown New York's 'set
   by an algorithm using your personal data' label were more likely to
   report that their own data raised this retailer's price (one study)
@@ -319,10 +319,11 @@ For Utpal to decide:
   level, guessed prices) becomes a new Deferred hypothesis with
   `from_claim`.
 - **`pledge-slot`**: Testing is full (20 of 20), and this hypothesis is
-  already first in line for the next free slot. Options: (a) file Study
-  2A as boundary evidence, and the hypothesis takes the next free slot
-  as already decided (default); (b) swap it in now for a Testing
-  hypothesis you name; (c) graduate it as Contested. Option (c) isn't
+  already first in line for the next free slot. Options: (a) "Wait for
+  free slot": file Study 2A as boundary evidence, and the hypothesis
+  takes the next free slot as already decided (default); (b) "Swap in
+  now": swap it in now for a Testing hypothesis you name in the note;
+  (c) "Graduate as Contested". Option (c) isn't
   recommended, because the stored test (a no-personalisation pledge,
   trust, prior-knowledge split) hasn't been run.
 

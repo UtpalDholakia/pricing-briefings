@@ -286,7 +286,7 @@ Everything waiting on Utpal, in one place: https://utpaldholakia.github.io/prici
 | `idea` | Start / Lower priority / Park / Kill / Published | `outlining` / `priority: Medium` / `parked` with `revisit_date` 3 months out / `dead` with reason / `published` with the URL from the note (section 10) |
 | `hypothesis` | Open slot / Leave deferred / Keep hunting / Defer / Mark dead | follow section 13, with a `history` entry for any status change |
 | `question` | Mark in progress / Keep open / Keep / Dead end / Turn into hypothesis | `status: In progress` / no change / no change / `status: Dead end` / file a hypothesis if a test can be stated (otherwise say why in the comment) and mark the question `In progress` |
-| `paper` | Accept / Decline | apply the proposal as the note describes it (or as Utpal's note changes it), following sections 12 and 13, and set the proposal's `status: accepted` and `decided_on` in the note, then `done` once filed / set `status: declined` and `decided_on`; the note body is not rewritten |
+| `paper` | Accept / Decline, or one of the proposal's own `options` | apply the proposal (or the chosen option) as the note describes it (or as Utpal's note changes it), following sections 12 and 13, and set the proposal's `status: accepted` and `decided_on` in the note, then `done` once filed / set `status: declined` and `decided_on`; the note body is not rewritten |
 | any | Discuss | no change; explain the item in that day's briefing |
 
   Then add or update the item's row in `_data/decisions.yml`: `decided` (today), `decision` (the choice, plus the note if any) and, for an item that had no recommendation, a new row with `recommendation: null`. Validate and commit, then comment on the issue with what was applied (one line per item, plus anything that could not be applied and why) and close it. The row stays as the record; never delete one.
@@ -405,7 +405,7 @@ The bibliography says what a source is and the evidence file records each compar
 
 - Each proposal has an `id`, a `kind`, a `ref`, an `action` and a `status` (`waiting` / `accepted` / `declined` / `done`).
 - `action: routine` (bibliography entry, evidence rows, a dated tracker update backed by a cited source, a new question at default priority, a pointer that changes no status): Claude files it after the check and marks it `done`.
-- `action: decision` (claim wording or verdict, new claims, hypothesis graduation, reopening or death, Testing-slot changes): it appears on the Decisions page (section 14) as `paper` `<bib_id>#<id>`, once the note is on the site, and waits for Utpal.
+- `action: decision` (claim wording or verdict, new claims, hypothesis graduation, reopening or death, Testing-slot changes): it appears on the Decisions page (section 14) as `paper` `<bib_id>#<id>`, once the note is on the site, and waits for Utpal. A decision proposal that offers alternatives lists them in `options` (ending with `Discuss`), names one as `recommended`, and may list in `options_need_note` the options that need a note (for example, which hypothesis to swap out); otherwise the choices are Accept / Decline / Discuss.
 - A note never asserts a legal or tracker fact that no tracker row records with a source: it attributes the fact to the paper until a routine tracker update has verified it.
 
 ### 19.5 Choosing papers

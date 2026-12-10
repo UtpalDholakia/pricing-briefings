@@ -36,6 +36,7 @@ links:
 mechanism_codes: []
 tags: ["Academic research"]
 proposals: []               # {id, kind, ref, action: routine | decision, status: waiting | accepted | declined | done, decided_on}
+                            # decision proposals with alternatives add options: [..., Discuss], recommended: <one of them>, and optionally options_need_note: [...]
 note_status: draft          # draft / checked / published
 written_by: claude
 written_on: '2026-01-01'

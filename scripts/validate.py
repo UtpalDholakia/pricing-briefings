@@ -1071,6 +1071,18 @@ for path in sorted(glob.glob("_papers/*.md")):
             err(path, f"proposal {pid}: decided_on is required once accepted or declined")
         if not pr.get("ref"):
             err(path, f"proposal {pid}: ref is missing")
+        opts = pr.get("options")
+        if opts is not None:
+            if not isinstance(opts, list) or not all(isinstance(o, str) and o and "|" not in o for o in opts):
+                err(path, f"proposal {pid}: options must be a list of non-empty strings without '|'")
+            elif pr.get("action") != "decision":
+                err(path, f"proposal {pid}: only decision proposals take options")
+            else:
+                if pr.get("recommended") is not None and pr.get("recommended") not in opts:
+                    err(path, f"proposal {pid}: recommended {pr.get('recommended')!r} is not one of its options")
+                for o in pr.get("options_need_note") or []:
+                    if o not in opts:
+                        err(path, f"proposal {pid}: options_need_note {o!r} is not one of its options")
         paper_proposal_refs.add(f"{bid}#{pid}")
         if pr.get("action") == "decision" and pr.get("status") == "waiting":
             paper_report["decisions"].append(f"{bid}#{pid}")
