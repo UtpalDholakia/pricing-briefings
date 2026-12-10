@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  {% if page.collection == "papers" %}{% assign pb = site.data.research.bibliography | where: "bib_id", page.bib_id | first %}{% assign tab_title = pb.title | default: page.title | truncate: 90 %}{% else %}{% assign tab_title = page.title %}{% endif %}
+  <title>{% if tab_title %}{{ tab_title }} · {% endif %}{{ site.title }}</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="{{ site.brand.logo }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
