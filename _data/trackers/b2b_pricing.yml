@@ -2,6 +2,32 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: cloudflare-r2-storage-2027
+  related_case_id: null
+  mechanism_codes: [partitioned-pricing, price-change-communication]
+  date: '2026-12-08'
+  firm: Cloudflare
+  product: R2 object storage, Standard storage class
+  change: 'Standard storage rises from $0.015 to $0.0185 per GB-month; Infrequent Access storage and Class A and B operations unchanged; egress stays free. New pay-as-you-go accounts pay the new rate from Jan 1, 2027; existing pay-as-you-go accounts reportedly from Mar 15, 2027; contract customers keep current rates until renewal. Cloudflare cites rising global hardware costs and frames the rise as what keeps egress free'
+  old_price: '$0.015 per GB-month (Standard storage, list)'
+  new_price: '$0.0185 per GB-month (Standard storage, list)'
+  price_before: 0.015
+  price_after: 0.0185
+  currency: USD
+  price_basis: 'Standard storage, per GB-month, list price'
+  effective: '2027-01-01'
+  announced: '2026-12-08'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 23.3
+  source: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+  related_source: https://appdevelopermagazine.com/cloudflare-r2-pricing-rises-in-2027/
+  digest: '2026-12-09'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network); Cloudflare''s changelog was not opened. Rates and the free-egress framing confirmed in search-indexed text of Cloudflare''s changelog post on X and several trade reports (App Developer Magazine, MLQ, Indie Hackers); the Mar 15 date for existing accounts appears in some reports and as "March" in others.'
+  last_checked: '2026-12-10'
+  follow_up_date: '2027-01-09'
 - case_id: wisprflow-seat-split-2026
   related_case_id: null
   mechanism_codes: [context-effects, impatience-self-selection]

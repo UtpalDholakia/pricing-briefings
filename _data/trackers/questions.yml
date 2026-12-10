@@ -1,5 +1,23 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-10'
+  question_id: zero-platform-take-channel-fee-2026
+  question: 'When a platform takes 0% of creator subscription revenue but the app store takes up to 30% of in-app purchases, do creators set different prices by channel, steer fans to the web, or absorb the fee?'
+  context: 'Instagram creator subscriptions (Meta AI, 2026-12-09, citing nsouly.com); bears on partitioned pricing and on who is seen to own a fee. Not verified on Meta''s own pages'
+  digest: '2026-12-09'
+  agent: meta
+  status: Open
+  priority: Medium
+  answered_by: null
+- date: '2026-12-10'
+  question_id: removed-volume-discount-top-up-size-2026
+  question: 'When an AI vendor replaces discounted credit packs with flat-rate expiring top-ups, do buyers top up in smaller amounts more often, and does total spend per buyer rise or fall?'
+  context: 'Replit (ai_product_pricing.yml, replit-topups-2026) and Krea (krea-compute-packs-2026) both removed volume-discounted packs in November 2026; bears on claim credits-obscure-true-price and hypothesis expiring-credit-valuation'
+  digest: '2026-12-10'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-09'
   question_id: averaged-commission-cap-trip-mix-2026
   question: 'When a commission cap applies to a weekly or monthly average instead of each trip, do platforms charge more on some trips (for example short pickups) and change which trips drivers accept?'

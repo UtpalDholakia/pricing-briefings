@@ -1,5 +1,20 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: whatsapp-rate-card-2027
+  mechanism_codes: [reference-price]
+  date: '2026-12-09'
+  country: India
+  language: English (Indian trade press)
+  firm_or_place: Meta (WhatsApp Business Platform rate cards)
+  change: 'From Jan 1, 2027 Meta aligns its USD and INR rate cards: the USD price for messages to India comes down to match the rupee price (lowering marketing costs for dollar-billed senders messaging India), and rupee prices for other countries rise to match their dollar prices. The INR marketing rate for India is reported unchanged at about ₹0.8631 a message'
+  context: 'Meta changes WhatsApp rates only on Jan 1, Apr 1, Jul 1 and Oct 1 with at least a month''s notice; the October 2026 card added a charge of about ₹0.115 per delivered service and utility message in India. A currency-of-billing price difference, not a change in what Indian businesses pay at home'
+  source: https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/
+  related_source: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+  digest: '2026-12-09'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network). The direction of the change is confirmed in search-indexed text of ChatMaxima; Meta''s own January 2027 India figures were not found, so Meta AI''s numbers (USD $0.0118 to $0.0090; UAE marketing ₹4.2114 to ₹5.5279, about +31%) are not recorded.'
+  last_checked: '2026-12-10'
+  follow_up_date: '2027-01-09'
 - case_id: grab-malaysia-service-fee-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-11-27'
@@ -176,8 +191,10 @@
   digest: '2026-11-25'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The legal context is from general knowledge of Norway''s before-price rules and was not re-read today.'
-  last_checked: '2026-11-25'
-  follow_up_date: '2026-12-10'
+  last_checked: '2026-12-10'
+  follow_up_date: null
+  follow_up_source: https://kommunikasjon.ntb.no/pressemelding/19155076/butikkene-rydder-opp-kraftige-prisokninger-for-black-week-nesten-halvert?lang=no
+  follow_up_note: '2026-12-10 follow-up: Prisjakt''s post-season release (about 2.3 million campaign prices) says only one in 30 Black Week offers had been sharply inflated beforehand, against one in 15 last year; about 145,000 prices were raised (about 118,000 last year) with an average rise of 16% (22% last year). Prisjakt changed its method this year (rises within 30 days and 31-60 days before the sale), so the year-on-year comparison is uncertain, and Godpris''s figures point the other way. No Forbrukertilsynet action on Black Week 2026 found. Season over; resolved.'
 - case_id: dangote-petrol-nov-2026
   mechanism_codes: [reference-price, motive-attribution]
   date: '2026-11-20'

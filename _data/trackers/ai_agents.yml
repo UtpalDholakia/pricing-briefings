@@ -81,8 +81,10 @@
   digest: '2026-11-27'
   agent: meta
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Headline forecast figures confirmed in search text of Salesforce''s page and Agile Brand Guide. The survey shares in Meta AI''s suggestion (31% tried a personal agent, 8% had one buy, 73% won''t give card details) were not found and are not recorded. "Influenced" is Salesforce''s own definition; vendor forecast.'
-  last_checked: '2026-11-28'
-  follow_up_date: '2026-12-10'
+  last_checked: '2026-12-10'
+  follow_up_date: null
+  follow_up_note: '2026-12-10 follow-up: Salesforce''s Dec 3 results release reports $352.4 billion in global online Cyber Week sales (up 4.7%; forecast $357 billion) and $77.5 billion influenced by AI and agents (forecast $75.8 billion), nearly $1 in $4; AI referral traffic up 93% and non-human traffic nearly one third of brand-site visits; AI-powered shoppers spent 27% more at checkout. Company-reported, blended first- and third-party data with market assumptions; read from search-indexed text. Forecast and actual AI-traffic metrics are defined differently and are not compared. Resolved; no further follow-up.'
+  follow_up_source: https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/
 - case_id: visa-holiday-ai-trust-2026
   mechanism_codes: [algorithm-attribution, pain-of-paying]
   date: '2026-11'

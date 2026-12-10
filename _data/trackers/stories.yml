@@ -1,5 +1,24 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: defector-price-rise-2026
+  story: 'Defector, a worker-owned subscription sports and culture site, raises its subscription price for the first time since its 2020 launch'
+  status: Open
+  started: '2026-09'
+  next_milestone: 'Next annual report (about December 2027), or an earlier update on renewals at the new price'
+  milestone_date: null
+  why_it_matters: 'A rare public account of a long price freeze ending, by a seller whose loyal cohort was asked to pay more; tests how a held reference price shapes response to a first rise'
+  last_checked: '2026-12-10'
+  follow_up_date: '2027-03-10'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-08'
+    note: 'Year Six annual report: the September 2026 price increase was the first since launch; Defector skipped its usual summer sale, normally its best promotion of the year, to keep the increase simpler to run and to communicate. Meta AI reports modelled elasticity of -0.4 to -0.6 against about -0.2 to -0.3 observed in early loyal cohorts and old prices of $8/$12; those figures were not seen in the indexed text and are not confirmed'
+    source: https://defector.com/defector-annual-report-year-six
+  digest: '2026-12-09'
+  agent: meta
+  mechanism_codes: [reference-price, price-change-communication]
+  verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network); the report was read only in search-indexed excerpts, which confirm the September rise and the skipped summer sale but not the elasticity estimates, the new prices or subscriber numbers.'
 - case_id: woolworths-prices-dropped-2026
   mechanism_codes: [reference-price, transaction-utility]
   story: 'ACCC cases against Australia''s two big supermarkets over discounts taken from briefly raised ''was'' prices (Coles Down Down, Woolworths Prices Dropped)'
@@ -370,11 +389,14 @@
   next_milestone: NYC mayor's signature on Int. 891-A; Michigan Senate committee (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Carve-outs define which price differences lawmakers think are fair (see Pricing laws tracker)
-  last_checked: '2026-11-15'
+  last_checked: '2026-12-10'
   follow_up_date: '2026-12-15'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-11-24'
+    note: 'Consumer Reports investigation: Amazon, DoorDash, Instacart and trade groups spent millions lobbying against personalized-pricing bans and narrowed or defeated bills in California, Colorado and Maryland; nearly every fight turned on discounts, with industry arguing bans would end loyalty deals. DoorDash, Instacart and Uber denied using personal data to set prices while acknowledging they use it to personalize discounts. CR objects to bans that cover only higher prices, and to loyalty, membership and subscription carve-outs. Read from search-indexed text; full article not opened'
+    source: https://www.consumerreports.org/money/prices-price-comparison/how-companies-fight-personalized-price-bans-and-often-win-a1191592981/
   - date: '2026-10-01'
     note: Maryland food-retail ban takes effect
     source: https://datamatters.sidley.com/2026/10/27/from-disclosures-to-prohibitions-the-new-legal-landscape-on-the-use-of-consumer-data-for-personalized-pricing/

@@ -328,11 +328,17 @@
   outcome: Held
   outcome_note: Increase kept, with a public apology; iconic ¥100 wine price held
   outcome_date: null
-  magnitude_pct: null
+  price_before: 300
+  price_after: 320
+  currency: JPY
+  price_basis: menu price, Milano-style Doria (the 20-yen rise); menu average rise 6% from Oct 29, 10% at 24 urban and leisure-area stores
+  magnitude_pct: 6.7
   source: https://www.malaymail.com/news/money/2026/11/09/in-japan-raising-prices-isnt-just-business-its-something-to-apologise-for/242444
   digest: '2026-11-10'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-10'
+  last_checked: '2026-12-10'
+  follow_up_date: '2027-01-09'
+  follow_up_source: https://www.ryutsuu.biz/strategy/s101481.html
+  verification_note: '2026-12-10 follow-up: no further price move, reversal or post-rise customer-count data found (Japanese and English searches; read from search-indexed text). Raw figures added from Ryutsuu News (Doria 300 to 320 yen; lunch, morning menu and house wine held). Next check: November monthly sales figures.'
 - case_id: starlink-congestion-2026
   date: '2026-11-07'
   firm: Starlink

@@ -1,5 +1,23 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: replit-topups-2026
+  mechanism_codes: [mental-accounting, usage-anxiety, reference-price]
+  date: '2026-11-16'
+  kind: AI product pricing
+  title: Replit replaces discounted credit packs with undiscounted one-time top-ups that expire after six months
+  who: Replit (AI app builder; Core and Pro plans)
+  finding: 'Between the Nov 2 and Nov 16, 2026 captures of Replit''s pricing and billing pages, discounted credit packs (four sizes, larger packs cheaper per credit) were replaced by one-time top-ups that expire six months after purchase, do not renew and do not roll over; the top-up wording carries no volume discount. Plans reported at Core $20 a month (with $20 of usage) and Pro $100 a month (with $100 of credits). Replit''s own documentation is inconsistent: the main Managing Your Spend page still describes discounted packs, a mirror describes top-ups'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  magnitude_note: 'The per-credit price change depends on pack size and was not stated; the removed volume discount is not quantified in the sources read'
+  source: https://www.usagepricing.com/blueprint/activity/replit-ai-2026-11-16-credit-packs-become-top-ups
+  related_source: https://docs.repl.it/billing/managing-spend
+  digest: '2026-12-10'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of UsagePricing''s capture and two versions of Replit''s billing documentation, which disagree. The six-month expiry may predate the change (one doc version gives it for the old packs too), so the confirmed change is the loss of the volume discount and the switch to top-ups. Replit''s pricing page not read.'
+  last_checked: '2026-12-10'
+  follow_up_date: '2027-01-09'
 - case_id: openai-dots-plus-2026
   mechanism_codes: [usage-anxiety, subscription-inertia, reference-price]
   date: '2026-12-02'

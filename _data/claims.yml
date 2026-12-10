@@ -205,11 +205,14 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-10'
   evidence_for:
   - kind: tracker
     ref: qawolf-run-credits-2026
     note: 'Context: a testing vendor reportedly raises the credits charged per mobile or desktop run from 2 to 3 while its credit price stays put, a 50% rise in run price that never appears as a price change. An instance (unconfirmed on the vendor page), not a test of whether buyers notice.'
+  - kind: tracker
+    ref: replit-topups-2026
+    note: 'Context: a second AI vendor in November 2026 replaces volume-discounted credit packs with flat-rate one-time top-ups that expire after six months, so a larger purchase no longer buys cheaper credits. An instance, not a test of whether buyers misjudge spend.'
   - kind: tracker
     ref: krea-compute-packs-2026
     note: 'Context: an AI vendor drops fixed credit packs that showed struck-through list prices and 20-29% volume discounts for a free-form top-up slider, so the buyer no longer sees a reference price per unit at purchase. An instance, not a test of whether buyers misjudge spend.'
@@ -1199,7 +1202,7 @@
   - transaction-utility
   test: Repeat the price-history measurement in a second market and a second year.
   created: '2026-11-17'
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-10'
   evidence_for:
   - kind: tracker
     ref: shoprime-black-friday-index-2026
@@ -1213,6 +1216,9 @@
   - kind: evidence
     ref: decodo-pre-black-friday-hikes-2026
     note: 'Context (vendor data, US 2026): about 1 in 8 products, and 1 in 3 electronics, rose in price between early September and late October; for 2025, 6 in 10 marked-up products were no cheaper on Black Friday than in September. A share of marked-up products, not of advertised deals, so not counted on A or B.'
+  - kind: tracker
+    ref: norway-black-week-preraise-2026
+    note: 'Context (vendor data, Norway 2026, follow-up): Prisjakt''s post-season analysis of about 2.3 million campaign prices found one in 30 Black Week offers sharply inflated beforehand (one in 15 in 2025), about 145,000 prices raised with an average rise of 16%; the method changed this year. A share of offers with an inflated reference, not a comparison with the product''s own low, so not counted on A or B.'
   - kind: evidence
     ref: godpris-norway-black-week-2026
     note: 'Context (vendor data, Norway 2026): early in Black Week, 29% of about 1,000 popular products were still at least 5% dearer than in early September and about 23% at least 5% cheaper. A share of tracked products, measured before most offers, not of advertised deals, so not counted on A or B.'
