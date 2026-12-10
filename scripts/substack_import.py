@@ -4,6 +4,7 @@
 Two sources, one output:
 
     python3 scripts/substack_import.py --export /path/to/unzipped-export   # Substack export (all posts, full text)
+    python3 scripts/substack_import.py --feed-file feed.xml               # saved copy of the RSS feed (free posts: full text)
     python3 scripts/substack_import.py --add --title "..." --date YYYY-MM-DD --url URL [--subtitle "..."] [--paid]
                                                                            # record a new piece seen on the public archive page
     python3 scripts/substack_import.py --feed                              # the public RSS feed (Substack currently refuses
@@ -180,9 +181,12 @@ def from_export(d):
     return n
 
 
-def from_feed():
-    req = urllib.request.Request(f"{BASE}/feed", headers={"User-Agent": "pricing-briefings-archive/1.0"})
-    root = ET.fromstring(urllib.request.urlopen(req, timeout=60).read())
+def from_feed(path=None):
+    if path:  # a copy of the feed saved from a browser (Substack refuses some servers)
+        root = ET.fromstring(open(path, "rb").read())
+    else:
+        req = urllib.request.Request(f"{BASE}/feed", headers={"User-Agent": "pricing-briefings-archive/1.0"})
+        root = ET.fromstring(urllib.request.urlopen(req, timeout=60).read())
     ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
     n = 0
     for it in root.iter("item"):
@@ -258,14 +262,15 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export", help="folder of an unzipped Substack export")
     ap.add_argument("--feed", action="store_true", help="import new posts from the public RSS feed")
+    ap.add_argument("--feed-file", help="import from a saved copy of the RSS feed (free posts get full text)")
     ap.add_argument("--add", action="store_true", help="record one new piece seen on the public archive page")
     ap.add_argument("--title"); ap.add_argument("--date"); ap.add_argument("--url")
     ap.add_argument("--subtitle", default=""); ap.add_argument("--paid", action="store_true")
     a = ap.parse_args()
     if a.export:
         written = from_export(a.export)
-    elif a.feed:
-        written = from_feed()
+    elif a.feed or a.feed_file:
+        written = from_feed(a.feed_file)
     elif a.add:
         if not (a.title and a.date and a.url):
             ap.error("--add needs --title, --date and --url")
