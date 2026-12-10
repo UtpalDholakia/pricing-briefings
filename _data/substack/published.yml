@@ -10,22 +10,22 @@
   kind: essay
   themes:
   - Price transparency
-  word_count: 51
-  full_text: false
+  word_count: 6069
+  full_text: true
   file: substack/posts/2026-12-05-unpacking-the-nuances-of-the-consumers.md
   preview: false
   version_of: null
 - slug: what-counts-as-an-authentic-black
   title: What Counts as an Authentic Black Friday Deal?
-  subtitle: Unpacking the Nuances Behind Retailers’ Black Friday Pricing Claims
+  subtitle: Working out whether a Black Friday offer is actually a deal is tricky these days; the answer depends on the comparison frame used and the observer’s bias.
   date: '2026-11-28'
   url: https://thepricingconundrum.substack.com/p/what-counts-as-an-authentic-black
   audience: free
   kind: essay
   themes:
   - Promotions
-  word_count: 31
-  full_text: false
+  word_count: 5208
+  full_text: true
   file: substack/posts/2026-11-28-what-counts-as-an-authentic-black.md
   preview: false
   version_of: null

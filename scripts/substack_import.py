@@ -17,7 +17,7 @@ Drafts, unpublished posts and the subscriber list are never imported.
 
 Needs: pandoc, beautifulsoup4, pyyaml.
 """
-import argparse, csv, json, os, re, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
+import argparse, csv, html as htmlmod, json, os, re, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 import yaml
 from bs4 import BeautifulSoup
@@ -197,7 +197,8 @@ def from_feed(path=None):
         html = it.findtext("content:encoded", default="", namespaces=ns)
         date = datetime.strptime(it.findtext("pubDate"), "%a, %d %b %Y %H:%M:%S %Z").replace(tzinfo=timezone.utc)
         paid = bool(re.search(r"paywall|This post is for paid subscribers", html, re.I))
-        meta = {"title": (it.findtext("title") or "").strip(), "subtitle": (it.findtext("description") or "").strip(),
+        meta = {"title": htmlmod.unescape((it.findtext("title") or "").strip()),
+                "subtitle": htmlmod.unescape((it.findtext("description") or "").strip()),
                 "date": date.strftime("%Y-%m-%d"), "slug": m.group(1), "url": f"{BASE}/p/{m.group(1)}",
                 "audience": "paid" if paid else "free", "post_id": None}
         n += write_post(meta, html_to_md(html), "feed")
