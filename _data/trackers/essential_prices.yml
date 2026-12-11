@@ -1,5 +1,53 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: doss-switching-thresholds-2026
+  mechanism_codes: [reference-price, dual-entitlement]
+  date: '2026-04'
+  sector: Food
+  firm_or_place: United States (retail ground coffee, as reported by DOSS)
+  change: 'Ground coffee up 31% year on year, from $7.22 to $9.46 a pound (April 2025 to April 2026); DOSS calls it the steepest consumer-goods price move of 2026, against headline CPI of 3.8%'
+  price_before: 7.22
+  price_after: 9.46
+  currency: USD
+  price_basis: 'Average retail price of ground coffee, per pound, as reported by DOSS (April 2025 vs April 2026)'
+  magnitude_pct: 31.0
+  magnitude_note: 'Computed from DOSS''s two figures. DOSS does not name its series; the BLS average price for April 2026 was $9.72 a pound, up 29% on the year (Daily Coffee News), so the DOSS level is lower than BLS. See also us-coffee-retail-passthrough-2026'
+  who_pays: Coffee buyers at retail
+  explanation: null
+  reaction: 'Context for DOSS''s survey on brand switching (pricing_evidence doss-switching-thresholds-2026)'
+  outcome: Ongoing
+  outcome_note: 'BLS series has since eased (see us-coffee-retail-passthrough-2026)'
+  source: https://www.doss.com/research/inflation-breaking-american-brand-loyalty
+  related_source: https://dailycoffeenews.com/2026/05/15/u-s-grocery-coffee-prices-hit-all-time-average-high-in-april/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-05-22 issue; the audit read the DOSS report). Figures confirmed in search-indexed text of DOSS''s report; the BLS comparison from Daily Coffee News (search text). DOSS''s underlying data source was not identified.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: doss-switching-thresholds-2026
+  mechanism_codes: [reference-price]
+  date: '2026-04'
+  sector: Food
+  firm_or_place: United States (retail soda, as reported by DOSS)
+  change: 'A 12-pack of soda cans averages $9.79, up 8% on the year and 89% since 2020 ($5.18); DOSS says soda is the grocery item shoppers most often cite as feeling expensive'
+  price_before: 5.18
+  price_after: 9.79
+  currency: USD
+  price_basis: 'Average price of a 12-pack of soda cans as reported by DOSS (2020 vs spring 2026)'
+  magnitude_pct: 89.0
+  magnitude_note: 'Cumulative since 2020, computed from DOSS''s two figures; the 8% year-on-year rise has no stated base. Series and month not named by DOSS'
+  who_pays: Soft-drink buyers at retail
+  explanation: null
+  reaction: 'Most-cited feels-expensive item in DOSS''s survey of 1,010 adults'
+  outcome: Ongoing
+  outcome_note: null
+  source: https://www.doss.com/research/inflation-breaking-american-brand-loyalty
+  related_source: https://careers.doss.com/research/inflation-breaking-american-brand-loyalty
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-05-22 issue). Figures confirmed in search-indexed text of DOSS''s report (careers.doss.com mirror); DOSS''s data source and the exact months were not identified, so treat as a vendor-reported series.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
 - case_id: nepra-fuel-adjustment-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-12-06'

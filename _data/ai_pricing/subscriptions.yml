@@ -62,3 +62,35 @@
   source_checked: '2026-12-01'
   case_id: anthropic-claude-plans-2026
   verification_note: Read directly from claude.com/pricing on 2026-12-01. Launch date of the Ultra tier not shown on the page and not logged. Prices exclude tax.
+- provider: Anthropic
+  provider_slug: anthropic
+  product: Claude Team (Standard seat)
+  product_slug: claude-team-standard
+  mechanism: per-seat
+  price_monthly_usd: 25
+  price_annual_usd: 240
+  allowance: More usage than Pro; team shares up to $500 a month in pooled API credits
+  allowance_note: 'Page: Standard seat "All Claude features, plus more usage than Pro", $20 per seat a month billed annually ($240 a year) or $25 billed monthly; Team plan for 2 to 150 seats; "Up to $500 per month in pooled API credits" (footnote text not captured). No usage multiple and no per-seat credit amount stated on the page. API credits first seen on the page Oct 15, 2026 (see price_changes.yml, lab-api-credits-bundled-2026).'
+  allowance_previous: null
+  allowance_changed: null
+  unit: USD per seat per month
+  source: https://claude.com/pricing
+  source_checked: '2026-12-11'
+  case_id: anthropic-claude-plans-2026
+  verification_note: Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax.
+- provider: Anthropic
+  provider_slug: anthropic
+  product: Claude Team (Premium seat)
+  product_slug: claude-team-premium
+  mechanism: per-seat
+  price_monthly_usd: 125
+  price_annual_usd: 1200
+  allowance: 5x the usage of a Standard seat; team shares up to $500 a month in pooled API credits
+  allowance_note: 'Page: Premium seat "5x more usage than standard seats", $100 per seat a month billed annually ($1,200 a year) or $125 billed monthly; same pooled API credit line as the Standard seat. Per-5-hour and weekly multiples not stated.'
+  allowance_previous: null
+  allowance_changed: null
+  unit: USD per seat per month
+  source: https://claude.com/pricing
+  source_checked: '2026-12-11'
+  case_id: anthropic-claude-plans-2026
+  verification_note: Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax.

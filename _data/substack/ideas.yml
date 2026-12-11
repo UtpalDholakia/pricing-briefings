@@ -1,6 +1,115 @@
 # Substack pipeline for The Pricing Conundrum. Newest first by created.
 # status: idea / outlining / drafting / ready / published / parked / dead. priority: High / Medium / Low (Utpal sets High).
 # 'published' only with a real Substack URL. Never delete a dead idea; give the reason in notes. See AGENTS.md section 10.
+- created: '2026-12-11'
+  idea: 'SaaS shrinkflation: when software cuts what a plan includes instead of raising its price'
+  idea_slug: saas-shrinkflation
+  theme: B2B pricing
+  source_type: utpal
+  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
+  question: 'Do software firms cut included allowances, credits and free tiers at an unchanged price the way packaged-goods firms cut ounces, and do buyers notice less than they would notice a price rise?'
+  question_ref: null
+  case_ids:
+  - apollo-credit-cut-2023
+  - softr-free-credits-2026
+  - relay-credits-2026
+  - dropbox-allowance-cut-2025
+  - asana-free-users-2025
+  - canva-free-ai-2026
+  - posthog-free-ai-2026
+  - synthesia-assets-2026
+  - veed-credit-cut-2026
+  - descript-bonus-credits-2026
+  - n8n-credit-unit-2026
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on What Consumers Get Wrong About Shrinkflation (Jul 18, 2023, https://thepricingconundrum.substack.com/p/what-consumers-get-wrong-about-shrinkflation) and Why Shrinkflation Works So Well (Nov 17, 2023, https://thepricingconundrum.substack.com/p/why-shrinkflation-works-so-well-and). New: those pieces are about packaged goods; the 2023-2026 software cases (Apollo cutting credits 75% while cutting the price 20%, free AI credits cut from 500 to 5 at Softr and 200 to 20 at Canva, n8n redefining its unit before cutting it) carry the argument to abstract units that buyers cannot weigh. Good Better Best used the term "SaaS shrinkflation" in July 2023. Pairs with hypothesis credit-allowances-shrink-after-adoption. From the 2026-12-11 email audit.'
+- created: '2026-12-11'
+  idea: 'When the outcome is guessed: billing for results the vendor infers'
+  idea_slug: inferred-outcomes
+  theme: AI pricing
+  source_type: utpal
+  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
+  question: 'Is outcome-based pricing fair when the vendor decides what counts as an outcome, for example by billing a customers silence as a resolution?'
+  question_ref: null
+  case_ids:
+  - intercom-fin-outcomes-2025
+  - resolution-definition-2026
+  - hubspot-breeze-credits-2026
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on Outcome-based Pricing in Practice (Jun 9, 2026, https://thepricingconundrum.substack.com/p/outcome-based-pricing-in-practice) and Outcome-Based Pricing as Insurance (Jun 20, 2026, https://thepricingconundrum.substack.com/p/outcome-based-pricing-as-insurance). New: the measurement problem, not the risk problem. Intercom bills an assumed resolution after 24 hours of customer silence; HubSpot moved from paying per conversation to per resolved conversation. Pairs with hypothesis inferred-outcomes-draw-disputes. From the 2026-12-11 email audit.'
+- created: '2026-12-11'
+  idea: 'Opacity as strategy: the case vendors make for hiding the rate card'
+  idea_slug: opacity-as-strategy
+  theme: Price fairness
+  source_type: utpal
+  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
+  question: 'When practitioners openly advise hiding the internal rate card and keeping prices up after costs fall, what does that do to trust, and who pushes back?'
+  question_ref: null
+  case_ids:
+  - datadog-ai-credits-2026
+  - hubspot-breeze-credits-2026
+  - zendesk-copilot-price-hidden-2026
+  - lab-api-credits-bundled-2026
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on The Lost Language of Pricing Restraint (Apr 27, 2026, https://thepricingconundrum.substack.com/p/the-lost-language-of-pricing-restraint) and The Double Conversion Problem in Credit-Based AI Pricing Models (Jul 18, 2026, https://thepricingconundrum.substack.com/p/the-double-conversion-problem-in). New: practitioner advice in Good Better Best (Mar 2026) to keep the credit rate card internal and gift credits first, set against counter-moves (HubSpot halving agent credit cost, ClickUp promising to pass on cost drops) and Zendesk removing a public price. Verify the practitioner quotes from the newsletter before drafting. From the 2026-12-11 email audit.'
+- created: '2026-12-11'
+  idea: 'Pricing pages for machines: what happens when agents read your price list'
+  idea_slug: machine-readable-prices
+  theme: AI shopping agents
+  source_type: utpal
+  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
+  question: 'If vendors publish machine-readable price lists for AI agents (Buffers /pricing.md), do prices become more comparable and less opaque, and who loses?'
+  question_ref: null
+  case_ids:
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on When Does an AI Shopping Agent Find a Lesser-Known Retailer? The Benefits of Up-Front Price Transparency (Nov 7, 2026, https://thepricingconundrum.substack.com/p/when-does-an-ai-shopping-agent-find). New: the business-software side, where Buffer published a machine-readable pricing file for agents (Apr 2026) and llms.txt spread to hundreds of sites. Not yet a tracker case; file Buffer in ai_agents.yml before drafting. Pairs with hypothesis agents-kill-inertia-pricing. From the 2026-12-11 email audit.'
+- created: '2026-12-11'
+  idea: 'Price gestures: free groceries, cheap eggs and the marketing of affordability'
+  idea_slug: affordability-stunts
+  theme: Promotions
+  source_type: utpal
+  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
+  question: 'When firms stage one-off affordability gestures (free groceries, eggs below cost, value menus), do they buy goodwill or draw backlash, and does it depend on whether the firm also raised prices?'
+  question_ref: null
+  case_ids:
+  - pepsico-price-cut-2026
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'New ground: checked the Promotions, Price fairness and Consumer psychology themes; nothing published on affordability stunts. Cases from Marketing Brew (verified): Kalshi and Polymarket free-grocery events in New York (Feb 2026) and the criticism they drew; The Ordinary selling eggs at $3.37 against an $8.15 average; Taco Bell crediting a 7% same-store sales rise to value offers. File the stunts in a tracker before drafting. From the 2026-12-11 email audit.'
 - created: '2026-12-05'
   idea: 'The retreat from unlimited: why sellers are capping their most popular promise'
   idea_slug: retreat-from-unlimited
@@ -784,6 +893,10 @@
   question: When does partitioning (tokens, line items) signal fairness rather than obfuscation?
   question_ref: questions.yml (2026-11-01)
   case_ids:
+  - lab-api-credits-bundled-2026
+  - n8n-credit-unit-2026
+  - lovable-credit-split-2026
+  - datadog-ai-credits-2026
   - chatgpt-pro-allowance-2026
   - openai-per-job-pricing-2026
   - saas-credits-2026
@@ -818,6 +931,11 @@
   question: 'What predicts whether a seller backs down after price backlash: magnitude, apology, monopoly, or who is watching?'
   question_ref: null
   case_ids:
+  - canva-teams-2024
+  - cursor-credit-pool-2025
+  - lightfield-credits-reversal-2026
+  - elf-tariff-dollar-2025
+  - squarespace-cut-then-rise-2026
   - burry-substack-2026
   - uniqlo-socks-2026
   - sam-fender-tour-2026

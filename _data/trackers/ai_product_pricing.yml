@@ -1,5 +1,220 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: n8n-credit-unit-2026
+  mechanism_codes: [quantity-insensitivity, unit-price-processing, price-change-communication]
+  date: '2026-09-30'
+  kind: AI product pricing
+  title: n8n redefines its AI builder credit as a token-based unit, then cuts the new allowance about 30% under another rename
+  who: n8n (n8n Cloud Starter and Pro plans)
+  finding: 'In mid-July 2026 n8n replaced per-prompt AI Workflow Builder credits (50 a month on Starter, 150 on Pro, 1,000 on Enterprise) with token-based AI Assistant credits that burn by inference used: 2,300 a month on Starter and up to 13,700 on Pro, Enterprise marked coming soon. Captures show the label and allowance flipping back and forth within days in July. Around Sep 30 the feature was renamed Assistant and the allowance cut to 1,600 a month on Starter and up to 9,600 on Pro (about 30%), while Pro concurrent executions rose. Plan prices unchanged (Starter $20, Pro $50 a month billed annually). Because the unit changed, buyers cannot tell from the counts whether the July change made the assistant cheaper or dearer; top-ups for Cloud Starter and Pro were added later'
+  price_before: null
+  price_after: null
+  qty_before: 2300
+  qty_after: 1600
+  qty_unit: Assistant credits per month (Starter)
+  magnitude_pct: null
+  magnitude_note: 'Allowance cut only (Starter 2,300 to 1,600, Pro top tier 13,700 to 9,600) at an unchanged plan price; no per-credit price is published, so no price percentage. The July redefinition makes old and new counts non-comparable'
+  source: https://pricingsaas.com/news/article/n8n-cuts-assistant-credits-30-on-starter-and-pro
+  related_source: https://usagepricing.com/blueprint/activity/n8n-2026-07-22-ai-assistant-credit-allowances
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jul 24 and Oct 2026 issues). Confirmed in PricingSaaS diffs (2026W29, 2026D197, 2026D273, 2026W41) and UsagePricing captures; n8n''s live pricing page (search-indexed) shows 1,600 Assistant credits on Starter. Sources disagree on the cut date (PricingSaaS Sep 29-30; UsagePricing Oct 23). n8n''s own announcement of the cut was not found; the top-up post on blog.n8n.io was seen in search only.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: linear-ai-at-cost-2026
+  mechanism_codes: [partitioned-pricing, dual-entitlement, mental-accounting]
+  date: '2026-08-20'
+  kind: AI product pricing
+  title: Linear bills its coding agent at cost, passing model tokens through at provider rates with no markup plus metered sandbox time
+  who: Linear (coding sessions and Automations; Free, Basic, Business, Enterprise)
+  finding: 'Linear keeps seat pricing and adds an opt-in, prepaid, workspace-pooled balance shown in US dollars. Coding sessions launched Jun 11, 2026 with a table of typical costs; from about Aug 20 the docs instead bill model tokens at provider-published rates with no markup plus sandbox runtime (then $0.25 per 20-minute block). Nov 12 added bring-your-own-key (the provider bills tokens; sandbox time still draws Linear credits); by Nov 24 sandboxes were billed in 5-minute steps priced by size ($0.03125 Small to $0.25 XL). Automation runs typically cost $0.07 to $0.20. Other Linear AI features stay included in the plan. The newsletter reads at-cost pricing as more credible than free and as a way to end haggling'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://linear.app/docs/ai-credits
+  related_source: https://linear.app/changelog/2026-08-20-coding-environments
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jun 19 and Nov 13, 2026 issues). Structure, no-markup pass-through, BYOK and automation costs confirmed on Linear''s AI credits doc and changelog (search-indexed text); the 20-minute to 5-minute switch and per-size rates are from UsagePricing captures; the Jun 11 launch date is newsletter summary only. Newsletter-only figures (NRR 177%, $100M ARR, agents creating 50% of work) are not recorded.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: lovable-credit-split-2026
+  mechanism_codes: [unit-price-processing, quantity-insensitivity, mental-accounting]
+  date: '2026-06-13'
+  kind: AI product pricing
+  title: Lovable merges build, hosting and AI into one credit balance, and a Business credit costs twice a Pro credit for the same compute
+  who: Lovable (AI app builder; Pro $25 and Business $50 a month)
+  finding: 'On Jun 13, 2026 Lovable announced that build credits and the separate dollar balance for Cloud hosting and in-app AI would merge into one credit balance, with purchased Cloud and AI balances converted at the plan''s credit price; free Cloud and AI grants moved from dollars to credits, and Lovable said plan prices, credit prices and consumption rates were unchanged. Its docs set the conversion at $0.25 a credit on Pro and $0.50 on Business, and say Business does not make Cloud or AI usage cheaper: fewer credits are deducted because each credit carries more dollars. Both plans list 100 monthly credits ($25 vs $50). The same word, credit, therefore carries two prices for identical work'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  magnitude_note: 'No price change; the two per-credit prices are a plan difference, not a before/after. Top-up prices of $0.30 and $0.60 per credit are reported by the newsletter only'
+  source: https://docs.lovable.dev/introduction/credits-and-usage
+  related_source: https://lovable.dev/id/blog/simplifying-billing
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jun 26, 2026 issue). Confirmed on Lovable''s blog (announcement dated Jun 13, 2026), credits documentation (plan credit rates) and pricing page (plan prices and credit counts). Top-up prices not found on Lovable''s pages.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: datadog-ai-credits-2026
+  mechanism_codes: [unit-price-processing, mental-accounting, reference-price]
+  date: '2026-06'
+  kind: AI product pricing
+  title: Datadog replaces its $25-per-investigation AI SRE price with AI Credits shared across its Bits agents
+  who: Datadog (Bits AI; AI Credits)
+  finding: 'In the week of Jun 1-8, 2026 Datadog''s pricing page replaced Bits AI SRE Investigations ($500 for 20 investigations a month, $25 each) with AI Credits ($500 for 500 credits a month, $1.30 a credit on demand) covering Bits Chat, Investigation, Code and Agent Builder. Datadog''s docs say credits are sold on annual or monthly commit in bundles of 500 a month or on demand, reset monthly, do not roll over, and overage bills automatically at the on-demand rate. Versions of the pricing page differ: on-demand $1.30 vs $1.625 a credit, a 500-credit bundle from $500 vs $625, and an autonomous investigation estimated at about 2.5 vs 6.5 credits, so the dollar cost of one investigation depends on which page version and tier applies'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  magnitude_note: 'Before: $25 per investigation ($500 for 20). After: credits per investigation are an estimate that differs across page versions, so no exact per-investigation price can be computed'
+  source: https://pricingsaas.com/companies/datadog/diffs/2026W24
+  related_source: https://docs.datadoghq.com/account_management/billing/ai_credits/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jun 12, 2026 issue). Commit, rollover and overage rules confirmed in Datadog''s AI Credits docs; the old $500/20 price and the switch date from PricingSaaS''s diff; the differing on-demand prices, bundle prices and rate-card estimates read from search-indexed versions of datadoghq.com/pricing, which could not be dated.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: monday-ai-credits-2025
+  mechanism_codes: [mental-accounting, bundling, reference-price]
+  date: '2026-05'
+  kind: AI product pricing
+  title: Monday.com turns free monthly AI credits into a paid second meter sold with every plan at one cent a credit
+  who: monday.com (work management; Basic, Standard, Pro, Enterprise)
+  finding: 'Early 2025 Monday.com added 500 AI credits per month per account to every paid plan, charging a credit only for a successful AI action; the newsletter reports the allowance was later relabeled trial credits. From about May 2026 each plan carries a minimum monthly credit bucket bought alongside seats: Basic 1,000, Standard 2,000 (or 4,000 or 8,000), Pro 3,000 (up to 20,000), Enterprise by quote, at $0.01 a credit in USD. The pricing page''s 10-seat example adds the credit charge and then a special monthly discount of the same amount; the newsletter says this offer covers accounts under 15 users only. Rates include 8 credits per AI block action and 120 per AI Notetaker meeting hour; agent runs consume credits from Jun 8, 2026 on Pro and below, with Enterprise to follow'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  magnitude_note: 'Free allowance replaced by a paid minimum; no like-for-like before and after price'
+  source: https://support.monday.com/hc/en-us/articles/35277848309394-The-pricing-model-for-monday-AI-portfolio
+  related_source: https://pricingsaas.com/companies/monday/diffs/2025Q1
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Feb 14, 2025 and May 15, 2026 issues). Current buckets, $0.01 a credit, consumption rates and the Jun 8 agent date confirmed on monday.com help pages and pricing page (search-indexed); the 2025 500-credit allowance confirmed by PricingSaaS''s 2025Q1 diff and eWeek (Feb 13, 2025). The success-only charging rule of 2025, the trial-credits relabel, the May 2026 launch date and the under-15-user scope are newsletter summary only.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: notion-credits-2026
+  mechanism_codes: [mental-accounting, bundling, usage-anxiety]
+  date: '2026-05-04'
+  kind: AI product pricing
+  title: Notion starts charging for Custom Agents at $10 per 1,000 credits after a free beta, its third AI pricing logic since 2023
+  who: Notion (Business and Enterprise plans; Custom Agents)
+  finding: 'Custom Agents launched as a free beta in February 2026 on Business and Enterprise. From May 4, 2026 (at each workspace''s next monthly service date) they run on Notion credits, an add-on at $10 per 1,000, shared across the workspace and reset monthly with no rollover; agents pause if credits run out. Notion said Business and Enterprise plan prices were unchanged and Notion Agent, AI Meeting Notes and Enterprise Search stayed included. Earlier path: Notion AI was a $10 a month add-on ($8 billed annually) from 2023; on May 13, 2025 the add-on was closed to new buyers and AI was folded into Business, which rose from $15 to $20 a member a month. The Nov 2026 Standard and Select credit balances (entry below) are the next step'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://www.notion.com/help/custom-agent-pricing
+  related_source: https://www.engadget.com/ai/notion-ai-can-transcribe-conversations-and-write-reports-but-itll-cost-you-130018464.html
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 6 and Oct 23, 2026 issues). Custom Agents dates and the $10 per 1,000 price confirmed in Notion''s help pages and blog (search-indexed text); the May 2025 bundling and Business $15 to $20 from Engadget and several pricing guides. Same case as the existing notion-credits-2026 entry, filed as a separate dated event.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: hubspot-breeze-credits-2026
+  mechanism_codes: [mental-accounting, reference-price, price-change-communication]
+  date: '2026-04-14'
+  kind: AI product pricing
+  title: HubSpot halves the credit cost of its Customer Agent and charges only for resolved conversations
+  who: HubSpot (Breeze Customer Agent and Prospecting Agent; Pro and Enterprise)
+  finding: 'HubSpot Credits launched Jun 2, 2025: Pro and Enterprise seat subscriptions include 3,000 and 5,000 credits a month, extra credits from $10 per 1,000, and Customer Agent used 100 credits ($1) for each conversation it handled, resolved or not; existing Service Hub customers moved onto credits on Aug 4, 2025. From Apr 14, 2026 Customer Agent costs 50 credits ($0.50) per resolved conversation, and Prospecting Agent moved from a recurring monthly charge per enrolled contact to 100 credits ($1) per lead recommended for outreach; both carry a 28-day free trial. HubSpot''s page now also lists Data Agent at $0.10 per answer. The newsletter adds that credit pricing spread across the whole product line in May 2026'
+  price_before: 1.00
+  price_after: 0.50
+  currency: USD
+  price_basis: 'Customer Agent, one billed event in HubSpot Credits (before: each conversation handled; after: each resolved conversation)'
+  magnitude_pct: -50.0
+  magnitude_note: 'The billed unit also narrowed from every handled conversation to resolved ones, so the cut per conversation handled is larger than 50%'
+  source: https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete
+  related_source: https://ir.hubspot.com/node/14426/pdf
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 6, May 15 and May 29, 2026 issues). Confirmed in HubSpot''s company-news post (updated Apr 13, 2026; effective Apr 14) and its May 8, 2025 investor release; the 100 credits = $1 rate also in HubSpot''s June 2025 community AMA. PricingSaaS logged the cut on one edition''s page only in the week of May 18-25, 2026, which is why the newsletter dated it late May. The newsletter''s flat 500-credit pool and product-wide rollout were not checked. Related: hubspot-agent-credits-2026 (connector policy, Nov 2026).'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: canva-ai-allowances-2026
+  mechanism_codes: [quantity-insensitivity, reference-price, price-change-communication]
+  date: '2026-04'
+  kind: AI product pricing
+  title: Canva swaps vague AI limits for plan allowances in multiples of the free tier and adds a $100 a month AI Pass
+  who: Canva (Free, Pro, Teams, Business, Enterprise; AI Pass add-on)
+  finding: 'Between the Mar 30 and Apr 6, 2026 captures of Canva''s pricing page, plan AI descriptions became a shared monthly AI allowance across Standard, Premium and Ultra AI tools, stated as multiples of Free: Pro 10x, Business and Enterprise 20x, with Free given a use estimate. A new AI Pass add-on, $100 per person per month worldwide, gives Pro, Teams and Nonprofits subscribers 40x more AI (Business 20x); it is not sold on Free, Education, Enterprise, trials, prepaid or app-store plans. Canva chose fixed allowances rather than credits and publishes no unit counts for paid plans. The newsletter notes the wording: an allowance sounds like a gift, a limit like a penalty. Free''s estimate was later cut (see canva-free-ai-2026)'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://www.canva.com/help/ai-pass/
+  related_source: https://pricingsaas.com/companies/canva/diffs/2026W15
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Apr 10, 2026 issue). AI Pass price, multiples and eligibility confirmed on Canva''s help center and pricing pages (search-indexed); the date from PricingSaaS''s Mar 30 to Apr 6 diff; Quartz (Apr 17, 2026) also reports the $100 tier. Canva''s own launch announcement was not found.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: docusign-iam-credits-2026
+  mechanism_codes: [unit-price-processing, mental-accounting]
+  date: '2026-04'
+  kind: AI product pricing
+  title: Docusign moves enterprise IAM buyers from seats to outcome-oriented consumption credits
+  who: Docusign (Intelligent Agreement Management, IAM Platform Plan)
+  finding: 'On its Jun 4, 2026 earnings call Docusign said it launched an IAM Platform Plan for enterprise customers in April, priced in credits tied to outcomes, after a beta that began in the third quarter of its previous fiscal year (Aug-Oct 2025); in March it had said 40-50 enterprise customers validated the model. Per the newsletter''s interview with Docusign''s pricing lead, the plan has no seats and unlimited users; credits are drawn by outputs a buyer can estimate (documents sent for signature, PDFs converted into intelligent agreements, signer authentication) while search, Q&A, editing and SMS are not metered for now; it is sold sales-led in Small, Medium and Large packages each with a platform fee. The stated reason: seats taxed automated senders and occasional users. Self-serve IAM stays per user ($45-$80 a user a month)'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://fool.com/earnings/call-transcripts/2026/06/05/docusign-docu-q1-2027-earnings-transcript
+  related_source: https://www.fool.com/earnings/call-transcripts/2026/03/18/docusign-docu-q4-2026-earnings-call-transcript/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jul 10, 2026 issue; earlier May 16, 2025 issue on IAM seat pricing). Launch month and credit model confirmed in search-indexed earnings-call transcripts (Q4 FY2026 and Q1 FY2027). The rate-card units, unmetered actions, package structure and rationale are newsletter summary only; no public Docusign rate card found.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: clay-actions-2026
+  mechanism_codes: [partitioned-pricing, dual-entitlement, price-change-communication]
+  date: '2026-03-11'
+  kind: AI product pricing
+  title: Clay splits its single credit into platform Actions and Data Credits and publishes its internal pricing memo
+  who: Clay (GTM data and workflow platform)
+  finding: 'On Mar 11, 2026 Clay replaced its credit-only Starter, Explorer and Pro plans with Launch (from $185 a month, $167 annual) and Growth ($495, $446 annual) plus Enterprise, each priced as an Actions tier (platform use) plus a Data Credits tier (marketplace data), and cut marketplace data prices by 50-90%. Its public memo says pricing per data point no longer matched where value came from, that Pro-tier credits had been sold at or below breakeven, that about 90% of customers should never hit the entry Actions limit, and that the change is meant to lose revenue and profit in the near term. Existing customers could keep legacy plans (choice open until Apr 10, 2026); Enterprise moves at renewal. The newsletter adds that customers object most to variable AI charges'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  magnitude_note: 'Old and new plans differ in metric, so no like-for-like price change; the newsletter''s expected 10% revenue dip is redacted in the public memo'
+  source: https://www.clay.com/blog/clay-pricing-memo-internal
+  related_source: https://pricingsaas.com/companies/clay/diffs/2026W11
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 20, 2026 issue). Memo read (dated Mar 11, 2026); plan prices and the Apr 10 legacy deadline from Clay''s FAQ and pricing coverage (search-indexed); PricingSaaS diffs differ on Actions per plan between captures. The later $50 Flex plan is tracked in model_migrations.yml (clay-flex-entry-tier-2026).'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: airtable-ai-credits-2025
+  mechanism_codes: [bundling, mental-accounting, usage-anxiety]
+  date: '2025-07'
+  kind: AI product pricing
+  title: Airtable folds its AI add-on into every plan as pooled monthly credits that expire each month
+  who: Airtable (Free, Team, Business, Enterprise Scale)
+  finding: 'Airtable AI had been a preview with 500 free monthly credits per seat and a paid standard tier of 3,500 credits per seat. In July 2025 credits became part of every plan, set per user but pooled across the workspace or organization, resetting monthly with no rollover: Free 500 per editor, Team 15,000 per billable collaborator, Business 20,000 and Enterprise Scale 25,000 per paid user. Extra credits are sold in packs (10,000 for $20 a month), and Free workspaces must upgrade to buy more. Admin controls for AI are limited to Business and Enterprise'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://support.airtable.com/docs/airtable-ai-billing
+  related_source: https://community.airtable.com/announcements-6/understanding-your-ai-credits-real-world-examples-usage-45968
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Aug 8 and Aug 29, 2025 issues). Allowances, pooling, expiry and pack price confirmed on Airtable''s support pages and its Jul 23, 2025 community announcement (search-indexed); the earlier 500/3,500 preview terms from a search-indexed copy of airtable.com/pricing/ai. Exact switch date within July 2025 not found.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: intercom-fin-outcomes-2025
+  mechanism_codes: [unit-price-processing, usage-anxiety]
+  date: '2025-03'
+  kind: AI product pricing
+  title: Intercom bills Fin per outcome and counts a customer who goes quiet for 24 hours as a resolution
+  who: Intercom (Fin AI Agent)
+  finding: 'Fin is priced at $0.99 per outcome, at most one outcome per conversation. A resolution is either confirmed by the customer or assumed when the customer leaves without asking for more help (24 hours after Fin''s last answer); if the customer comes back to the same conversation, even in a later billing period, the charge is reversed. Escalations, failed procedures, spam, abandoned conversations and requests for a human are not billed. Current pages add procedure handoffs and other outcome types at $0.99, qualification at $9.99, Fin Voice at $1.99, and a $49 a month base plan with 50 resolutions that do not roll over. Between Oct 12 and Oct 19, 2026 Intercom removed the Fin Million Dollar Guarantee and its 90-day money-back pledge from its pricing page'
+  price_before: null
+  price_after: null
+  magnitude_pct: null
+  source: https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions
+  related_source: https://fin.ai/help/en/articles/13975800-fin-ai-agent-outcomes
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 7, 2025 and Oct 23, 2026 issues). Billing rules confirmed on Intercom''s and fin.ai help pages (fetched; the 24-hour window appears only on the fin.ai page); guarantee removal from PricingSaaS''s 2026W43 diff (https://pricingsaas.com/companies/intercom/diffs/2026W43). The newsletter''s rule that the last 48 hours roll into the next period was not found. Dated to the newsletter''s March 2025 account; per-resolution pricing itself predates it.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
 - case_id: replit-topups-2026
   mechanism_codes: [mental-accounting, usage-anxiety, reference-price]
   date: '2026-11-16'
@@ -478,8 +693,9 @@
   digest: '2026-11-17'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up. Follow-up 2026-12-02: notion.com still not reachable from this session; search-indexed help pages say AI Meeting Notes began drawing on the 1,500 Standard-credit monthly allowance on Dec 1, 2026 (about 10 Standard credits per one-hour meeting, no rollover; Standard features pause when the allowance runs out unless an admin turns on paid Notion credits as a fallback, off by default). No change to seat or credit prices reported.'
   follow_up_source: https://www.notion.com/help/standard-select-and-notion-credits-eligible-features
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-11'
   follow_up_date: '2027-01-04'
+  follow_up_note: '2026-12-11 (from the email audit, Good Better Best Oct 23, 2026 issue): Notion''s help pages (search-indexed, https://www.notion.com/help/manage-your-ai-credits) confirm that Standard and Select credits are separate per-member balances that cannot be pooled, transferred or exchanged, reset monthly with no rollover, and that work pauses when one runs out unless an admin allows workspace Notion credits as a fallback; Notion Agent on Auto now draws Standard credits, so a feature that was previously unmetered within Business now has a cap. Earlier steps of the case (2023 add-on, May 2025 bundling into Business, May 4, 2026 Custom Agents credits) are filed as a separate dated entry under this case_id.'
 - case_id: microsoft-2027-prices
   date: '2026-11-06'
   kind: AI product pricing

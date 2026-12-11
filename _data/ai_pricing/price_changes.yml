@@ -1,5 +1,62 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-10-28'
+  provider: OpenAI
+  provider_slug: openai
+  product_or_model: ChatGPT Pro (100, 200 and 500 tiers) and ChatGPT Business (Standard and Premium seats)
+  case_id: lab-api-credits-bundled-2026
+  change_type: allowance-rise
+  what_changed: 'Eligible Pro and Business subscriptions now carry monthly OpenAI API credits for one linked API organization: each Pro tier gets credits equal to its price; Business pools $20 per paid Standard seat and $100 per paid Premium seat, capped at $500 a month ($6,000 a year on annual plans). Credits expire each billing cycle and do not raise ChatGPT or Codex limits; Plus, Go, Free and trials excluded. Subscription prices unchanged'
+  old_value: No API credits with ChatGPT subscriptions
+  new_value: 'Pro $100 / $200 / $500 a month; Business $20 per Standard and $100 per Premium seat, pooled, cap $500 a month'
+  magnitude_pct: null
+  magnitude_note: 'A new allowance on an unchanged price; value to the buyer depends on API use, since unused credits expire'
+  mechanism: flat-subscription
+  announced: true
+  announced_date: '2026-10-28'
+  source: https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions
+  related_source: https://www.usagepricing.com/blueprint/activity/openai-2026-10-28-chatgpt-api-credits-included
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Nov 6, 2026 issue). Amounts, the $500 and $6,000 caps and eligibility confirmed in search-indexed text of OpenAI''s Help Center article; the page itself was not opened (OpenAI hosts not reachable in this run). The Oct 28 date comes from UsagePricing (citing OpenAI''s API changelog) and several reports. Not added to subscriptions.yml because no OpenAI plan page could be read.'
+- date: '2026-10-15'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude Max, Max 20x (Ultra from Nov 2) and Team
+  case_id: lab-api-credits-bundled-2026
+  change_type: allowance-rise
+  what_changed: 'Claude subscriptions start carrying monthly API credits for the Claude Platform at unchanged prices: Max $100 a month in credits, Max 20x $200 (per UsagePricing, the tier became the separate $200 Ultra plan on Nov 2), Team up to $500 a month pooled across the team. Free and Pro get none. The newsletter reports Team at $20 per Standard and $100 per Premium seat, and that the credits exclude interactive Claude Code; claude.com/pricing does not state either'
+  old_value: No API credits with Claude subscriptions
+  new_value: 'Max $100, Max 20x / Ultra $200 a month; Team up to $500 a month pooled'
+  magnitude_pct: null
+  magnitude_note: 'A new allowance on an unchanged price; expiry terms not shown on the pricing page'
+  mechanism: flat-subscription
+  announced: true
+  announced_date: null
+  source: https://claude.com/pricing
+  related_source: https://www.usagepricing.com/blueprint/activity/anthropic-2026-10-15-max-team-api-credits
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Nov 6, 2026 issue). Current amounts read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day) and match the Max and Ultra rows read at the Dec 1 snapshot. The date is UsagePricing''s first capture of the change on the pricing page (Oct 15); the newsletter dates it Oct 7, so the exact launch day is unconfirmed.'
+- date: '2026-03-13'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude Opus 4.6 and Claude Sonnet 4.6 (API, prompts over 200K input tokens)
+  case_id: anthropic-long-context-flat-2026
+  change_type: price-cut
+  what_changed: 'The 1M-token context window became generally available at standard per-token rates across the whole window, ending the long-context premium that applied once a request passed 200K input tokens: Opus 4.6 $5 input / $25 output and Sonnet 4.6 $3 / $15 per million tokens at any length. In Claude Code, Max, Team and Enterprise users on Opus 4.6 get 1M context without the extra usage it had required'
+  old_value: 'Premium per-token rate on requests above 200K input tokens (earlier rates not read from Anthropic''s page)'
+  new_value: 'Opus 4.6 $5 / $25 and Sonnet 4.6 $3 / $15 per million tokens across the full 1M window'
+  magnitude_pct: null
+  magnitude_note: 'Not computed: the earlier above-200K rates appear only in third-party captures of the pricing page (related_source), not on a page of Anthropic''s read in this run. Prompts under 200K tokens see no change'
+  mechanism: per-token
+  announced: true
+  announced_date: '2026-03-13'
+  source: https://claude.com/blog/1m-context-ga
+  related_source: https://pricingsaas.com/companies/anthropic.api/diffs/2026W12
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 20, 2026 issue, which called it a removal of API volume tiers). Anthropic''s Mar 13 announcement (read via WebFetch) confirms standard pricing across the full window with no long-context premium but gives no earlier rates. It was a context-length surcharge, not a volume discount. Separately reported cuts to enterprise volume discounts (April 2026) are not on Anthropic''s pages and are not logged here.'
 - date: '2026-12-02'
   provider: OpenAI
   provider_slug: openai

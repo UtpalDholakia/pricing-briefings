@@ -106,6 +106,12 @@
   - kind: evidence
     ref: coca-cola-temperature-vending-1999
     note: 'Proposal withdrawn: a reported plan, never a live price.'
+  - kind: tracker
+    ref: canva-teams-2024
+    note: 'Context (partial reversal): after widely covered backlash to the $119.99 to $500 Teams rise, Canva let early Teams customers keep their price, about 37 days later. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: cursor-credit-pool-2025
+    note: 'Context (partial reversal): after public complaints about the June 2025 Pro change, Cursor apologised, refunded unexpected charges and clarified pricing; the new structure stayed. Added 2026-12-11 from the email audit.'
   evidence_against:
   - kind: tracker
     ref: starlink-congestion-2026
@@ -116,6 +122,15 @@
   - kind: evidence
     ref: netflix-qwikster-price-rise-2011
     note: 'Against on the price: Netflix kept the 2011 price rise and withdrew only the Qwikster split (a change of terms).'
+  - kind: tracker
+    ref: squarespace-cut-then-rise-2026
+    note: 'Context (no reversal): Squarespace kept its July 2026 rises despite complaints on Threads and Reddit and photo-press coverage. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: lightfield-credits-reversal-2026
+    note: 'Boundary: Lightfield reversed its move to credit plans within about four weeks with no public backlash found, so reversals also occur without it. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: elf-tariff-dollar-2025
+    note: 'Boundary: e.l.f.''s partial walk-back of its $1 tariff rise followed falling unit sales, not prominent backlash. Added 2026-12-11 from the email audit.'
   related_questions: []
   related_dives: []
   status_history:
@@ -211,7 +226,7 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-12-10'
+  last_updated: '2026-12-11'
   evidence_for:
   - kind: tracker
     ref: qawolf-run-credits-2026
@@ -270,6 +285,18 @@
   - kind: tracker
     ref: retool-ai-credits-2026
     note: 'Context: Retool cut included AI credits by half (Team) and two-thirds (Business) at unchanged seat prices two weeks after opening paid packs, with pack prices not on the pricing page. An instance of a vendor changing the exchange rate silently; buyer misjudgement not measured.'
+  - kind: tracker
+    ref: n8n-credit-unit-2026
+    note: 'Context: n8n redefined its credit unit (Starter 50 to 2,300) and then cut allowances by about 30% (2,300 to 1,600), so old and new allowances cannot be compared directly. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: lovable-credit-split-2026
+    note: 'Context: a Business credit costs $0.50 and a Pro credit $0.25 for the same compute, so one credit is not a fixed unit of value across plans. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: datadog-ai-credits-2026
+    note: 'Context: different versions of Datadog''s pricing page gave different on-demand credit prices and rate cards for the same AI Credits. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: lab-api-credits-bundled-2026
+    note: 'Context: the API credits bundled into Claude and ChatGPT plans expire each month, so unused credits are breakage the buyer may not count. Added 2026-12-11 from the email audit.'
   evidence_against:
   - kind: tracker
     ref: openai-per-job-pricing-2026
@@ -949,7 +976,7 @@
   - quantity-insensitivity
   test: A matched pair of products, one shrunk and one repriced by the same per-unit amount, comparing complaints and sales.
   created: '2026-11-17'
-  last_updated: '2026-11-20'
+  last_updated: '2026-12-11'
   evidence_for:
   - kind: evidence
     ref: gourville-downsizing-2004
@@ -969,6 +996,9 @@
   - kind: evidence
     ref: kim-downsizing-preference-korea-milk-2024
     note: 'Korean milk 2018-19: demand strongly preferred downsizing to equal package-price rises, even when publicised, and did not fade.'
+  - kind: tracker
+    ref: apollo-credit-cut-2023
+    note: 'Context: Apollo.io cut its Basic price from $49 to $39 while cutting export credits from 12,000 to 3,000 a year, a software case of a larger allowance cut paired with a visible price cut. Added 2026-12-11 from the email audit.'
   evidence_against:
   - kind: tracker
     ref: macromill-stealth-hikes-2026
@@ -1214,7 +1244,7 @@
   - transaction-utility
   test: Repeat the price-history measurement in a second market and a second year.
   created: '2026-11-17'
-  last_updated: '2026-12-10'
+  last_updated: '2026-12-11'
   evidence_for:
   - kind: tracker
     ref: shoprime-black-friday-index-2026
@@ -1259,6 +1289,9 @@
   - kind: evidence
     ref: idealo-black-friday-price-study-2024
     note: 'Direct test, measure A (second-hand): Germany 2024, >10,000 products; 73% cheaper than in October, by 7% on average; tie handling unknown.'
+  - kind: evidence
+    ref: wallethub-black-friday-no-savings-2025
+    note: 'Partial test (share of items, not of deals by revenue): 36% of about 3,100 Black Friday 2025 items offered no saving against Amazon''s advertised price in the prior three weeks, a minority on this measure; the short reference window can miss earlier rises. Added 2026-12-11 from the email audit.'
   related_questions: []
   related_dives: []
   status_history:
@@ -1675,7 +1708,7 @@
   - partitioned-pricing
   test: Invoice-level surcharge data for named carriers over a full cycle after the cost falls.
   created: '2026-11-18'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-11'
   evidence_for:
   - kind: evidence
     ref: tradlinx-emergency-fuel-surcharge-overlap-2026
@@ -1689,10 +1722,16 @@
   - kind: evidence
     ref: airline-fuel-surcharges-after-oil-fall-2015
     note: Discretionary YQ (Virgin, GBP 143 London-New York) stayed after a 70% fuel fall; Qantas folded its surcharge into higher base fares.
+  - kind: tracker
+    ref: amazon-seller-fuel-surcharge-2026
+    note: 'Context: Amazon kept its 3.5% fuel and logistics surcharge on seller fees and will extend it to more services from Feb 1, 2027; whether the underlying costs fell is not established. Added 2026-12-11 from the email audit.'
   evidence_against:
   - kind: evidence
     ref: airline-fuel-surcharges-after-oil-fall-2015
     note: Index-linked surcharges (ANA, JAL; Korea by rule) fell to zero as fuel fell. Persistence looks limited to surcharges without a formula.
+  - kind: tracker
+    ref: dame-tariff-surcharge-refund-2026
+    note: 'Boundary: a consumer brand refunded its $5 tariff surcharge after the tariffs were struck down; a consumer, not a B2B, surcharge. Added 2026-12-11 from the email audit.'
   related_questions: []
   related_dives: []
   status_history:
@@ -1817,7 +1856,7 @@
   - unit-price-processing
   test: Already tested in scanner data; a field test with the change made salient would bound it.
   created: '2026-11-18'
-  last_updated: '2026-11-29'
+  last_updated: '2026-12-11'
   evidence_for:
   - kind: evidence
     ref: ozbilge-competitive-shrinkflation-2026
@@ -1843,6 +1882,9 @@
   - kind: tracker
     ref: ct-unit-pricing-2027
     note: 'Context: Connecticut''s unit-pricing rule (from Jan 1, 2027) is built on the premise that shoppers miss size cuts; once in force, it is a chance to test whether the size-vs-price gap narrows when unit prices are consistent and prominent.'
+  - kind: evidence
+    ref: gao-downsizing-revenue-share-2025
+    note: 'Context: GAO found downsizing concentrated among best-selling items (downsized paper towels were 3% of items but 38.6% of category revenue) and that the studies it reviewed found weaker reactions to downsizing; descriptive, no unit-sales comparison. Added 2026-12-11 from the email audit.'
   evidence_against: []
   related_questions: []
   related_dives: []

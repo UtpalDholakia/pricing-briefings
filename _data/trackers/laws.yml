@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-surveillance-pricing-laws-2026
+  jurisdiction: Pennsylvania
+  topic: Dynamic pricing of essential goods
+  approach: 'Ban (proposed): no changing the price of essential goods or services within a 24-hour period based on demand or other factors, including AI models that retrain on incoming data'
+  scope: 'SB 1205 (Sen. Nick Pisciottano, D-Allegheny), Prohibiting Dynamic Pricing on Essential Goods, would amend the Unfair Trade Practices and Consumer Protection Law; groceries named as the main target. A House bill banning dynamic pricing used together with digital price labels (reported as Rep. Davidson''s) passed the House Consumer Protection committee 18-8 in June 2026'
+  carve_outs: 'Not read'
+  status: Proposed
+  status_note: 'Introduced early March 2026 and aired at a joint House-Senate Democratic policy hearing on Mar 4, 2026; no floor vote found. The 2025-26 session ended Nov 30, 2026, so both bills appear to have lapsed (not confirmed)'
+  effective: null
+  enforcement: 'Unfair Trade Practices and Consumer Protection Law (Attorney General), if enacted'
+  source: https://www.cbsnews.com/pittsburgh/news/pennsylvania-lawmaker-dynamic-pricing-essential-items
+  related_source: https://gizmodo.com/these-states-are-joining-in-the-push-to-ban-surveillance-pricing-2000730636
+  mechanism_codes: [algorithm-attribution, dual-entitlement]
+  updated: '2026-12-11'
+  agent: claude
+  digest: null
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-03-06 issue, citing Decodo). Bill number, sponsor, 24-hour definition and the Mar 4 hearing confirmed in search-indexed text of CBS Pittsburgh, Gizmodo, MyChesCo and pahouse.com; the House committee vote from the Lewistown Sentinel (AP wire). Bill text and current status on palegis.us not read.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: lewiston-lot-rent-cap-2026
   jurisdiction: Lewiston, Maine (city ordinance)
   topic: Mobile-home lot rent stabilization
@@ -286,13 +305,15 @@
   scope: Algorithmic prices using personal data to charge different people different prices; online and in-store; fines up to $1,000 per transaction
   carve_outs: Stated-trait discounts (e.g. veterans); loyalty tiers based on own purchase history; no inferred traits; marketplaces may not use purchase history to set reference prices
   status: Passed
-  status_note: Passed Nov 12, 2026; awaits mayor's signature
+  status_note: 'Passed Nov 12, 2026 (44-5); awaits mayor''s signature. Intro 891 of 2026, sponsored by Julie Menin, introduced May 14, 2026; intro.nyc still showed it on the Mayor''s desk when checked Dec 11. Mayor Mamdani has said he supports it. Skift (Dec 4) reports a travel-industry push to soften the city and state bans'
   effective: One year after signing
   enforcement: null
   source: https://dataprivacy.foxrothschild.com/2026/11/articles/general-privacy-data-security-news-developments/new-york-city-council-passes-surveillance-pricing-ban/
-  updated: '2026-11-15'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  related_source: https://intro.nyc/0891-2026
+  updated: '2026-12-11'
+  verification_note: 'Dec 11 update from the 2026-12-11 email audit (Retail Brew, 2026-06-01 issue, on the May bills). Intro number, sponsor and introduction date from search-indexed text of intro.nyc; the vote count from The Record; the softening push from Skift. No report of signature found.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2026-12-31'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Seattle
   topic: Personalized pricing
@@ -312,29 +333,33 @@
   topic: Personalized pricing
   approach: Ban
   scope: Data-driven dynamic pricing of certain foods and delivery; retailers must hold a price at least one business day
-  carve_outs: null
+  carve_outs: 'Promotional pricing, loyalty and rewards programmes, subscription pricing, geography- or cost-based differences, prices for consumers who consent to share data, error corrections and outage resets (Greenberg Traurig); applies to food retailers with stores of at least 15,000 sq ft and third-party delivery services (DLA Piper)'
   status: In force
-  status_note: null
+  status_note: 'HB 895, the Protection From Predatory Pricing Act, signed by Gov. Wes Moore on Apr 28, 2026; first state to restrict personalized pricing in grocery. Narrowed during passage (an all-merchants version was dropped); Consumer Reports says the enacted law has industry loopholes and weak enforcement and bans only data-based higher prices'
   effective: '2026-10-01'
-  enforcement: null
+  enforcement: 'Attorney General suits; civil penalties up to $10,000 per violation, $25,000 for repeat violations (DLA Piper)'
   source: https://datamatters.sidley.com/2026/10/27/from-disclosures-to-prohibitions-the-new-legal-landscape-on-the-use-of-consumer-data-for-personalized-pricing/
-  updated: '2026-11-10'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  related_source: https://www.gtlaw.com/en/insights/2026/5/maryland-enacts-food-sector-personalized-pricing-law
+  updated: '2026-12-11'
+  verification_note: 'Dec 11 update from the 2026-12-11 email audit (Retail Brew, Apr 29 and Jun 1, 2026 issues). Bill number, signing date, scope, carve-outs and penalties from search-indexed text of the Governor''s release, Greenberg Traurig, DLA Piper, Consumer Reports and the Washington Times. The one-business-day price hold in scope (from the original filing) was not confirmed in the enacted text.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: New Jersey
   topic: Personalized pricing
   approach: Ban
   scope: Grocery and necessities; first private right of action; one-year moratorium on electronic shelf labels
-  carve_outs: null
+  carve_outs: 'Loyalty programmes and discounts are not banned (Governor''s release); stores may keep operating, repairing and replacing existing electronic shelf labels during the moratorium'
   status: Enacted
-  status_note: null
-  effective: Aug 2027
-  enforcement: null
+  status_note: 'Fair Price Protection Act (P.L.2026, c.55) signed by Gov. Mikie Sherrill on Jul 23, 2026; third state to restrict surveillance pricing. Separately bars electronic shelf labels linked to surveillance pricing; the one-year moratorium on new labels starts Feb 1, 2027, while the NJ Innovation Authority studies them'
+  effective: '2027-08-01'
+  enforcement: 'Unlawful practice under the Consumer Fraud Act; private right of action, including class actions (Skadden)'
   source: https://datamatters.sidley.com/2026/10/27/from-disclosures-to-prohibitions-the-new-legal-landscape-on-the-use-of-consumer-data-for-personalized-pricing/
-  updated: '2026-11-10'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  related_source: https://www.nj.gov/governor/news/2026/20260723a.shtml
+  updated: '2026-12-11'
+  verification_note: 'Dec 11 update from the 2026-12-11 email audit (Retail Brew, Jun 1, 2026 issue and a Sept 2026 story). Signing date, chapter number, moratorium start and effective date from search-indexed text of the Governor''s release, the chapter law on pub.njleg.gov, Morgan Lewis, Skadden and NatLawReview.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-02-01'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Connecticut
   topic: Personalized pricing

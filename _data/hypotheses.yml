@@ -3,6 +3,127 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
+- hypothesis_id: credit-allowances-shrink-after-adoption
+  hypothesis: Software vendors that launch included AI credit allowances cut the allowance per dollar once usage is established, so early generosity works as an introductory price.
+  predicts: Among SaaS products that introduced included AI credits in 2024-2026, more cut the included credits per dollar (or raise the credit cost of the same task) within 18 months of launch than raise them.
+  test: 'A defined cohort of credit launches (from PricingSaaS diff pages and archived pricing pages), with included credits per dollar recorded at launch, 6, 12 and 18 months; count cuts against rises. Single cases are leads, not a test.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Small business and creator economy
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best), at Utpal''s request; Testing cap now 50. Leads (not evidence): softr-free-credits-2026, relay-credits-2026, posthog-free-ai-2026, canva-free-ai-2026, synthesia-assets-2026, veed-credit-cut-2026, monday-ai-credits-2025. Neighbours credits-obscure-true-price (whether buyers notice) but predicts the vendor''s move, not the buyer''s perception.'
+    source: null
+- hypothesis_id: inferred-outcomes-draw-disputes
+  hypothesis: Outcome-priced AI agents that bill outcomes the vendor infers (such as customer silence counted as a resolution) draw more billing disputes than those that bill outcomes the customer confirms.
+  predicts: Per 1,000 reviews or community posts, complaints about being charged for outcomes that did not happen are more frequent for vendors that bill inferred outcomes than for vendors that bill confirmed ones.
+  test: 'Compare billing-complaint rates in G2 reviews, vendor community forums and refund-policy changes for agents that bill inferred outcomes (Intercom Fin''s assumed resolutions) and agents that require a confirmed outcome, over the same period.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Meta-platform consumer voice
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 2025 issue on outcome-based pricing), at Utpal''s request. Lead (not evidence): intercom-fin-outcomes-2025. Neighbours the deferred auditable-units-read-as-fair (fairness of auditable units) but predicts disputes, an observable outcome.'
+    source: null
+- hypothesis_id: unpredictability-blocks-ai-more-than-price
+  hypothesis: Business buyers turn down AI add-ons more because spend is unpredictable than because the price is high.
+  predicts: In buyer-side surveys or win-loss data, unpredictable cost is cited as a reason for rejecting AI features more often than price level, and capped or committed-spend offers convert better than uncapped offers with the same expected spend.
+  test: 'A buyer-side survey that asks both reasons separately (vendor-side surveys do not count), or a vendor A/B test of a capped versus uncapped AI offer at equal expected spend.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Teneo survey: 47% of vendors cite unpredictability and 39% price as why buyers reject AI features; vendor-reported, so a lead, not a test), at Utpal''s request.'
+    source: null
+- hypothesis_id: brand-switch-before-category-exit
+  hypothesis: Shoppers facing a price rise switch brands at a much smaller rise than the one that makes them leave the category, so brand loyalty, not category demand, absorbs most of a rise.
+  predicts: In panel or scanner data, brand-switching rates rise sharply for increases of about 10-15%, while category exit stays low until increases of about 25% or more.
+  test: 'Household panel or scanner data relating the size of a brand''s price rise to switching and to category exit; the DOSS survey (stated thresholds of 10-16% to switch and 25-33% to quit) is stated intent and only a lead.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Retail Brew, DOSS shopper survey), at Utpal''s request. Lead (not evidence): doss-switching-thresholds-2026. Bears on downsizing-loses-fewer-sales-than-price-rise.'
+    source: null
+- hypothesis_id: allowance-framing-beats-limit
+  hypothesis: Calling a usage cap an allowance rather than a limit makes the same cap feel fairer and draws fewer complaints.
+  predicts: Customers shown a cap described as an allowance rate it fairer and complain or churn less than customers shown the identical cap described as a limit.
+  test: 'A framing experiment (or a vendor A/B test) holding the cap and price constant and varying only the word, measuring perceived fairness, upgrade intent and complaints.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Meta-platform consumer voice
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
+    source: null
 - hypothesis_id: pledge-reassures-shoppers
   hypothesis: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
   predicts: Shoppers shown a no-personalisation pledge report higher trust than shoppers shown the same offer without it.

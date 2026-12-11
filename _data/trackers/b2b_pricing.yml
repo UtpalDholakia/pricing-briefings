@@ -2,6 +2,329 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: monday-ai-credits-2025
+  related_case_id: null
+  mechanism_codes: [partitioned-pricing, bundling]
+  date: '2026-05-06'
+  firm: monday.com
+  product: monday.com work platform plans (Basic, Standard, Pro), AI credits
+  change: 'For customers signing up from May 6, 2026, AI credits must be bought with seats rather than included free: a monthly minimum of 1,000 credits on Basic, 2,000 on Standard and 3,000 on Pro (Standard can step up to 4,000 or 8,000; Pro up to 20,000; Enterprise by quote). Seat prices stay $9, $12 and $19 per seat a month billed annually; credits list at $0.01 each, so the minimum bundle adds $10, $20 or $30 a month. The pricing page currently shows a "special monthly discount" equal to the minimum bundle. Earlier customers who never bought AI add-ons are on the same credit model; agent credit consumption starts June 8, 2026 for Pro and below'
+  old_price: 'Seats only ($9 / $12 / $19 per seat a month, billed annually); AI credits not a required line'
+  new_price: 'Seats plus a required monthly credit bundle at $0.01 a credit ($10 / $20 / $30 minimum), currently offset by a promotional discount'
+  effective: '2026-05-06'
+  announced: '2026-05-06'
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'The rise depends on seat count (fixed credit minimum per account); the pricing page''s 10-seat Standard example lists $120 in seats plus $20 in credits before the offsetting discount. A1 files the credit-model history in ai_product_pricing.yml under the same case_id'
+  source: https://support.monday.com/hc/en-us/articles/35277848309394-The-pricing-model-for-monday-AI-portfolio
+  related_source: https://usagepricing.com/blueprint/activity/monday-com-2026-05-06-packaging
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, May 15, 2026 issue). Credit minimums, the May 6 cut-off and the June 8 agent start confirmed in search-indexed text of monday.com''s support articles; $0.01 per credit in the support catalog; seat prices and the offsetting discount in indexed text of monday.com''s pricing page. Pages not opened directly.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: openai-chatgpt-ads-2026
+  related_case_id: null
+  mechanism_codes: [reference-price]
+  date: '2026-05-05'
+  firm: OpenAI
+  product: ChatGPT ads (sold to advertisers; shown to logged-in adult Free and Go users)
+  change: 'OpenAI added cost-per-click buying beside cost-per-thousand impressions and began rolling out a beta self-serve Ads Manager. The pilot had opened on Feb 9, 2026 on CPM only, reported at a fixed $60 CPM with a $200,000-$250,000 minimum commitment; by April the minimum was reported cut to $50,000, CPMs reportedly fell to about $25 in some deals, and reported CPC bids ran $3-$5. Coverage says the self-serve rollout dropped the minimum entirely'
+  old_price: 'CPM only; reportedly $60 CPM and a $200,000-$250,000 minimum (Feb 2026 pilot)'
+  new_price: 'CPM or CPC; reported CPC bids $3-$5; reported minimum $50,000, then none for self-serve'
+  effective: '2026-05-05'
+  announced: '2026-05-05'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'All dollar figures are reported by trade press (Digiday, The Information via others), not published by OpenAI; the $25 CPM is a low in some deals, not a list price'
+  source: https://openai.com/index/new-ways-to-buy-chatgpt-ads
+  related_source: https://ppc.land/chatgpt-ad-cpms-drop-to-25-as-openai-races-toward-global-auction/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Marketing Brew, Feb-May 2026 issues). OpenAI''s May 5 post (read via WebFetch) confirms the CPM-to-CPC addition and the beta Ads Manager but gives no rates or minimums; those come from search-indexed coverage (PPC Land, Digiday, Search Engine Journal, Quartz), which disagrees on the opening minimum ($200,000 vs $250,000). Advertiser pricing is not a model or subscription price, so nothing is logged in the AI pricing database.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: github-copilot-usage-2026
+  related_case_id: github-copilot-access-2026
+  mechanism_codes: [mental-accounting, usage-anxiety]
+  date: '2026-04-27'
+  firm: GitHub
+  product: GitHub Copilot (Pro, Pro+, Business, Enterprise)
+  change: 'All Copilot plans move from premium-request units to GitHub AI Credits on June 1, 2026, consumed by tokens (input, output, cached) at each model''s API rates; paid plans can buy more. Seat prices unchanged and each includes credits equal to its price: Pro $10, Pro+ $39, Business $19 per user, Enterprise $39 per user a month. Existing Business and Enterprise customers get extra promotional credits for June-August ($30 and $70 a month). Code completions stay included. Annual Pro and Pro+ stay on premium requests until expiry (with higher model multipliers from June 1). GitHub said the premium-request model was no longer sustainable as agentic use raised inference costs'
+  old_price: 'Seat price with a monthly premium-request allowance (Business $19, Enterprise $39 per user a month)'
+  new_price: 'Same seat price including that amount in AI Credits; further usage metered by tokens'
+  effective: '2026-06-01'
+  announced: '2026-04-27'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'No list price changed; the effective cost depends on each user''s token use. Went live June 1 as planned (GitHub changelog)'
+  source: https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+  related_source: https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, May 8, 2026 issue). Plan prices, included credits, promotional amounts, dates and the stated reason read from GitHub''s blog post via WebFetch; go-live confirmed in search-indexed text of the June 1 changelog. GitHub (Microsoft) is not one of the eight AI pricing database providers.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: hubspot-breeze-credits-2026
+  related_case_id: hubspot-agent-credits-2026
+  mechanism_codes: [motive-attribution, price-change-communication]
+  date: '2026-04-14'
+  firm: HubSpot
+  product: Breeze Customer Agent and Prospecting Agent (paid in HubSpot Credits)
+  change: 'Customer Agent moves from $1.00 per conversation (100 credits) to $0.50 per resolved conversation (50 credits); Prospecting Agent moves from a recurring monthly charge per enrolled contact to $1.00 per lead recommended for outreach (100 credits). HubSpot says its agents are reliable enough to price on outcomes. Credits list at $10 per 1,000'
+  old_price: '$1.00 per Customer Agent conversation (100 credits)'
+  new_price: '$0.50 per resolved Customer Agent conversation (50 credits)'
+  price_before: 1.0
+  price_after: 0.5
+  currency: USD
+  price_basis: 'Customer Agent charge per billed conversation (every conversation before; resolved conversations only after)'
+  effective: '2026-04-14'
+  announced: null
+  mechanism: outcome-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: -50.0
+  magnitude_note: 'The cut per billed conversation; the billing base also narrows to resolved conversations, so the cut per conversation handled is larger. PricingSaaS captures of the pricing page show the 100-to-50 credit change between May 18 and May 25, 2026. A1 files the credit history in ai_product_pricing.yml under the same case_id'
+  source: https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete
+  related_source: https://pricingsaas.com/companies/hubspot.suite.enterprise/diffs/2026W22
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, May 29, 2026 issue, which reported a 50% agent credit cut). Prices, credit amounts and the April 14 start read from HubSpot''s company-news post via WebFetch (page updated Apr 13, 2026; year inferred from it); the pricing-page change dated from PricingSaaS search-indexed text.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: amazon-seller-fuel-surcharge-2026
+  related_case_id: amazon-fba-fees-2027
+  mechanism_codes: [partitioned-pricing, dual-entitlement, price-change-communication]
+  date: '2026-04-02'
+  firm: Amazon
+  product: Fulfillment by Amazon (US and Canada), Remote Fulfillment, Buy with Prime and Multi-Channel Fulfillment fees
+  change: 'A 3.5% fuel and logistics-related surcharge on fulfillment fees (not on item prices) from Apr 17, 2026 for FBA in the US and Canada and Remote Fulfillment into Canada, Mexico and Brazil, and from May 2 for Buy with Prime and MCF. Amazon said it had absorbed higher fuel and logistics costs so far and called the surcharge temporary, with no end date; it put the average at $0.17 per US FBA unit. A 1.5% surcharge applied in the UK and EU from Apr 17. On Nov 5, 2026 Amazon kept the surcharge and said it will extend it to Multi-Channel Distribution and Warehousing and Distribution transport fees from Feb 1, 2027, reviewing it as conditions change'
+  old_price: 'FBA fulfillment fee with no fuel surcharge'
+  new_price: 'FBA fulfillment fee plus 3.5% (about $0.17 per US unit on average, per Amazon)'
+  effective: '2026-04-17'
+  announced: '2026-04-02'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 3.5
+  magnitude_note: 'The surcharge rate as stated, applied to fulfillment fees; Amazon levied a 5% fuel and inflation surcharge in 2022'
+  source: https://sellercentral.amazon.com/seller-forums/discussions/t/7cbc0233-ee5b-4359-978a-dee7cad5c6f4
+  related_source: https://supplychaindive.com/news/amazon-to-expand-fuel-and-logistics-surcharge-to-more-services/874693
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, Apr 3, 2026 issue; newsletter summary of Bloomberg). Rate, dates, scope and the absorbed-costs explanation confirmed in search-indexed text of Amazon''s Seller Central announcement and Supply Chain Dive, Fortune (AP), Global News and Retail Dive; the Nov 5 extension read from Supply Chain Dive via WebFetch. Watch for removal now that the stated cost basis is fuel.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-02-01'
+- case_id: figma-seats-credits-2025
+  related_case_id: null
+  mechanism_codes: [usage-anxiety, bundling]
+  date: '2026-03-18'
+  firm: Figma
+  product: Figma AI credits on paid seats
+  change: 'Per-seat monthly AI credit limits, published in 2025 but not enforced on Full seats, are enforced from Mar 18, 2026: Full seats get 3,000 credits (Professional), 3,500 (Organization) or 4,250 (Enterprise); Starter and all other seats 500. Credits reset monthly and do not roll over; usage earlier in the cycle counted. From Mar 11 teams can buy a shared monthly pool (5,000 credits $120, 7,500 $180, 10,000 $240 a month) or, later, pay as they go ($150, $225, $300 for the same amounts). Seat prices unchanged'
+  old_price: 'Full-seat AI use effectively uncapped (limits published, not enforced)'
+  new_price: 'Enforced monthly seat limits; extra credits $120 per 5,000 a month (subscription) or $150 per 5,000 (pay-as-you-go)'
+  effective: '2026-03-18'
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Subscription pool works out to $0.024 a credit and pay-as-you-go to $0.03; enforcement turned an unused limit into a binding one, with no seat price change'
+  source: https://www.figma.com/blog/updates-to-ai-credits-in-figma/
+  related_source: https://help.figma.com/hc/en-us/articles/35865276858647-Manage-AI-credits
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Aug 22 and Dec 19, 2025 and Aug 21, 2026 issues). Allowances, purchase prices and dates read from Figma''s blog via WebFetch (no publication date shown); enforcement detail in search-indexed text of Figma''s help center and community forum. Pay-as-you-go was said to reach Professional in May 2026, not checked.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: openai-instant-checkout-fee-2026
+  related_case_id: null
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-01-26'
+  firm: OpenAI
+  product: ChatGPT Instant Checkout for Shopify merchants (via Shopify Agentic Storefronts)
+  change: 'Shopify merchants who opt in to sell through ChatGPT''s in-chat checkout pay OpenAI a 4% fee on each such sale, on top of Shopify''s own fees (standard card processing about 2.9%, so roughly 7% in total). Opting in is voluntary; merchants not enrolled can still appear in ChatGPT answers. A Shopify spokesperson confirmed the fee and start date to The Information; OpenAI confirmed it to Forrester'
+  old_price: 'No OpenAI fee (feature not live for Shopify merchants)'
+  new_price: '4% of each sale completed in ChatGPT, plus Shopify fees'
+  effective: '2026-01-26'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'A new take rate, not a change to an existing price; commentators compare it with Amazon''s typical 15% referral fee'
+  source: https://www.marketplacepulse.com/articles/chatgpts-4-fee-confirms-marketplace-economics
+  related_source: https://www.retailbrew.com/stories/2026/01/29/shopify-merchants-have-to-pay-an-additional-4-fee-if-customers-buy-via-chatgpt
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, Jan 23 and Jan 30, 2026 issues). Fee, start date and opt-in confirmed in search-indexed text of Marketplace Pulse, Retail Brew, eMarketer, PYMNTS and Forrester; no OpenAI or Shopify page stating the fee was found. A merchant fee, not a model or subscription price, so nothing is logged in the AI pricing database.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: freshworks-ai-repricing-2025
+  related_case_id: null
+  mechanism_codes: [context-effects, reference-price]
+  date: '2026-01-05'
+  firm: Freshworks
+  product: Freshdesk Growth, Pro and Enterprise plans
+  change: 'All three Freshdesk plans rose between the Dec 29, 2025 and Jan 5, 2026 captures of the pricing page, by more at the entry tier: Growth $15 to $19 (+26.7%), Pro $49 to $55 (+12.2%), Enterprise $79 to $89 (+12.7%) per agent a month, billed annually. Reported as the first list rise in five years'
+  old_price: 'Growth $15 / Pro $49 / Enterprise $79 per agent a month, billed annually'
+  new_price: 'Growth $19 / Pro $55 / Enterprise $89 per agent a month, billed annually'
+  price_before: 15
+  price_after: 19
+  currency: USD
+  price_basis: 'Freshdesk Growth, one agent, monthly, billed annually'
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 26.7
+  magnitude_note: 'Growth shown; Pro +12.2% and Enterprise +12.7% computed from the listed prices'
+  source: https://pricingsaas.com/companies/freshworks/diffs/2026W02
+  related_source: https://www.dragapp.com/blog/freshdesk-pricing/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jan 9, 2026 issue). Prices and capture dates read from the PricingSaaS diff page via WebFetch; current prices match search-indexed text of Freshworks-focused guides. Freshworks''s own announcement not found.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: freshworks-ai-repricing-2025
+  related_case_id: null
+  mechanism_codes: [reference-price, partitioned-pricing]
+  date: '2026-01-01'
+  firm: Freshworks
+  product: Freddy AI Agent sessions (renamed Email AI Agent), Freshdesk
+  change: 'Between the Oct 3, 2025 and Jan 1, 2026 captures of the pricing page, the AI agent session pack went from $100 per 1,000 sessions to $49 per 100 sessions; the old pack survives as Freddy AI Agent Classic. In the same window the free plan became time-limited (six months for 1-2 agents) and the Pro + AI Copilot bundle ($78 per agent a month) was dropped. Good Better Best links it to the Q3 2025 earnings call, where AI revenue was said to have about doubled'
+  old_price: '$100 per 1,000 sessions ($0.10 a session)'
+  new_price: '$49 per 100 sessions ($0.49 a session); 500 one-time free sessions on paid plans'
+  price_before: 0.10
+  price_after: 0.49
+  currency: USD
+  price_basis: 'One AI agent session, pack price divided by sessions in the pack'
+  effective: null
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 390.0
+  magnitude_note: 'PricingSaaS''s summary says 510%, which does not match its own figures; 390.0% is computed from them. The newsletter''s about 5x is the price ratio'
+  source: https://pricingsaas.com/companies/freshworks/diffs/2025Q4
+  related_source: https://crmsupport.freshworks.com/support/solutions/articles/50000004664-ai-agent-and-chatbot-sessions-faqs
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Nov 21 and Dec 5, 2025 issues). Old and new pack prices and capture dates read from the PricingSaaS diff page via WebFetch; $49 per 100 and Classic at $100 per 1,000 confirmed in search-indexed text of Freshworks''s support FAQ. Exact go-live date unknown, so the later capture date is used.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: salesforce-agentforce-flex-2025
+  related_case_id: salesforce-agentforce-coworker-2027
+  mechanism_codes: [mental-accounting, price-change-communication]
+  date: '2025-05-15'
+  firm: Salesforce
+  product: Agentforce (Flex Credits and Flex Agreement)
+  change: 'Agentforce adds pay-per-action pricing: Flex Credits at $500 per 100,000, with each agent action costing 20 credits ($0.10). The earlier $2 per conversation stays available. A Flex Agreement lets customers shift budget between user licences and Flex Credits; Enterprise Edition and above can get 100,000 credits at no charge with Salesforce Foundations. Per-user Agentforce add-on prices were left to be announced at general availability'
+  old_price: '$2 per conversation'
+  new_price: '$0.10 per action (20 Flex Credits; $500 per 100,000 credits), or $2 per conversation'
+  effective: '2025-05-15'
+  announced: '2025-05-15'
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Different units (conversation vs action), so no percentage; the cost comparison depends on actions per conversation'
+  source: https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/
+  related_source: https://newsletter.pricingsaas.com/p/salesforce-agentforce-the-most-flexible
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, May 23, 2025 issue). All figures read from Salesforce''s press release via WebFetch. Historical case, before the repository''s first briefing.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: figma-seats-credits-2025
+  related_case_id: null
+  mechanism_codes: [bundling, price-change-communication]
+  date: '2025-03-11'
+  firm: Figma
+  product: Figma seats (Full, Dev, Collab, View) on Professional, Organization and Enterprise plans
+  change: 'From each customer''s first renewal on or after Mar 11, 2025 (announced Dec 2024), Figma sells four seat types: Full (Design, Dev Mode, FigJam, Slides), Dev, Collab (FigJam and Slides) and free View; every paid seat includes FigJam and Slides. Full-seat prices rose while Dev and Collab kept the old Dev Mode and FigJam prices. PricingSaaS captures show Full seats going from $45 to $55 (Organization) and $75 to $90 (Enterprise), and $15 to $16 on Professional. The last true-up for Organization and Enterprise falls three months before that renewal'
+  old_price: 'Editor seat: Professional $15 / Organization $45 / Enterprise $75 per month'
+  new_price: 'Full seat: Professional $16 / Organization $55 / Enterprise $90 per month'
+  price_before: 45
+  price_after: 55
+  currency: USD
+  price_basis: 'Organization plan, one Full (formerly editor) seat, per month as listed'
+  effective: '2025-03-11'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 22.2
+  magnitude_note: 'Organization shown; Enterprise +20.0% computed from the captures. Professional reported anywhere from +7% to +33% depending on monthly or annual baseline, so not recorded as a figure'
+  source: https://help.figma.com/hc/en-us/articles/27468498501527
+  related_source: https://pricingsaas.com/companies/figma/diffs/2025Q1
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 28 and Sep 19, 2025 issues). Seat structure, dates and unchanged Dev and Collab prices read from Figma''s help article via WebFetch, which gives new prices only in EUR, GBP, JPY and CAD; the USD before and after figures come from PricingSaaS captures (Jan 1 and Apr 1, 2025) read via WebFetch, which do not state the billing basis. Historical case.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: google-workspace-gemini-2025
+  related_case_id: null
+  mechanism_codes: [bundling, reference-price]
+  date: '2025-01-15'
+  firm: Google
+  product: Google Workspace Business plans (Gemini included)
+  change: 'Gemini features move into Workspace Business and Enterprise plans and the separate Gemini add-ons are withdrawn; plan prices rise: Business Starter $6 to $7, Standard $12 to $14, Plus $18 to $22 per user a month on annual plans. Google framed Standard as $14 against $32 for Standard plus the Gemini Business add-on. New customers from Jan 16; existing monthly customers from Mar 17, 2025; annual customers at renewal after that; very small businesses from Jul 7, 2025'
+  old_price: 'Business Standard $12 per user a month (annual), Gemini Business add-on extra'
+  new_price: 'Business Standard $14 per user a month (annual), Gemini included'
+  price_before: 12
+  price_after: 14
+  currency: USD
+  price_basis: 'Business Standard, one user, monthly, annual plan'
+  effective: '2025-03-17'
+  announced: '2025-01-15'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 16.7
+  magnitude_note: 'Standard shown; Starter +16.7% and Plus +22.2% computed from the listed prices. For buyers who had the add-on the price fell ($32 to $14)'
+  source: https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI
+  related_source: https://support.google.com/a/answer/15400543
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jan 17 and Jul 25, 2025 issues). The $32-to-$14 framing and rollout dates read from Google''s blog via WebFetch; Starter, Standard and Plus prices confirmed in search-indexed text of Google''s Workspace admin help page and 9to5Google. Historical case.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: canva-teams-2024
+  related_case_id: null
+  mechanism_codes: [dual-entitlement, motive-attribution, reference-price]
+  date: '2024-09-03'
+  firm: Canva
+  product: Canva Teams (legacy plans)
+  change: 'Legacy Teams subscribers were moved to per-person pricing at renewal: in the US some five-person plans went from $119.99 a year to $500 a year, with 40% off for the first 12 months ($300); in Australia a flat A$39.99 a month for up to five users became A$13.50 per user a month with a three-user minimum. New customers had been on $100 per person a year (three-person minimum) since earlier in 2024. Canva cited its expanded product and AI tools (Magic Studio) and four years of unchanged pricing; customers were told by email. Pro and Enterprise unaffected'
+  old_price: '$119.99 a year (US, legacy five-person Teams)'
+  new_price: '$500 a year ($300 in the first year after a 40% discount)'
+  price_before: 119.99
+  price_after: 500
+  currency: USD
+  price_basis: 'US legacy Teams plan, five users, annual price before the first-year discount'
+  effective: null
+  announced: '2024-09-03'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 316.7
+  magnitude_note: 'At the discounted first-year $300 the rise is 150.0%. Fortune reports the change reaching these users in early December 2024'
+  source: https://techcrunch.com/2024/09/03/canva-has-increased-prices-for-its-teams-product
+  related_source: https://fortune.com/2024/09/03/canva-hiking-teams-subscription-prices-ai-features/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Sep 6, 2024 and Sep 19, 2025 issues). Figures, reason and scope read from TechCrunch and Fortune via WebFetch. Historical case; B files the backlash entry under the same case_id.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
 - case_id: microsoft-copilot-p3-tiers-2027
   related_case_id: microsoft-2027-prices
   mechanism_codes: [reference-price, price-change-communication]

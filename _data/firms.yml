@@ -28,6 +28,9 @@
   name: OpenAI
   sector: AI products
   case_ids:
+  - openai-chatgpt-ads-2026
+  - openai-instant-checkout-fee-2026
+  - lab-api-credits-bundled-2026
   - chatgpt-pro-allowance-2026
   - openai-per-job-pricing-2026
   - chatgpt-wallet-2026
@@ -88,6 +91,7 @@
   name: Salesforce
   sector: Enterprise software and AI agents
   case_ids:
+  - salesforce-agentforce-flex-2025
   - salesforce-agentforce-coworker-2027
   - slack-slackbot-cap-2026
   - salesforce-core-first-5000-2026
@@ -102,6 +106,7 @@
   name: Google
   sector: AI products and app platforms
   case_ids:
+  - google-workspace-gemini-2025
   - google-ai-ultra-quota-2026
   - gemini-argon-intro-2026
   - gemini-carbon-intro-2026
@@ -124,6 +129,8 @@
   name: Anthropic
   sector: AI products
   case_ids:
+  - lab-api-credits-bundled-2026
+  - anthropic-long-context-flat-2026
   - claude-fable-5-2-pricing-2026
   - anthropic-claude-plans-2026
   aliases:
@@ -162,3 +169,61 @@
   - Atlassian
   first_seen: '2026-10-13'
   notes: 'Raised Jira Premium list price in October 2026 and switched on pay-as-you-go Rovo AI credit billing by default from Dec 3, 2026.'
+- firm_id: canva
+  name: Canva
+  sector: Design software (SaaS)
+  case_ids:
+  - canva-teams-2024
+  - canva-ai-allowances-2026
+  - canva-free-ai-2026
+  aliases:
+  - Canva
+  - 'Canva (Free, Pro, Teams, Business, Enterprise; AI Pass add-on)'
+  first_seen: '2024-09-03'
+  notes: 'Legacy Teams plan raised from $119.99 to $500 a year with AI as the reason (Sep 2024, partly walked back for early customers); AI sold as plan "allowances" plus a $100 AI Pass; free AI uses cut from 200 to 20. Added from the 2026-12-11 email audit.'
+- firm_id: hubspot
+  name: HubSpot
+  sector: Enterprise software (CRM)
+  case_ids:
+  - hubspot-breeze-credits-2026
+  - hubspot-agent-credits-2026
+  aliases:
+  - HubSpot
+  - 'HubSpot (Breeze Customer Agent and Prospecting Agent; Pro and Enterprise)'
+  - HubSpot seats and credits
+  first_seen: '2026-04-14'
+  notes: 'Breeze agents moved to HubSpot Credits; the Customer Agent went from $1 per conversation to $0.50 per resolved conversation (Apr 2026); credit rules for connectors followed in Nov 2026. Added from the 2026-12-11 email audit.'
+- firm_id: notion
+  name: Notion
+  sector: Productivity software (SaaS)
+  case_ids:
+  - notion-credits-2026
+  aliases:
+  - 'Notion (Business and Enterprise plans; Custom Agents)'
+  - 'Notion; analysis by Steven Forth (Pricing Innovation)'
+  - Notion Business and Enterprise AI
+  first_seen: '2026-05-04'
+  notes: 'AI moved from a paid add-on to plan-included use, then to metered Custom Agents at $10 per 1,000 credits (May 2026) and separate, non-fungible credit wallets per seat (Oct-Nov 2026). Added from the 2026-12-11 email audit.'
+- firm_id: netflix
+  name: Netflix
+  sector: Streaming video
+  case_ids:
+  - netflix-us-price-2026
+  aliases:
+  - Netflix
+  - Netflix Standard with ads
+  - Netflix Mobile plan
+  first_seen: '2026-03-26'
+  notes: 'US price rise across all plans on Mar 26, 2026 (Standard $17.99 to $19.99), explained by content breadth and quality; two plans followed in the price panel. Added from the 2026-12-11 email audit.'
+- firm_id: amazon
+  name: Amazon
+  sector: Retail and marketplace
+  case_ids:
+  - amazon-essentials-rise-2026
+  - amazon-seller-fuel-surcharge-2026
+  - amazon-fba-fees-2027
+  aliases:
+  - Amazon
+  - Amazon Prime (monthly)
+  first_seen: '2025-07-20'
+  notes: 'Raised prices on about 1,200 essentials while stressing low prices; added a 3.5% fuel and logistics surcharge on seller fees in April 2026 and extended it from Feb 1, 2027. Added from the 2026-12-11 email audit.'

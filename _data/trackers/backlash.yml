@@ -1,5 +1,108 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lightfield-credits-reversal-2026
+  mechanism_codes: [usage-anxiety, price-change-communication]
+  date: '2026-08'
+  firm: Lightfield (AI-native CRM)
+  change: 'Between PricingSaaS captures of Aug 10 and Aug 17, 2026, Lightfield replaced seat pricing (Starter $89 a seat, Pro $899 a workspace a month) with four credit tiers and unlimited seats. About four weeks later (Sep 7 to Sep 14 captures) it dropped per-credit pay-as-you-go pricing for flat seat and workspace plans from $89 to $1,999 a month, capped seats again and added record limits. It was one of at least six Lightfield pricing changes between June and September 2026; Starter ($89) was later removed (Nov 30 to Dec 7 captures)'
+  framing: 'No public explanation found; the help centre (updated Sep 15, 2026) describes the new plans without mentioning the credit plans'
+  backlash: 'No public customer backlash found; the reversal is visible only in pricing-page captures'
+  reversed: 'Yes'
+  reversal_note: 'Credit plans replaced by seat plans within about four weeks; both dates are weekly page captures, so the exact number of days is not known. Misfit: filed under backlash as a reversal without documented public pressure'
+  days_to_reversal: null
+  outcome_date: '2026-09'
+  magnitude_pct: null
+  source: https://pricingsaas.com/companies/lightfield/diffs/2026W38
+  related_source: https://pricingsaas.com/companies/lightfield/diffs/2026W34
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Aug 21 and Sep 18, 2026 issues). Both PricingSaaS diff pages opened (stored copies); Lightfield''s help article and pricing page seen in search text. Credit-tier allowances were not shown, so no raw figures.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: squarespace-cut-then-rise-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-07'
+  firm: Squarespace
+  change: 'Annual-billing prices rose from $16 to $19 (Basic), $23 to $29 (Core) and $39 to $49 (Plus) a month, Advanced flat at $99, between PricingSaaS captures of Jul 6 and Jul 13, 2026; customers were told by email. About six weeks earlier (May 25 to Jun 2 captures) Squarespace had cut all plans by up to 30%, after a run of rises and cuts from late April'
+  price_before: 23
+  price_after: 29
+  currency: USD
+  price_basis: 'Core plan, per month billed annually, US list price'
+  framing: 'A spokesperson told TechRadar the company does not take pricing changes lightly, that every plan had gained features once limited to higher tiers, and that it keeps investing in the platform; it also apologised for a pricing implementation error that gave some plans larger rises than intended'
+  backlash: 'Anger on Threads and Reddit, with users saying they pay for AI features they did not ask for and asking for alternatives; coverage in PetaPixel, DIY Photography and TechRadar'
+  reversed: 'No'
+  reversal_note: 'No rollback of the July prices found as of Dec 11, 2026; only the implementation error was corrected. A PricingSaaS capture in May 2026 had already shown Core and Plus at the higher prices before the June cut, so the reference price buyers saw moved several times'
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: 26.1
+  source: https://petapixel.com/2026/07/17/squarespace-is-increasing-prices-by-up-to-26/
+  related_source: https://pricingsaas.com/companies/squarespace/diffs/2026W29
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jun 5 and Jul 17, 2026 issues). PetaPixel and TechRadar opened (stored copies); PricingSaaS diff pages for weeks 19, 23 and 29 read in search text. The June cut figures (e.g. Core $32 to $23) may mix monthly and annual billing and are not recorded as raw figures. No countable reaction measure found.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: elf-tariff-dollar-2025
+  mechanism_codes: [motive-attribution, dual-entitlement]
+  date: '2025-08-01'
+  firm: e.l.f. Beauty (e.l.f. Cosmetics, Naturium, Keys Soulcare)
+  change: 'A $1 rise on e.l.f. products from Aug 1, 2025, announced on Instagram in May; e.l.f. said 75% of products would stay at $10 or under and that retail prices are set by retailers. It was the company''s third price rise in 21 years'
+  framing: 'Tariffs and inflation on goods made by suppliers in China; the brand said it was keeping quality high and prices affordable. CEO Tarang Amin said customers reacted positively to the transparency'
+  backlash: 'Dollar sales rose but units fell; in May 2026 Amin reported a five-point unit volume decline in the fourth quarter and a more pronounced recent drop in units. Some social-media criticism at the announcement'
+  reversed: Partial
+  reversal_note: 'In May 2026 e.l.f. cut Halo Glow Skin Tint from $18 to $14 and reported unit lifts of about 36-40%; Amin said more products would be tested at lower prices and that about $58.5 million of tariff refunds would be reinvested. No across-the-board rollback of the $1 rise reported'
+  days_to_reversal: null
+  outcome_date: '2026-05'
+  magnitude_pct: null
+  source: https://www.retaildive.com/news/elf-beauty-about-face-price-hikes-q4-earnings/820958/
+  related_source: https://retaildive.com/news/elf-beauty-raise-prices-one-dollar-tariffs/749058
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, Jun 8, 2026 issue). Retail Dive (May 22, 2026) opened; the 2025 announcement and Halo Glow cut confirmed in search text of Retail Dive, Glossy, Fortune and Cosmetics Business. A $1 rise on products of different prices has no single percentage, so no raw figures. Related: tariff-refunds-2026.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: cursor-credit-pool-2025
+  mechanism_codes: [usage-anxiety, price-change-communication]
+  date: '2025-06-16'
+  firm: Cursor (Anysphere)
+  change: 'Cursor''s $20 a month Pro plan moved from about 500 requests a month to unlimited Tab and Auto-mode use plus $20 of frontier-model usage a month at API prices, with more available at cost; a $200 Ultra plan was introduced'
+  framing: 'Presented on Jun 16 as a more flexible Pro plan; on Jul 4 Cursor posted "Clarifying our pricing", apologising for poor communication and admitting it had wrongly implied unlimited use applied to all models rather than only Auto'
+  backlash: 'Users reported running out of usage after a few prompts and unexpected overage charges; complaint threads on Cursor''s forum and coverage in TechCrunch and other outlets'
+  reversed: Partial
+  reversal_note: 'Refunds offered for unexpected usage charges between Jun 16 and Jul 4, 2025, and pricing pages clarified (Jun 30, Jul 4); the new Pro structure stayed, though Cursor''s forum says existing customers could opt out and keep request-based pricing. Good Better Best''s description of a full rollback was not confirmed'
+  days_to_reversal: 18
+  outcome_date: '2025-07-04'
+  magnitude_pct: null
+  source: https://cursor.com/blog/june-2025-pricing
+  related_source: https://techcrunch.com/2025/07/07/cursor-apologizes-for-unclear-pricing-changes-that-upset-users/
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jul 18, Jul 25 and Aug 1, 2025 issues). Cursor''s Jul 4 post opened; TechCrunch and the Cursor forum read in search text. days_to_reversal counts from the Jun 16 change to the Jul 4 apology and refund offer. No countable reaction measure found.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- case_id: canva-teams-2024
+  mechanism_codes: [dual-entitlement, reference-price, price-change-communication]
+  date: '2024-09-03'
+  firm: Canva
+  change: 'Legacy Canva Teams subscribers were emailed that their plan would move to standard per-person pricing ($10 a person a month from three people): in the US a five-person plan went from $119.99 to $500 a year, with 40% off in the first 12 months ($300); some reported rises of more than four times'
+  price_before: 119.99
+  price_after: 500
+  currency: USD
+  price_basis: 'Legacy Canva Teams plan, up to five people, per year, US (before the first-year discount)'
+  framing: 'Canva said the original price reflected an early-stage product unchanged for four years and the new price reflected an expanded product, including generative AI tools'
+  backlash: 'Widespread complaints on X, Threads and Reddit, cancellations announced by users, and coverage in TechCrunch, Fortune, The Verge and others'
+  reversed: Partial
+  reversal_note: 'On about Oct 10, 2024 Canva said early Teams subscribers would keep their original pricing for their current team, with no action needed, and published a "Pricing Promise" (at least 60 days'' notice of future rises). New customers and added seats stayed on the new pricing. The audit notes said no reversal; the press record shows this partial one'
+  days_to_reversal: 37
+  outcome_date: '2024-10-10'
+  magnitude_pct: 316.7
+  source: https://techcrunch.com/2024/09/03/canva-has-increased-prices-for-its-teams-product
+  related_source: https://petapixel.com/2024/10/10/after-unpopular-price-increase-canva-walks-back-part-of-its-plan
+  digest: null
+  agent: claude
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Sep 6, 2024 issue). TechCrunch and Fortune read in search text; MarTech''s report of the reversal opened; Canva''s own pricing-changes page seen in search text. The Oct 10 reversal date is from PetaPixel and marketing4ecommerce; Canva''s blog post itself was not opened. No countable reaction measure found.'
+  last_checked: '2026-12-11'
+  follow_up_date: null
 - case_id: plan-b-net-zero-guarantee-2026
   mechanism_codes: [dual-entitlement, price-change-communication, motive-attribution]
   date: '2026-11-04'

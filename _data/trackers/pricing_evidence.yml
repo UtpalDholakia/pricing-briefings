@@ -1,4 +1,118 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: icsc-cost-of-convenience-2026
+  case_id: icsc-shipping-returns-2026
+  date: '2026-07-07'
+  mechanism: 'Shipping and return fees are partitioned prices; shoppers weigh them against the item price and walk away at checkout when they appear, and say they accept them more readily when shown before purchase'
+  mechanism_codes: [partitioned-pricing, drip-pricing]
+  comparison: 'Stated trade-offs between price, delivery speed and return fees; reported cart abandonment over shipping costs'
+  design: 'Online survey of 1,000 US adults, demographically representative, May 13-15, 2026; weighted; ICSC (shopping-centre trade body)'
+  setting: US online and store shopping
+  outcome: Stated preferences and self-reported behaviour
+  result_kind: Descriptive
+  result: '90% would accept slower shipping to save money and 61% put lower cost ahead of convenience, yet 70% say shipping should be both free and fast; 70% have abandoned an online cart over shipping costs; 67% say return fees make them less likely to buy online; 65% have stopped or would consider stopping shopping with a retailer over delivery fees, slow shipping or returns; 56% say retailers are not upfront about return fees and 71% would accept them more readily if disclosed before purchase; Millennials (78%) and Gen Z (74%) more willing than Boomers (32%) to pay for faster shipping'
+  boundary: 'Self-reported and cross-sectional (ICSC says so itself); a trade body for physical retail has an interest in store-favourable findings; no prices or fee levels varied'
+  source: https://www.icsc.com/news-and-views/icsc-exchange/new-icsc-survey-consumers-reassess-the-cost-of-convenience
+  related_source: https://www.icsc.com/uploads/research/general/ICSC_Cost_of_Convenience_Executive_Brief.pdf
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-07-13 issue, newsletter summary only). Sample, dates and figures confirmed in search-indexed text of ICSC''s media alert and executive brief, eMarketer, Chain Store Age and Retail TouchPoints; the generational split is from a BriefGlance summary only.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- id: doss-switching-thresholds-2026
+  case_id: doss-switching-thresholds-2026
+  date: '2026-05-14'
+  mechanism: 'Shoppers tolerate a price rise up to a threshold before trading down; the stated threshold for switching brands is about half that for quitting the product, so a rise past it loses the brand before it loses the category'
+  mechanism_codes: [reference-price, dual-entitlement]
+  comparison: 'Stated price rise at which shoppers switch to a cheaper alternative versus stop buying the product, by generation'
+  design: 'Online survey of 1,010 US adults, May 2026, by DOSS (operations software vendor)'
+  setting: US consumer goods, 2026 inflation
+  outcome: Stated switching and quitting thresholds; self-reported brand dropping
+  result_kind: Descriptive
+  result: 'Switching threshold: 16% mean, 10% median price rise (Baby Boomers 12%, Gen Z and Millennials 17%); stopping altogether: 33% mean, 25% median. 60% say they dropped a brand they were loyal to because of 2026 price rises (groceries 76% of those, personal care 41%, household 39%, dining 39%, subscriptions 27%); 70% feel less brand loyal than a year ago; 69% say store brands are as good as name brands; the most common move after dropping a brand was to a generic (53%)'
+  boundary: 'Vendor survey on an online panel; stated hypothetical thresholds, not observed purchases; sampling and weighting not described in what was read'
+  source: https://www.doss.com/research/inflation-breaking-american-brand-loyalty
+  related_source: https://www.retailbrew.com/stories/this-is-the-price-hike-thats-a-breaking-point-for-consumers-brand-loyalty
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-05-22 issue; the audit read the full article and the DOSS report). Figures confirmed in search-indexed text of DOSS''s report (doss.com and a careers.doss.com mirror), Retail Brew and Scripps News.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- id: retailnext-shopper-sentiment-2026
+  case_id: retailnext-shopper-sentiment-2026
+  date: '2026-03-11'
+  mechanism: 'Frequent, predictable promotions teach shoppers to wait for the sale, so the discount becomes the expected price (the report''s thesis)'
+  mechanism_codes: [reference-price, impatience-self-selection, personalization-fairness]
+  comparison: 'Preferred promotion types; planned responses to price rises; stated reactions to unfair or unpredictable pricing'
+  design: 'Online survey of 1,053 US adults aged 18-64 on Centiment, Jan 26 to Feb 2, 2026; by RetailNext (store-analytics vendor)'
+  setting: US retail, early 2026
+  outcome: Stated preferences and intentions
+  result_kind: Descriptive
+  result: 'Straight price discounts preferred by 55.9%, against loyalty rewards 19.8% and cash back 12.2%; 37.7% expect buying mostly during big promotions to become the norm; if prices rise, 24.3% would switch to cheaper brands and 24.1% would wait for sales; 71.3% want retailers to invest in lower prices; 33.9% would stop shopping at a retailer over unfair or unpredictable pricing; 45.7% name inflation and cost of living as the main factor shaping their shopping'
+  boundary: 'Vendor survey; stated intentions; the "training" claim is the report''s interpretation, not tested; several figures were seen only in the audit''s reading of the full report'
+  source: https://retailnext.net/blog/2026-retailnext-shopper-sentiment-report
+  related_source: https://www.retailbrew.com/stories/2026/03/24/discount-events-are-training-shoppers-to-never-pay-full-price-report
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2026-03-24; the audit read RetailNext''s report in full). Sample, field dates, the promotion shares and the 45.7% confirmed here in search-indexed text of RetailNext''s blog, its press release (WebWire), Retail Brew and Agile Brand Guide; the remaining shares are from the audit''s reading only.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- id: pricingsaas-change-benchmarks-2025
+  case_id: pricingsaas-benchmarks-2025
+  date: '2025'
+  mechanism: 'Frequent repackaging and credit models let vendors change what a plan buys without a headline price change'
+  mechanism_codes: [price-change-communication, mental-accounting]
+  comparison: 'Counts of pricing and packaging changes and of credit-model adoption across a fixed index of SaaS firms, year on year'
+  design: 'Benchmark: PricingSaaS monitoring of public pricing pages (PricingSaaS 500 index); method not published in detail'
+  setting: 'SaaS and AI firms with public pricing, 2024-2025'
+  outcome: 'Number and type of changes; share of firms using credits; average size of price rises'
+  result_kind: Descriptive
+  result: 'More than 1,800 pricing and packaging changes across the 500 firms in 2025 (about 3.6 per firm; 43% feature-packaging updates, 40% pricing or pricing-structure updates); 79 firms offered a credit model at the end of 2025, up from 35 at the end of 2024 (+126%). For the first three quarters of 2024, price rises were the most common change, averaging 20%, and 42% of index firms changed prices'
+  boundary: 'Vendor benchmark (PricingSaaS sells pricing intelligence); counts depend on what its scrapers catch on public pages; the average rise is unweighted and its method unpublished. The newsletter''s claim that the average was again about 20% in 2025 was not found in a public source'
+  source: https://www.growthunhinged.com/p/2025-state-of-saas-pricing-changes
+  related_source: https://www.growthunhinged.com/p/state-of-saas-pricing-changes-2024
+  verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jan 9, Jan 16 and Jan 28, 2026 issues). Counts confirmed in search-indexed text of the two Growth Unhinged posts written by PricingSaaS co-founders; the GBB posts and the gated trends report were not read.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- id: wallethub-black-friday-no-savings-2025
+  case_id: wallethub-black-friday-2025
+  date: '2025-11'
+  mechanism: 'Black Friday labels signal a discount whether or not the price has fallen, so the sale frame works as a reference-price cue'
+  mechanism_codes: [reference-price, transaction-utility]
+  comparison: 'Advertised Black Friday 2025 price versus the same item''s advertised Amazon price between Oct 27 and Nov 17, 2025'
+  design: 'Benchmark: WalletHub price comparison of about 3,100 items in Black Friday 2025 ads'
+  setting: US retailers' Black Friday 2025 ads
+  outcome: 'Share of items with no saving; average saving where there was one'
+  result_kind: Descriptive
+  result: '36% of items offered no saving against the pre-Black Friday price (9.5% were dearer, 26.5% about the same); where savings were real they averaged about 24%'
+  boundary: 'The pre-sale reference is one retailer''s (Amazon''s) advertised price over three weeks, so it can miss earlier rises; method and item selection seen only in press summaries; WalletHub''s own report was not read'
+  source: https://www.nbcnewyork.com/holidays/black-friday-deals-not-all-really-discounts-study/6423369/
+  related_source: https://www.kiro7.com/news/local/36-black-friday-items-offer-no-deal-says-experts/JX5BUKMMC5APPBKDPQIAQVNHUE/
+  verification_note: 'Filed from the 2026-12-11 email audit (Marketing Brew, 2025-11-26 issue). Figures confirmed in search-indexed text of NBC (CNBC Make It syndication), Fox TV stations and KIRO 7, which gives the item count, dates and the 9.5%/26.5% split. Bears on the claim most-black-friday-deals-not-discounts.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
+- id: gao-downsizing-revenue-share-2025
+  case_id: gao-shrinkflation-2026
+  date: '2025-07-31'
+  mechanism: 'Shoppers respond less to a size cut than to an equal price rise, so firms downsize their best-selling items'
+  mechanism_codes: [quantity-insensitivity, unit-price-processing]
+  comparison: 'Downsized versus other items within seven product categories: share of items, share of category revenue, and per-unit price change; contribution of size changes to category inflation'
+  design: 'Government audit: analysis of NielsenIQ scanner data 2021-2023 and BLS CPI data 2019-2024, plus a literature review (GAO-25-107451, for a Senate HELP subcommittee)'
+  setting: 'US grocery: coffee, cereal, paper towels, toilet paper, laundry detergent, toothpaste, pain relievers'
+  outcome: Item and revenue shares of downsized products; per-unit price change; contribution to inflation
+  result_kind: Descriptive
+  result: 'Fewer than 5% of items in each category were downsized, but popular items were more likely to be: downsized paper towels were 3% of items and 38.6% of category revenue, downsized cereal 1.1% of items and 8.6% of revenue. Per-unit price rises on downsized items averaged 12% (paper towels) to 32% (coffee). Size changes added 1.6 (cereal) to 3.0 (household paper) percentage points to category inflation but had minimal effect on overall inflation 2019-2024. Studies GAO reviewed found consumers react less to downsizing than to price rises'
+  boundary: 'Descriptive; the revenue share of downsized items reflects which items were chosen for downsizing, not a sales effect of downsizing; the consumer-reaction point is from GAO''s literature review, not its own test'
+  source: https://www.gao.gov/products/gao-25-107451
+  related_source: https://www.gao.gov/blog/what-shrinkflation-and-how-has-it-affected-grocery-store-items-recently
+  verification_note: 'Filed from the 2026-12-11 email audit (Retail Brew, 2025-09-04 issue, newsletter summary only). The 3%/38.6% and 1.1%/8.6% figures confirmed in search-indexed text of Retail Brew; per-unit rises, inflation contributions and the literature finding from GAO''s product page and blog (search text). The report PDF was not opened. The assigned case ID keeps a 2026 suffix although the report is from July 2025.'
+  digest: null
+  agent: claude
+  last_checked: '2026-12-11'
+  follow_up_date: null
 - id: "elias-lacetera-macis-surge-tradeoffs-2026"
   date: "2026-03"
   mechanism: "Moral repugnance toward profiting from scarcity (dual entitlement); prompting people to weigh the supply and access benefits of higher prices may shift judgment from a moral frame toward an economic one."

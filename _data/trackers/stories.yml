@@ -273,11 +273,29 @@
   next_milestone: FTC response to the senators' Nov 11 letter; Logitech class action (N.D. Cal.)
   milestone_date: null
   why_it_matters: A cost-based justification turned into an implied promise; tests whether consumers expect prices to fall when the cited cost is refunded
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-11'
   follow_up_date: '2026-12-17'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-02-20'
+    note: 'Supreme Court (6-3) rules that the IEEPA tariffs were unlawful but says nothing on refunds; a new temporary global tariff (10%, then 15%) follows at once'
+    source: https://npr.org/2026/02/21/g-s1-110987/supreme-court-tariffs-refunds
+  - date: '2026-02-26'
+    note: 'FedEx, which sued at the Court of International Trade for a full refund on Feb 23, says it will return any refund to the shippers and customers who paid; a consumer class action against FedEx had been filed in Florida federal court in February'
+    source: https://www.cbsnews.com/news/fedex-tariff-refunds-lawsuit-consumers
+  - date: '2026-03-03'
+    note: 'Dame, which added a visible $5 "Trump tariff surcharge" at checkout from April 2025, is automatically refunding it (about $10,000 in total); the CEO says the surcharge hurt conversion. A named surcharge reversed when its legal basis fell'
+    source: https://www.modernretail.co/operations/why-dame-is-refunding-10000-in-tariff-surcharges-to-customers/
+  - date: '2026-03-11'
+    note: 'Costco member Matthew Stockov files a proposed nationwide class action (N.D. Ill.) alleging "double recovery": Costco raised prices to cover tariffs and now seeks refunds; the complaint calls the CEO''s Mar 5 pledge to pass refunds on through lower prices a promise to future shoppers, not to those who paid'
+    source: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.496864/gov.uscourts.ilnd.496864.1.0_1.pdf
+  - date: '2026-05-08'
+    note: 'Proposed class action against Nike (D. Or.): plaintiffs say Nike raised some footwear prices by $5 to $10 and apparel by $2 to $10 to offset about $1 billion of tariffs and has made no binding commitment to return refunds, so would recover the same tariffs twice'
+    source: https://www.insurancejournal.com/news/national/2026/05/11/869226.htm
+  - date: '2026-05-20'
+    note: 'e.l.f. Beauty says it will reinvest an estimated $58.5 million of one-time tariff refunds and is testing price cuts after units fell following its $1 tariff rise (Halo Glow Skin Tint $18 to $14; backlash.yml elf-tariff-dollar-2025)'
+    source: https://cosmeticsbusiness.com/elf-beauty-q4-fy-2026-results-tariff-refunds
   - date: '2026-08-24'
     note: Proposed class action says Logitech kept a $61M tariff refund while price rises of up to 25% stayed in place
     source: https://www.theregister.com/legal/2026/08/24/logitech-hit-by-sueball-over-tariff-refunds/5291845
@@ -287,6 +305,9 @@
   - date: '2026-09-21'
     note: 'Atlanta Fed survey of more than 1,100 executives (fielded Aug 10-21): 17.2% of firms plan to use refunds for customer rebates and 14.8% to lower prices, against 12.7% for staff bonuses and 10.1% for manager bonuses (filed Dec 2 from search-indexed text; not re-read in full)'
     source: https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/09/21/how-are-firms-using-tariff-refunds
+  - date: '2026-11-06'
+    note: 'A second proposed class action against Costco (plaintiff Elizabeth Howell, New York federal court) alleges it passed IEEPA tariff costs on to shoppers and refuses to refund them now the tariffs are struck down'
+    source: https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-claims-retailer-overcharged-customers-for-tariff-costs/
   - date: '2026-11-11'
     note: Seven Senate Democrats ask the FTC to examine whether keeping refunds after tariff-justified price rises violates the FTC Act
     source: https://www.warren.senate.gov/newsroom/press-releases/warren-colleagues-urge-ftc-to-crack-down-on-corporations-pocketing-consumers-tariff-refunds/
@@ -300,7 +321,7 @@
     note: 'Target Q3 8-K: $301M pretax tariff refund benefit inside gross margin ($228M after tax, $0.50 EPS); gross margin rate 30.5%, up 2.3 points, of which 1.1 points from refunds; full-year EPS guidance includes about $2.14 of refund benefits to date. Fortune (Nov 27) totals $387M across Target, Kohl''s ($45M) and Best Buy ($41M) in their latest quarters, with no direct customer reimbursement announced'
     source: https://www.sec.gov/Archives/edgar/data/0000027419/000002741926000051/a2026q3ex-99.htm
   digest: '2026-11-17'
-  verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
+  verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up. 2026-12-11: seven updates (Feb 20 to May 20 and Nov 6, 2026) added from the email audit (Retail Brew issues of Mar 2, May 12 and Jun 8, 2026), read from search-indexed text of the cited pages; the Costco complaint PDF was seen in search text only. These events are earlier than the story''s started date (2026-08-24), which could move to 2026-02-20.'
 - case_id: ftc-6b-personalized-pricing-2026
   story: FTC 6(b) study of personalized pricing and pay
   status: Open
