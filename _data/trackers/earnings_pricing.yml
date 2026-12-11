@@ -8,6 +8,50 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: cost-fy2027-q1
+  ticker: COST
+  company: Costco
+  period: FY2027 Q1
+  period_end: '2026-11-22'
+  call_date: '2026-12-10'
+  case_id: tariff-refunds-2026
+  price_metric_label: average ticket or transaction
+  metric_family: ticket
+  price_effect_pct: 6.2
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: 'Worldwide average ticket includes changes in basket and product mix; it rose 3% excluding gasoline price inflation and foreign exchange. This quarter reports ticket rather than a membership fee or margin measure.'
+  price_signal: cutting
+  price_actions:
+    - Kirkland Signature organic extra virgin olive oil reduced from $16.89 to $15.59 in Q1
+    - Kirkland Signature organic honey three-pack reduced from $19.69 to $17.79 in Q1
+    - Kirkland Signature shredded Parmesan reduced from $19.99 to $17.99 in Q1
+    - Kirkland Signature macadamia nuts reduced from $15.69 to $13.99 in Q1
+    - Lowered average gasoline prices during the quarter
+  guidance: Management planned to invest more tariff refund proceeds in lower prices through fiscal Q2.
+  explanation_category: Lower list price
+  explanation: Management said it invested tariff refunds and other savings in lower prices to deliver value to members and support sales.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: none-seen
+  elasticity_note: Management said lower prices on several member favorites resonated and drove unit growth above 100% in many cases; worldwide shopping frequency increased 4.5%.
+  promo_signal: not-discussed
+  hidden_signals:
+    - tariff-pass-through
+    - membership
+  pricing_questions: 6
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx
+    - type: presentation
+      url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9928-k121026.htm
+    - type: transcript
+      url: https://www.webull.ca/news-detail/16073607157777408
+  verification_note: 'Management cited tariff refund investments and separately listed the four Kirkland price reductions without explicitly tying each individual item to those refunds. Question count includes two questions about tariff investments, one about grocery inflation, one about Kirkland price cuts, one about ticket mix and one about gasoline pricing.'
+  digest: '2026-12-11'
+  agent: chatgpt
+  last_checked: '2026-12-11'
 - id: adbe-fy2026-q4
   ticker: ADBE
   company: Adobe
