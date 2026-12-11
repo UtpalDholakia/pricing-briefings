@@ -68,7 +68,7 @@ permalink: /decisions/
 
 {% comment %} ---------------------------------------------------------- 3. hypotheses {% endcomment %}
 <section class="tracker" id="hypotheses">
-  <h2>3. Hypothesis slots and reviews <small class="muted">{{ free_slots }} free of 20</small> <button type="button" class="dz-accept-all">Accept all ★</button></h2>
+  <h2>3. Hypothesis slots and reviews <small class="muted">{{ free_slots }} free of {{ site.hypothesis_testing_cap }}</small> <button type="button" class="dz-accept-all">Accept all ★</button></h2>
   <p class="muted small"><strong>Open slot</strong> moves a deferred hypothesis into active hunting. <strong>Keep hunting</strong>, <strong>Defer</strong> or <strong>Mark dead</strong> settle one that has had three hunts with no evidence.</p>
   {% if hyp_recs.size == 0 and hyp_review.size == 0 %}<p>Nothing waiting. Free slots stay free until a good proposal arrives.</p>{% else %}
   <div class="table-wrap"><table>

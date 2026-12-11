@@ -18,7 +18,7 @@ Checks (AGENTS.md sections 2, 6, 8, 10, 11):
   * question_id slugs are unique; claims (_data/claims.yml): vocabularies, every evidence ref and related
     question/dive resolves, status_history is consistent with status, confirmed_by is null or 'utpal'
   * hypotheses (_data/hypotheses.yml, AGENTS.md section 13): vocabularies, non-empty predicts and test,
-    at most 20 Testing, Deferred entries say what would reopen them, every evidence ref / related_claim / related question resolves, hunts consistent
+    at most hypothesis_testing_cap (50) Testing, Deferred entries say what would reopen them, every evidence ref / related_claim / related question resolves, hunts consistent
     with hunt_count and last_hunted (never in the future), Graduated entries name a claim, history consistent,
     hypothesis_ids unique and never equal to a claim_id
   * raw figures (AGENTS.md 6.5): price/qty before-after come in pairs with currency/qty_unit, and magnitude_pct
@@ -631,7 +631,16 @@ if claims is not None:
 # ---------------------------------------------------------------- 6. hypotheses
 HYP_STATUS = {"Testing", "Deferred", "Graduated", "Dead"}
 HUNT_OUTCOME = {"hit", "miss"}
-TESTING_CAP = 20
+def _testing_cap(default=50):
+    """The Testing cap lives in _config.yml (hypothesis_testing_cap) so the pages and the validator agree."""
+    try:
+        with open("_config.yml", encoding="utf-8") as fh:
+            return int((yaml.safe_load(fh) or {}).get("hypothesis_testing_cap", default))
+    except (OSError, ValueError, TypeError, yaml.YAMLError):
+        return default
+
+
+TESTING_CAP = _testing_cap()
 hyp_report = {"testing": 0, "deferred": 0, "unhunted": [], "review": []}
 
 

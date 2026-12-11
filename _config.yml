@@ -6,6 +6,8 @@ brand:
 # Must match the repository name. Change it if you name the repository differently.
 baseurl: "/pricing-briefings"
 timezone: America/Chicago
+# Maximum number of hypotheses in Testing (AGENTS.md 13.2). The pages and scripts/validate.py read it from here.
+hypothesis_testing_cap: 50
 future: true
 markdown: kramdown
 kramdown:

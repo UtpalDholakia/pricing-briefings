@@ -1,8 +1,47 @@
 # Hypotheses: the daily search layer. AGENTS.md section 13.
 # One falsifiable prediction per entry, with the observable test that would settle it. Testing entries first (longest unhunted first), then Graduated, then Dead.
-# status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 20 Testing.
+# status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
+- hypothesis_id: pledge-reassures-shoppers
+  hypothesis: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
+  predicts: Shoppers shown a no-personalisation pledge report higher trust than shoppers shown the same offer without it.
+  test: 'An experiment showing the same offer with and without a visible no-personalisation pledge, measuring trust and purchase intention, within groups that did and did not already know about personalised pricing (ChatGPT reserve #29).'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Meta-platform consumer voice
+  - Primary documents instead of news
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for:
+  - kind: evidence
+    ref: blanchard-no-raise-explanation-2026
+    note: 'Boundary: Blanchard (2026) Study 2A: a retailer''s no-raise statement beside New York''s mandated label gave little evidence of reducing abandonment (18.8% vs 16.5%, p = .462) but recovered some intent to buy (49.3% to 57.8%). A no-raise statement, not a no-personalisation pledge; trust and prior knowledge not measured. Filed by Utpal''s decision (issue #19, Wait for free slot).'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - personalization-pledges-2026
+  from_claim: personalization-pledges-reassure
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim personalization-pledges-reassure, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): walmart-nga-pledge-2026.'
+    source: null
+  - date: '2026-11-17'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
+    source: null
+  - date: '2026-12-11'
+    old_status: Deferred
+    new_status: Testing
+    reason: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10); it waited in reserve because Testing was full at 20. Utpal raised the cap to 50 on 2026-12-11, so it takes a slot now.'
+    source: null
 - hypothesis_id: festival-sales-accelerate-not-acquire
   hypothesis: Festival sales such as 11.11 mostly bring forward purchases by existing buyers rather than acquiring new ones.
   predicts: A store's festival-day GMV has a lower first-time-buyer share than its GMV in an ordinary week.
@@ -891,41 +930,6 @@
     reason: Folded into renewal-uplifts-destroy-value as its counter-prediction, so the Broadcom outcome is hunted once. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).
     source: null
   reopen_when: Hunted jointly through renewal-uplifts-destroy-value; reopen if that one graduates or dies.
-- hypothesis_id: pledge-reassures-shoppers
-  hypothesis: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
-  predicts: Shoppers shown a no-personalisation pledge report higher trust than shoppers shown the same offer without it.
-  test: 'An experiment showing the same offer with and without a visible no-personalisation pledge, measuring trust and purchase intention, within groups that did and did not already know about personalised pricing (ChatGPT reserve #29).'
-  status: Deferred
-  confidence: Low
-  lanes:
-  - Meta-platform consumer voice
-  - Primary documents instead of news
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
-  evidence_for:
-  - kind: evidence
-    ref: blanchard-no-raise-explanation-2026
-    note: 'Boundary: Blanchard (2026) Study 2A: a retailer''s no-raise statement beside New York''s mandated label gave little evidence of reducing abandonment (18.8% vs 16.5%, p = .462) but recovered some intent to buy (49.3% to 57.8%). A no-raise statement, not a no-personalisation pledge; trust and prior knowledge not measured. Filed by Utpal''s decision (issue #19, Wait for free slot).'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - personalization-pledges-2026
-  from_claim: personalization-pledges-reassure
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim personalization-pledges-reassure, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): walmart-nga-pledge-2026.'
-    source: null
-  - date: '2026-11-17'
-    old_status: Testing
-    new_status: Deferred
-    reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
-    source: null
-  reopen_when: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10). Testing is at 20 of 20, so it moves to Testing at the next free slot, ahead of other reserve ideas.'
 - hypothesis_id: fare-breakdown-trust-test
   hypothesis: Showing a fare's cost breakdown builds trust rather than inviting disputes over each line.
   predicts: After India's fare-component rule takes effect, fare complaints per booking do not rise and trust measures improve.

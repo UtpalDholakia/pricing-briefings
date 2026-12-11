@@ -248,7 +248,7 @@ What the daily briefings go looking for. File: `_data/hypotheses.yml`; page: htt
 
 ### 13.2 The daily hunt
 
-1. **Cap.** At most **20** hypotheses in `Testing`. The validator fails a 21st until one graduates or dies. Don't fill empty slots to look busy; they are capacity for the next good proposal.
+1. **Cap.** At most **50** hypotheses in `Testing` (raised from 20 by Utpal on 2026-12-11; the number lives in `_config.yml` as `hypothesis_testing_cap`, which the pages and the validator read). The validator fails a 51st until one graduates or dies. Don't fill empty slots to look busy; they are capacity for the next good proposal.
 2. **Picking.** Each daily run (Claude, ChatGPT, Meta AI) picks **up to 2** Testing hypotheses whose `lanes` match the day's lanes (ChatGPT: the day's theme), preferring the longest since `last_hunted` (`null` first). **Cool-down:** a hypothesis hunted by any agent yesterday is off-limits to every agent today, and one whose last hunt was a miss with no evidence rests **14 days**.
 3. **Hunting.** Run targeted searches for the hypothesis itself, not only the day's general queries. A `hit` is evidence directly on point: file it as a tracker or evidence entry first (section 6), then point the hypothesis at it. A `miss` is reported, not hidden.
 4. **Reporting.** Every briefing that hunts carries one line per hypothesis under "How this was found" (Meta AI), at the end of the post (ChatGPT) or under "Follow-ups" (Claude): `Hypothesis hunt: <hypothesis_id> — hit: <what, filed where>` or `Hypothesis hunt: <hypothesis_id> — miss: <what was searched>; next hunt after <date>`.

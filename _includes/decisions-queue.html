@@ -21,7 +21,7 @@
 {% assign ideas_medium = I | where: "status", "idea" | where: "priority", "Medium" %}
 {% assign ideas_parked_due = "" | split: "" %}{% for i in I %}{% if i.status == "parked" and i.revisit_date %}{% capture r_s %}{{ i.revisit_date | date: '%s' }}{% endcapture %}{% if r_s <= now_s %}{% assign ideas_parked_due = ideas_parked_due | push: i %}{% endif %}{% endif %}{% endfor %}
 {% assign testing = H | where: "status", "Testing" %}
-{% assign free_slots = 20 | minus: testing.size %}
+{% assign free_slots = site.hypothesis_testing_cap | minus: testing.size %}
 {% assign hyp_review = "" | split: "" %}{% for h in testing %}{% if h.hunts.size >= 3 and h.evidence_for.size == 0 and h.evidence_against.size == 0 %}{% assign hyp_review = hyp_review | push: h %}{% endif %}{% endfor %}
 {% assign hyp_recs = D | where: "kind", "hypothesis" %}
 {% assign q_linked = "" | split: "" %}{% assign q_old = "" | split: "" %}

@@ -18,7 +18,7 @@ permalink: /hypotheses/
 <p class="muted">What the daily briefings are hunting for. Each hypothesis is a falsifiable prediction plus the observable test that would settle it. Every morning each agent picks up to two in its lanes, searches for them and reports hits and misses. A hit files evidence; enough evidence graduates a hypothesis into a <a href="{{ claims_base }}">claim</a>; three evidence-free hunts trigger a review. Deferred hypotheses are kept in reserve and not hunted. Rules: AGENTS.md section 13.</p>
 
 <div class="stat-row">
-  <div class="stat"><span class="big">{{ testing.size }} of 20</span><span class="lbl">Testing slots in use</span></div>
+  <div class="stat"><span class="big">{{ testing.size }} of {{ site.hypothesis_testing_cap }}</span><span class="lbl">Testing slots in use</span></div>
   <div class="stat"><span class="big">{{ deferred.size }}</span><span class="lbl">Deferred (reserve, not hunted)</span></div>
   <div class="stat"><span class="big">{{ graduated.size }}</span><span class="lbl">Graduated into claims</span></div>
   <div class="stat"><span class="big">{{ dead.size }}</span><span class="lbl">Dead</span></div>
