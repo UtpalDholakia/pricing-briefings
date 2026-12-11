@@ -52,8 +52,8 @@ proposals:
 - {id: ny-tracker, kind: tracker-update, ref: ny-algorithmic-pricing-label-2026, action: routine, status: done, decided_on: null}
 - {id: ct-tracker, kind: tracker-update, ref: us-surveillance-pricing-laws-2026, action: routine, status: waiting, decided_on: null}
 - {id: discount-wording-question, kind: new-question, ref: discount-wording-disclosure-2026, action: routine, status: done, decided_on: null}
-- {id: graduate-algorithm-label, kind: hypothesis-graduation, ref: algorithm-label-price-inference, action: decision, status: waiting, decided_on: null, options: [Keep deferred, Graduate narrow claim, Discuss], recommended: Keep deferred}
-- {id: pledge-slot, kind: testing-slot, ref: pledge-reassures-shoppers, action: decision, status: waiting, decided_on: null, options: [Wait for free slot, Swap in now, Graduate as Contested, Discuss], recommended: Wait for free slot, options_need_note: [Swap in now]}
+- {id: graduate-algorithm-label, kind: hypothesis-graduation, ref: algorithm-label-price-inference, action: decision, status: done, decided_on: '2026-12-10', options: [Keep deferred, Graduate narrow claim, Discuss], recommended: Keep deferred}
+- {id: pledge-slot, kind: testing-slot, ref: pledge-reassures-shoppers, action: decision, status: done, decided_on: '2026-12-10', options: [Wait for free slot, Swap in now, Graduate as Contested, Discuss], recommended: Wait for free slot, options_need_note: [Swap in now]}
 note_status: checked
 written_by: claude
 written_on: '2026-12-10'
@@ -337,3 +337,7 @@ For Utpal to decide:
   two claim pointers, one hypothesis pointer, New York story update,
   new question. `ct-tracker` waits: the Connecticut Act couldn't be
   opened yet. Published.
+- 2026-12-10: Utpal decided both decision proposals (issue #19):
+  `graduate-algorithm-label`, Keep deferred (three rows filed on the
+  hypothesis as Partial test pointers); `pledge-slot`, Wait for free
+  slot (Study 2A filed as a Boundary pointer). Both done.

@@ -899,7 +899,10 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: blanchard-no-raise-explanation-2026
+    note: 'Boundary: Blanchard (2026) Study 2A: a retailer''s no-raise statement beside New York''s mandated label gave little evidence of reducing abandonment (18.8% vs 16.5%, p = .462) but recovered some intent to buy (49.3% to 57.8%). A no-raise statement, not a no-personalisation pledge; trust and prior knowledge not measured. Filed by Utpal''s decision (issue #19, Wait for free slot).'
   evidence_against: []
   related_claim: null
   related_questions:
@@ -1032,7 +1035,16 @@
   last_hunted: null
   hunt_count: 0
   hunts: []
-  evidence_for: []
+  evidence_for:
+  - kind: evidence
+    ref: blanchard-label-own-data-belief-2026
+    note: 'Partial test: Blanchard (2026) Study 1: New York''s label at a fixed price raised the share believing their own data raised this retailer''s price from 28.6% to 46.7%; one study, measured after the choice. Price level not crossed with the label; no guessed-price measure. Filed by Utpal''s decision (issue #19, Keep deferred).'
+  - kind: evidence
+    ref: blanchard-label-fairness-2026
+    note: 'Partial test: in five Blanchard (2026) studies the label lowered price-fairness ratings (exploratory, after the choice), while relative price attractiveness showed no detected change. Same source as the other Blanchard rows.'
+  - kind: evidence
+    ref: blanchard-label-prices-elsewhere-2026
+    note: 'Partial test: no detected change in expected prices at another retailer (Maple Market, preregistered). Same source; counts once.'
   evidence_against: []
   related_claim: null
   related_questions:

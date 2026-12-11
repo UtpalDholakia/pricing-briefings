@@ -1,9 +1,27 @@
 # Decisions for Utpal: recommendations on items waiting for a decision. AGENTS.md section 14.
 # The /decisions/ page builds the queue from the data files; this file only adds a recommendation to an item.
-# kind: claim / question / idea / dive / hypothesis. ref: the item's claim_id, question_id, idea_slug, _cases slug or hypothesis_id.
+# kind: claim / question / idea / dive / hypothesis / paper. ref: the item's claim_id, question_id, idea_slug, _cases slug or hypothesis_id; for paper, <bib_id>#<proposal id>.
 # recommendation: Confirm / Change / Approve / Revise / Promote / Start / Park / Kill / Keep / Mark in progress / Dead end / Open slot / Defer
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
+
+# ---- Decided 2026-12-10 (issue #19), applied 2026-12-10.
+- kind: paper
+  ref: blanchard-2026-ny-disclosure#graduate-algorithm-label
+  recommendation: null
+  note: 'The note''s own recommended option was "Keep deferred"; no row was on file. Utpal decided from the Decisions page.'
+  date: '2026-12-10'
+  agent: claude
+  decided: '2026-12-10'
+  decision: "Keep deferred (issue #19): algorithm-label-price-inference stays Deferred; three Blanchard rows filed on it as Partial test pointers"
+- kind: paper
+  ref: blanchard-2026-ny-disclosure#pledge-slot
+  recommendation: null
+  note: 'The note''s own recommended option was "Wait for free slot"; no row was on file. Utpal decided from the Decisions page.'
+  date: '2026-12-10'
+  agent: claude
+  decided: '2026-12-10'
+  decision: "Wait for free slot (issue #19): pledge-reassures-shoppers stays Deferred and first in line for the next Testing slot; Study 2A filed as a Boundary pointer"
 
 # ---- Decided 2026-12-08 (issue #14), applied 2026-12-09.
 - kind: question
