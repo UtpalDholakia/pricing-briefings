@@ -1,5 +1,45 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: nepra-fuel-adjustment-2026
+  mechanism_codes: [partitioned-pricing, price-change-communication]
+  date: '2026-12-06'
+  sector: Energy
+  firm_or_place: NEPRA (Pakistan power regulator), ex-WAPDA distribution companies
+  change: 'Two separate per-unit charges on December 2026 to February 2027 bills: a forward-looking fuel charge of Rs2.86 per unit for October-December 2026 (the Power Division sought Rs3.04), replacing monthly fuel reviews with a three-month period, and a quarterly adjustment of about Rs1.19 per unit for July-September 2026 approved Dec 6 (Meta AI gives Rs1.1948)'
+  magnitude_pct: null
+  magnitude_note: 'Per-unit additions, not a percentage of a stated base tariff'
+  who_pays: 'Electricity consumers of the distribution companies; Meta AI reports lifeline, prepaid and incremental-consumption customers exempt from the quarterly charge (not confirmed)'
+  explanation: 'Fuel cost recovery; NEPRA used the actual October adjustment (Rs2.41) rather than the projected Rs2.88 and cut the December projection from Rs5.13 to Rs3.65'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Billing Dec 2026 to Feb 2027; under- or over-recovery carried into the next period. Second row for this case (the Nov 7 row covers the September adjustment)'
+  source: https://pkrevenue.com/nepra-electricity-surcharge-december-2026/
+  related_source: https://www.techjuice.pk/nepra-approves-rs2-86-per-unit-fuel-charge-for-three-months/
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. Direct page fetches were blocked in this run (session network); Rs2.86, Rs3.04 and the Dec-Feb billing confirmed in search-indexed text of TechJuice, PKRevenue and BloomPakistan; the quarterly charge confirmed as Rs1.19 only; the exemptions were not found.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: app-state-cohort-tuition-2027
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-04'
+  sector: Tuition
+  firm_or_place: Appalachian State University (UNC System)
+  change: '3% base tuition rise for incoming undergraduate and graduate students only; tuition for current students does not change; mandatory fees also rise. Needs UNC Board of Governors approval'
+  magnitude_pct: 3.0
+  magnitude_note: 'Stated by the sources; Meta AI reports total charges +1.7% for residents and +2.3% for non-residents and $1.9 million of revenue, not confirmed (The Appalachian reports $1,734,525)'
+  who_pays: 'New App State students from 2027-28, if approved'
+  explanation: 'Revenue for new faculty positions and library resources (The Appalachian)'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'UNC Board of Governors review in January and vote in February 2027 (Meta AI)'
+  source: https://hickorymorningnews.com/news/2026-12-06/app-state-plans
+  related_source: https://theappalachianonline.com/board-of-trustees-approve-increases-to-student-fees-tuition-for-incoming-students/
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. Direct page fetches were blocked in this run (session network); the incoming-only 3% rise confirmed in search-indexed text of The Appalachian, whose article date could not be seen (it may describe this or an earlier cycle). Revenue figure conflicts ($1.73m vs $1.9m).'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-02-15'
 - case_id: nigeria-e10-petrol-pilot-2026
   mechanism_codes: [impatience-self-selection, reference-price]
   date: '2026-12-07'
@@ -51,14 +91,15 @@
   explanation: 'Budget gap: CSCU''s CFO said the legislature would have to provide an additional USD 22 million to keep tuition level'
   reaction: 'Students and faculty spoke against the rise and asked the board to press the state for more funding instead; no count'
   outcome: Ongoing
-  outcome_note: 'Full Board of Regents vote scheduled for Dec 10, 2026'
+  outcome_note: 'Full Board of Regents vote scheduled for Dec 10, 2026. Dec 11 check: no report of the vote outcome yet; a petition for a two-year freeze and a state senator''s criticism (WFSB, Dec 8) preceded the meeting'
+  follow_up_source: https://www.wfsb.com/2026/12/08/petition-seeks-tuition-freeze-cscu-proposes-two-3-increases/
   source: https://www.wfsb.com/2026/12/03/cscu-subcommittee-approves-tuition-increase/
   related_source: https://ctmirror.org/2026/11/19/potential-tuition-hike-program-cuts-rattle-cscu-students-and-faculty/
   digest: '2026-12-06'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of WFSB and CT Mirror. The deficit figure (USD 204.7 million), the state-share figures and the per-student dollar amounts in Meta AI''s note were not found. Western Illinois''s freeze, in the same suggestion, was not filed.'
-  last_checked: '2026-12-07'
-  follow_up_date: '2026-12-11'
+  last_checked: '2026-12-11'
+  follow_up_date: '2026-12-18'
 - case_id: usu-tuition-model-2027
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-12-03'

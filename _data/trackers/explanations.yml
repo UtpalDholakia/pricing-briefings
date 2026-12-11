@@ -1,5 +1,24 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: plan-b-net-zero-guarantee-2026
+  mechanism_codes: [dual-entitlement, motive-attribution, price-change-communication]
+  date: '2026-11-04'
+  firm: PLAN-B NET ZERO (German electricity supplier)
+  change: 'Electricity price rises from Dec 7, 2026, notified also to customers with a running price guarantee (one reported case over 80% a year)'
+  explanation: 'Rising grid fees and wholesale purchase costs; for guaranteed contracts, the notices were sent by mistake and guarantees stand'
+  category: Cost
+  reaction: 'Consumer site Finanztip delisted the supplier and told customers to object and keep records for damages; Finanztip says guarantees were missing from some contract documents. No count'
+  outcome: Partially reversed
+  outcome_note: 'Withdrawn in many cases after objection (Finanztip); see backlash entry. A cost explanation cannot override a contractual guarantee, which is why the second explanation is an error claim rather than a cost claim'
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.zfk.de/unternehmen/vertrieb/energieanbieter-erhoeht-strompreis-um-80-prozent
+  related_source: https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/
+  digest: '2026-12-11'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of ZfK and Finanztip. The error explanation is the company''s, not independently verified.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: ticketmaster-canada-dynamic-pricing-2026
   mechanism_codes: [algorithm-attribution, motive-attribution, personalization-fairness]
   date: '2026-12-01'

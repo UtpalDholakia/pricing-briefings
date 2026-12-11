@@ -1,5 +1,70 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: yokohama-city-bus-fare-2027
+  mechanism_codes: [price-change-communication, dual-entitlement]
+  date: '2026-12-08'
+  country: Japan
+  language: Japanese
+  firm_or_place: Yokohama City Transportation Bureau (municipal buses)
+  change: 'First fare rise in about 30 years, from Jan 30, 2027 (ministry approval of the ceiling fare): adult flat fare JPY 220 to JPY 240 (ceiling JPY 270); child fare JPY 120 in cash but JPY 100 by IC card (from JPY 110); commuter pass JPY 9,900 to JPY 10,800; student and child school passes held'
+  context: 'The same child ride is now priced by payment method. Meta AI reports three straight deficit years and about JPY 1.1 billion a year of extra revenue (not confirmed here)'
+  price_before: 220
+  price_after: 240
+  currency: JPY
+  price_basis: 'Adult flat fare, one ride, Yokohama city bus'
+  magnitude_pct: 9.1
+  source: https://www.tvk-yokohama.com/tvknews-archive/2026/12/08/20768.php
+  related_source: https://www.mlit.go.jp/report/press/content/002049493.pdf
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. Direct page fetches were blocked in this run (session network); the date, adult, child cash and IC fares and pass prices confirmed in search-indexed text of the MLIT approval notice and Yokohama City''s application documents. The tvk report itself was not opened.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-02-09'
+- case_id: transjakarta-fare-2027
+  mechanism_codes: [reference-price, dual-entitlement]
+  date: '2026-12-03'
+  country: Indonesia
+  language: Indonesian
+  firm_or_place: Transjakarta and Transjabodetabek (Jakarta provincial government)
+  change: 'The Rp3,500 fare set in 2005 rises from Jan 1, 2027 (Governor Pramono Anung); the new fare is not yet published. Groups riding free widen from 15 to 21, including jobseekers; subsidies for better-off riders to be reduced'
+  context: 'A Jakarta Transportation Council recommendation reportedly proposed Rp5,000 (Transjakarta) and Rp10,000 (Transjabodetabek); a recommendation, not a decision. MRT, LRT and Mikrotrans to follow'
+  magnitude_pct: null
+  source: https://ekonomi.republika.co.id/berita/tpghlx423/siapsiap-tarif-transjakarta-naik-per-1-januari-2027
+  related_source: https://jawawa.id/newsitem/after-20-years-without-an-increase-transjakarta-fares-to-rise-on-1-january-2027-1796280679
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. Direct page fetches were blocked in this run (session network); the Jan 1 start, the 2005 fare and the 15-to-21 widening confirmed in search-indexed text of Republika, CNA Indonesia, Metro TV and RCTI+.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-05'
+- case_id: delhi-excise-policy-2027
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-08'
+  country: India
+  language: English (Indian press)
+  firm_or_place: Delhi government (excise policy for liquor retail)
+  change: 'Cabinet approved a new excise policy on Dec 8, 2026, from Apr 1, 2027: excise duty up 20-25% by slab, higher licence fees, retail consolidated under a single government corporation, and the flat retailer margin (Rs50 a bottle on IMFL, Rs100 on imported) replaced by a percentage margin; about Rs1,000-1,200 crore a year of extra revenue expected'
+  context: 'Reports disagree on the new margins: Meta AI''s source gives 5-15% of the purchase price; Angel One gives 20% of the wholesale price for Indian liquor, 15% for beer and foreign liquor and 10% on MRP for country liquor. No brand-level price list yet; the draft needs the Lieutenant-Governor''s approval'
+  source: https://www.businesstoday.in/india/story/delhi-liquor-to-get-costlier-from-april-2027-as-govt-set-to-hike-excise-duty-by-20-25-571995-2026-12-08
+  related_source: https://www.bharatbeat.quest/india/delhi/delhi-excise-policy-2027-liquor-prices-cabinet-explained
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. Direct page fetches were blocked in this run (session network); the Dec 8 approval, the 20-25% duty rise, the flat Rs50/Rs100 margin and the revenue estimate confirmed in search-indexed text of Business Today, Upstox, Angel One and Republic. The new margin percentages conflict across sources and are not recorded as figures.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: dushanbe-transport-fares-2027
+  mechanism_codes: [partitioned-pricing, pain-of-paying]
+  date: '2026-12-07'
+  country: Tajikistan
+  language: English (Asia-Plus)
+  firm_or_place: Dushanbe public transport (city authorities)
+  change: 'Reported fare rise from Jan 1, 2027, the first since 2021: by City Card a bus 2.50 somoni (from 1.80), trolleybus 2 (from 1.50), minibus 3 (from 2.50); cash a flat 4 somoni on all three'
+  context: 'Payment-channel price fence: the cash fare is flattened while card fares stay differentiated. Authorities cite fuel, parts, vehicles, electricity, tax and wages (Meta AI''s account)'
+  source: https://asiaplus.news/en/2026/12/07/we-spend-our-whole-salary-on-transportation-how-do-dushanbe-residents-feel-about-the-fare-hike/
+  digest: '2026-12-10'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. The source could not be opened (session network) and no indexed copy of the 2027 fares was found; the 2021 card fares (bus 1.80, trolleybus 1.50, minibus 2.50 somoni) match Asia-Plus''s 2021 report. New fares not confirmed, so no raw figures recorded.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: whatsapp-rate-card-2027
   mechanism_codes: [reference-price]
   date: '2026-12-09'

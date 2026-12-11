@@ -1,5 +1,43 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lewiston-lot-rent-cap-2026
+  jurisdiction: Lewiston, Maine (city ordinance)
+  topic: Mobile-home lot rent stabilization
+  approach: 'Cap: covered lot rents may rise once a year by the lesser of 5% or Northeast CPI plus one point, on 90 days'' notice, with a board to hear above-cap requests (Meta AI''s account of the final text)'
+  scope: 'Mobile-home park lots in Lewiston (571 lots); follows a 180-day moratorium adopted in March 2026 and extended in August'
+  carve_outs: 'Above-cap rises need no board approval while base rent stays below a threshold ($570 a month per Meta AI; the September draft reportedly used $575), so most lots fall outside the protection; organisers say about 70 of 571 lots are above the line'
+  status: Enacted
+  status_note: 'Meta AI reports final council approval Dec 1, 2026 and effect from Dec 31, 2026 (not confirmed in this run); the city had been threatened with legal action over the proposal in September'
+  effective: '2026-12-31'
+  enforcement: 'City rent board'
+  source: https://dmnews.com/lewiston-mobile-home-lot-rent-stabilization/
+  related_source: https://spectrumlocalnews.com/me/maine/housing/2026/09/18/lewiston-threatened-with-legal-action-over-proposed-mobile-home-rent-cap
+  mechanism_codes: [dual-entitlement]
+  updated: '2026-12-11'
+  agent: meta
+  digest: '2026-12-10'
+  verification_note: 'Filed from Meta AI''s 2026-12-10 suggestion. The source could not be opened (session network); the moratorium history, the 571 lots and a threshold near $575 in the September draft confirmed in search-indexed text of Spectrum News and the Bangor Daily News. The Dec 1 vote, the 5%/CPI formula and the $570 line were not confirmed.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
+- case_id: mexico-drip-pricing-lfpc-2026
+  jurisdiction: Mexico (federal; Ley Federal de Protección al Consumidor)
+  topic: 'Drip pricing and pre-ticked add-ons on digital platforms'
+  approach: 'All-in price: the definitive total, including taxes, commissions and any fixed or mandatory charge, shown from the first moment of the offer and shown again before payment details or purchase confirmation are requested; pre-ticked boxes for insurance, warranties, donations or tips barred, so extras need express consent'
+  scope: 'Online platforms selling goods and services (coverage names streaming, ticketing, delivery, lodging and airlines). Initiative by Ricardo Monreal (Morena); he says eight in ten internet users, about 99 million people, are exposed to the practice. Profeco figures cited in coverage: lodging platforms add more than 35% to the final cost, and 38.7% of 124,832 platform complaints in 2022-2024 concerned drip pricing; one report says added charges average a 52% rise on the advertised price (attribution unclear)'
+  carve_outs: 'A PAN reservation adopted on the floor: optional services the consumer chooses freely are not mandatory charges; where a price cannot be set in advance, an estimate or reasonable range may be shown'
+  status: Proposed
+  status_note: 'Passed the Chamber of Deputies unanimously (444-0) on Dec 8, 2026 and sent to the Senate; not in force. Trade groups had asked Monreal to reopen the wording, arguing it did not separate mandatory charges from optional services. Distinct from the Article 76 Bis reform reported in force since December 2025'
+  effective: null
+  enforcement: 'Profeco (reported refund of improper charges within 10 business days in one headline, not confirmed in the text)'
+  source: https://politica.expansion.mx/congreso/2026/12/08/diputados-prohiben-precios-sorpresa-compras-digitales
+  related_source: https://www.cronica.com.mx/nacional/2026/12/08/diputados-aprueban-frenar-el-goteo-de-precios-en-plataformas-digitales/
+  mechanism_codes: [drip-pricing, partitioned-pricing]
+  updated: '2026-12-11'
+  agent: claude
+  digest: '2026-12-11'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Expansión Política, Crónica, Excélsior, Debate, El Imparcial and DPL News. The 52% figure appears in Crónica without a clear attribution, so it is left in text and not treated as a measured effect.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: malaysia-ehailing-commission-cap-2026
   jurisdiction: Malaysia (Transport Ministry; Land Public Transport Agency, APAD)
   topic: Commission caps on e-hailing platforms (share of fare taken from drivers)

@@ -68,8 +68,11 @@
   - price-change-communication
   - motive-attribution
   created: '2026-11-17'
-  last_updated: '2026-11-21'
+  last_updated: '2026-12-11'
   evidence_for:
+  - kind: tracker
+    ref: plan-b-net-zero-guarantee-2026
+    note: 'Context (price rolled back, for objectors only): a German power supplier withdrew rises of up to 80% in many cases after customers objected and a consumer site delisted it, calling the notices to guaranteed customers a mistake; a contractual guarantee, not publicity alone, was at stake. Added 2026-12-11.'
   - kind: tracker
     ref: valve-cs2-sticker-pricing-2026
     note: 'Context (fees or terms changed): Valve dropped demand-based sticker pricing for the next Major after widely covered ridicule; earlier Cologne stickers were not repriced.'
@@ -134,8 +137,11 @@
   - motive-attribution
   - price-change-communication
   created: '2026-11-17'
-  last_updated: '2026-12-05'
+  last_updated: '2026-12-11'
   evidence_for:
+  - kind: evidence
+    ref: elias-lacetera-macis-surge-tradeoffs-2026
+    note: 'Boundary: survey experiment (n=7,612, Management Science 2026) in which prompting the supply and access trade-offs of higher prices raised acceptance of price surges, yet a majority still wanted controls; market-wide economic reasons, not a seller naming its own cost, and stated judgments. Added 2026-12-11.'
   - kind: evidence
     ref: kahneman-knetsch-thaler-dual-entitlement-1986
     note: Cost pass-through judged acceptable (79%), demand exploitation unfair (82%); vignettes.

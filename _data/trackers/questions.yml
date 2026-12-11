@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-11'
+  question_id: objector-only-reversal-fairness-2026
+  question: 'When a seller withdraws a price rise only for customers who object, do the customers who stayed silent judge the seller less fair once they learn of it, and do they leave?'
+  context: 'PLAN-B NET ZERO withdrew rises of up to 80% in many cases after objections and called notices to guaranteed customers a mistake (plan-b-net-zero-guarantee-2026). Reversal on request sorts customers by willingness to complain, a form of second-degree price discrimination; the fairness cost falls on those who learn later.'
+  digest: '2026-12-11'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-10'
   question_id: discount-wording-disclosure-2026
   question: 'Does disclosure wording that names a discount rather than a price reduce exits for personalised discounts in real purchases?'

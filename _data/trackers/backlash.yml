@@ -1,5 +1,24 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: plan-b-net-zero-guarantee-2026
+  mechanism_codes: [dual-entitlement, price-change-communication, motive-attribution]
+  date: '2026-11-04'
+  firm: PLAN-B NET ZERO (German electricity supplier)
+  change: 'Notices of electricity price rises effective Dec 7, 2026, including to customers whose contracts carried a running price guarantee; in one case reported by Finanztip the annual cost would have gone from about EUR 572 to about EUR 1,051, a rise of over 80%'
+  framing: 'Higher grid fees and wholesale purchase costs; later, that customers with a guarantee had received the notices by mistake and guarantees would be honoured'
+  backlash: 'Finanztip stopped recommending the supplier from Nov 4 and published objection guidance; coverage in ZfK, PREISVERGLEICH and regional press; customer threads in the Finanztip forum'
+  reversed: Partial
+  reversal_note: 'Finanztip reports the rises were withdrawn in many cases after customers objected (a reader would otherwise have paid about EUR 480 a year more); no report that they were withdrawn for all customers, and Finanztip disputes that only a few were affected. Reversal date not stated'
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/
+  related_source: https://www.zfk.de/unternehmen/vertrieb/energieanbieter-erhoeht-strompreis-um-80-prozent
+  digest: '2026-12-11'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Finanztip (two articles), ZfK, energiemarie.de and PREISVERGLEICH. Annual-cost figures are stated as approximate, so no raw figures or magnitude_pct. The announcement date is inferred from Finanztip''s Nov 4 delisting; one forum post mentions a later notice effective Jan 1, 2027.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: google-ai-ultra-quota-2026
   mechanism_codes: [usage-anxiety, price-change-communication]
   date: '2026-12-01'

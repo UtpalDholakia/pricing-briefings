@@ -750,13 +750,17 @@
   lanes:
   - B2B and enterprise pricing
   - Small business and creator economy
-  last_hunted: '2026-11-27'
-  hunt_count: 1
+  last_hunted: '2026-12-11'
+  hunt_count: 2
   hunts:
   - date: '2026-11-27'
     agent: claude
     outcome: miss
     note: 'Searched Zoom community threads on the Scheduler Basic withdrawal (Zoom post of Oct 2 says Scheduler Basic leaves Basic and Pro plans from Oct 23; users onboarded before Sept 4 keep access) and on the March 2026 Pro rise, plus studies of feature removal vs price rises. Found only a handful of threads on each, no counts, and one vendor blog (painhunt.dev) asserting removals draw more anger, from complaint scores without a matched price-rise comparison: a lead, not a test. The grandfathering exemption also blunts the Zoom comparison. Next hunt after 2026-12-11.'
+  - date: '2026-12-11'
+    agent: claude
+    outcome: miss
+    note: 'Searched Zoom Community for Scheduler Basic withdrawal threads since Oct 23 and for the March 2026 Pro rise, and searched for studies or vendor data comparing complaint or churn volumes after feature removals versus list-price rises. Found the Oct 2 Zoom notice and a single Sept 16 user thread with no replies, no December threads, and only practitioner essays (prospect-theory arguments, no counts). No matched comparison exists in public sources. Next hunt after 2026-12-25.'
   evidence_for: []
   evidence_against: []
   related_claim: null

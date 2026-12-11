@@ -2,6 +2,29 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-copilot-p3-tiers-2027
+  related_case_id: microsoft-2027-prices
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-01'
+  firm: Microsoft
+  product: Copilot Credit pre-purchase plan (P3)
+  change: 'From Jan 1, 2027 the built-in volume-discount tiers on the Copilot Credit pre-purchase plan no longer apply (a December licensing guide), and the plan can be bought or renewed only through an Enterprise Agreement or a CSP partner (Microsoft Learn text as quoted by LicenseQ); MCA-E customers are pointed to the AI Flex Plan, for which no price is published. LicenseQ gives the tiers as 5% off at 300,000 credits up to 20% at 300,000,000, and Dec 31, 2026 as the last day to buy online with them'
+  old_price: 'Pre-purchase with published volume tiers (5% to 20% off, per LicenseQ)'
+  new_price: 'EA or CSP only, discount by negotiation; AI Flex Plan price unpublished'
+  effective: '2027-01-01'
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'No list price changes; what changes is whether the volume discount is published. Unused credits expire at the end of the annual term; purchases cannot be cancelled or exchanged'
+  source: https://licenseq.com/microsoft-licensing-update-december-2026/
+  related_source: https://www.licensingschool.co.uk/wp-content/uploads/2026/12/Copilot-Credits-Guide-December-2026.pdf
+  digest: '2026-12-11'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of LicenseQ (two posts) and the Licensing School December 2026 guide. The Microsoft Learn passage was seen only as quoted by LicenseQ; LicenseQ notes Microsoft''s own sources disagree on the scope of the Agent P3.'
+  last_checked: '2026-12-11'
+  follow_up_date: '2027-01-10'
 - case_id: cloudflare-r2-storage-2027
   related_case_id: null
   mechanism_codes: [partitioned-pricing, price-change-communication]
