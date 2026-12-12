@@ -1,4 +1,41 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: bo-chen-hakimov-privacy-uptake-2024
+  case_id: bo-chen-hakimov-personalized-pricing-2024
+  date: '2024-11'
+  mechanism: 'Pricing-data relevance; no matching registry code for privacy uptake'
+  mechanism_codes: []
+  comparison: 'Risk questions versus movie preferences as pricing inputs'
+  design: 'Incentivized online experiment; 603 US Prolific participants'
+  setting: 'Lottery purchase; paid privacy option substitutes anonymous pricing'
+  outcome: Privacy-option uptake
+  result_kind: Effect
+  result: '31.1% in Risk versus 23.2% in Movies; Table 10 reports a significant treatment difference'
+  boundary: 'Not retail or a pledge test; contexts differ in sensitivity'
+  source: https://arxiv.org/html/2304.11415v2
+  related_source: https://doi.org/10.1016/j.geb.2024.10.008
+  verification_note: 'Checked design and Table 10 in open manuscript'
+  digest: '2026-12-12'
+  agent: chatgpt
+  last_checked: '2026-12-12'
+  follow_up_date: null
+- id: moran-personalization-choice-blame-2024
+  case_id: moran-personalization-choice-2024
+  date: '2024-04-30'
+  mechanism: 'Responsibility attributed to firms depends on the consequence explained'
+  mechanism_codes: [motive-attribution]
+  comparison: 'Choice-constraining tactics message versus personal-information-use message'
+  design: 'Experiments described in publisher abstract; sample and effect sizes unavailable'
+  setting: Online personalization and teen spending
+  outcome: Blame attributed to firms
+  result_kind: Effect
+  result: 'Greater blame for increased teen spending with choice-constraining messages'
+  boundary: 'Not observed spending, trust, or a no-personalization pledge test; moderator mentioned but unspecified in abstract'
+  source: https://onlinelibrary.wiley.com/doi/10.1111/joca.12584
+  verification_note: 'Publisher abstract and first-publication date checked; full methods not accessible'
+  digest: '2026-12-12'
+  agent: chatgpt
+  last_checked: '2026-12-12'
+  follow_up_date: null
 - id: stamatopoulos-experimental-elasticity-2026
   case_id: stamatopoulos-experimental-elasticity-2026
   date: '2026-10-28'
