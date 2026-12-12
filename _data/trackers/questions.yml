@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-12'
+  question_id: flagship-price-shielding-2026
+  question: 'When a regulator or seller holds down the rise on a flagship, widely quoted price (an annual pass, a headline plan), does the rest of the price list rise faster to make up the average, and do buyers notice?'
+  context: 'Swiss national fares rise 3.6% on average from Dec 13, 2026, but the 2nd-class GA rises only 2.5% (CHF 3,995 to 4,095) after the Price Supervisor halved its increase (swiss-public-transport-fares-2026). Testable by comparing ticket-level rises with the average across tariff rounds, and coverage or complaints by ticket type.'
+  digest: '2026-12-12'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-11'
   question_id: objector-only-reversal-fairness-2026
   question: 'When a seller withdraws a price rise only for customers who object, do the customers who stayed silent judge the seller less fair once they learn of it, and do they leave?'

@@ -215,6 +215,22 @@
   - Netflix Mobile plan
   first_seen: '2026-03-26'
   notes: 'US price rise across all plans on Mar 26, 2026 (Standard $17.99 to $19.99), explained by content breadth and quality; two plans followed in the price panel. Added from the 2026-12-11 email audit.'
+- firm_id: meta
+  name: Meta
+  sector: Social platforms and AI
+  case_ids:
+  - meta-muse-agent-2026
+  - meta-one-link-limit-2026
+  - cma-meta-commercial-terms-2026
+  - whatsapp-rate-card-2027
+  - meta-muse-ember-pricing-2026
+  - meta-edits-plus-2026
+  aliases:
+  - Meta (Muse Ember 1.1, Meta Model API and Muse Code)
+  - Meta (Edits video app for creators)
+  - Meta (WhatsApp Business Platform rate cards)
+  first_seen: '2026-09-15'
+  notes: 'Prices on both sides of its platforms: creator and business subscriptions (Meta One, Edits Plus), WhatsApp message rate cards, a link-post limit sold back through paid tiers, and low-priced Muse API models. Added 2026-12-12 on reaching 3 entries.'
 - firm_id: amazon
   name: Amazon
   sector: Retail and marketplace

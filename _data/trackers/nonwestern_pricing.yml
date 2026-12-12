@@ -1,5 +1,25 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: swiss-public-transport-fares-2026
+  mechanism_codes: [left-digit, reference-price, price-change-communication]
+  date: '2026-12-13'
+  country: Switzerland
+  language: German
+  firm_or_place: Alliance SwissPass and SBB (national public transport tariffs)
+  change: 'Average national fare rise of 3.6% from Dec 13, 2026 after the Price Supervisor''s settlement (3.9% proposed); 2nd-class GA CHF 3,995 to CHF 4,095, 1st-class GA to CHF 6,770, Half-Fare card +CHF 5'
+  context: 'A negotiated partial pass-through: the regulator accepted the cost case, halved the flagship pass''s rise and obtained a CHF 90 million saver-ticket commitment from SBB for 2027. The pass still crosses the CHF 4,000 mark, which dominates coverage. See explanations.yml for the full entry'
+  price_before: 3995
+  price_after: 4095
+  currency: CHF
+  price_basis: '2nd-class GA, one adult annual travelcard'
+  magnitude_pct: 2.5
+  source: https://www.preisueberwacher.admin.ch/dam/pue/de/dokumente/presse/Medienmitteilung%20einvernehmliche%20Regelung%20mit%20Alliance%20SwissPass%20und%20SBB.pdf.download.pdf/Medienmitteilung%20einvernehmliche%20Regelung%20mit%20Alliance%20SwissPass%20und%20SBB.pdf
+  related_source: https://www.beobachter.ch/konsum/ga-uber-4000-franken-wird-der-ov-langsam-zu-teuer-959390
+  digest: '2026-12-12'
+  agent: claude
+  verification_note: 'Read from search-indexed text of the Price Supervisor''s press release, SRF and blue News; pages not opened directly (session network).'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
 - case_id: yokohama-city-bus-fare-2027
   mechanism_codes: [price-change-communication, dual-entitlement]
   date: '2026-12-08'

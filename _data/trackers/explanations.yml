@@ -1,5 +1,28 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: swiss-public-transport-fares-2026
+  mechanism_codes: [left-digit, reference-price, price-change-communication]
+  date: '2026-12-13'
+  firm: Alliance SwissPass (Swiss national public transport tariffs) and SBB
+  change: 'National direct-transport tariffs rise on average 3.6% from the Dec 13, 2026 timetable change (3.9% first proposed on Mar 31, 2026). 2nd-class GA (annual travelcard) CHF 3,995 to CHF 4,095 (+CHF 100 instead of the planned +CHF 200); 1st-class GA CHF 6,520 to CHF 6,770 (+CHF 250 instead of +CHF 330); Half-Fare card +CHF 5. Regional tariff networks rise separately (ZVV Zurich 2.7%, TNW 3.4%)'
+  explanation: 'General inflation and higher costs for staff, energy, materials and maintenance, plus political decisions; needed to secure service, quality and investment. The Price Supervisor accepted the cost case but agreed only a partial pass-through, in an amicable settlement'
+  category: Cost
+  reaction: 'Coverage centres on the 2nd-class GA crossing CHF 4,000 despite the halved rise (SRF, Beobachter). No count of complaints. As part of a separate settlement with the Price Supervisor, SBB must offer saver tickets worth at least CHF 90 million in discounts on long-distance routes in 2027'
+  outcome: Mitigated
+  outcome_note: 'Regulator cut the average rise from 3.9% to 3.6% and halved the flagship GA rise; the GA (+2.5%) rises less than the average ticket, so the visible headline product absorbs the least. The SBB settlement runs to Dec 12, 2027'
+  outcome_date: '2026-12-13'
+  magnitude_pct: 2.5
+  price_before: 3995
+  price_after: 4095
+  currency: CHF
+  price_basis: '2nd-class GA, one adult annual travelcard'
+  source: https://www.srf.ch/news/schweiz/oev-preise-2026-preise-fuers-ga-steigen-weniger-stark-als-geplant
+  related_source: https://www.preisueberwacher.admin.ch/dam/pue/de/dokumente/presse/Medienmitteilung%20einvernehmliche%20Regelung%20mit%20Alliance%20SwissPass%20und%20SBB.pdf.download.pdf/Medienmitteilung%20einvernehmliche%20Regelung%20mit%20Alliance%20SwissPass%20und%20SBB.pdf
+  digest: '2026-12-12'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); figures read from search-indexed text of the Price Supervisor''s press release, SRF, Blick and blue News. The settlement''s announcement date was not seen in the indexed text; the 1st-class old price is computed from the stated new price and increase. An SRF passage giving 3.5% vs 5.7% for the GA appears to be carried over from earlier coverage and is not used.'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
 - case_id: apple-memory-price-rise-2026
   mechanism_codes: [dual-entitlement, motive-attribution, price-change-communication]
   date: '2026-06-25'

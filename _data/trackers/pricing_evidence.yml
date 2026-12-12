@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: stamatopoulos-experimental-elasticity-2026
+  case_id: stamatopoulos-experimental-elasticity-2026
+  date: '2026-10-28'
+  mechanism: 'Observed price variation in scanner data is endogenous (retailers move prices when demand moves), so observational estimates overstate how much shoppers respond to price; randomized prices show much weaker responses'
+  mechanism_codes: [reference-price]
+  comparison: 'Price elasticities from randomized shelf prices versus elasticities estimated from the same chain''s ordinary (observational) price variation'
+  design: 'Field experiment at a large Midwestern US grocery chain: randomized prices in 82 test stores against 34 control stores, about 390,000 experimental prices over 35 weeks; observational estimates with promotion controls, event studies and several instruments (chain, lagged, input and wholesale prices)'
+  setting: US grocery retail
+  outcome: Unit sales response to price (elasticity)
+  result_kind: Effect
+  result: 'Average experimental elasticity about -0.3 against about -2.0 from observational variation (Marginal Revolution summary of the revised version: -0.31 vs -2.02 on 392,648 prices; Kellogg and MSI listing of an earlier version: -0.34 vs -1.97 on 389,890 prices). The gap survives promotion controls, event studies and every instrument tried'
+  boundary: 'One chain and mostly staple categories; short-run responses to modest price changes; versions differ in counts and point estimates. Reported as forthcoming in Econometrica by one source only; not confirmed'
+  source: https://www.msi.org/working-paper/observational-price-variation-in-scanner-data-cannot-reproduce-experimental-price-elasticities/
+  related_source: https://www.kellogg.northwestern.edu/faculty/research/detail/2024/prices-are-endogenous-evidence-from-a-large-scale-pricing/
+  verification_note: 'Filed from Meta AI''s 2026-12-11 suggestion (Marginal Revolution post). Design and both versions'' figures read from search-indexed text of MSI, Kellogg and Marginal Revolution; full text not read. The AEA registry trial 14114 appears to be the same randomization (not confirmed).'
+  digest: '2026-12-11'
+  agent: meta
+  last_checked: '2026-12-12'
+  follow_up_date: null
 - id: icsc-cost-of-convenience-2026
   case_id: icsc-shipping-returns-2026
   date: '2026-07-07'

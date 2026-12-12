@@ -1,5 +1,53 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: meta-muse-ember-pricing-2026
+  mechanism_codes: [reference-price, partitioned-pricing, usage-anxiety]
+  date: '2026-12-08'
+  kind: AI product pricing
+  title: Meta prices Muse Ember 1.1 about 30% below Ember 1.0, drops the long-prompt premium and makes it free until Dec 15
+  who: Meta (Muse Ember 1.1, Meta Model API and Muse Code)
+  finding: 'Reported list prices: Ember 1.1 at $0.07 per million input tokens and $0.35 per million output tokens after a free period ending Dec 15, 2026, against $0.10 / $0.50 for Ember 1.0, which charged $0.30 / $1.50 for requests above 200K input tokens. The long-prompt tier is reported removed, so one rate applies at any prompt length. Meta reportedly charts cost per benchmark task rather than per token in its launch comparison'
+  price_before: 0.10
+  price_after: 0.07
+  currency: USD
+  price_basis: 'per million input tokens, standard (under 200K) prompts, list'
+  magnitude_pct: -30.0
+  source: https://letsdatascience.com/news/meta-releases-muse-ember-11-with-30-lower-token-prices-3861be25
+  related_source: https://www.eesel.ai/blog/en/meta-muse-ember-1-1-pricing.md
+  digest: '2026-12-12'
+  agent: claude
+  verification_note: 'Prices from secondary sources only (Let''s Data Science, eesel.ai, Crypto Briefing, search-indexed); Meta''s developer pricing page was not read (session network blocks direct fetches and the database''s Meta page has never been confirmed). Not logged in the AI pricing database until read on Meta''s own page.'
+  last_checked: '2026-12-12'
+  follow_up_date: '2026-12-16'
+- case_id: sayari-teneo-ai-cost-predictability-2026
+  mechanism_codes: [usage-anxiety, pain-of-paying]
+  date: '2026-12-01'
+  kind: AI product pricing
+  title: 'Buyer-side survey: 62% of AI budget owners changed a deployment decision after unpredictable usage costs'
+  who: 'Sayari and Teneo (survey of 250 risk-intelligence practitioners and 100 finance leaders, July 2026)'
+  finding: '62% said they had changed an AI deployment decision after experiencing unpredictable usage costs; respondents would move workloads to supervised AI if usage costs were more predictable. The press release frames buyers as accepting prices that scale with a defined scope (suppliers monitored, seats, populations screened) and rejecting costs tied to consumption they cannot forecast. What read does not show the share citing price level as a separate reason'
+  source: https://ciodive.com/news/costs-hold-back-AI-risk-intelligence/875917
+  related_source: https://www.prnewswire.com/news-releases/six-in-ten-budget-owners-at-1-billion-plus-companies-changed-an-ai-deployment-decision-over-unpredictable-usage-costs-302945562.html
+  digest: '2026-12-12'
+  agent: claude
+  verification_note: 'Read from search-indexed text of CIO Dive and the PR Newswire headline; the report itself was not found. Publication date not visible in indexed text; date field is approximate (December 2026). Sayari sells risk-intelligence data, so it has an interest in scope-based pricing.'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
+- case_id: meta-edits-plus-2026
+  mechanism_codes: [bundling, usage-anxiety]
+  date: '2026-12-10'
+  kind: AI product pricing
+  title: Meta launches Edits Plus at $4.99 a month for 200GB of storage and higher AI-feature limits
+  who: Meta (Edits video app for creators)
+  finding: 'Edits Plus costs $4.99 a month and adds 200GB of cloud storage plus higher caps on AI transitions, video restyling and the Edits assistant; a free Edits Cloud tier gives 10GB. Previewed in September as part of the Meta One subscription line-up; TechCrunch''s Dec 10 report is the first public price seen. The paid tier leads with storage, a familiar unit, rather than AI allowances'
+  magnitude_pct: null
+  source: https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/
+  related_source: https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/amp/
+  digest: '2026-12-11'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-11 suggestion. Price, storage and AI caps confirmed in search-indexed text of TechCrunch, The News and Innovation Village; Meta''s own pricing page not read. The AI-limit sizes are not published.'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
 - case_id: n8n-credit-unit-2026
   mechanism_codes: [quantity-insensitivity, unit-price-processing, price-change-communication]
   date: '2026-09-30'

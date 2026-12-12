@@ -163,17 +163,20 @@
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of The Canadian Press story (BNN Bloomberg, CP24, Narcity, Castanet). Committee transcript not read. Reports conflict on whether Manitoba''s surveillance-pricing bill has been enacted, so it is not recorded here.'
 - case_id: fastfood-pricing-software-suits-2026
   mechanism_codes: [algorithm-attribution, motive-attribution]
-  story: 'Consumer antitrust suits alleging that franchisors use shared pricing software and point-of-sale data to coordinate franchisee menu prices (McDonald''s, Wendy''s)'
+  story: 'Consumer antitrust suits alleging that franchisors use shared pricing software and point-of-sale data to coordinate franchisee menu prices (McDonald''s, Wendy''s, Denny''s)'
   status: Open
   started: '2026-10-02'
   next_milestone: Defendants' motions to dismiss in either case
   milestone_date: null
   why_it_matters: 'Tests whether a franchisor''s pricing engine counts as a hub coordinating independent sellers; the Wendy''s complaint cites the company''s own 2024 talk of dynamic pricing as evidence that prices are set centrally, so a seller''s words about pricing become evidence'
-  last_checked: '2026-12-06'
+  last_checked: '2026-12-12'
   follow_up_date: '2026-12-29'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-04'
+    note: 'Third chain sued: a proposed consumer class action in federal court in South Carolina (reported as Everhart v. Denny''s, filed Dec 4) alleges Denny''s coordinated franchisee prices through Revenue Management Solutions'' Price Studio software, adopted in May 2023, and says Denny''s prices rose 7.5% in 2023 after the switch (plaintiffs'' figure). Sherman Act s.1 claim, treble damages and an injunction sought; sources disagree on whether RMS is a named defendant. No Denny''s response found'
+    source: https://www.nrn.com/family-dining/denny-s-accused-of-using-ai-tool-to-fix-prices-in-antitrust-lawsuit
   - date: '2026-12-01'
     note: 'Cavallaro v. The Wendy''s Company filed Dec 1 (reported as S.D. Ohio, No. 2:26-cv-01771); it targets the franchise Relationship Agreement''s brand-recommended pricing rather than the POS software, alleging pooled restaurant data and an outside pricing consultant were used to coordinate menu prices. No ruling'
     source: https://www.claimdepot.com/cases/wendys-class-action-alleges-price-fixing-scheme-across-nearly-6000-restaurants
@@ -185,7 +188,7 @@
     source: https://www.classaction.org/news/mcdonalds-facing-antitrust-lawsuit-over-alleged-use-of-algorithm-to-set-optimized-menu-prices-nationwide
   digest: '2026-11-29'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. 2026-12-06: Cavallaro update filed from Meta AI''s 2026-12-05 suggestion; only ClaimDepot (search text) confirms the filing, and the court and docket number rest on Meta AI''s sources (Revscale Media). Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. 2026-12-12: Denny''s update read from search-indexed text of NRN (Dec 9), Tageskarte and AllAboutLawyer; the case name, filing date and defendant list rest on AllAboutLawyer and were not checked against the docket. 2026-12-06: Cavallaro update filed from Meta AI''s 2026-12-05 suggestion; only ClaimDepot (search text) confirms the filing, and the court and docket number rest on Meta AI''s sources (Revscale Media). Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
 - case_id: mta-fare-toll-2027
   story: New York MTA's next fare and toll increase (4% yield target for March 2027)
   status: Open
@@ -326,14 +329,17 @@
   story: FTC 6(b) study of personalized pricing and pay
   status: Open
   started: '2026-10-28'
-  next_milestone: Company responses due (45 days)
-  milestone_date: '2026-12-12'
+  next_milestone: 'FTC staff report or interim findings (no date set; check monthly)'
+  milestone_date: null
   why_it_matters: First regulator-compelled look at what firms feed into individualized prices, incl. A/B tests and disclosure wording; worker pay covered too
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-12'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-12'
+    note: 'The 45-day response window has run out for most recipients. A fresh search found no public report of filings, extension requests or petitions to quash; the FTC has not published anything new on the study'
+    source: https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-launches-personalized-pricing-compensation-inquiry
   - date: '2026-10-28'
     note: Orders sent to Delta, United, JetBlue, Uber, Lyft, DoorDash, Instacart, Target, Walmart
     source: https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-launches-personalized-pricing-compensation-inquiry

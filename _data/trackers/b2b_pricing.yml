@@ -2,6 +2,29 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: sap-support-cpi-2027
+  related_case_id: null
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-07-20'
+  firm: SAP
+  product: SAP on-premise support and maintenance fees (annual)
+  change: 'SAP''s Jul 20, 2026 statement sets the Jan 1, 2027 support-fee adjustment at local CPI, capped at 5.0%, the same formula as earlier years; the rise applies to the annual fee base, so it compounds on each year''s fee rather than on list price. VendorBenchmark''s ERP list-price index (Jan 2024 = 100) reads 110.0 at Dec 4, 2026, with Microsoft Dynamics 365 Finance the largest move (+17%) and Oracle Fusion ERP flat; it also reports SAP Joule agent actions priced at 0.02 / 0.05 AI Units (not confirmed on SAP pages)'
+  old_price: null
+  new_price: null
+  effective: '2027-01-01'
+  announced: '2026-07-20'
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'The rise equals local CPI up to 5.0% and varies by country and contract; no single percentage. SAP disputes Gartner''s description of fixed 5% rises'
+  source: https://www.erp-pilot.com/erp/sap-maintenance-fees
+  related_source: https://vendorbenchmark.com/blog-next/erp-price-index
+  digest: '2026-12-11'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-11 suggestion. The CPI cap and Jan 1, 2027 date confirmed in search-indexed text of ERP Pilot and 2-data, which cite SAP''s Jul 20, 2026 statement (not read directly); index values from search-indexed VendorBenchmark text. Joule AI Unit rates and Meta AI''s discount and renewal bands are vendor-benchmark estimates and are not recorded as prices.'
+  last_checked: '2026-12-12'
+  follow_up_date: '2027-01-11'
 - case_id: monday-ai-credits-2025
   related_case_id: null
   mechanism_codes: [partitioned-pricing, bundling]
