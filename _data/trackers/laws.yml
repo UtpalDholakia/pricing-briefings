@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: dc-resale-act-2027
+  mechanism_codes: [reference-price, dual-entitlement]
+  jurisdiction: District of Columbia
+  topic: Ticket resale (price cap, resale-fee cap, original-price disclosure)
+  approach: 'Cap: live-entertainment tickets may be resold for at most the original price plus 10%; secondary-exchange fees capped at 10% of the original price; the original price must be disclosed'
+  scope: 'Resale of tickets to live entertainment such as concerts and theatre in the District (RESALE Amendment Act: Restricting Egregious Scalping Against Live Entertainment)'
+  carve_outs: 'Free or complimentary tickets fall outside the cap because they have no initial price (Judge Nichols, Dec 10, 2026); sports events reported left out of the bill (WTOP, Aug 2026; not confirmed in the final text); a provision on primary sellers'' fees was removed by amendment at final approval'
+  status: Under challenge
+  status_note: 'Council gave final approval in July 2026; a court filing says the Act became law on Sept 25, 2026. SeatGeek, Vivid Seats, TickPick and Gametime (Ticket Policy Forum) and the National Association of Ticketing Professionals sued in October. On Dec 10, 2026 Judge Carl Nichols (D.D.C.) denied both motions for a preliminary injunction, finding the plaintiffs unlikely to succeed and no irreparable harm shown; the merits case continues and the Ticket Policy Forum says it is considering its options. Still set to apply from Jan 1, 2027'
+  effective: '2027-01-01'
+  enforcement: null
+  source: https://www.ticketnews.com/2026/12/dc-ticket-resale-act-preliminary-injunction-denied/
+  related_source: https://storage.courtlistener.com/pdf/2026/12/10/ticket_policy_forum_inc._v._district_of_columbia.pdf
+  updated: '2026-12-13'
+  agent: claude
+  digest: '2026-12-13'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of TicketNews, Pollstar, Public Citizen''s CLP blog, Music Business Worldwide and the CourtListener opinion. Enforcement penalties not seen in the sources read.'
+  last_checked: '2026-12-13'
+  follow_up_date: '2027-01-04'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Pennsylvania
   topic: Dynamic pricing of essential goods

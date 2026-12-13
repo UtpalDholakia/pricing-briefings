@@ -41,9 +41,13 @@
   lanes:
   - B2B and enterprise pricing
   - Meta-platform consumer voice
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
+  last_hunted: '2026-12-13'
+  hunt_count: 1
+  hunts:
+  - date: '2026-12-13'
+    agent: claude
+    outcome: miss
+    note: 'Searched Intercom community, G2 roundups and review sites for billing complaints about assumed resolutions, and for confirmed-outcome vendors to compare. Found leads only: an Intercom community thread in which a user audited 40 Fin conversations, judged 12.5% truly resolved and reported being billed for 16, and Intercom staff saying a reply after an assumed resolution removes it from the bill (thread about 18 months old). Most other sources are competitors'' reviews. No complaint-rate comparison between inferred- and confirmed-outcome vendors. Not evidence either way. Next hunt after 2026-12-27'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -93,9 +97,17 @@
   lanes:
   - Industries the others ignore
   - Primary documents instead of news
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
+  last_hunted: '2026-12-12'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-12'
+    agent: meta
+    outcome: miss
+    note: 'Searched household-panel and scanner studies for separate switching and exit thresholds; found only the Dec 2 DOSS survey of stated intentions (60% would switch brand, 37% buy fewer), a lead and not the stored panel test. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
+  - date: '2026-12-12'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched scanner and household-panel studies for separate switching and category-exit thresholds; no direct test of the stored prediction found. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -141,9 +153,13 @@
   lanes:
   - Meta-platform consumer voice
   - Primary documents instead of news
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
+  last_hunted: '2026-12-12'
+  hunt_count: 1
+  hunts:
+  - date: '2026-12-12'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched no-personalization pledge experiments measuring trust; the personalization studies found (Bo, Chen and Hakimov 2024; Moran 2024) test different comparisons. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
   evidence_for:
   - kind: evidence
     ref: blanchard-no-raise-explanation-2026
@@ -180,13 +196,17 @@
   lanes:
   - Google-world and Asia
   - Small business and creator economy
-  last_hunted: '2026-11-30'
-  hunt_count: 1
+  last_hunted: '2026-12-12'
+  hunt_count: 2
   hunts:
   - date: '2026-11-30'
     agent: chatgpt
     outcome: miss
     note: 'Searched Shopee and Lazada 11.11 new-buyer shares against ordinary weeks for the same stores; found advice and aggregate campaign accounts, no matched comparison. Not evidence against; next hunt after 2026-12-14 (logged by Claude 2026-12-01 from ChatGPT''s 2026-11-30 briefing)'
+  - date: '2026-12-12'
+    agent: meta
+    outcome: miss
+    note: 'Searched 12.12 results for new-buyer share against a normal week; only campaign mechanics and voucher terms are published on the main day, no seller new-buyer data yet. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -246,13 +266,17 @@
   confidence: Low
   lanes:
   - B2B and enterprise pricing
-  last_hunted: '2026-11-29'
-  hunt_count: 1
+  last_hunted: '2026-12-13'
+  hunt_count: 2
   hunts:
   - date: '2026-11-29'
     agent: claude
     outcome: miss
     note: 'Inconclusive. Coded the 2026 rises in b2b_pricing.yml: 7 of 12 arrive through a changed unit (credits removed or metered, SKU or plan migration, usage billing) and 5 as a higher price on the same unit (IBM, Cisco, Zoom, Azure, Power Apps), ServiceNow mixed and left out. The tracker is selected by newsworthiness, which favours unit changes, and the coding is Claude''s own; Cledara''s table and Redress''s brief could not be opened. Next hunt after 2026-12-13.'
+  - date: '2026-12-13'
+    agent: claude
+    outcome: miss
+    note: 'Searched again for Cledara''s renewal table and Redress Compliance''s December brief (still not readable in this session) and for any coded sample of 2026 renewals. Found secondary figures on the size of AI-bundling renewal uplifts (Tropic data cited as 20-37%) and forced-SKU-migration accounts, which measure the size of rises, not the share delivered through a changed unit. No new coded sample; the Nov 29 tracker coding (7 of 12 via changed unit) stays inconclusive because the tracker is selected by newsworthiness. Next hunt after 2026-12-27'
   evidence_for: []
   evidence_against: []
   related_claim: null

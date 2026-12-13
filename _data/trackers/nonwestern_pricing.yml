@@ -1,5 +1,20 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: airtel-money-kenya-onnet-2026
+  mechanism_codes: [reference-price, transaction-utility]
+  date: '2026-11-26'
+  country: Kenya
+  language: English
+  firm_or_place: Airtel Money Kenya
+  change: 'Airtel-to-Airtel (on-net) money transfers, previously free at every amount, are charged above KES 100 from Nov 26, 2026: KES 7 for KES 101-500, rising to KES 108 at the top band; transfers of KES 100 and below stay free'
+  context: 'An Airtel spokesperson confirmed the change to Send Money (On-net) tariffs (Techweez). Tech-ish says the fees match M-PESA''s for the same amounts, so the challenger gives up its zero-price edge and copies the leader''s card; Meta AI reports the Airtel tariff page still showed on-net transfers free on Dec 4'
+  source: https://techweez.com/2026/12/07/airtel-money-fees-no-longer-free-see-new-charges/
+  related_source: https://tech-ish.com/2026/12/04/airtel-to-airtel-money-transfers-are-no-longer-free/
+  digest: '2026-12-12'
+  agent: meta
+  verification_note: 'Filed by Claude from Meta AI''s 2026-12-12 suggestion. Direct page fetches were blocked in this run; effective date, threshold, the KES 7 and KES 108 bands and the spokesperson statement confirmed in search-indexed text of Techweez, Tech-ish and PaybillKE (citing Business Daily). Airtel''s own tariff page was not read.'
+  last_checked: '2026-12-13'
+  follow_up_date: '2027-01-12'
 - case_id: swiss-public-transport-fares-2026
   mechanism_codes: [left-digit, reference-price, price-change-communication]
   date: '2026-12-13'

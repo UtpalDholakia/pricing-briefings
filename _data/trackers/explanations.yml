@@ -1,5 +1,25 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: elektron-memory-price-rise-2026
+  mechanism_codes: [dual-entitlement, price-change-communication, scarcity-urgency]
+  date: '2026-12-07'
+  firm: Elektron
+  change: 'Prices of Elektron''s hardware instruments in its own webshop rise from Dec 14, 2026, announced on its Elektronauts forum on Dec 7. The rise varies by product; the largest is on Tonverk, which carries 8GB of memory, at up to about 14% depending on currency. No new price list was published in advance, and duties and tariffs may move local prices further'
+  explanation: 'Rising component costs, especially for memory; Elektron calls it a global price adjustment'
+  category: Cost
+  reaction: 'Music-tech coverage advises buying before Dec 14 if a Tonverk is already planned. No count of complaints'
+  outcome: Ongoing
+  outcome_note: 'Check the webshop prices after Dec 14 against the pre-rise listings, and whether dealers follow'
+  outcome_date: null
+  magnitude_pct: null
+  magnitude_note: 'Only "up to around 14%" stated for Tonverk. One report lists Tonverk at EUR 1,399 on Dec 8 and another at about EUR 1,639 afterwards (+17.2%), which conflicts with the 14% figure, so no raw figures are recorded. Same AI-driven memory squeeze as apple-memory-price-rise-2026'
+  source: https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html
+  related_source: https://www.noiseharmony.com/post/elektron-price-increase-tonverk-stretchy
+  digest: '2026-12-13'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Synth Anatomy, Noise Harmony and muzer.ai. The Elektronauts forum post itself was not read.'
+  last_checked: '2026-12-13'
+  follow_up_date: '2027-01-12'
 - case_id: swiss-public-transport-fares-2026
   mechanism_codes: [left-digit, reference-price, price-change-communication]
   date: '2026-12-13'

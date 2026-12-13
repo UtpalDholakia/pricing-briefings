@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: swan-ai-credits-v2-2026
+  mechanism_codes: [reference-price, mental-accounting, usage-anxiety]
+  date: '2026-10-12'
+  kind: AI product pricing
+  title: Swan AI switches to a new credit unit at unchanged plan prices, says old and new credits cannot be compared, and ends rollover of annual credits
+  who: Swan AI (AI sales agent, getswan.com)
+  finding: 'Swan''s documentation says a new way of using credits (v2) began rolling out in October 2026; organisations created from Oct 12, 2026 start on v2 and older ones move gradually. It says v1 and v2 credits are different units and should not be compared directly. On annual plans, unused credits now expire at the end of the 12-month term. PricingSaaS logged the change between Nov 30 and Dec 7, 2026: plan prices unchanged, the Solo top-up rate shown as $0.16 per credit before and $0.018 after, which reflects the new unit, not a cut. Swan''s pricing page still said annual credits roll over without a cap when indexed'
+  source: https://docs.getswan.com/administration/credits
+  related_source: https://pricingsaas.com/companies/getswan/diffs/2026W50
+  digest: '2026-12-13'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Swan''s docs and PricingSaaS. No conversion rate between v1 and v2 credits was found, so no comparable price is recorded.'
+  last_checked: '2026-12-13'
+  follow_up_date: '2027-01-12'
 - case_id: meta-muse-ember-pricing-2026
   mechanism_codes: [reference-price, partitioned-pricing, usage-anxiety]
   date: '2026-12-08'
