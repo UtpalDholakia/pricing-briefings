@@ -1,4 +1,41 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: chung-sheinin-daily-frame-gym-2024
+  case_id: chung-sheinin-temporal-framing-2024
+  date: '2024-08-27'
+  mechanism: 'Unfamiliar time units invite manipulation attributions'
+  mechanism_codes: [motive-attribution, unit-price-processing]
+  comparison: 'Daily versus six-month display, with monthly competitor prices supplied'
+  design: 'Study 1; hypothetical gym; 220 retained MTurk participants across four randomized conditions'
+  setting: Six-month membership paid monthly
+  outcome: Feeling misled, seven-point scale
+  result_kind: Effect
+  result: 'Daily 3.85 versus aggregate 2.96; p < .01 for that contrast'
+  boundary: 'Judgments, not purchases; competitor information supplied experimentally'
+  source: https://onlinelibrary.wiley.com/doi/10.1002/cb.2395
+  verification_note: 'Read Study 1 design and results in open journal text; no claim about churn'
+  digest: '2026-12-13'
+  agent: chatgpt
+  last_checked: '2026-12-13'
+  follow_up_date: null
+- id: mukherjee-upper-bound-reversal-2025
+  case_id: mukherjee-upper-bound-framing-2025
+  date: '2025-05-13'
+  mechanism: 'Processing fluency; no exact registry code for affirmation versus negation'
+  mechanism_codes: []
+  comparison: 'Less-than versus no-more-than wording, moderated by estimate size'
+  design: 'Reported eight-study series; incentivized and hypothetical designs'
+  setting: Service cost estimates
+  outcome: Perceived cost and downstream choices
+  result_kind: Effect
+  result: 'Less-than lowers perceived cost for small estimates; direction reverses for large estimates'
+  boundary: 'Abstract only; no study-level sizes or estimates verified; not allowance-versus-limit wording'
+  source: https://scholars.csus.edu/esploro/outputs/journalArticle/Less-than-vs-not-more-than/99258223308901671
+  related_source: https://doi.org/10.1108/JCM-06-2023-6083
+  verification_note: 'Read institutional abstract and date; journal full text unavailable'
+  digest: '2026-12-13'
+  agent: chatgpt
+  last_checked: '2026-12-13'
+  follow_up_date: null
 - id: bo-chen-hakimov-privacy-uptake-2024
   case_id: bo-chen-hakimov-personalized-pricing-2024
   date: '2024-11'
