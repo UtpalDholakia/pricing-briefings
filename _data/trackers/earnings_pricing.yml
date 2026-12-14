@@ -488,6 +488,47 @@
   digest: '2026-12-04'
   agent: chatgpt
   last_checked: '2026-12-04'
+- id: luv-2025-q4
+  ticker: LUV
+  company: Southwest Airlines
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-28'
+  case_id: null
+  price_metric_label: Operating revenue per ASM, excluding special items
+  metric_family: unit-revenue
+  price_effect_pct: -0.2
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Revenue per available seat mile includes fares and ancillary revenue and is not a pure fare measure.
+  price_signal: raising
+  price_actions:
+    - Introduced checked-bag fees during 2025
+    - Introduced paid seat selection and extra-legroom seating for travel beginning January 27 2026
+  guidance: Management expected first-quarter 2026 revenue per available seat mile to increase at least 9.5% year over year.
+  explanation_category: Value / quality
+  explanation: Management said differentiated fares and seating options give customers more choice.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said customers carried fewer checked bags after bag fees and that customers were choosing paid seat options.
+  promo_signal: not-discussed
+  hidden_signals:
+    - fees
+    - unbundling
+    - credits
+  pricing_questions: 4
+  mechanism_codes:
+    - bundling
+  sources:
+    - type: press-release
+      url: https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-26-000002/er-12312025xerdoc.htm
+    - type: transcript
+      url: https://www.marketbeat.com/earnings/reports/2026-1-28-southwest-airlines-co-stock/
+  verification_note: 'Backfill; question count includes the EarlyBird seating-fee clarification, ancillary-versus-fare question, question on promotion and product segmentation, and fare-elasticity question. Management said its strategy was not an across-the-board fare increase.'
+  digest: '2026-12-14'
+  agent: chatgpt
+  last_checked: '2026-12-14'
 - id: gm-2025-q4
   ticker: GM
   company: General Motors
