@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: louisiana-click-to-cancel-2027
+  mechanism_codes: [subscription-inertia, price-change-communication]
+  jurisdiction: Louisiana
+  topic: Automatic renewal and cancellation (Click-to-Cancel Act)
+  approach: 'Disclosure and cancellation: renewal or trial-conversion notices at least three days before the charge, stating the renewal terms, the amount to be charged and how to cancel; a cost-effective, timely and easy-to-use cancellation mechanism (not specifically online)'
+  scope: 'HB 750 (2026 Regular Session), Act 830, R.S. 51:3301-3305; businesses offering automatic renewal contracts to Louisiana consumers'
+  carve_outs: 'Banks and certain rental-purchase agreements among the exclusions; a small-business threshold is reported but was not confirmed'
+  status: Enacted
+  status_note: 'Signed by the Governor June 9, 2026 as Act 830; effective Jan 1, 2027. Law-firm summaries note that despite its name it does not require online cancellation'
+  effective: '2027-01-01'
+  enforcement: 'Attorney General; civil penalty of up to $500 per violation (per the enrolled digest)'
+  source: https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB750&sbi=y
+  related_source: https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/summer-2026-autorenewal-roundup-nyc-and-louisiana-enact-new-regulatory-requirements
+  updated: '2026-12-14'
+  agent: claude
+  digest: '2026-12-14'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the Louisiana Legislature bill page and R.S. 51:3322-3323, Kelley Drye and Regulatory Oversight (Troutman). Restitution provisions and the small-business threshold not verified against the enrolled text.'
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-04'
 - case_id: dc-resale-act-2027
   mechanism_codes: [reference-price, dual-entitlement]
   jurisdiction: District of Columbia

@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-14'
+  question_id: annual-rise-cadence-churn-2026
+  question: 'When a subscription seller raises prices every year on a predictable schedule, does the churn response to each rise shrink, stay flat or grow, and does announcing a rise without stating the new price change it?'
+  context: 'SiriusXM rises in Mar 2025, Feb 2026 and Jan 12, 2027; churn improved to 1.5% after the 2026 rise, and the 2027 FAQ lists no new prices (siriusxm-annual-price-rises-2027). Testable with quarterly churn and self-pay net adds around each rise, compared across sellers with irregular rises.'
+  digest: '2026-12-14'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-13'
   question_id: tariff-cover-domestic-markups-2026
   question: 'When tariffs raise imported rivals'' prices, do domestic producers that raise their own prices explain the rise by tariffs or input costs, and do buyers judge those rises fairer than the same rise with no tariff in the news?'

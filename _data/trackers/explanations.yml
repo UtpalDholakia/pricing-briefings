@@ -546,8 +546,9 @@
   magnitude_pct: null
   source: https://www.fool.com/earnings/call-transcripts/2026/11/11/grocery-outlet-go-q3-2026-earnings-call-transcript/
   digest: '2026-11-13'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-14'
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
+  verification_note: '2026-12-14 follow-up: no update since the Nov 11 Q3 call (searched Grocery Outlet news for December traffic or promotion results; only Q3 coverage found). Next news expected with Q4 results.'
 - case_id: saizeriya-apology-2026
   date: '2026-11-10'
   firm: Saizeriya (Japan)

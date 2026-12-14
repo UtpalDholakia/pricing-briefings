@@ -2,6 +2,101 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-365-e5-net-discounts-2026
+  related_case_id: microsoft-365-e3-list-vs-net-2026
+  mechanism_codes: [reference-price]
+  date: '2026-12-03'
+  firm: Microsoft
+  product: Microsoft 365 E5, E3, Microsoft 365 Copilot and Azure commitments (enterprise agreements)
+  change: 'Redress Compliance reports a median negotiated discount of 28% off the Microsoft 365 E5 list price across 142 Enterprise Agreement renewals executed January 2024 to April 2026, ranging from 10-18% for its smallest customer tier to 28-38% for the largest; E3 bands 8-14% to 22-30%, Copilot median 14%, Azure commitment median 24%. It says that since Nov 1, 2025 online services start from public list for every customer size, so size now buys only a deeper negotiated discount, not a lower starting price'
+  old_price: null
+  new_price: null
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: net
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Discount bands and medians are Redress benchmark readings, not raw prices; Meta AI''s ''about $43'' net E5 figure is a derived estimate and is not recorded'
+  source: https://redresscompliance.com/microsoft-pricing
+  related_source: https://redresscompliance.com/productivity-software-benchmark-index
+  digest: '2026-12-13'
+  agent: meta
+  verification_note: "Filed from Meta AI's 2026-12-13 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of Redress Compliance's benchmark index, which states the 28% median, the 142 renewals and the tier bands. Redress is a paid negotiation adviser and the figures are self-reported from its own engagements; no independent confirmation found. The $60 E5 and $39 E3 list prices from July 1, 2026 were not re-checked here."
+  last_checked: '2026-12-14'
+  follow_up_date: null
+- case_id: adobe-etla-renewals-2026
+  related_case_id: null
+  mechanism_codes: [price-change-communication, subscription-inertia]
+  date: '2026-06-01'
+  firm: Adobe
+  product: Adobe Creative Cloud enterprise term licence agreements (ETLA) and consumer plans
+  change: 'Adobe deferred its 2026 price increase for individual and prosumer Creative Cloud customers, while advisers report enterprise ETLA renewals still being pushed 8-12% on multi-year deals; commercial buyers saw a higher Creative Cloud Pro price from a June 1, 2026 update. Active ETLAs hold price until term end, and advisers report negotiated first-renewal caps of about 3-6%'
+  old_price: null
+  new_price: null
+  effective: '2026-06-01'
+  announced: null
+  mechanism: seat-based
+  price_type: quote
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'The 8-12% renewal range is a reported adviser figure, and one source ties it to a mid-2025 Creative Cloud Enterprise list rise rather than 2026 renewals; no single figure recorded'
+  source: https://redresscompliance.com/newsletter/adobe
+  related_source: https://saastr.com/adobe-just-deferred-a-big-annual-price-increase-its-the-first-big-crack-in-b2b-pricing-power-since-2022
+  digest: '2026-12-13'
+  agent: meta
+  verification_note: "Filed from Meta AI's 2026-12-13 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of Redress Compliance's December 2026 Adobe newsletter and SaaStr. The consumer deferral and the 8-12% enterprise figure are confirmed as reported claims; sources disagree on whether 8-12% describes 2026 renewals or a 2025 list rise. The roughly $500m ARR cost Meta AI cited was not seen. No official Adobe statement on ETLA renewals found."
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
+- case_id: aws-capacity-blocks-2026
+  related_case_id: null
+  mechanism_codes: [scarcity-urgency, reference-price]
+  date: '2026-10-07'
+  firm: Amazon Web Services
+  product: Amazon EC2 Capacity Blocks for ML (reserved GPU capacity, P5 family and others)
+  change: 'AWS raised Capacity Block (reserved GPU) prices repeatedly in 2026: about 15% in January, about 20% from July 1 (P6-B300, P6-B200, P5, P5e, P5en, P4de reported), and a further revision on Oct 7, 2026 (Classmethod reports P5/P5en up about 15% in the US and about 26.5% elsewhere, with regional prices unified). On-demand list prices for the same instances were reported unchanged. VendorBenchmark''s ten-rate public cloud list index (Jan 2024 = 100) reads 95.6 at Dec 4, 2026'
+  old_price: null
+  new_price: null
+  effective: '2026-10-07'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Meta AI reports the P5 rate rising from $3.933 to $5.970 per accelerator-hour (about +52%) across three 2026 rises; one source gives $5.191 (US) after July. The per-hour figures were not confirmed on the AWS pricing page and sources differ, so no raw figures are recorded'
+  source: https://vendorbenchmark.com/blog-next/public-cloud-price-index
+  related_source: https://dev.classmethod.jp/articles/ec2-capacity-blocks-for-ml-pricing-update-2026-10/
+  digest: '2026-12-13'
+  agent: meta
+  verification_note: "Filed from Meta AI's 2026-12-13 suggestion. Direct page fetches were blocked in this run (session network); the January (~15%), July (~20%) and October rises confirmed in search-indexed text of The Register, InfoQ, ITPro, Converge Digest and Classmethod (Japanese). AWS's own Capacity Blocks pricing page was not read; AWS says reservation prices are updated periodically based on supply and demand."
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
+- case_id: lch-cdsclear-fees-2027
+  related_case_id: null
+  mechanism_codes: [price-change-communication]
+  date: '2026-11-25'
+  firm: LCH SA
+  product: CDSClear General Member Unlimited Tariff (annual fixed clearing fee) and CDX North America index rebate
+  change: 'LCH SA''s 2027 CDSClear fee grid raises the General Member Unlimited Tariff annual fixed fee from EUR 1,759,500 to EUR 1,821,082 from Jan 1, 2027, subject to regulatory approval; the filing cites higher cleared volumes and says the rise is below US inflation. Meta AI reports the CDX North America rebate rising by the same 3.5% at every tier and affiliates now counting toward the rebate threshold'
+  old_price: 1759500
+  new_price: 1821082
+  price_before: 1759500
+  price_after: 1821082
+  currency: EUR
+  price_basis: 'General Member Unlimited Tariff, annual fixed fee, billed one twelfth a month'
+  effective: '2027-01-01'
+  announced: '2026-11-25'
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 3.5
+  source: https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25168.htm
+  related_source: https://www.cftc.gov/filings/orgrules/rules11172654080.pdf
+  digest: '2026-12-13'
+  agent: meta
+  verification_note: "Filed from Meta AI's 2026-12-13 suggestion. Direct page fetches were blocked in this run (session network); the fee move from EUR 1,759,500 (the 2026 figure, confirmed on LSEG's fee page and the 2026 SEC filing) to EUR 1,821,082 read from search-indexed text of the CFTC self-certification filing, whose tracked changes were garbled in the index. The Federal Register notice itself did not appear in search; the rebate tiers and the affiliate rule are as Meta AI reported them and were not seen."
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
 - case_id: sap-support-cpi-2027
   related_case_id: null
   mechanism_codes: [reference-price, price-change-communication]

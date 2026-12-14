@@ -1,4 +1,42 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: bango-3gem-cancel-no-pause-2026
+  case_id: bango-subscription-offramps-2026
+  date: '2026-11-12'
+  mechanism: 'Missing off-ramp: without a pause or cheaper tier, subscribers who want to stay leave; an exit option sorts rather than loses them'
+  mechanism_codes: [subscription-inertia, price-change-communication]
+  comparison: 'Self-reported reasons for cancelling: after a price rise versus for want of a pause or free tier'
+  design: 'Online survey of 2,500 US adults by 3Gem for Bango, fieldwork Sept 24-30, 2026; descriptive, no comparison group'
+  setting: US consumer subscriptions (streaming and other services)
+  outcome: Self-reported cancellation in the past 12 months and stated retention options
+  result_kind: Descriptive
+  result: '22% said they cancelled a subscription after a price increase in the past 12 months; 40% said they had cancelled one they wanted to keep because they could not pause it or move to a free option (50% among Gen Z)'
+  boundary: 'Stated recall, not observed churn; sponsor sells subscription bundling and billing; the two percentages are different questions and are not a comparison of effect sizes'
+  source: https://mfn.se/all/a/bango/more-than-one-in-five-americans-cancelled-a-subscription-after-a-price-rise-d8a91dfb
+  related_source: https://www.lokuna.com/blog/one-in-five-subscribers-cancel-after-a-price-increase
+  verification_note: "Filed from Meta AI's 2026-12-13 suggestion. Read from search-indexed text of Bango's press release (MFN, Nov 12, 2026), NewscastStudio and TheDesk; the 22%, 40%, 50% Gen Z, sample and fieldwork confirmed. Meta AI's 61% (cheaper bundle) and 58% (ads for a discount) figures were not seen in the indexed text."
+  digest: '2026-12-13'
+  agent: meta
+  last_checked: '2026-12-14'
+  follow_up_date: null
+- id: hyodo-simpson-choi-tip-prompt-reactance-2026
+  case_id: hyodo-tip-prompt-reactance-2026
+  date: '2026-11-19'
+  mechanism: 'Reactance: a tip request where tipping is not the norm threatens autonomy and violates the setting''s norm'
+  mechanism_codes: [social-norms, motive-attribution]
+  comparison: 'Scenario with a tip prompt versus without, in non-normative (e.g. cafe drive-thru) versus normative (sit-down restaurant) settings; plus a choice-reinforcing employee intervention'
+  design: 'Several scenario experiments with more than 1,200 Canadian participants in total (per the authors); hypothetical'
+  setting: Counter-service and drive-thru food service versus sit-down restaurants, Canada
+  outcome: Satisfaction, brand attitude, word-of-mouth and repatronage intentions
+  result_kind: Effect
+  result: 'Tip prompts in non-normative settings lowered satisfaction, brand attitudes, word-of-mouth and repatronage intentions, mediated by reactance; prompts in normative settings drew much weaker negative reactions; reinforcing customers'' sense of choice (frontline employee intervention) reduced the effects'
+  boundary: 'Abstract and authors'' summary only; hypothetical scenarios and stated intentions, not tips paid or visits; study-level sizes not seen'
+  source: https://www.deepdyve.com/lp/emerald-publishing/when-it-hurts-to-ask-consumer-reactance-to-tip-prompts-SFobRXfact
+  related_source: https://news.westernu.ca/2026/05/tip-fatigue-canada-tipping-prompts/
+  verification_note: 'Hyodo, Simpson and Choi, Journal of Services Marketing 40(9), dated Nov 19, 2026. Read from search-indexed abstract (DeepDyve listing) and the authors'' Western University article; full text is paywalled and was not read.'
+  digest: '2026-12-14'
+  agent: claude
+  last_checked: '2026-12-14'
+  follow_up_date: null
 - id: chung-sheinin-daily-frame-gym-2024
   case_id: chung-sheinin-temporal-framing-2024
   date: '2024-08-27'

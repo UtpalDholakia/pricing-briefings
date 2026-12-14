@@ -1,5 +1,29 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: siriusxm-annual-price-rises-2027
+  mechanism_codes: [reference-price, price-change-communication, subscription-inertia]
+  story: 'SiriusXM raises subscription rates for a third year running (Mar 2025, Feb 2026, Jan 12, 2027), announcing the 2027 rise without stating new prices'
+  status: Open
+  started: '2025-03-04'
+  next_milestone: 'Rise takes effect Jan 12, 2027; Q4 2026 and Q1 2027 results (churn, self-pay subscribers, ARPU)'
+  milestone_date: '2027-01-12'
+  why_it_matters: 'A rare seller turning price rises into an annual routine; tests whether a predictable cadence dulls churn response, and whether a rise announced without amounts lets renewal bills set the new reference price'
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-04-28'
+    note: 'Q1 2026 release: churn improved to 1.5% after the first back-to-back annual rise took effect in February across full-price plans; ARPU up 1% to $14.99; self-pay subscribers down about 111,000 in the quarter'
+    source: https://investor.siriusxm.com/sec-filings/all-sec-filings/content/0000908937-26-000010/siriq12026earningsrelease.htm
+  - date: '2026-12-09'
+    note: 'CFO Zac Coughlin (conference remarks, secondary write-up) says another increase will roll through the base from January and that higher chip costs will weigh on equipment revenue and profit through at least 2028; the rate-change FAQ says select plans rise from Jan 12, 2027 at the first full-price renewal on or after that date, with no mid-cycle charge, and lists no new prices'
+    source: https://www.siriusxm.com/rates/2027/jan
+  source: https://www.siriusxm.com/rates/2027/jan
+  related_source: https://www.defenseworld.net/2026/12/09/sirius-xm-sees-chip-cost-headwinds-through-2028-plans-more-buybacks-in-2027.html
+  digest: '2026-12-14'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the SiriusXM rates FAQ, the Q1 2026 earnings release and a Defense World write-up of the CFO''s remarks (no transcript read). The Q1 release date is approximate (late April 2026). New 2027 prices not found.'
 - case_id: defector-price-rise-2026
   story: 'Defector, a worker-owned subscription sports and culture site, raises its subscription price for the first time since its 2020 launch'
   status: Open

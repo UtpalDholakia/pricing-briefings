@@ -129,9 +129,17 @@
   lanes:
   - Small business and creator economy
   - Meta-platform consumer voice
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
+  last_hunted: '2026-12-13'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-13'
+    agent: meta
+    outcome: miss
+    note: 'Searched for experiments comparing included-allowance against limit framing for credits; found practitioner guidance and pricing-page advice, no controlled test. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
+  - date: '2026-12-13'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched allowance-versus-limit wording experiments with identical caps and fairness outcomes; no direct test (the Mukherjee less-than/no-more-than study is a different comparison). Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -299,13 +307,21 @@
   lanes:
   - Practitioner craft
   - Meta-platform consumer voice
-  last_hunted: '2026-11-28'
-  hunt_count: 1
+  last_hunted: '2026-12-13'
+  hunt_count: 3
   hunts:
   - date: '2026-11-28'
     agent: chatgpt
     outcome: miss
     note: 'Searched sales-rank and conversion comparisons of repeated versus genuinely new Black Friday lows; no direct matched comparison found. Next hunt after 2026-12-12 (logged by Claude from ChatGPT''s 2026-11-28 briefing).'
+  - date: '2026-12-13'
+    agent: meta
+    outcome: miss
+    note: 'Searched price-match guarantee studies; found theory models and a ratings study where guarantees alone had no effect, nothing on whether matched prices sell like posted lows. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
+  - date: '2026-12-13'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched sales and sales-rank comparisons of repeated versus genuine historic-low deals; found price audits, not the matched sales comparison. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
   evidence_for: []
   evidence_against: []
   related_claim: null

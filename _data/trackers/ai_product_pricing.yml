@@ -1,5 +1,22 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: uxpin-free-ai-credits-2026
+  mechanism_codes: [usage-anxiety, reference-price]
+  date: '2026-12-14'
+  kind: AI product pricing
+  title: UXPin cuts its Free plan's AI credits from 50 to 20 and makes them a one-time grant
+  who: UXPin (design and prototyping tool)
+  finding: 'PricingSaaS logged the change in the week to Dec 14, 2026: the Free plan''s AI credits fall from 50 to 20 per account and become one-time rather than recurring. In November (week to Nov 16) UXPin had raised paid allowances and made them per seat: Core 200 to 250 a month plus 100 per extra editor, Growth 500 to 600 plus 100 per extra editor. UXPin''s docs say Trial and Free accounts get a one-time allocation and that top-up credits do not expire'
+  qty_before: 50
+  qty_after: 20
+  qty_unit: AI credits (Free plan)
+  source: https://pricingsaas.com/companies/uxpin/diffs/2026W51
+  related_source: https://www.uxpin.com/docs/account/ai-credits/
+  digest: '2026-12-14'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network). The 50-to-20 cut and the one-time change are read only from the PricingSaaS page title as indexed on Dec 14; secondary reviews dated early December still list 50 credits, and they disagree on whether those recurred. The November paid-tier change is from the indexed PricingSaaS 2026W47 diff. UXPin''s pricing page was not read.'
+  last_checked: '2026-12-14'
+  follow_up_date: '2027-01-13'
 - case_id: swan-ai-credits-v2-2026
   mechanism_codes: [reference-price, mental-accounting, usage-anxiety]
   date: '2026-10-12'
