@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: "commbank-ultimate-waiver-removal"
+  case_id: "commbank-ultimate-waiver-2027"
+  offer: "CommBank Ultimate card"
+  announced: null
+  from_model: "Monthly fee waived at AUD 4,000 qualifying spend."
+  to_model: "Spend-based waiver removed January 1, 2027; fee amount not recorded here."
+  new_customers: "Notice applies to Ultimate; separate new-applicant terms not checked."
+  existing_customers: "Published transition notice; individual contracts unverified."
+  first_bill_timing: "Monthly fee after January 1; first affected statement timing unverified."
+  status: "Announced; bills unobserved"
+  next_check: "2027-01-04"
+  question: "Has removal taken effect, and what statement timing applies?"
+  source: "https://www.commbank.com.au/credit-cards/card-updates.html"
+  updates:
+    - date: "2026-12-14"
+      note: "Read provider notice; conditional benefit credits not netted against fee."
+      source: "https://www.commbank.com.au/credit-cards/card-updates.html"
+  digest: "2026-12-14"
+  agent: "chatgpt"
 - id: "coderabbit-linked-repositories-per-review"
   case_id: "coderabbit-linked-repositories-per-review-2026"
   offer: "CodeRabbit linked-repository context"

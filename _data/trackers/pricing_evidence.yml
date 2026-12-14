@@ -1,4 +1,76 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: yi-threshold-capped-tiktok-2025
+  case_id: yi-promotion-architecture-2025
+  date: '2025-12-01'
+  mechanism: 'Restriction changes expected deal value'
+  mechanism_codes: [reference-price, transaction-utility]
+  comparison: Low-trigger threshold versus capped food-ordering ads
+  design: 'Study 1; TikTok field study; 127,443 US users'
+  setting: Online advertising
+  outcome: Click-through rate
+  result_kind: Effect
+  result: 'Threshold 1.38%; capped 1.25%'
+  boundary: 'Algorithmic delivery limits causal inference; clicks are not sales; equal maximum saving is not equal saving at every spend'
+  source: https://ira.lib.polyu.edu.hk/bitstream/10397/118441/1/ucaf066.pdf
+  verification_note: 'Checked Study 1 and Table 2, journal pp. 375-377; not a full-paper note'
+  digest: '2026-12-14'
+  agent: chatgpt
+  last_checked: '2026-12-14'
+  follow_up_date: null
+- id: keller-sethuraman-brand-price-interaction-2026
+  case_id: keller-sethuraman-promotion-elasticity-2026
+  date: '2026-01-16'
+  mechanism: 'Brand type moderates price-level differences; psychological process not directly identified'
+  mechanism_codes: []
+  comparison: 'High versus low price level within national and store brands'
+  design: 'Scanner-data econometric models; 30 US grocery categories, 2016-2019'
+  setting: Grocery promotions
+  outcome: Estimated promotional elasticity
+  result_kind: Association
+  result: 'Lower-priced national brands about 3% more elastic; higher-priced store brands about 12% more elastic'
+  boundary: 'Observational model, not randomization; heterogeneous categories and markets; not profit'
+  source: https://www.profrajsethuraman.net/Papers/Dr.%20Raj%20Sethuraman%20Publications/50.%20JR%202026.pdf
+  verification_note: 'Read author-hosted paper abstract and introduction; effect summary agrees with publisher abstract'
+  digest: '2026-12-14'
+  agent: chatgpt
+  last_checked: '2026-12-14'
+  follow_up_date: null
+- id: ramadoss-credit-label-window-2026
+  case_id: ramadoss-promotional-currency-2026
+  date: '2026-01'
+  mechanism: 'Temporal construal fit between credit label and redemption window'
+  mechanism_codes: [mental-accounting]
+  comparison: 'Generic versus branded promotional credit across redemption horizons'
+  design: 'Five experiments reported in publisher abstract'
+  setting: Online retail
+  outcome: Repurchase intention
+  result_kind: Effect
+  result: 'Generic credit preferred with longer windows; branded credit more effective with short windows'
+  boundary: 'Not observed purchases; regulatory focus moderates results; study-level sizes unverified'
+  source: https://www.sciencedirect.com/science/article/abs/pii/S0969698925002541
+  verification_note: 'Indexed publisher abstract and highlights only; direct page fetch failed'
+  digest: '2026-12-14'
+  agent: chatgpt
+  last_checked: '2026-12-14'
+  follow_up_date: null
+- id: creative-boom-illustrator-pricing-methods-2026
+  case_id: creative-boom-illustrator-pricing-2026
+  date: '2026-07-15'
+  mechanism: 'Pricing-unit mismatch; no directly tested psychological mechanism'
+  mechanism_codes: []
+  comparison: Reported primary pricing methods
+  design: 'Publication survey; approximately 403 respondents, 342 answered this item'
+  setting: Illustrators
+  outcome: Self-reported pricing practice
+  result_kind: Descriptive
+  result: 'Day rate 41; project fee 174; mixed 96; licensing/usage 31'
+  boundary: 'Self-selected sample; no causal test or representative market shares'
+  source: https://www.creativeboom.com/insight/illustrator-pricing-in-2026/
+  verification_note: 'Read original survey article; avoided inconsistent average/median wording elsewhere in it'
+  digest: '2026-12-14'
+  agent: chatgpt
+  last_checked: '2026-12-14'
+  follow_up_date: null
 - id: bango-3gem-cancel-no-pause-2026
   case_id: bango-subscription-offramps-2026
   date: '2026-11-12'
