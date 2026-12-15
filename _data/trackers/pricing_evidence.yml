@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: carbon-rebate-lottery-guarantee-2026
+  case_id: carbon-rebate-lottery-2026
+  date: '2026-12-11'
+  mechanism: 'Probabilistic versus guaranteed incentives; no exact mechanism registry code'
+  mechanism_codes: []
+  comparison: 50% rebate lottery versus guaranteed rebate
+  design: 'Incentivized online experiment with supplemental comparison; fictitious good and carbon offsets'
+  setting: Stylized carbon-pricing market
+  outcome: Consumption and expected rebate expenditure
+  result_kind: Effect
+  result: 'Lottery yields more carbon-intensive consumption and about half the expected rebate expenditure; non-inferiority not established'
+  boundary: 'Not equal expected-value offers; not public acceptance or real-world tax compliance'
+  source: https://www.nature.com/articles/s41558-026-02811-w
+  verification_note: 'Indexed publisher results and methods only; direct HTML and PDF retrieval failed'
+  digest: '2026-12-15'
+  agent: chatgpt
+  last_checked: '2026-12-15'
+  follow_up_date: null
+- id: individual-household-reference-prices-2026
+  case_id: individual-household-reference-prices-2026
+  date: '2026-12'
+  mechanism: Individual rather than household price memory
+  mechanism_codes: [reference-price]
+  comparison: Individual shopper versus household reference-price models
+  design: 'Retailer transactions over three years; random-coefficients multinomial logit in three categories'
+  setting: Multiple shoppers in the same household
+  outcome: Estimated price sensitivity and reference-price responses
+  result_kind: Association
+  result: 'Frequent shoppers more price-sensitive; individual estimates differ from household estimates'
+  boundary: 'Observational models; not randomized promotions; quantitative estimates unverified'
+  source: https://www.sciencedirect.com/science/article/abs/pii/S0022435926000291
+  verification_note: 'Indexed publisher abstract and data description read; direct page retrieval failed'
+  digest: '2026-12-15'
+  agent: chatgpt
+  last_checked: '2026-12-15'
+  follow_up_date: null
 - id: yi-threshold-capped-tiktok-2025
   case_id: yi-promotion-architecture-2025
   date: '2025-12-01'
