@@ -8,6 +8,45 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: orcl-fy2027-q2
+  ticker: ORCL
+  company: Oracle
+  period: FY2027 Q2
+  period_end: '2026-11-30'
+  call_date: '2026-12-14'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: The company announced expanded use of universal credits across cloud and application products but did not state a price-effect measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals:
+    - credits
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/
+    - type: presentation
+      url: https://s23.q4cdn.com/440135859/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf
+    - type: transcript
+      url: https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript
+  verification_note: Universal credits were expanded across OCI, database, Fusion and selected industry applications; the reported share of consumption or outcome-based industry SaaS revenue is not a price effect.
+  digest: '2026-12-15'
+  agent: chatgpt
+  last_checked: '2026-12-15'
+
 - id: cost-fy2027-q1
   ticker: COST
   company: Costco
@@ -345,6 +384,80 @@
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
+- id: shw-2025-q4
+  ticker: SHW
+  company: Sherwin-Williams
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-29'
+  case_id: null
+  price_metric_label: price/mix
+  metric_family: price-mix
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Price and mix are combined; Paint Stores Group price/mix increased by a low single digit percentage, while Consumer Brands Group price/mix declined by less than one percentage point. No exact consolidated percentage was stated.
+  price_signal: raising
+  price_actions:
+    - Paint Stores Group implemented a 7% price increase effective January 1 2026
+    - Targeted price increases in specific areas of Consumer Brands and Performance Coatings
+  guidance: Management expected low single digit full-year realization of the Paint Stores Group increase and low single digit positive consolidated price/mix in 2026.
+  explanation_category: Cost
+  explanation: Management expected incremental pricing and supply-chain savings to overcome raw-material cost increases driven by tariffs and commodity inflation.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Paint Stores Group volume decreased by a low single digit percentage, but management did not attribute the decline to price.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 8
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.sherwin-williams.com/press-releases/press-release-details/2026/The-Sherwin-Williams-Company-Reports-2025-Year-End-and-Fourth-Quarter-Financial-Results/default.aspx
+    - type: transcript
+      url: https://s2.q4cdn.com/918177852/files/doc_events/2026/Jan/29/CORRECTEDTRANSCRIPT_TheSherwin-WilliamsCo-SHW-USQ42025EarningsCall29-January-202610_00AMET.pdf
+  verification_note: The 7% increase took effect after the quarter and is not a quarterly price effect. The analyst estimate of fourth-quarter price/mix was not used.
+  digest: '2026-12-15'
+  agent: chatgpt
+  last_checked: '2026-12-15'
+
+- id: cat-2025-q4
+  ticker: CAT
+  company: Caterpillar
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-29'
+  case_id: null
+  price_metric_label: price realization
+  metric_family: price-only
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management described fourth-quarter price realization as about neutral; the release reported a positive $38 million contribution rather than a percentage.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management expected favorable price realization to contribute roughly 2% to full-year 2026 sales growth.
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/
+    - type: transcript
+      url: https://stockanalysis.com/stocks/cat/transcripts/400122-q4-2025/
+  verification_note: The 2% figure is a full-year 2026 expectation, not the fourth-quarter price effect; management did not identify a dated specific price increase on the call.
+  digest: '2026-12-15'
+  agent: chatgpt
+  last_checked: '2026-12-15'
+
 - id: whr-2025-q4
   ticker: WHR
   company: Whirlpool
