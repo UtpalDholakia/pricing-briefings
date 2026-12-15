@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: anthropic-credit-expiry-2026
+  mechanism_codes: [mental-accounting, usage-anxiety, scarcity-urgency]
+  date: '2026-12-07'
+  kind: AI product pricing
+  title: Anthropic makes Claude usage credits bought from Dec 7 expire 12 months after purchase
+  who: Anthropic (Claude Pro, Max, Ultra, Team and seat-based Enterprise usage credits)
+  finding: 'Anthropic''s Help Center says usage credits bought on or after Dec 7, 2026 generally expire 12 months after purchase, covering one-time purchases, bundles and auto-reload top-ups; credits bought earlier keep no expiry. Terms vary by country: in Japan, credits bought from Sep 10, 2026 expire after six months. The expiry date is shown before purchase and on the Usage page, and Anthropic emails seven days before credits lapse. Credits are non-refundable. Monthly API credits bundled with Max, Ultra and Team still expire each billing cycle'
+  source: https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans
+  related_source: https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/
+  digest: '2026-12-15'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Terms read from the indexed Help Center article and matching TechRepublic, SessionWatcher and Wisevoter coverage. One secondary source says credits in Canada and Taiwan do not expire; not confirmed on Anthropic''s page.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
 - case_id: uxpin-free-ai-credits-2026
   mechanism_codes: [usage-anxiety, reference-price]
   date: '2026-12-14'

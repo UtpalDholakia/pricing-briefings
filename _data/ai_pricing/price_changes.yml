@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-07'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude usage credits (Pro, Max, Ultra, Team and seat-based Enterprise)
+  case_id: anthropic-credit-expiry-2026
+  change_type: other
+  what_changed: 'Expiry added to purchased usage credits: credits bought on or after Dec 7, 2026 expire 12 months after purchase (one-time purchases, bundles and auto-reload alike); earlier credits keep no expiry. Country exceptions apply (Japan: six months from Sep 10, 2026). Credit price not changed by this notice'
+  old_value: Purchased usage credits did not expire
+  new_value: Purchased usage credits expire 12 months after purchase
+  magnitude_pct: null
+  magnitude_note: 'A term change, not a price change; value lost depends on how much of a balance goes unused within 12 months'
+  mechanism: credits
+  announced: true
+  announced_date: null
+  source: https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans
+  related_source: https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/
+  digest: '2026-12-15'
+  agent: claude
+  verification_note: 'Read from search-indexed text of Anthropic''s Help Center article and TechRepublic coverage; the article was not opened directly (fetch blocked in this run). No price in the database changes, so no out-of-cycle snapshot.'
 - date: '2026-10-28'
   provider: OpenAI
   provider_slug: openai

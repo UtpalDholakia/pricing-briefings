@@ -1,5 +1,24 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: kalibrate-fuel-pricing-2026
+  mechanism_codes: [algorithm-attribution]
+  story: 'Willis v. Kalibrate Pricing (E.D. Pa.): motorists allege Wawa, Speedway, Kwik Trip, EG America, Murphy Oil and QuickChek used Kalibrate''s fuel-pricing software to avoid undercutting one another'
+  status: Open
+  started: '2026-11-25'
+  next_milestone: Defendants' response to the complaint (no dated milestone — check monthly)
+  milestone_date: null
+  why_it_matters: 'A third shared-pricing-software case beside rent (RealPage, Yardi) and airfares (ATPCO): fuel is the most visible posted price there is, so the question of whether a common recommendation engine counts as an agreement now reaches a price every driver checks'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-13'
+    note: 'Fortune and others report the proposed nationwide class action (Sherman Act section 1; buyers outside California since Nov 23, 2022). Plaintiffs estimate an average overcharge of about 4 cents a gallon and up to 19 cents where many stations use the software, from German research and recent US prices rather than defendants'' sales data. Kalibrate calls the claims a fundamental misunderstanding of the industry. A separate California class action (June 2026) targets other chains; Canada''s Competition Bureau reached a settlement with Kalibrate in September 2026'
+    source: https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/
+  digest: '2026-12-15'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filing date reported as Nov 25 (Fortune, Top Class Actions) or Dec 11 (WiseVoter); the Canadian settlement is mentioned in one summary and was not checked against the Bureau''s release.'
 - case_id: siriusxm-annual-price-rises-2027
   mechanism_codes: [reference-price, price-change-communication, subscription-inertia]
   story: 'SiriusXM raises subscription rates for a third year running (Mar 2025, Feb 2026, Jan 12, 2027), announcing the 2027 rise without stating new prices'
@@ -380,8 +399,8 @@
   next_milestone: Parliament and Council negotiation; application unlikely before 2028 (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Puts reference-price claims and drip pricing on the per-se blacklist; real-money values for in-game currency; max-price disclosure for dynamic ticketing
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -401,8 +420,8 @@
   next_milestone: Sony statement; end of Black Friday sale (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Personalized discount depth disclosed on the price tag; a live test of peer-comparison fairness
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -419,11 +438,14 @@
   next_milestone: Next quarterly price review (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Surge logic on an ongoing subscription; capacity justification vs captive customers
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-10'
+    note: 'Location-based pricing reported raising bills for some rural users while prices fall in competitive urban markets; a Navi analysis of about 4,396 US homes (date not shown) says two-thirds of new subscribers can get discounts, some of 30-50%. Separately, Priority plans were renamed Business and Global Business from Dec 1, with Global Business data up about 50% (no raw prices found). Read from search-indexed text'
+    source: https://americanbazaaronline.com/2026/12/10/starlink-dynamic-pricing-rural-internet-costs-494350/
   - date: '2026-10-25'
     note: Late-October test in Kansas, Missouri, Nebraska
     source: https://teslanorth.com/2026/11/08/starlink-price-hikes-spread-us-backlash/
@@ -437,14 +459,17 @@
   story: US city and state surveillance-pricing laws
   status: Open
   started: '2026-10-01'
-  next_milestone: NYC mayor's signature on Int. 891-A; Michigan Senate committee (no dated milestone — check monthly)
+  next_milestone: 'NYC ban takes effect about Dec 2027; Michigan Senate committee (no dated milestone — check monthly)'
   milestone_date: null
   why_it_matters: Carve-outs define which price differences lawmakers think are fair (see Pricing laws tracker)
-  last_checked: '2026-12-10'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-12'
+    note: 'NYC Int. 891-A becomes law as Local Law 176 of 2026 when the mayor''s 30-day window closes; DCWP enforces, fines up to $1,000 per violation, no private right of action; takes effect one year later (laws.yml updated)'
+    source: https://www.techtimes.com/articles/332531/20261214/nyc-surveillance-pricing-ban-now-law-shoppers-cannot-sue-companies-under-it.htm
   - date: '2026-11-24'
     note: 'Consumer Reports investigation: Amazon, DoorDash, Instacart and trade groups spent millions lobbying against personalized-pricing bans and narrowed or defeated bills in California, Colorado and Maryland; nearly every fight turned on discounts, with industry arguing bans would end loyalty deals. DoorDash, Instacart and Uber denied using personal data to set prices while acknowledging they use it to personalize discounts. CR objects to bans that cover only higher prices, and to loyalty, membership and subscription carve-outs. Read from search-indexed text; full article not opened'
     source: https://www.consumerreports.org/money/prices-price-comparison/how-companies-fight-personalized-price-bans-and-often-win-a1191592981/
@@ -464,8 +489,8 @@
   next_milestone: Second Circuit decision (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Whether a mandated 'your personal data set this price' label survives, and what it does to fairness judgments
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -482,8 +507,8 @@
   next_milestone: Litigation continues (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: '''First contact'' theory: the headline price harms at search, not checkout; contrasts with Canadian and Maryland rulings'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -503,8 +528,8 @@
   next_milestone: Litigation (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Posted price as a promise; low-attention shoppers bear errors
-  last_checked: '2026-11-24'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -521,8 +546,8 @@
   next_milestone: Litigation (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Junk-fee and click-to-cancel enforcement reaches B2B software for restaurants
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
@@ -536,11 +561,14 @@
   next_milestone: Litigation (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Consumer search behavior as a shared input to fares
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-04'
+    note: 'More suits filed: Chicago (Dec 1) and the Eastern District of Pennsylvania (Dec 4), making at least five cases across Virginia, Washington, Illinois and Pennsylvania. In Brown v. ATPCO (E.D. Va.) the defendants'' response deadline moves to 45 days after a consolidated complaint; ATPCO denies the allegations; no class certified. Details mostly from aggregator sites, which disagree on the defendant lists'
+    source: https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/
   - date: '2026-11-04'
     note: Suits against seven airlines over Iris, PriceEye, DemandView tools
     source: https://www.travelerstoday.com/articles/61249/20261111/fare-fixing-suits-against-seven-airlines-target-ai-tool-tracking-your-ticket-price.htm
@@ -593,8 +621,8 @@
   next_milestone: Company commitments (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Token currencies treated as a pain-of-paying device in enforcement
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:

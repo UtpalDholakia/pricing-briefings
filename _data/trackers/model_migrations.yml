@@ -424,10 +424,13 @@
   existing_customers: 'Paid Pink members move automatically to Go with DashPass at their next renewal at their current price; DashPass ride benefits ended Nov 11 at 11:59 p.m. Pacific or on activating Go'
   first_bill_timing: 'First Pink renewals after Nov 5 carry the new benefits at the old price; watch the first renewal at which a Pink price changes, if any'
   status: Terms published
-  next_check: '2026-12-15'
+  next_check: '2027-01-14'
   question: 'Do riders treat 8% back in expiring, Lyft-only credits as worth less than an equal instant discount, and does it raise ride frequency?'
   source: https://www.lyft.com/blog/posts/lyft-announces-lyftgo-membership-doordash
   updates:
+    - date: '2026-12-15'
+      note: 'No change found: no report of a Pink price change at renewal and no rider-frequency data. One detail not in the record: Go Core credits are capped at USD 20 a month (USD 40 for Go with DashPass), and both tiers start with a one-month free trial. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+      source: https://upgradedpoints.com/news/lyft-go-membership-benefits-dashpass/
     - date: '2026-11-05'
       note: View from the Wing lists the lost benefits (10% airport discount, Priority Pickup upgrades) and the credit restrictions.
       source: https://viewfromthewing.com/?p=259359
@@ -442,11 +445,15 @@
   existing_customers: Eligible customers can reallocate qualifying seats. This is not a reduction in the contracted commitment.
   first_bill_timing: The allocation can change before renewal. The impact on the next invoice depends on the contract and credit usage.
   status: Terms published
-  next_check: '2026-12-15'
+  next_check: '2027-01-14'
   question: Does conversion replace spending that would have occurred anyway, or add net new usage?
   source: https://www.hubspot.com/company-news/flexible-pricing
   digest: '2026-10-25'
   agent: chatgpt
+  updates:
+    - date: '2026-12-15'
+      note: 'No new dated development. HubSpot''s migration FAQ says the move is meant to keep costs the same, with any price changes at the next renewal; credit packs are 1,000 credits for USD 10. No customer bills observed. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+      source: https://www.hubspot.com/flex-seats-and-credits-migration-faq
 - id: restaurant-com-membership
   offer: Restaurant.com
   announced: '2026-10-13'
@@ -488,10 +495,13 @@
   existing_customers: Existing Lite customers can keep the base plan. The transition to the new usage meter is separate and also affects existing customers.
   first_bill_timing: The transition guide flags December for usage charges above the included credits. Announcement date is recorded at month precision.
   status: Terms published
-  next_check: '2026-12-15'
+  next_check: '2027-01-12'
   question: How does the first usage bill differ for a marketplace with many conversations but few completed transactions?
   source: https://www.sharetribe.com/help/en/articles/17106763-legacy-plans-and-pricing-transition-timeline
   updates:
+    - date: '2026-12-15'
+      note: 'Milestone passed: Sharetribe''s help centre says customers who subscribed before Oct 1, 2026 stayed on legacy pricing until Dec 1, 2026, when usage-based pricing applies to all customers; each plan includes 1M credits a month, with usage above that billed monthly in arrears. The first bills covering December usage arrive in early January; none observed yet. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+      source: https://www.sharetribe.com/help/en/articles/17106763-legacy-plans-and-pricing-transition-timeline
     - date: '2026-10'
       note: The October changelog separates base-plan grandfathering from the move to API and infrastructure usage credits. Date is month precision.
       source: https://www.sharetribe.com/pricing/pricing-changelog/
@@ -508,9 +518,13 @@
   status: Provider-reported outcome
   observed_outcome: TTC reported 595,000 no-charge trips after riders reached the cap in September. That count does not establish additional demand caused by the change.
   outcome_source: https://www.ttc.ca/news/2026/October/TTC-customers-save-nearly-%242-million-in-first-month-of-fare-capping-program
-  next_check: '2026-12-15'
+  next_check: '2027-01-12'
   question: Watch the cap at New Year and compare frequent riders who use one payment method against the fixed panel profiles.
   panel_ids: [ttc-30-trips, ttc-50-trips]
   source: https://www.ttc.ca/news/2026/August/TTC-monthly-fare-capping-launches-September-1
   digest: '2026-11-08'
   agent: chatgpt
+  updates:
+    - date: '2026-12-15'
+      note: 'No new outcome figures since the September report. Adult PRESTO fare still CAD 3.30 with the cap at 47 paid trips. Toronto''s 2026 budget planned for the cap to fall to 40 paid trips in 2027 and the mayor asked the TTC to plan for it; no adopted 2027 fare schedule found. Recheck in January. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+      source: https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/toronto-is-introducing-fare-capping-for-ttc-riders-in-2026-heres-what-you-need-to-know/

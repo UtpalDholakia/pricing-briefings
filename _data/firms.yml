@@ -131,6 +131,7 @@
   sector: AI products
   case_ids:
   - lab-api-credits-bundled-2026
+  - anthropic-credit-expiry-2026
   - anthropic-long-context-flat-2026
   - claude-fable-5-2-pricing-2026
   - anthropic-claude-plans-2026

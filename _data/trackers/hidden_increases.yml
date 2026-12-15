@@ -643,8 +643,10 @@
   digest: '2026-11-20'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The restaurant reportedly stopped the practice and changed its menu (one report). Braai Block was fined R1 million in Dec 2024 for similar charges (News24).'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-20'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: 'Dec 12-14, 2026: NCC inspections in Cape Town suburbs found some restaurants still adding compulsory 10-15% charges after the ruling; investigations opened, restaurants not named (see nonwestern_pricing entry)'
+  follow_up_source: https://www.news24.com/business/consumer-lookout/cape-town-restaurants-probed-for-imposing-10-service-fees-despite-recent-ruling-20261213/
 - case_id: viagogo-cma-drip-2026
   mechanism_codes: [drip-pricing, partitioned-pricing]
   date: '2026-11-19'

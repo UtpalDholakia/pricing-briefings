@@ -1,5 +1,64 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: singapore-fare-review-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-09-30'
+  country: Singapore
+  language: English
+  firm_or_place: Public Transport Council (bus and rail fares)
+  change: 'Fares rise 7.0% overall from Dec 26, 2026, against a 14.7% maximum the formula allowed (5.3% for 2026 plus 9.4% deferred from 2025); adult card fares +12 or 13 cents a journey, concession card fares +5 cents at most, monthly passes unchanged; more than S$200 million of extra fare subsidy'
+  context: 'The ungranted part of the quantum is carried forward to later reviews (Meta AI gives 7.7 points, which is 14.7 minus 7.0; no source states the figure). Adult cash +20 cents and the S$122 pass price were not confirmed'
+  source: https://landtransportguru.net/public-transport-fare-review-2026/
+  related_source: https://mothership.sg/2026/09/fare-adjustment-2026/
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Announced about Sep 29-30, 2026; effective Dec 26. Filed here because essential_prices sectors do not include transport.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: shopee-ph-spike-day-fee-2026
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-01-01'
+  country: Philippines
+  language: English (seller guides)
+  firm_or_place: Shopee Philippines (Mega Discount Voucher programme)
+  change: 'Enrolled sellers pay a 4% programme fee, rising to 5% (VAT-inclusive) on Spike Days such as double-day sales and paydays, including pre-sale and extended periods, from Jan 1, 2026'
+  context: 'Meta AIs source adds a PHP 200 per-item cap, says the fee applies to every completed order, and works one PHP 499 product from PHP 139.98 profit to PHP 37.95 with discount, fee and voucher stacked; none of these could be confirmed'
+  source: https://tindakit.com/guides/double-day-sale-pricing/
+  related_source: https://www.bigseller.com/
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. The 4% base and +1% Spike Day rates confirmed in Duoke and BigSeller seller guides; the TindaKit page is not indexed.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: irdai-motor-unbundling-2026
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-15'
+  country: India
+  language: English (Indian press)
+  firm_or_place: IRDAI (private car and two-wheeler insurance)
+  change: 'From Dec 15, 2026, new and renewed private car and two-wheeler policies must show four separately priced sections (mandatory third-party liability; optional occupant or pillion liability, personal accident and own damage) with a customer option form and Customer Information Sheet (circular IRDAI/CIR/MOT/10/2026, Nov 2, 2026)'
+  context: 'Follows a Supreme Court judgment; the circular sets no rates. Meta AI says third-party premiums are unchanged by it; plausible but not confirmed'
+  source: https://dailyfinancial.in/new-motor-insurance-rules-from-15-december-do-existing-car-and-bike-owners-need-to-change-their-policy-and-what-should-you-tick-at-renewal/
+  related_source: https://www.businesstoday.in/
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Circular number, dates and the four sections confirmed in Moneylife, Business Today and a circular copy on CAAlley.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: civ-cocoa-farmgate-2026
+  date: '2026-12-05'
+  country: 'Côte d''Ivoire'
+  language: French (via English synthesis)
+  firm_or_place: Conseil du Café-Cacao (official farm-gate price) and cocoa buyers
+  change: 'Official 2026-27 farm-gate price of 1,200 CFA francs a kg; port arrivals Oct 1 to Nov 22 down 47% year on year (330,843 t vs 618,899 t); last seasons state buyout removed 96,235 t at 2,800 CFA a kg amid allocation and payment disputes'
+  context: 'Meta AI reports border buyers paying 1,300-1,400 CFA a kg near Ghana, Liberia and Guinea (Dec 4-5); that figure was not confirmed, and one report says smuggling into Ghana fell short of expectations'
+  source: https://marketscope.giants.earth/2026/12/06/ivory-coast-cocoa-buyout-row-deepens-border-buyers-pay-above-farm-gate-price/
+  related_source: https://tradingeconomics.com/commodity/cocoa/news/603904
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Farm-gate price, arrivals and buyout figures confirmed in Trading Economics, Rio Times and Africanews coverage; border price not confirmed.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
 - case_id: airtel-money-kenya-onnet-2026
   mechanism_codes: [reference-price, transaction-utility]
   date: '2026-11-26'
@@ -398,8 +457,10 @@
   source: https://www.news24.com/business/consumer-lookout/restaurants-cant-add-10-tip-to-every-bill-tribunal-rules-20261120-0501
   digest: '2026-11-20'
   agent: claude
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-20'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: 'Dec 12-14, 2026: the National Consumer Commission inspected restaurants in Camps Bay, Sea Point, Brackenfell, Somerset West and Durbanville after tip-offs and found some still adding compulsory charges of 10%, some 15%; it opened investigations into those that kept the charge and has not named them'
+  follow_up_source: https://iol.co.za/mercury/news/2026-12-14-ncc-investigates-restaurants-adding-compulsory-service-charges-of-up-to-15/
 - case_id: ph-dti-price-commitment-2026
   date: '2026-11-05'
   country: Philippines
@@ -440,8 +501,9 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The no-pass-through rule and the Supreme Court challenge are from Meta AI''s source, not independently checked.'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no confirmed start date found after the Diwali deferral; coverage of an Oct 15 start reads as pre-start reporting'
 - case_id: google-play-fee-split-2026
   date: '2026-11-15'
   country: South Korea, Turkey, South Africa (next wave); India (2027)
@@ -639,8 +701,10 @@
   source: https://www.mymobileindia.com/diwali-smartphone-sales-fall-20-as-rising-prices-hurt-demand/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no December data. An undated AIMRA statement repeats the 18-20% Diwali offline drop and says general-trade sell-out volumes fell nearly 50%'
+  follow_up_source: https://inc42.com/buzz/mobile-retailers-body-raises-alarm-over-smartphone-price-hikes-used-chips/
 - case_id: profeco-buen-fin-2026
   date: '2026-11-09'
   country: Mexico
@@ -665,8 +729,10 @@
   source: https://news.mynavi.jp/article/20261106-5268845/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: 'Teikoku Databank survey published Nov 30, 2026: 167 items raised in December 2026 against 217 a year earlier, the first year-on-year fall in six months, average rise 11%, mostly seasonings; 20,368 items raised in 2026 and 4,144 already announced for Jan-Apr 2027. One outlet gives about 154 for December; the totals were not checked against Teikoku''s own release'
+  follow_up_source: https://www.nippon.com/en/articles/-/58171
 - case_id: saizeriya-apology-2026
   date: '2026-11-09'
   country: Japan
@@ -676,8 +742,9 @@
   context: Price-increase norms formed during three decades of deflation
   source: https://www.malaymail.com/news/money/2026/11/09/in-japan-raising-prices-isnt-just-business-its-something-to-apologise-for/242444
   digest: '2026-11-10'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no new development since the Oct 29 rise'
 - case_id: macromill-stealth-hikes-2026
   date: '2026-10-26'
   country: Japan

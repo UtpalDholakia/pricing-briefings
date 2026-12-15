@@ -1,5 +1,116 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: energisa-ac-ro-tariffs-2026
+  mechanism_codes: [dual-entitlement]
+  date: '2026-12-08'
+  sector: Energy
+  firm_or_place: Energisa Acre and Energisa Rondônia (Brazil, Aneel)
+  change: 'Aneel annual adjustments effective Dec 13: Acre average +6.79% (residential +8.22%, high voltage +2.13%); Rondônia average +14.40% (residential +17.14%, low voltage +16.84%, high and medium voltage +6.23%), about 8.26 points of it from an extraordinary-review financial component'
+  magnitude_pct: 14.4
+  magnitude_note: 'Rondônia average for captive consumers, as stated. The 17.14% residential figure is measured against the August 2026 tariff, which followed a cut; one report puts the rise against December 2025 at 5.27%'
+  who_pays: Captive low-voltage households carry the largest percentage rises; high-voltage users the smallest
+  explanation: 'Annual adjustment plus the remaining financial component of an extraordinary tariff review'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: null
+  source: https://www.el-fondo.com/en/news/aneel-approves-rate-hikes-for-energisa-units
+  related_source: https://cenarioenergia.com.br/
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Percentages and dates confirmed in Cenário Energia, SBT News and others. The BRL 256.33m component amount was not confirmed (one source cites R$377.1m for the review), so it is not recorded.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: meralco-rates-2026
+  mechanism_codes: [reference-price]
+  date: '2026-12-11'
+  sector: Energy
+  firm_or_place: Meralco (Philippines, residential)
+  change: 'December residential rate PHP 15.5903 a kWh, up PHP 0.0393 from PHP 15.5510 in November; PHP 12.95 in January 2026'
+  price_before: 15.551
+  price_after: 15.5903
+  currency: PHP
+  price_basis: 'Residential overall rate per kWh'
+  magnitude_pct: 0.3
+  magnitude_note: 'Month on month; against the January 2026 rate of PHP 12.95 the rise is 20.4% (15.5903 / 12.95)'
+  who_pays: Residential customers in the Meralco franchise area
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  outcome_note: null
+  source: https://tribune.net.ph/2026/12/11/meralco-hikes-december-power-rates
+  related_source: https://sainskini.com/story/el-nino-fuel-chokepoints-threaten-another-tough-year-for-electricity-bills/r147595906
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. December and November rates confirmed (Daily Tribune; GMAs headline misstates the rise as PHP 0.393); January rate from Manila Bulletin. "Third monthly rise in a row" and the ERC chairs Dec 14 warning were not confirmed.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: uconn-tuition-fees-2027
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-09'
+  sector: Tuition
+  firm_or_place: University of Connecticut (2027-28)
+  change: 'Tuition frozen for a third straight year (in-state $17,010) while undergraduate charges at Storrs rise by up to $1,000: mandatory fees +$400, housing +$400, meals +$200; regional campuses +$200; dental tuition +3.5%'
+  price_before: 17010
+  price_after: 17010
+  currency: USD
+  price_basis: 'In-state undergraduate tuition, one year (fees, housing and meals excluded)'
+  magnitude_pct: 0.0
+  magnitude_note: 'Tuition only; the fee, housing and meal rises are stated as dollar increases without before amounts, so no percentage for the full bill'
+  who_pays: Students and families, through fee and housing lines that the freeze does not cover
+  explanation: 'Board approved the freeze alongside fee and housing rises; affordability named the students first concern at the meeting'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: null
+  source: https://dailycampus.com/2026/12/10/uconn-passes-tuition-freeze-1000-in-fee-increases/
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Freeze, $17,010 and the fee breakdown confirmed (Daily Campus, Hartford Business). Graduate +$400 and the Husky Book Bundle $285 to $310 were not confirmed, so not recorded.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: guyana-gpl-bills-2026
+  mechanism_codes: [motive-attribution]
+  date: '2026-12-11'
+  sector: Energy
+  firm_or_place: Guyana Power and Light (household bills)
+  change: 'Households report doubled and tripled bills; GPL says rates per kWh are unchanged and attributes the rise to heat-driven consumption (national use up about 23%) and estimated readings, and admits some bills may be wrong'
+  magnitude_pct: null
+  magnitude_note: 'No rate change; bill increases are reported by customers, not measured'
+  who_pays: Households with estimated or weather-driven bills
+  explanation: 'Utility cites record heat and estimated meter readings, not a tariff rise'
+  reaction: 'Complaints on social media before the explanation; the President ordered a review of disputed bills'
+  outcome: Ongoing
+  outcome_note: 'Watch the outcome of the bill review'
+  source: https://guyanachronicle.com/2026/12/11/gpl-says-record-heat-not-higher-rates-behind-bill-increases/
+  related_source: https://ttgazette.com/article/j97dw9qkjys772xdhp35vgmxb98kz15t
+  digest: '2026-12-14'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-14 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited and related pages. Statement dated Dec 10-11 in Guyana Chronicle and Kaieteur News, not Dec 12. The claim that subsidy keeps rates below production cost was not confirmed.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+- case_id: kenya-epra-fuel-dec-2026
+  mechanism_codes: [reference-price]
+  date: '2026-12-14'
+  sector: Energy
+  firm_or_place: Kenya (EPRA regulated pump prices, Nairobi)
+  change: 'Monthly review cuts Nairobi pump prices for Dec 15, 2026 to Jan 14, 2027: Super Petrol KSh226.96 to KSh223.96, Diesel KSh227.76 to KSh224.76, Kerosene KSh219.87 to KSh195.24 a litre'
+  price_before: 226.96
+  price_after: 223.96
+  currency: KES
+  price_basis: 'Nairobi pump price, Super Petrol, one litre'
+  magnitude_pct: -1.3
+  magnitude_note: 'Petrol; diesel -1.3% (227.76 to 224.76), kerosene -11.2% (219.87 to 195.24)'
+  who_pays: Motorists and kerosene households pay less at the pump
+  explanation: 'EPRA cites lower landed costs of imported refined products'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Follows the Nov 15 to Dec 14 hold funded from the levy fund (kenya-epra-fuel-hold-nov-2026); next review Jan 14, 2027'
+  source: https://capitalfm.africa/petrol-diesel-prices-drop-by-ksh3-in-latest-epra-review/
+  related_source: https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476
+  digest: '2026-12-15'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices agree across Capital FM, Kenyans.co.ke, The Kenya Times and Pulse Kenya; the before prices are the held November prices already filed.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
 - case_id: doss-switching-thresholds-2026
   mechanism_codes: [reference-price, dual-entitlement]
   date: '2026-04'
@@ -246,15 +357,17 @@
   who_pays: 'Taxpayers and levy payers through the stabilisation fund, rather than motorists at the pump'
   explanation: 'EPRA says imported product costs rose and the levy fund was used to keep pump prices stable'
   reaction: null
-  outcome: Ongoing
-  outcome_note: 'Next review Dec 14, 2026'
+  outcome: Held
+  outcome_note: 'The hold ran its full window to Dec 14. EPRA''s Dec 14 review then cut Nairobi pump prices from Dec 15 to Jan 14, 2027: petrol and diesel down KSh3 a litre, kerosene down KSh24.63, citing lower landed costs (filed as kenya-epra-fuel-dec-2026). Whether the levy fund was used again was not stated in the coverage found'
+  outcome_date: '2026-12-14'
   source: https://capitalfm.africa/fuel-prices-remain-unchanged-as-govt-spends-ksh4-6bn-on-subsidy/
   related_source: https://peopledaily.digital/business/epra-fuel-review-why-prices-in-kenya-remained-constant-despite-continued-fall-in-global-crude-oil-prices
   digest: '2026-11-29'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-29 suggestion. Direct page fetches were blocked in this run (session network); prices, fund amount and avoided rises confirmed in Capital FM, Kenyans.co.ke and Business Radar coverage. One Standard report gives the window as Nov 14 to Dec 15.'
-  last_checked: '2026-11-30'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: null
+  follow_up_source: https://capitalfm.africa/petrol-diesel-prices-drop-by-ksh3-in-latest-epra-review/
 - case_id: novo-semaglutide-list-cut-2027
   mechanism_codes: [reference-price]
   date: '2026-02-24'
@@ -553,8 +666,10 @@
   digest: '2026-11-15'
   agent: meta
   verification_note: Source blocks automated readers; figures from Meta AI's briefing
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no reaction, reversal or change found. FSU''s own proposed market-rate page lists the change and is a better primary source than the student paper'
+  follow_up_source: https://tuition.fsu.edu/proposed-market-rate-tuition-increases
 - case_id: medicare-part-d-premiums-2026
   date: '2026-10-30'
   sector: Healthcare
@@ -569,8 +684,10 @@
   source: https://kffhealthnews.org/medicare/medicare-drug-plans-premium-hikes-affordability-trump-cms/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: open enrollment closed Dec 7; no post-enrollment premium data found. CMS''s Sep 28 release projects stand-alone plan premiums of $36 (from $35.09), which disputes KFF''s figures'
+  follow_up_source: https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027
 - case_id: nersa-tariff-review-2026
   date: '2026-11-06'
   sector: Energy
@@ -585,6 +702,6 @@
   source: https://energybee.co.za/news/nersa-municipal-tariff-review-solar-homes-2026
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-12-03'
-  follow_up_date: '2026-12-15'
-  follow_up_note: 'NERSA''s decision on Eskom''s 8.83% FY2027/28 application was due Nov 26; no published outcome found at the 2026-11-26 check (early US morning). NERSA''s timetable gives notice to Eskom by Dec 3, so the next check is set to Dec 3 rather than 30 days out. Separately, AfriForum''s case over the settlement was struck off the urgent roll on Nov 24. 2026-12-03 check: still no published decision found in search; comments on the municipal review close Dec 7 and the hearing is Dec 14, so the next check is Dec 15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no decision or report of the Dec 14 hearing found; no official source found that confirms a Dec 14 hearing. Coverage says Eskom''s 8.83% for April 2027 was already set by NERSA''s re-determination earlier in 2026'

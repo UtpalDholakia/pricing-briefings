@@ -69,8 +69,14 @@
   profile: Eligible new member, USD 600 per year on eligible food; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-15'
+  next_check: '2026-12-19'
   observations:
+    - date: '2026-12-15'
+      basis: Failed check
+      change: null
+      amount: null
+      note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
+      source: https://www.chewy.com/app/membership/sign-up
     - date: '2026-11-15'
       basis: Posted terms
       change: baseline
@@ -88,8 +94,14 @@
   profile: Eligible new member, USD 600 per year on products eligible for the 2% rate; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-15'
+  next_check: '2026-12-19'
   observations:
+    - date: '2026-12-15'
+      basis: Failed check
+      change: null
+      amount: null
+      note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
+      source: https://www.chewy.com/app/membership/sign-up
     - date: '2026-11-15'
       basis: Posted terms
       change: baseline
@@ -171,8 +183,17 @@
   profile: Adult, same physical PRESTO card, 30 distinct eligible trips in one calendar month
   currency: CAD
   unit: per calendar month
-  next_check: '2026-12-15'
+  next_check: '2027-01-12'
   observations:
+    - date: '2026-12-15'
+      basis: Schedule calculation
+      change: comparable
+      posted: CAD 3.30 per paid trip
+      included: Trips after 47 paid trips in the same month are included at no additional fare
+      amount: 99
+      note: '30 × CAD 3.30. Unchanged from Nov 15. Read from search-indexed text of TTC''s fares and fare-capping pages (direct fetch blocked). A 40-trip cap planned for 2027 would change the 50-trip profile; not adopted when checked.'
+      source: https://www.ttc.ca/farecapping
+      primary_terms: https://www.ttc.ca/Fares-and-passes
     - date: '2026-11-15'
       basis: Schedule calculation
       change: comparable
@@ -195,8 +216,17 @@
   profile: Adult, same physical PRESTO card, 50 distinct eligible trips in one calendar month
   currency: CAD
   unit: per calendar month
-  next_check: '2026-12-15'
+  next_check: '2027-01-12'
   observations:
+    - date: '2026-12-15'
+      basis: Schedule calculation
+      change: comparable
+      posted: CAD 3.30 per paid trip
+      included: Trips after 47 paid trips in the same month are included at no additional fare
+      amount: 155.1
+      note: '47 paid trips × CAD 3.30; trips 48-50 carry no fare under the cap. Unchanged from Nov 15. Read from search-indexed text of TTC''s fares and fare-capping pages (direct fetch blocked). A 40-trip cap planned for 2027 would change the 50-trip profile; not adopted when checked.'
+      source: https://www.ttc.ca/farecapping
+      primary_terms: https://www.ttc.ca/Fares-and-passes
     - date: '2026-11-15'
       basis: Schedule calculation
       change: comparable

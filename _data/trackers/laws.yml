@@ -342,16 +342,17 @@
   approach: Ban
   scope: Algorithmic prices using personal data to charge different people different prices; online and in-store; fines up to $1,000 per transaction
   carve_outs: Stated-trait discounts (e.g. veterans); loyalty tiers based on own purchase history; no inferred traits; marketplaces may not use purchase history to set reference prices
-  status: Passed
-  status_note: 'Passed Nov 12, 2026 (44-5); awaits mayor''s signature. Intro 891 of 2026, sponsored by Julie Menin, introduced May 14, 2026; intro.nyc still showed it on the Mayor''s desk when checked Dec 11. Mayor Mamdani has said he supports it. Skift (Dec 4) reports a travel-industry push to soften the city and state bans'
-  effective: One year after signing
-  enforcement: null
+  status: Enacted
+  status_note: 'Became law Dec 12, 2026 as Local Law 176 of 2026, when the mayor''s 30-day review window closed (reports differ on whether Mayor Mamdani signed it; his office celebrated it publicly). Passed Nov 12, 2026 (44-5). Takes effect one year after becoming law. Skift (Dec 4) reports a travel-industry push to soften the city and state bans'
+  effective: 'One year after becoming law (about Dec 12, 2027)'
+  enforcement: 'Department of Consumer and Worker Protection; civil penalties up to $1,000 per violation; no private right of action'
   source: https://dataprivacy.foxrothschild.com/2026/11/articles/general-privacy-data-security-news-developments/new-york-city-council-passes-surveillance-pricing-ban/
   related_source: https://intro.nyc/0891-2026
-  updated: '2026-12-11'
-  verification_note: 'Dec 11 update from the 2026-12-11 email audit (Retail Brew, 2026-06-01 issue, on the May bills). Intro number, sponsor and introduction date from search-indexed text of intro.nyc; the vote count from The Record; the softening push from Skift. No report of signature found.'
-  last_checked: '2026-12-11'
-  follow_up_date: '2026-12-31'
+  updated: '2026-12-15'
+  verification_note: 'Dec 15 update: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Local Law number and the Dec 12 date from Tech Times and the Council''s Legistar record as indexed; enforcement terms from Kilpatrick Townsend and EPIC. Earlier: intro number and sponsor from intro.nyc; vote count from The Record.'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_source: https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Seattle
   topic: Personalized pricing
@@ -364,8 +365,9 @@
   enforcement: null
   source: https://kiro7.com/news/local/kiro-7-investigates-seattle-bans-surveillance-pricing-will-shoppers-lose-discounts/XAJH2NM7EZCW5N436Q2QIFBA6U
   updated: '2026-11-04'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no rulemaking news found; ban still starts Sep 1, 2027'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Maryland
   topic: Personalized pricing
@@ -410,8 +412,10 @@
   enforcement: null
   source: https://datamatters.sidley.com/2026/10/27/from-disclosures-to-prohibitions-the-new-legal-landscape-on-the-use-of-consumer-data-for-personalized-pricing/
   updated: '2026-10-30'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no new action. Greenberg Traurig (Sep 2026) places the rules in Public Act 26-130 with the retail and delivery-service ban from July 1, 2027; earlier sources gave other dates, so effective is left unchanged until the enacted text is read'
+  follow_up_source: https://www.gtlaw.com/de/insights/2026/9/algorithmic-pricing-under-fire-state-restrictions-on-personalized-and-surveillance-pricing
 - case_id: ny-algorithmic-pricing-label-2026
   jurisdiction: New York State
   topic: Personalized pricing
@@ -440,8 +444,9 @@
   enforcement: null
   source: https://www.dailypress.net/news/local-news/2026/11/bills-could-control-how-surveillance-pricing-impacts-what-you-pay-for-products/
   updated: '2026-11-07'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no action since the bills went to the Senate Economic and Community Development Committee'
 - case_id: null
   jurisdiction: Colorado
   topic: Personalized pricing
@@ -454,8 +459,10 @@
   enforcement: null
   source: https://keyt.com/news/money-and-business/cnn-business-consumer/2026/10/19/so-you-say-you-hate-surveillance-pricing/
   updated: '2026-10-20'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no 2027 bill yet; the sponsor has said she will return next session. CBS dates the veto of HB 26-1210 to June 2, 2026'
+  follow_up_source: https://www.cbsnews.com/colorado/news/colorado-gov-jared-polis-vetoes-surveillance-pricing-bill/
 - case_id: ftc-6b-personalized-pricing-2026
   jurisdiction: US federal (FTC)
   topic: Personalized pricing
@@ -468,8 +475,9 @@
   enforcement: null
   source: https://www.kirkland.com/publications/kirkland-alert/2026/11/ftc-and-states-signal-price-transparency-is-a-top-priority
   updated: '2026-11-09'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no final policy statement and no report on 6(b) responses found'
 - case_id: eu-digital-fairness-act-2026
   jurisdiction: European Union
   topic: Reference prices, drip pricing, dynamic pricing, virtual currencies
@@ -482,8 +490,9 @@
   enforcement: null
   source: https://www.freshfields.com/en/our-thinking/briefings/2026/11/digital-fairness-act-the-eus-new-consumer-protection-rulebook-takes-shape
   updated: '2026-11-14'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: still at Commission-proposal stage; no Parliament or Council position'
 - case_id: uk-cma-drip-pricing-2026
   jurisdiction: United Kingdom (CMA, DMCC Act)
   topic: Drip pricing and fees
@@ -495,10 +504,11 @@
   effective: In force; subscription regime from Jan 2027
   enforcement: '£5.1m+ in drip-pricing fines; Wayfair £4.8m; Nov 19, 2026: first provisional infringement notice (viagogo, drip pricing); Nov 18, 2026: three new drip-pricing investigations (Bannatyne Health Club joining and facility fees, Secret Escapes, Caledonian Travel), 23 investigations opened under the new powers'
   source: https://www.lewissilkin.com/insights/2026/11/03/cma-issues-warning-to-online-retailers-about-delivery-fees-102o7ck
-  follow_up_source: https://www.gov.uk/government/news/travel-and-leisure-businesses-investigated-over-pricing-practices
+  follow_up_source: https://www.gov.uk/cma-cases/secondary-ticketing-websites
   updated: '2026-11-22'
-  last_checked: '2026-11-22'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no fine or final finding; the CMA expects its next viagogo update in spring 2027'
 - case_id: null
   jurisdiction: Florida
   topic: Restaurant fees
@@ -511,8 +521,9 @@
   enforcement: Duffy's location cited; fee dropped
   source: https://www.wfmd.com/2026/11/09/restaurant-admin-fees-spark-backlash-as-diners-question-what-theyre-paying-for/
   updated: '2026-11-10'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no enforcement action found'
 - case_id: au-card-surcharge-ban-2026
   jurisdiction: Australia
   topic: Card surcharges; unfair trading
@@ -525,8 +536,9 @@
   enforcement: null
   source: https://www.abc.net.au/news/2026-11-10/shoppers-warned-dodgy-discounts-black-friday-sales/107365588
   updated: '2026-11-10'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no new ACCC action; networks and payment providers enforce the surcharge ban'
 - case_id: null
   jurisdiction: India (aviation)
   topic: Fare transparency
@@ -539,8 +551,9 @@
   enforcement: null
   source: https://www.theweek.in/news/biz-tech/2026/11/02/flight-tickets-to-get-cheaper-governments-new-aviation-rules-bring-ticket-fares-under-focus.html
   updated: '2026-11-04'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no news since the early-November notification; rules apply from early 2027'
 - case_id: null
   jurisdiction: Canada (federal banks)
   topic: Exit fees
@@ -553,8 +566,10 @@
   enforcement: null
   source: https://www.fintech.ca/2026/11/05/fintechs-welcome-ottawas-proposed-ban-on-investment-transfer-fees/
   updated: '2026-11-08'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: draft regulations were published in Canada Gazette Part I on Nov 7, 2026 (registered and non-registered investment accounts at federal banks; FCAC to enforce); no final rules or effective date'
+  follow_up_source: https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/reg1-eng.html
 - case_id: nersa-tariff-review-2026
   jurisdiction: South Africa (NERSA)
   topic: Electricity tariffs / solar
@@ -569,5 +584,6 @@
   updated: '2026-11-15'
   agent: meta
   digest: '2026-11-15'
-  last_checked: '2026-12-03'
-  follow_up_date: '2026-12-15'
+  last_checked: '2026-12-15'
+  follow_up_date: '2027-01-14'
+  follow_up_note: '2026-12-15: no decision found; no official source found confirming the Dec 14 hearing'
