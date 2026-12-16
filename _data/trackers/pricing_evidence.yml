@@ -1,4 +1,22 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: paynow-deep-linking-completion-2026
+  case_id: paynow-deep-linking-2026
+  date: '2026-11-18'
+  mechanism: 'Reduced checkout handoff friction; no exact registry code, and pain of paying was not measured'
+  mechanism_codes: []
+  comparison: Manual QR handoff before versus deep-linked payment after deployment
+  design: Provider-reported before-and-after proof-of-concept observations
+  setting: Live Singapore PayNow payment flows
+  outcome: Share of initiated payments completed
+  result_kind: Association
+  result: 'Approximately 85% before versus 94% after, about 9 percentage points higher'
+  boundary: 'Not randomized or market-wide; sample size and uncertainty unreported. No spending, regret or payment-pain outcome.'
+  source: https://www.mas.gov.sg/-/media/paynow-gen2-phase-2/paynow-gen2-phase-2-report.pdf
+  verification_note: 'Read report cover, chapter 4.2 and Antom/2C2P chapter 6.2, especially printed pp. 66 and 71. Does not test one-tap-approval-dulls-pain.'
+  digest: '2026-12-16'
+  agent: chatgpt
+  last_checked: '2026-12-16'
+  follow_up_date: null
 - id: cma-road-fuel-local-competition-2026
   case_id: uk-road-fuel-postcode-pricing-2026
   date: '2026-12-10'

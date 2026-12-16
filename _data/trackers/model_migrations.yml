@@ -1,4 +1,24 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: vercel-global-config-allowance-rebalance
+  case_id: vercel-global-config-allowances-2026
+  offer: Vercel Global Config
+  announced: null
+  from_model: 'Per Pulse: 100,000 included reads and 100 writes monthly.'
+  to_model: '50,000 reads and 250 writes monthly; overages USD 3 per million reads and USD 1 per 100 writes.'
+  new_customers: Current posted allowances; plan credits must be considered separately.
+  existing_customers: Cohorts and contractual protections unverified.
+  first_bill_timing: 'Effective date and affected invoices unverified; Pulse detected change December 13.'
+  status: Terms published; billing unverified
+  next_check: '2027-01-16'
+  question: Are transition cohorts or first affected billing dates documented?
+  source: https://vercel.com/pricing
+  related_source: https://pricingsaas.com/news/article/vercel-rebalanced-its-global-config-reads-and-writes-allowances
+  updates:
+    - date: '2026-12-16'
+      note: 'Current allowances verified on primary page; history attributed to Pulse. Net bill effect is workload- and credit-dependent.'
+      source: https://vercel.com/pricing
+  digest: '2026-12-16'
+  agent: chatgpt
 - id: "taxdome-seats-to-active-clients"
   case_id: "taxdome-active-client-pricing-2026"
   offer: "TaxDome US standard plan"
