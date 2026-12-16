@@ -177,3 +177,32 @@
   proposed_on: '2026-12-10'
   expires_on: '2027-03-10'
   status: candidate
+# Filed by the weekly run of 2026-12-16, from papers featured in the briefings of Dec 8-16.
+- candidate_id: yi-2026-promotion-architecture
+  title: 'Promotion Architecture: A Deal Fairness Model of Restricted Price Promotions'
+  authors: [Shangwen Yi, David J. Hardisty, Dale W. Griffin, Thomas Allard]
+  doi: 10.1093/jcr/ucaf066
+  url: https://ira.lib.polyu.edu.hk/bitstream/10397/118441/1/ucaf066.pdf
+  access_route: open-access-journal
+  touches:
+  - {kind: claim, ref: threshold-beats-cap-low-only}
+  tier: A
+  reason: 'The only evidence behind an Open, Medium-confidence claim, and it has never been read in full here. The claim''s confidence note and the threshold-versus-cap row credit it with field conversion, but its one field study (TikTok ads, $5 trigger) measured clicks; the high-trigger reversal seems to rest on purchase intentions. A full reading would settle whether Medium confidence stands. It is the claim''s source, not a replication. Open access (CC BY-NC); JCR 53(2), 369-389. The web appendices still have to be located.'
+  proposed_by: chatgpt
+  proposed_on: '2026-12-16'
+  expires_on: '2027-03-16'
+  status: candidate
+- candidate_id: stamatopoulos-2026-experimental-elasticities
+  title: 'Observational Price Variation in Scanner Data Does Not Reproduce Experimental Price Elasticities'
+  authors: [Ioannis Stamatopoulos, Robert L. Bray, Robert Evan Sanders]
+  doi: null
+  url: https://www.msi.org/working-paper/observational-price-variation-in-scanner-data-cannot-reproduce-experimental-price-elasticities/
+  access_route: abstract-only
+  touches:
+  - {kind: claim, ref: downsizing-loses-fewer-sales-than-price-rise}
+  tier: A
+  reason: 'Randomized grocery prices gave an average elasticity of -0.31 against -2.02 from ordinary scanner data. Two of the direct tests behind this claim compare size and price responses in scanner data, so the paper could change whether they count as strong enough for Supported, which the claim leaves to Utpal. It does not test downsizing. Full text not read on 2026-12-16: the MSI report PDF returned an error, and the copy on the Econometric Society site, linked by Marginal Revolution, needed a fetch permission this run did not have. Title as on the later version; the 2024 MSI title says Cannot Reproduce.'
+  proposed_by: meta
+  proposed_on: '2026-12-16'
+  expires_on: '2027-03-16'
+  status: waiting-text
