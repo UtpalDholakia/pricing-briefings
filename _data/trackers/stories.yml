@@ -1,5 +1,24 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: etsy-ai-terms-2026
+  mechanism_codes: [dual-entitlement]
+  story: 'Etsy''s revised terms let Etsy and its partners train AI on seller listing content under the existing perpetual licence, with no clear opt-out, effective Dec 16, 2026'
+  status: Open
+  started: '2026-10-01'
+  next_milestone: Terms took effect Dec 16; watch seller departures and any further revision (no dated milestone; check monthly)
+  milestone_date: null
+  why_it_matters: 'A non-price term that changes what a marketplace costs sellers: the fee schedule is unchanged, but the price of listing now includes licensing content for model training'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-11-23'
+    note: 'After seller backlash, Etsy publishes revised terms adding a promise not to train models that create copycat products; the explicit reference to sellers'' opt-out rights is dropped and the US privacy policy does not list AI training among its opt-outs. Meta AI cites a fee comparison putting an own Shopify store ahead from about $560 a month of sales at $40 orders (not checked)'
+    source: https://www.valueaddedresource.net/etsy-revises-ai-training-terms/
+  digest: '2026-12-15'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-15 suggestion (sitecraftplaybook.com). Direct page fetches were blocked in this run (session network); read from search-indexed text of Value Added Resource, Cybernews and The Fashion Law. Etsy''s terms page not read. The start of the story (October update) is dated to the month only.'
 - case_id: kalibrate-fuel-pricing-2026
   mechanism_codes: [algorithm-attribution]
   story: 'Willis v. Kalibrate Pricing (E.D. Pa.): motorists allege Wawa, Speedway, Kwik Trip, EG America, Murphy Oil and QuickChek used Kalibrate''s fuel-pricing software to avoid undercutting one another'
@@ -319,11 +338,14 @@
   next_milestone: FTC response to the senators' Nov 11 letter; Logitech class action (N.D. Cal.)
   milestone_date: null
   why_it_matters: A cost-based justification turned into an implied promise; tests whether consumers expect prices to fall when the cited cost is refunded
-  last_checked: '2026-12-11'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-10'
+    note: 'Costco Q1 FY2027 call: CFO Gary Millerchip says $305 million in tariff refunds and interest arrived in the quarter, $489 million in all; most goes into lower prices on high-volume items, and Q2 is the last quarter he expects refunds and the matching price investments to affect results. Members suing for direct refunds are not offered them'
+    source: https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/
   - date: '2026-02-20'
     note: 'Supreme Court (6-3) rules that the IEEPA tariffs were unlawful but says nothing on refunds; a new temporary global tariff (10%, then 15%) follows at once'
     source: https://npr.org/2026/02/21/g-s1-110987/supreme-court-tariffs-refunds

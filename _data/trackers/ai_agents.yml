@@ -118,11 +118,14 @@
   kind: Firm policy
   title: JPMorgan blocks AI agents that use a customer's Chase card number
   who: JPMorgan Chase (reported by the WSJ, via PYMNTS)
-  finding: 'Agents given a Chase card number are declined; tokenized routes (Stripe Link one-time cards, network agentic tokens) remain, and merchants say the virtual card costs more to accept'
+  finding: 'Agents given a Chase card number are declined; tokenized routes (Stripe Link one-time cards, network agentic tokens) remain, and merchants say the virtual card costs more to accept. 2026-12-16 follow-up: The Information reported on Dec 7, citing one unnamed person, that JPMorgan is in talks with several large AI firms to let personal agents pay with Chase cards through official integrations built with those firms; no deal, partner list, limits or launch date announced. OpenAI had already named Chase among the banks working on ChatGPT Wallet in November'
   source: https://www.pymnts.com/news/2026/jpmorgan-stops-ai-agents-from-using-customer-credit-cards/
+  follow_up_source: https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents
+  related_source: https://greekcitytimes.com/2026/12/08/jpmorgan-talks-ai-agents-chase-card-payments/
   digest: '2026-11-16'
-  last_checked: '2026-11-16'
-  follow_up_date: '2026-12-16'
+  verification_note: 'The Information article is paywalled; the Dec 7 report was read from its indexed headline and summary and from secondary coverage (Greek City Times, Let''s Data Science). Single unnamed source; treat as reported talks, not a policy change.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: chatgpt-wallet-2026
   date: '2026-11-13'
   kind: Firm policy
@@ -131,8 +134,9 @@
   finding: 'Cards stored once and tokenized; each purchase approved with Face ID or fingerprint after reviewing items and total; spending limits and category or time rules for pre-approved purchases are planned'
   source: https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you
   digest: '2026-11-16'
-  last_checked: '2026-11-16'
-  follow_up_date: '2026-12-16'
+  follow_up_note: '2026-12-16: no news found; spending limits and pre-approval rules still described as planned, not live'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: ning-ai-buyer-disclosure-2026
   date: '2026-11-12'
   kind: Agent research

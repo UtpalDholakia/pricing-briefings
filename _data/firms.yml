@@ -19,6 +19,7 @@
   - microsoft-copilot-standalone-2026
   - microsoft-365-e3-list-vs-net-2026
   - microsoft-copilot-p3-tiers-2027
+  - microsoft-onprem-volume-levels-2027
   aliases:
   - Microsoft
   - Microsoft (commercial cloud and on-premises licences)
@@ -117,6 +118,7 @@
   - gemini-neon-launch-2026
   - google-ai-ultra-youtube-family-2026
   - youtube-tv-base-plan-2027
+  - gemini-4-cache-write-2027
   aliases:
   - Google
   - YouTube TV (Google)
@@ -227,6 +229,7 @@
   - whatsapp-rate-card-2027
   - meta-muse-ember-pricing-2026
   - meta-edits-plus-2026
+  - facebook-marketplace-selling-fee-2026
   aliases:
   - Meta (Muse Ember 1.1, Meta Model API and Muse Code)
   - Meta (Edits video app for creators)

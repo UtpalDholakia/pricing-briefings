@@ -2,6 +2,54 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-onprem-volume-levels-2027
+  related_case_id: microsoft-365-e5-net-discounts-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-04'
+  firm: Microsoft
+  product: On-premises software through EA (incl. SCE), MPSA, Select Plus, Open Value, OVS and Education programmes
+  change: 'Volume-based price levels end: from Mar 1, 2027 on-premises software has a single starting price whatever the agreement size, for new agreements, renewals and products not already on a price sheet. Products already on a customer''s price sheet keep their price for the rest of the term. Second phase after online services lost volume levels on Nov 1, 2025. New price lists not yet published'
+  old_price: null
+  new_price: null
+  effective: '2027-03-01'
+  announced: '2026-12-04'
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Gartner''s First Take puts the baseline cost increase at 18% to 61% depending on the former level; a range, so not recorded as a figure. Largest customers (deepest former levels) lose most'
+  source: https://samexpert.com/microsoft-on-premises-discount-removal-2027/
+  related_source: https://www.gartner.com/en/documents/8708925
+  digest: '2026-12-15'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-15 suggestion (Directions on Microsoft). Direct page fetches were blocked in this run (session network); read from search-indexed text of SAMexpert, 2-data, Dutch IT Channel and Gartner''s abstract. Microsoft''s own licensing announcement was not read; baseline levels for Select Plus, Open Value and OVS not confirmed.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-03-02'
+- case_id: aws-support-plans-2027
+  related_case_id: null
+  mechanism_codes: [partitioned-pricing, reference-price]
+  date: '2025-12-02'
+  firm: Amazon Web Services
+  product: AWS Support plans (Developer, Business, Enterprise On-Ramp; successor Business Support+ and Enterprise Support)
+  change: 'Developer and Business Support closed to new subscribers on Dec 2, 2025 and are discontinued on Jan 1, 2027 (outside GovCloud); Enterprise On-Ramp ends the same day, with customers moved to Enterprise Support at renewal or in batches during 2026. Successor Business Support+ is billed at the greater of $29 a month per account or a tiered share of monthly AWS charges (9% up to $10K, 7% from $10K to $80K, lower above); AWS says the minimum fell from $100 (old Business Support) to $29'
+  old_price: 100
+  new_price: 29
+  currency: USD
+  price_basis: 'monthly minimum support fee per account, old Business Support vs Business Support+'
+  effective: '2027-01-01'
+  announced: '2025-12-02'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: -71.0
+  magnitude_note: 'The minimum falls 71%, but the percentage-of-spend rate rises for former Developer customers (Meta AI cites a 3% starting rate, not confirmed here), so small-spend accounts above the minimum can pay more'
+  source: https://docs.aws.amazon.com/awssupport/latest/user/support-plans-eos.html
+  related_source: https://aws.amazon.com/premiumsupport/pricing
+  digest: '2026-12-15'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-15 suggestion (CostFluent). Dates and plan endings read from search-indexed AWS documentation and FAQ; Business Support+ tiers and the $100 to $29 minimum from the indexed AWS pricing page and AWS News Blog. Old Developer 3% and Business 10% starting rates and the Enterprise minimum change ($15,000 to $5,000) not confirmed. One university IT notice says Business customers move automatically; AWS pages seen do not say so.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: microsoft-365-e5-net-discounts-2026
   related_case_id: microsoft-365-e3-list-vs-net-2026
   mechanism_codes: [reference-price]
@@ -877,8 +925,9 @@
   related_source: https://www.itjungle.com/2026/09/21/ibm-price-harmonization-increases-for-power-systems-coming-in-the-new-year/
   digest: '2026-11-28'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-11-28 suggestion (Redress Compliance December brief). Direct page fetches were blocked in this run (session network); read from search-indexed text of partner and IT Jungle coverage. IBM''s own announcement not found; announcement date differs across sources (Aug 31 vs first week of September).'
-  last_checked: '2026-11-29'
+  verification_note: 'Filed from Meta AI''s 2026-11-28 suggestion (Redress Compliance December brief). Direct page fetches were blocked in this run (session network); read from search-indexed text of partner and IT Jungle coverage. IBM''s own announcement not found; announcement date differs across sources (Aug 31 vs first week of September). 2026-12-16: Meta AI''s 2026-12-15 briefing (KostKompass) adds IBM i SWMA +12%, most SaaS +9% from Nov 1, 2026 with a subset +20%, and that the rise was communicated to partners rather than in a customer announcement letter; not independently confirmed, so the change text is not altered.'
+  related_source_2: https://kostkompass.com/ibm-price-increase-2027/
+  last_checked: '2026-12-16'
   follow_up_date: '2027-01-15'
 - case_id: cisco-list-prices-2026
   related_case_id: null

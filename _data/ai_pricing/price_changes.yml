@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2027-01-12'
+  provider: Google
+  provider_slug: google
+  product_or_model: Gemini 4 models (Gemini API and Vertex AI), context-cache writes
+  case_id: gemini-4-cache-write-2027
+  change_type: price-rise
+  what_changed: 'Cache writes for Gemini 4 models billed at 1.25x the base input price from Jan 12, 2027 (announced Dec 11, 2026); cache reads unchanged at 0.05x. Reported examples: Carbon $4.00 to $5.00, Neon $3.00 to $3.75, Hydrogen $1.50 to $1.875 per 1M tokens written. Gemini 3 and earlier unaffected; Batch API exempt for now'
+  old_value: Cache writes billed at the base input rate (1.0x)
+  new_value: Cache writes billed at 1.25x the base input rate
+  magnitude_pct: 25.0
+  magnitude_note: 'On cache-written tokens only; the effect on a bill depends on how often a cached prefix is reused'
+  mechanism: per-token
+  announced: true
+  announced_date: '2026-12-11'
+  source: https://cloud.google.com/vertex-ai/generative-ai/pricing
+  related_source: https://ai-tldr.dev/releases/google-gemini-4-caching-pricing-change/
+  digest: '2026-12-16'
+  agent: claude
+  verification_note: 'Effective date and 1.25x rule read from the indexed footnote on Google''s Vertex AI pricing page; the Gemini API changelog entry and per-model figures were read only through secondary summaries (fetch blocked in this run). Not yet in force, so no out-of-cycle snapshot; check at the 2027-01-01 snapshot and after Jan 12.'
 - date: '2026-12-07'
   provider: Anthropic
   provider_slug: anthropic

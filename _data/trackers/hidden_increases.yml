@@ -1,5 +1,23 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: facebook-marketplace-selling-fee-2026
+  mechanism_codes: [partitioned-pricing, drip-pricing]
+  date: '2024-04-15'
+  kind: Fees
+  product: Facebook Marketplace selling fee on shipped checkout orders (US)
+  change: 'Selling fee of 10% per shipped order with a $0.80 minimum, charged on the item price plus shipping plus sales tax; $0 for local sales paid in person. The rate replaced 5% in April 2024. Meta AI reports Meta''s own sell-with-shipping page still showed 5% when read on Dec 14, 2026 (not confirmed here)'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'Rate doubled from 5% to 10% of the fee base; no single seller price, so no unit-price figure. Worked example in coverage: $20 item, $5 shipping, $1 tax gives a $26 base and a $2.60 fee'
+  industry: E-commerce marketplaces
+  geography: United States (also reported for Canada and the UK)
+  source: https://www.nifty.ai/post/facebook-marketplace-fee
+  related_source: https://blog.vendoo.co/everything-you-need-to-know-about-facebook-marketplace-fees
+  digest: '2026-12-15'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-15 suggestion (feeandnet.com). Direct page fetches were blocked in this run (session network); read from search-indexed text of reseller guides. Meta''s own help pages were not read, so the stale 5% page is Meta AI''s observation only.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: veed-credit-cut-2026
   mechanism_codes: [quantity-insensitivity, unit-price-processing]
   date: '2026-11'
@@ -783,8 +801,9 @@
   source: https://mtginsider.com/mtg-nauctis-shrinkflation-commander-bundles-collector-boosters/
   digest: '2026-11-16'
   magnitude_note: 'Per-card price rise computed from $26.99 / 15 vs $26.99 / 12; cards per pack -20%'
-  last_checked: '2026-11-16'
-  follow_up_date: '2026-12-16'
+  follow_up_note: '2026-12-16: no reaction coverage or change found. Presale retailers list 12-pack boxes around $430 to $442 (release Feb 5, 2027), above the 12 x $26.99 MSRP; these are market prices, not a change to the shrink'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-02-06'
 - case_id: tesla-model-y-awd-2026
   date: '2026-11-13'
   kind: Upsizing with markup
@@ -798,8 +817,9 @@
   digest: '2026-11-16'
   kind_note: 'Entry option removed, so AWD buyers must trade up to a pricier trim; closest allowed kind'
   verification_note: 'Supercar Blog credits Electrek (Nov 13); Tesla made no announcement'
-  last_checked: '2026-11-16'
-  follow_up_date: '2026-12-16'
+  follow_up_note: '2026-12-16: no change found; AWD still starts with the Premium AWD at $49,990 before destination (some outlets quote $51,630, apparently including destination). The cheaper AWD trim has not returned'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: sa-speaker-black-friday-2026
   date: '2026-11-13'
   kind: Inflated reference price

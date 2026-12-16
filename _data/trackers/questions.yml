@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-16'
+  question_id: search-exposure-price-restraint-2026
+  question: 'When a seller knows its price is shown on a comparison tool many buyers consult, does it raise prices less after a cost increase, and how much of the local price gap does wider search close?'
+  context: 'The CMA reports that UK fuel stations appearing more often in Fuel Finder searches raised prices less when wholesale costs rose, and that prices run 10p to 12p a litre higher at competition blackspots (cma-road-fuel-local-competition-2026). Observational; testable with staggered rollout of price-comparison feeds or app coverage across local markets, comparing pass-through of the same cost shock.'
+  digest: '2026-12-16'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-15'
   question_id: credit-expiry-usage-timing-2026
   question: 'When a seller adds a 12-month expiry to prepaid usage credits, do buyers spend balances faster, buy smaller top-ups, or switch off auto-reload, and how much of the balance lapses?'

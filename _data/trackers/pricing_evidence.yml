@@ -1,4 +1,42 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: cma-road-fuel-local-competition-2026
+  case_id: uk-road-fuel-postcode-pricing-2026
+  date: '2026-12-10'
+  mechanism: 'Local market power and search: retailers price higher where nearby competition is weak; stations searched more often on price-comparison tools raise prices less when wholesale costs rise'
+  mechanism_codes: [reference-price]
+  comparison: 'Forecourts in weak-competition local areas vs comparable sites in more competitive areas; stations appearing more vs less often in Fuel Finder searches'
+  design: 'Regulator market monitoring (CMA second annual road fuel monitoring report), station-level price data'
+  setting: UK retail road fuel, 2026
+  outcome: Pump price per litre; size of price rises after wholesale cost increases
+  result_kind: Association
+  result: 'Individual retailers set prices about 10p to 12p a litre higher at competition blackspots than at their sites in more competitive areas; prices track hyper-local competition more than supply cost. Stations that appear more often in Fuel Finder searches raised prices by smaller amounts when wholesale costs rose. The CMA estimates drivers who switch from an expensive forecourt to a cheaper one within a 10-minute drive could save about GBP 200 a year on petrol or GBP 145 on diesel'
+  boundary: 'Observational; search frequency is not randomly assigned, so busier or more competitive stations may both be searched more and price more keenly. The Petrol Retailers Association cites higher costs and lower volumes at rural sites'
+  source: https://www.gov.uk/government/news/postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year
+  related_source: https://www.rac.co.uk/drive/news/fuel-news/fuel-prices-postcode-lottery/
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the CMA press release and RAC, ITV and Fleet News coverage. The report and appendices themselves were not read; effect sizes for the search-frequency finding were not seen.'
+  digest: '2026-12-16'
+  agent: claude
+  last_checked: '2026-12-16'
+  follow_up_date: null
+- id: grossman-rachamim-music-price-thresholds-2026
+  case_id: grossman-rachamim-music-price-thresholds-2026
+  date: '2026-12'
+  mechanism: 'Musical congruity: classical background music raises the reference price and widens the acceptable range upward for hedonic products'
+  mechanism_codes: [context-effects, reference-price]
+  comparison: Classical vs pop background music; hedonic vs utilitarian food and beverage product
+  design: Experiment(s) measuring minimum and maximum acceptable prices (details not seen)
+  setting: Food and beverage products
+  outcome: Lower and upper acceptable price thresholds
+  result_kind: Effect
+  result: 'Classical music raised the maximum acceptable price for the hedonic product, more so at high pleasure, with no significant effect on the minimum acceptable price and no significant effect on the utilitarian product''s maximum'
+  boundary: 'Abstract only; sample, stakes and effect sizes not seen; stated thresholds rather than purchases'
+  source: https://ideas.repec.org/a/kap/mktlet/v37y2026i1d10.1007_s11002-025-09803-4.html
+  related_source: https://cris.iucc.ac.il/en/publications/the-impact-of-background-music-style-on-price-thresholds-for-food/
+  verification_note: 'Marketing Letters 37(1), Dec 2026. Filed from Meta AI''s 2026-12-15 suggestion; abstract read from search-indexed text of RePEc and the institutional repository; full text not read.'
+  digest: '2026-12-15'
+  agent: meta
+  last_checked: '2026-12-16'
+  follow_up_date: null
 - id: carbon-rebate-lottery-guarantee-2026
   case_id: carbon-rebate-lottery-2026
   date: '2026-12-11'

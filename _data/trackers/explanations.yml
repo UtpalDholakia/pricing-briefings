@@ -1,5 +1,24 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: shoprite-esl-pledge-2026
+  mechanism_codes: [personalization-fairness, price-change-communication, dual-entitlement]
+  date: '2026-12-07'
+  firm: ShopRite (Wakefern Food Corp.)
+  change: 'No price change: a customer statement that ShopRite stores do not use surveillance or dynamic pricing, and that their electronic shelf labels cannot track shoppers or change prices from personal data; prices change only for weekly promotions or changes in product cost'
+  explanation: '''One fair price for everyone, clearly displayed and consistently applied''; ESLs improve accuracy and cut confusion'
+  category: Pledge
+  reaction: 'Trade coverage (The Packer, P2PI) only; issued while New Jersey legislators weigh limits on digital shelf labels and personalized pricing. No count of reactions'
+  outcome: Ongoing
+  outcome_note: 'Watch whether New Jersey passes ESL limits and whether other grocers issue matching pledges'
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.thepacker.com/news/retail/shoprite-reaffirms-pricing-transparency-clarifies-digital-shelf-label-use
+  related_source: https://p2pi.com/shoprite-defends-use-electronic-shelf-labels
+  digest: '2026-12-16'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of The Packer and P2PI. The statement is dated Dec. 7 in The Packer; the year is inferred from the article context. Wakefern''s own posting was not read.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: elektron-memory-price-rise-2026
   mechanism_codes: [dual-entitlement, price-change-communication, scarcity-urgency]
   date: '2026-12-07'

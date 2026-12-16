@@ -1,5 +1,24 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gemini-4-cache-write-2027
+  mechanism_codes: [partitioned-pricing, usage-anxiety, price-change-communication]
+  date: '2026-12-11'
+  kind: AI product pricing
+  title: Google will charge 1.25x the input rate for Gemini 4 cache writes from Jan 12, 2027
+  who: Google (Gemini API and Vertex AI, Gemini 4 models)
+  finding: 'Google''s Gemini API release notes (Dec 11, 2026, as reported) and a footnote on the Vertex AI pricing page set cache writes for Gemini 4 models at 1.25 times the base input price from Jan 12, 2027. Cache reads stay at 0.05 times base input. Reported examples: Carbon cache writes $4 to $5, Neon $3 to $3.75, Hydrogen $1.50 to $1.875 per million tokens. Gemini 3 and earlier keep current terms; Batch API requests are exempt for now; a per-request opt-out reportedly bills at the standard 1.0x rate. A Hacker News thread summarised by PromptZone argued it should have been framed as a rebate on reused context rather than a surcharge'
+  price_before: 4.00
+  price_after: 5.00
+  currency: USD
+  price_basis: 'Gemini 4 Carbon, cache write, per million input tokens (base input rate vs 1.25x)'
+  magnitude_pct: 25.0
+  source: https://cloud.google.com/vertex-ai/generative-ai/pricing
+  related_source: https://ai-tldr.dev/releases/google-gemini-4-caching-pricing-change/
+  digest: '2026-12-16'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network). The Jan 12 effective date and 1.25x rule were seen in the indexed Vertex AI pricing footnote; per-model dollar figures, the read rate, the Batch exemption and the opt-out come from secondary pages (ai-tldr.dev, aichatdaily.com, explainx.ai). The Dec 11 changelog entry itself was not read.'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-13'
 - case_id: anthropic-credit-expiry-2026
   mechanism_codes: [mental-accounting, usage-anxiety, scarcity-urgency]
   date: '2026-12-07'
@@ -62,8 +81,9 @@
   digest: '2026-12-12'
   agent: claude
   verification_note: 'Prices from secondary sources only (Let''s Data Science, eesel.ai, Crypto Briefing, search-indexed); Meta''s developer pricing page was not read (session network blocks direct fetches and the database''s Meta page has never been confirmed). Not logged in the AI pricing database until read on Meta''s own page.'
-  last_checked: '2026-12-12'
-  follow_up_date: '2026-12-16'
+  follow_up_note: '2026-12-16: the free period ended on Dec 15 (11:59 pm PT per one source); secondary pages still give $0.07 / $0.35 per million tokens and list cached input at $0.002. Meta''s own pricing page still not read, so nothing is logged in the AI pricing database'
+  last_checked: '2026-12-16'
+  follow_up_date: '2027-01-15'
 - case_id: sayari-teneo-ai-cost-predictability-2026
   mechanism_codes: [usage-anxiety, pain-of-paying]
   date: '2026-12-01'
