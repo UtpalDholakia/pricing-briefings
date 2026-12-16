@@ -1,19 +1,22 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
 - id: vercel-global-config-allowance-rebalance
   case_id: vercel-global-config-allowances-2026
-  offer: Vercel Global Config
+  offer: Vercel Global Config Hobby included allowances
   announced: null
   from_model: 'Per Pulse: 100,000 included reads and 100 writes monthly.'
-  to_model: '50,000 reads and 250 writes monthly; overages USD 3 per million reads and USD 1 per 100 writes.'
-  new_customers: Current posted allowances; plan credits must be considered separately.
+  to_model: 'Hobby includes 50,000 reads and 250 writes monthly. Documentation lists on-demand rates separately; not universal paid-plan allowances.'
+  new_customers: Current Hobby allowances; upgrade requirements and paid-plan credits are separate questions.
   existing_customers: Cohorts and contractual protections unverified.
-  first_bill_timing: 'Effective date and affected invoices unverified; Pulse detected change December 13.'
+  first_bill_timing: 'No paid migration verified; Pulse detected allowance change December 13. Upgrade consequences unverified.'
   status: Terms published; billing unverified
   next_check: '2027-01-16'
   question: Are transition cohorts or first affected billing dates documented?
-  source: https://vercel.com/pricing
+  source: https://vercel.com/docs/global-config/global-config-limits
   related_source: https://pricingsaas.com/news/article/vercel-rebalanced-its-global-config-reads-and-writes-allowances
   updates:
+    - date: '2026-12-16'
+      note: 'Plan-level documentation explicitly labels the included amounts as Hobby. Clarified scope; do not infer a universal paid-plan increase.'
+      source: https://vercel.com/docs/global-config/global-config-limits
     - date: '2026-12-16'
       note: 'Current allowances verified on primary page; history attributed to Pulse. Net bill effect is workload- and credit-dependent.'
       source: https://vercel.com/pricing
