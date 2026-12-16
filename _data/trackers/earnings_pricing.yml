@@ -384,6 +384,43 @@
   digest: '2026-12-03'
   agent: chatgpt
   last_checked: '2026-12-03'
+- id: vz-2025-q4
+  ticker: VZ
+  company: Verizon
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-30'
+  case_id: null
+  price_metric_label: Wireless retail postpaid ARPA
+  metric_family: per-customer
+  price_effect_pct: 1.0
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: 'Consolidated wireless retail postpaid average service revenue per account increased 1.0% year over year to $170.61; it reflects account and service mix, not a pure price change. Historical results were recast for device protection and insurance plan revenue reclassification.'
+  price_signal: holding
+  price_actions:
+    - No core base pricing actions in the fourth quarter
+  guidance: Management said it would not rely on price increases without corresponding customer value to drive growth.
+  explanation_category: Restraint
+  explanation: Management said raising rates without corresponding value increases churn and that it would pursue sustainable growth through customer value and service.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: significant
+  elasticity_note: Management said price increases without corresponding value cause churn; it said not all of the increase in churn over the preceding three years was caused by price rises.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.sec.gov/Archives/edgar/data/732712/000073271226000003/a2025q4exhibit99.htm
+    - type: transcript
+      url: https://www.verizon.com/about/sites/default/files/2026-02/vz_4q25_transcript_013026.pdf
+  verification_note: The 1.0% is the company-stated consolidated ARPA change, not a price-only measure; the CEO reported no fourth-quarter core base pricing actions.
+  digest: '2026-12-16'
+  agent: chatgpt
+  last_checked: '2026-12-16'
+
 - id: shw-2025-q4
   ticker: SHW
   company: Sherwin-Williams
@@ -642,6 +679,42 @@
   digest: '2026-12-14'
   agent: chatgpt
   last_checked: '2026-12-14'
+- id: mc-2025-q4
+  ticker: MC
+  company: LVMH
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-01-27'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed entry-level price positioning and relative pricing power but did not state a quarterly price-effect measure.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment
+    - type: transcript
+      url: https://stockanalysis.com/quote/epa/MC/transcripts/398254-q4-2025/
+  verification_note: The annual results presentation included fourth-quarter discussion; the analyst Q&A contained no question explicitly asking about a company price action or pricing power.
+  digest: '2026-12-16'
+  agent: chatgpt
+  last_checked: '2026-12-16'
+
 - id: gm-2025-q4
   ticker: GM
   company: General Motors
@@ -786,6 +859,48 @@
   digest: '2026-12-01'
   agent: chatgpt
   last_checked: '2026-12-01'
+- id: eternal-fy2026-q3
+  ticker: ETERNAL
+  company: Eternal (Zomato)
+  period: FY2026 Q3
+  period_end: '2025-12-31'
+  call_date: '2026-01-21'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: No company-stated quarterly percentage price measure was identified; an analyst mentioned take-rate movement without a company-confirmed number.
+  price_signal: cutting
+  price_actions:
+    - Reduced delivery charges in some quick-commerce markets in the week before the January 21 call
+  guidance: Management said near-term decisions would depend on competitive conditions.
+  explanation_category: Capacity / market
+  explanation: Management said competitor offers had begun to affect its business and it responded by reducing delivery charges in some markets.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said competitive offers had affected the business and Blinkit order growth, without quantifying a response to its own fee reduction.
+  promo_signal: not-discussed
+  hidden_signals:
+    - fees
+    - membership
+  pricing_questions: 4
+  mechanism_codes:
+    - partitioned-pricing
+  sources:
+    - type: press-release
+      url: https://www.eternal.com/blog/q3fy26/
+    - type: filing
+      url: https://nsearchives.nseindia.com/corporate/ZOMATO_21012026155422_Shareholderslettersigned.pdf
+    - type: transcript
+      url: https://b.zmtcdn.com/investor-relations/Q3FY26-earnings-call-transcript.pdf
+  verification_note: The fee reduction occurred after the quarter ended; its exact date, markets and size were not stated on the call.
+  digest: '2026-12-16'
+  agent: chatgpt
+  last_checked: '2026-12-16'
+
 - id: ual-2025-q4
   ticker: UAL
   company: United Airlines
@@ -897,6 +1012,45 @@
   digest: '2026-11-30'
   agent: chatgpt
   last_checked: '2026-11-30'
+- id: reliance-fy2026-q3
+  ticker: RELIANCE
+  company: Reliance Industries (Jio Platforms)
+  period: FY2026 Q3
+  period_end: '2025-12-31'
+  call_date: '2026-01-16'
+  case_id: null
+  price_metric_label: ARPU
+  metric_family: per-customer
+  price_effect_pct: 5.1
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: 'Jio monthly ARPU increased 5.1% year over year to INR 213.7; management attributed the rise to offerings and customer and tariff-plan mix and said it did not include a tariff increase.'
+  price_signal: holding
+  price_actions:
+    - No mobile tariff increase was included in the reported ARPU growth
+  guidance: Management said it had no tariff increase plans at the time and aimed to improve ARPU organically through additional customer value.
+  explanation_category: Value / quality
+  explanation: Management attributed ARPU growth without a tariff increase to additional offerings and changes in customer and plan mix.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management said churn was falling but did not attribute the change to a price action.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 3
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://www.ril.com/sites/default/files/2026-01/SE_16012026_MR.pdf
+    - type: presentation
+      url: https://www.ril.com/sites/default/files/2026-01/SE_16012026_IP.pdf
+    - type: transcript
+      url: https://links.sgx.com/FileOpen/SE_18012026.ashx?App=Announcement&FileID=872446
+  verification_note: ARPU is a revenue-per-user measure and does not isolate a tariff change; the Q&A count includes questions on Jio tariffs, retail discount competition, and solar price competitiveness.
+  digest: '2026-12-16'
+  agent: chatgpt
+  last_checked: '2026-12-16'
+
 - id: dal-2025-q4
   ticker: DAL
   company: Delta Air Lines
