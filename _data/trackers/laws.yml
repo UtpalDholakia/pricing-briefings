@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: uk-fake-reference-pricing-2026
+  jurisdiction: United Kingdom (DMCC Act, Schedule 20)
+  topic: Reference prices (was/now prices, invented discounts, RRPs)
+  approach: Proposed addition to the list of practices banned outright
+  scope: 'False or misleading was/now prices, invented discounts and misleading recommended retail prices would join Schedule 20, so the CMA would not need to prove each offer misleading case by case'
+  carve_outs: null
+  status: Proposed
+  status_note: 'The Commons Business, Innovation, Science and Trade Committee (Consumer protection: Black Friday, HC 130, Nov 27, 2026) asked for the ban before Black Friday 2027, higher penalties within 12 months and a CMA progress report; it cites £10.6bn of consumer harm from misleading pricing in the year to May 2024. Downing Street promised in August 2026 a consultation this autumn; as of early December it had not been published'
+  effective: null
+  enforcement: 'Committee cites CMA investigations into about 20 businesses and £12m of fines in the first 18 months of the DMCC powers'
+  source: https://www.osborneclarke.com/insights/uk-parliamentary-committee-calls-tougher-action-misleading-pricing
+  related_source: https://www.itv.com/news/2026-11-26/misleading-sales-tactics-should-be-banned-before-black-friday-2027-say-mps
+  updated: '2026-12-17'
+  digest: '2026-12-17'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The committee report itself was not read; figures are as quoted by Osborne Clarke (Dec 15) and ITV. Sources give the report date as Nov 26 or 27.'
+  mechanism_codes: [reference-price]
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
 - case_id: louisiana-click-to-cancel-2027
   mechanism_codes: [subscription-inertia, price-change-communication]
   jurisdiction: Louisiana

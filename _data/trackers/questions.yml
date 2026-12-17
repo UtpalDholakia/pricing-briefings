@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-17'
+  question_id: llm-agent-endgame-undercutting-2026
+  question: 'Do LLM pricing agents that hold prices above cost in repeated play start undercutting when they know the relationship is about to end (a contract expiry, a seasonal close, a platform exit), and do human pricing managers do the same?'
+  context: 'Bichler, Hierhager, Köck and Pieroth (arXiv 2612.15329) report that agents told the market rules and an announced end first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every horizon from 2 to 300 (bichler-llm-pricing-agents-2026). Testable in field data on algorithmically priced marketplaces around known end dates (delisting, end of season), compared with human-priced sellers.'
+  digest: '2026-12-17'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-16'
   question_id: search-exposure-price-restraint-2026
   question: 'When a seller knows its price is shown on a comparison tool many buyers consult, does it raise prices less after a cost increase, and how much of the local price gap does wider search close?'

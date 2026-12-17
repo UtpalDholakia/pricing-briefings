@@ -1,5 +1,63 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: namibia-bulk-tariff-2026
+  mechanism_codes: [dual-entitlement]
+  date: '2026-12-15'
+  country: Namibia
+  language: English
+  firm_or_place: Electricity Control Board / NamPower
+  change: 'Bulk tariff 2026/27: 8.4% requested, 4.8% approved, 3.7% after N$90 million from two state energy funds'
+  context: 'The fund-financed buy-down was disclosed Dec 15; social-tariff households exempt; multi-year determinations from Jul 2027'
+  source: https://thebrief.com.na/2026/12/ecb-taps-n90-million-from-energy-funds-to-limit-electricity-tariff-hike/
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-07-01'
+- case_id: kenya-epra-power-dec-2026
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-11'
+  country: Kenya
+  language: English
+  firm_or_place: EPRA (electricity pass-through charges)
+  change: 'December pass-through KSh 4.3971 per kWh (fuel KSh 3.51 plus forex KSh 0.8871), base tariff unchanged'
+  context: 'Monthly surcharges move a bill whose base price is fixed; forex losses mostly from independent power producers'
+  source: https://kenyans.co.ke/news/130271-epra-announces-ksh439-additional-charge-unit-electricity-december
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+- case_id: vi-time-window-data-2026
+  mechanism_codes: [bundling, mental-accounting]
+  date: '2026-12-15'
+  country: India
+  language: English
+  firm_or_place: Vodafone Idea (Vi)
+  change: 'Add-on packs sell unlimited data by time window: Rs 97 for Saturdays and Sundays over 28 days, Rs 52 for one weekend (7-day validity), Rs 51 for midnight to 6 am daily over 28 days; all need an active base plan'
+  context: 'Four Rs 52 weekends cost more than one Rs 97 pack, so the monthly pack carries a built-in volume discount; not available on Non-Stop Hero plans'
+  source: https://www.thehindubusinessline.com/info-tech/vi-launches-weekend-data-add-on-packs/article71817022.ece
+  related_source: https://www.myvi.in/help-support/faqs/vi-unlimited-weekend-data-faqs
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices and conditions confirmed in Digit, Beebom and Vi''s FAQ.'
+  last_checked: '2026-12-17'
+  follow_up_date: null
+- case_id: astana-bus-fare-2026
+  mechanism_codes: [price-change-communication]
+  date: '2026-12-15'
+  country: Kazakhstan
+  language: Russian
+  firm_or_place: Astana city akimat (city buses)
+  change: 'Planned rise of the cashless single fare from 110 to 150 tenge (+36.4%), first set for Dec 1 and then Dec 15, postponed again; 110 tenge still applies'
+  context: 'The akimat tied the delay to forming the new city maslikhat and says it still plans the rise; the 110-tenge fare dates from Aug 1, 2024 (up from 90)'
+  source: https://informburo.kz/novosti/proezd-v-avtobusax-astany-ne-podorozal-15-dekabria-v-cem-pricina
+  related_source: https://bizmedia.kz/2026-12-15-v-astane-vnov-otlozhili-povyshenie-stoimosti-proezda-v-avtobusah/
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Meta AI cited an English summary (infohub.kz); confirmed in Russian-language Informburo, Bizmedia and Nur.kz. Meta AI''s "once in 12 years" is not consistent with the Aug 2024 rise from 90 tenge reported by Informburo.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
 - case_id: singapore-fare-review-2026
   mechanism_codes: [reference-price, price-change-communication]
   date: '2026-09-30'
@@ -624,8 +682,10 @@
   source: https://www.shoprime.com.br/black-friday/indice-de-precos
   digest: '2026-11-17'
   agent: meta
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no follow-up from Shoprime found. Procon-SP''s 2026 Black Friday report says 69.85% of buyers felt deceived, half citing inflated before prices; Procon Fortaleza logged swings of up to 1,245% before the event (context, not this index).'
+  follow_up_source: https://www.procon.sp.gov.br/wp-content/uploads/2026/11/Relatorio-Black-Friday-2026-div.pdf
 - case_id: nepra-fuel-adjustment-2026
   date: '2026-11-07'
   country: Pakistan
@@ -636,8 +696,10 @@
   source: https://customstoday.media/nepra-hikes-electricity-tariff-by-rs2-37-for-november-bills/
   digest: '2026-11-17'
   agent: meta
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: new charges. NEPRA approved a forward-looking fuel charge of Rs2.86 a unit for December 2026 to February 2027 bills (Power Division asked Rs3.04) and, on Dec 6, a quarterly adjustment of Rs1.19 a unit for the same months; reports put the two together at about Rs4.06 a unit before taxes, K-Electric included. Some reports date the Rs2.86 differently, so the official notification should be checked.'
+  follow_up_source: https://www.techjuice.pk/nepra-approves-rs2-86-per-unit-fuel-charge-for-three-months/
 - case_id: laugfs-lpg-2026
   date: '2026-11-13'
   country: Sri Lanka
@@ -648,8 +710,10 @@
   source: https://www.newswire.lk/2026/11/14/laugfs-gas-ceo-apologises-for-shortage-defends-rs-1775-price-hike/
   digest: '2026-11-17'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: rise partly rolled back on Nov 17 (Rs 6,740 to Rs 5,995 for 12.5 kg); see the explanations and backlash entries.'
+  follow_up_source: https://adaderana.lk/news/251850
 - case_id: microsoft-2027-prices
   date: '2026-11-15'
   country: India (also New Zealand, China, Australia, Norway)
@@ -675,8 +739,9 @@
   digest: '2026-11-16'
   agent: meta
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no December update found; the National Competition Commission said it would keep monitoring the 32% cap.'
 - case_id: airtel-299-2026
   date: '2026-11-11'
   country: India
@@ -689,8 +754,9 @@
   digest: '2026-11-16'
   agent: meta
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no change found; no December tariff rise announced.'
 - case_id: diwali-smartphones-2026
   date: '2026-11-12'
   country: India

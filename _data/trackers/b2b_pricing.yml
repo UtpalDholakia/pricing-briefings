@@ -2,6 +2,29 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: avatier-credits-2026
+  related_case_id: null
+  mechanism_codes: [mental-accounting, usage-anxiety]
+  date: '2026-12-07'
+  firm: Avatier
+  product: Identity management suite (password management, single sign-on, lifecycle, access governance)
+  change: 'Between PricingSaaS captures of Nov 30 and Dec 7, 2026, per-user module fees (password management $1.50, single sign-on $2.00, lifecycle $5.00, access governance $3.00 per user per month) were replaced by credit plans with unlimited users: Free, Pro ($99), Business ($999) and Enterprise; monthly credit packs (Pro 400 credits for $100), unused credits roll over, two months free on annual billing'
+  old_price: '$1.50 to $5.00 per user per month, by module'
+  new_price: '$99 (Pro) or $999 (Business) a month in credits, unlimited users'
+  effective: null
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Not comparable: the old price scales with users and modules, the new one with credit consumption, whose per-action rates were not seen'
+  source: https://pricingsaas.com/companies/avatier/diffs/2026W50
+  related_source: https://www.avatier.com/products/identity-container/pricing/
+  digest: '2026-12-17'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. No Avatier announcement found; Avatier''s indexed pricing page (undated) still shows the per-user rates, and a Nov 2025 Avatier blog post defended per-user licensing for predictability.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
 - case_id: microsoft-onprem-volume-levels-2027
   related_case_id: microsoft-365-e5-net-discounts-2026
   mechanism_codes: [reference-price, price-change-communication]
@@ -1271,8 +1294,10 @@
   digest: '2026-11-17'
   agent: meta
   verification_note: 'From Meta AI''s 2026-11-17 briefing; CTOL cites Salesforce''s pricing page and billing guide. Salesforce''s page not opened by Claude (direct fetch blocked on 2026-11-17).'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no price change; $50 seat and Flex Credit rate unchanged on the search-indexed pricing page; Coworker seats bundled unmetered with Agentforce 1 and Agentforce for Sales, Service and Industries licences.'
+  follow_up_source: https://www.salesforce.com/agentforce/pricing/
 - case_id: microsoft-power-apps-2027
   related_case_id: microsoft-2027-prices
   date: '2026-09-09'

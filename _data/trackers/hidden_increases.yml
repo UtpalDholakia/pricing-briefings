@@ -771,8 +771,10 @@
   source: https://www.shoprime.com.br/black-friday/indice-de-precos
   digest: '2026-11-17'
   agent: meta
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no follow-up from Shoprime found. Procon-SP''s 2026 Black Friday report says 69.85% of buyers felt deceived, half citing inflated before prices; Procon Fortaleza logged swings of up to 1,245% before the event (context, not this index).'
+  follow_up_source: https://www.procon.sp.gov.br/wp-content/uploads/2026/11/Relatorio-Black-Friday-2026-div.pdf
 - case_id: airtel-299-2026
   date: '2026-11-11'
   kind: Shrinkflation
@@ -787,8 +789,9 @@
   digest: '2026-11-16'
   agent: meta
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no change found; the Rs 299 plan is still reported with 1 GB a day for 28 days; no December tariff rise announced (analysts still expect 10-15% later).'
 - case_id: mtg-nauctis-collector-booster-2026
   date: '2026-11-15'
   kind: Shrinkflation

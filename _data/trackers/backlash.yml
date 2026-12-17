@@ -1,5 +1,28 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: laugfs-lpg-2026
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-11-13'
+  firm: LAUGFS Gas PLC (Sri Lanka)
+  change: '12.5 kg domestic LPG cylinder Rs 4,965 to Rs 6,740 from midnight Nov 13 (5 kg Rs 1,988 to Rs 2,720), during a weeks-long shortage'
+  price_before: 4965
+  price_after: 6740
+  currency: LKR
+  price_basis: 'retail price, one 12.5 kg domestic cylinder refill'
+  framing: 'CEO apologised for the shortage but called the new price a break-even price, citing world LPG prices, freight, insurance, the exchange rate and taxes'
+  backlash: 'Consumer Affairs Authority summoned officials; criticism in Parliament; the Trade Minister intervened'
+  reversed: Partial
+  reversal_note: 'On Nov 17 LAUGFS cut the 12.5 kg price by Rs 745 to Rs 5,995, leaving it 20.7% above the old price. A Dec 6 report mentions a further slight cut (figure not seen). The authority said it lacked power to set domestic gas prices'
+  days_to_reversal: 4
+  outcome_date: '2026-11-17'
+  magnitude_pct: 35.8
+  source: https://www.newsfirst.lk/2026/11/16/why-did-laugfs-raise-prices-full-story-behind-sri-lanka-s-lpg-battle
+  related_source: https://adaderana.lk/news/251850
+  digest: '2026-12-17'
+  agent: claude
+  verification_note: 'Filed from the follow-up check of laugfs-lpg-2026. Direct page fetches were blocked in this run (session network); read from search-indexed text of NewsFirst, Ada Derana, The Morning and the Sunday Observer. The Rs 745 cut and Rs 5,995 price are stated in NewsFirst''s account.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
 - case_id: lightfield-credits-reversal-2026
   mechanism_codes: [usage-anxiety, price-change-communication]
   date: '2026-08'

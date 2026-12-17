@@ -528,57 +528,6 @@
     new_status: Testing
     reason: Seeded from the 48-candidate list under Spec F.
     source: null
-- hypothesis_id: one-tap-approval-dulls-pain
-  hypothesis: Approving an agent's purchase with one biometric tap reduces the pain of paying relative to manual checkout.
-  predicts: Spending is higher and post-purchase regret no lower with one-tap approval than with manual checkout of the same purchase.
-  test: One-tap versus manual checkout for the same purchase, holding offers and budgets constant; measure felt payment pain and actual spending separately, since higher spending alone could come from reduced friction.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Google-world and Asia
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-02'
-  hunt_count: 2
-  hunts:
-  - date: '2026-11-18'
-    agent: meta
-    outcome: miss
-    note: 'Searched one-tap and biometric checkout against pain-of-paying research; found only vendor and practitioner claims that faster checkout raises conversion, no experiment comparing one-tap with manual checkout on felt payment pain or spending with offers held constant. Next hunt after 2026-12-02.'
-  - date: '2026-12-02'
-    agent: chatgpt
-    outcome: miss
-    note: Searched biometric and passkey versus manual checkout experiments measuring payment pain and spending at matched offers; found vendor checkout evidence and mobile-versus-cash studies, not the required comparison. Next hunt after 2026-12-16.
-  evidence_for:
-  - kind: evidence
-    ref: contactless-pain-of-paying-dnb-2024
-    note: Contactless and mobile payments hurt less and restrain spending least (N=2,497, vignettes).
-  - kind: evidence
-    ref: mobile-payment-pleasure-eeg-2022
-    note: Mobile payment reduced the neural pain signal and raised purchase likelihood (small lab samples).
-  - kind: evidence
-    ref: mobile-vs-card-convenience-wtp-2020
-    note: 'Mobile beat card on WTP through convenience, with similar pain: frictionless gains may not run through pain.'
-  - kind: evidence
-    ref: cashless-effect-meta-analysis-2024
-    note: 'Bound: the cashless spending effect is small and shrinking; payment features did not moderate it.'
-  - kind: evidence
-    ref: prelec-simester-credit-card-wtp-2001
-    note: 'Real auction: card payers bid about twice cash payers (second-hand figure). Card vs cash, not biometric vs manual.'
-  - kind: evidence
-    ref: unal-park-one-click-buying-2023
-    note: 'Boundary: one-click adopters raised spending 28.5% and purchase frequency 43% (self-selected, one retailer). Purchases, not pain of paying; not biometric agent approval.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - one-tap-pain-of-paying-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
 - hypothesis_id: renewal-into-choice-beats-auto-renew
   hypothesis: Making members actively choose a tier at renewal, instead of auto-renewing them, raises trust and does not lose more members than it keeps.
   predicts: Landmark's renewal rate after the switch is no lower than its auto-renewal baseline, with fewer complaints.
@@ -612,47 +561,6 @@
   - kind: evidence
     ref: ofcom-mobile-end-of-contract-notifications-2024
     note: 'UK mobile: end-of-contract notices had small, mixed effects, slightly negative for switching; best-tariff notices +2 points re-contracting. Weak.'
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: renewal-uplifts-destroy-value
-  hypothesis: Enterprise renewal uplifts large enough to make a major customer sue and migrate destroy more revenue than the uplift adds.
-  predicts: For the affected accounts, revenue lost to exits exceeds revenue gained from the uplift on retained accounts.
-  test: The outcome of Tesco v Broadcom (UK High Court; trial not before November 2027) or another disclosure with cohort data; AT&T's suit settled in November 2024 with undisclosed terms, so it cannot test this. For the same cohort and horizon, compare incremental renewal revenue from retained accounts with revenue lost to exits (contribution after costs, not total retained revenue). The counter-prediction (shedding-customers-can-pay) is checked in the same hunt. A lawsuit or one departure does not settle the net effect.
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  last_hunted: '2026-12-03'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-19'
-    agent: claude
-    outcome: miss
-    note: 'Searched Broadcom/VMware churn, migration and cohort revenue for 2026; found survey claims (86% shrinking footprint, Gartner migration forecast) and a June 2026 ChannelInsider view that Broadcom still retains many customers, but no cohort accounting of uplift revenue vs revenue lost to exits; Tesco v Broadcom not before Nov 2027. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: claude
-    outcome: miss
-    note: 'Searched Broadcom/VMware and ServiceNow renewal outcomes for late 2026 (churn, migration, cohort revenue); found repeats of survey intent figures (52% considering leaving), ChannelInsider''s view that retention is holding, and Redress''s ServiceNow 8-12% unit-price analysis (already filed as servicenow-renewals-2026); no cohort accounting of uplift revenue against revenue lost to exits. Broadcom''s Q4 FY2026 results are due mid-December. Next hunt after 2026-12-17.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'Tesco v Broadcom: no new filings since June 2026; trial not before Nov 2027. No outcome data.'
-  evidence_for:
-  - kind: evidence
-    ref: att-broadcom-vmware-settlement-2024
-    note: 'Magnitude only: AT&T alleged a 1,050% rise and planned to migrate; settled with terms undisclosed.'
-  evidence_against:
-  - kind: evidence
-    ref: broadcom-vmware-pays-off-customers-leave-2025
-    note: 'Short run favours the counter-prediction: segment revenue up while customers plan exits; no cohort accounting.'
   related_claim: null
   related_questions: []
   created: '2026-11-17'
@@ -727,48 +635,6 @@
     new_status: Testing
     reason: 'Moved from the claims list at seeding (Spec F re-judgment): both pointers are off target (chatgpt-wallet-2026 is agent checkout, jpmorgan-agent-cards-2026 is a bank blocking agents'' card use); neither involves cancelling. Lead: the Substack idea agents-cancel-subscriptions.'
     source: null
-- hypothesis_id: low-margin-sellers-opt-out
-  hypothesis: Sellers with near-zero unit margins rationally opt out of platform sale events rather than discounting at a loss.
-  predicts: Opt-out rates from a platform sale event are higher among low-margin resellers than among high-margin makers.
-  test: Opt-out rates and margins for sellers within the same category and sale event, accounting for platform-subsidised discounts and incentives; resellers versus makers alone confounds margin with business model.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Small business and creator economy
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-02'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-19'
-    agent: meta
-    outcome: hit
-    note: 'Reported as a hit by Meta AI: Xero Australian small-business survey (Nov 2026) and a MoneySuperMarket UK poll. Claude review: neither measures margins, so this is Context, not a direct test; filed as xero-black-friday-credit-2026; the MoneySuperMarket 2026 figures could not be confirmed. No graduation.'
-  - date: '2026-11-21'
-    agent: meta
-    outcome: hit
-    note: 'Reported as a hit by Meta AI: Xero New Zealand survey (Nov 19; 517 firms) and MoneySuperMarket UK figures. Claude review: Xero NZ confirmed and filed as xero-nz-black-friday-credit-2026 (Context: firm size, not margin); the MoneySuperMarket 35% figure still not confirmed. No graduation.'
-  - date: '2026-12-02'
-    agent: meta
-    outcome: hit
-    note: 'Reported as a hit by Meta AI: MoneySuperMarket (via Binq) says 35% of UK small businesses sat out Black Friday 2026, up from 22%, and a GentooAI scan of 1,489 small Shopify stores found 56% with no seasonal offer against 38% of well-known indie brands. Claude review: neither measures margins, so this is Context at most, not a direct test; figures not independently confirmed, so no evidence entry filed. No graduation. Next hunt after 2026-12-16 (12.12 results).'
-  evidence_for:
-  - kind: evidence
-    ref: xero-black-friday-credit-2026
-    note: 'Context: 500 Australian small firms; 55% of past participants funded Black Friday with credit; micro firms least likely to hit needed sales (per Meta AI). No margin measure, so not a direct test of the prediction.'
-  - kind: evidence
-    ref: xero-nz-black-friday-credit-2026
-    note: 'Context: 517 New Zealand small firms; 31% sit out, 44% of sole traders; about half of past participants used credit. Firm size, not margin, so not a direct test.'
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Moved from the claims list at seeding (Spec F re-judgment): its tracker pointer (crochet-seller-reversal-2026) is a price reversal, not an opt-out, and the remaining pointers are single consumer-voice posts (briefings 2026-11-17-meta and 2026-11-16-meta), which are leads, not evidence.'
-    source: null
 - hypothesis_id: solar-grid-cost-shift
   hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
   predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
@@ -814,52 +680,6 @@
     old_status: null
     new_status: Testing
     reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
-    source: null
-- hypothesis_id: metering-beats-seats-ai
-  hypothesis: Usage or credit metering beats seat pricing for AI products once agents do the work, because seats no longer measure use.
-  predicts: For AI products where agents do the work, metered pricing yields higher net revenue retention or buyer satisfaction than seat pricing for matched products.
-  test: Vendor disclosures (earnings calls, filings) or buyer surveys comparing metered and seat pricing for matched AI products, after agent usage becomes material. Vendor adoption of metering is not evidence that it works better.
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Primary documents instead of news
-  last_hunted: '2026-12-03'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-19'
-    agent: claude
-    outcome: miss
-    note: 'Searched earnings disclosures and buyer surveys comparing metered and seat pricing for matched AI products; found only benchmark write-ups repeating the Benchmarkit usage-vs-seat NRR gap (108% vs 95-98%, already filed) and noting median GRR fell from 88% to 84%; no matched AI-product comparison after agent use. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: claude
-    outcome: miss
-    note: 'Searched buyer surveys and vendor disclosures comparing metered and seat pricing for matched AI products after agent use; found only restatements of the Aleph x Benchmarkit NRR gap (108% vs 98%) and an m3ter variant (108% vs 95%), both correlational and not AI-specific, plus ICONIQ adoption shares. No matched comparison. Next hunt after 2026-12-17.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'Reported by Meta AI as a hit: Atlassian''s Rovo pay-as-you-go billing took effect Dec 3, meter on by default. Logged as a miss: the test says vendor adoption of metering is not evidence that it works better, and no retention or satisfaction comparison was reported. The case is filed as atlassian-usage-billing-2026.'
-  evidence_for:
-  - kind: evidence
-    ref: benchmarkit-usage-nrr-108-vs-seat-98-2026
-    note: 'Correlational and second-hand: usage-priced firms report NRR 108% vs 98% for seat-priced; another dataset disagrees.'
-  evidence_against:
-  - kind: evidence
-    ref: bain-per-seat-pricing-not-dead-2025
-    note: 'Bound: none of 30+ established vendors had fully moved to usage or outcome pricing; most layered a meter on seats.'
-  - kind: evidence
-    ref: lambrecht-skiera-tariff-choice-biases-2006
-    note: 'Consumer internet: flat-rate bias common and not churn-raising; wrongly chosen pay-per-use raised churn. Old consumer setting, not AI seats.'
-  related_claim: null
-  related_questions: []
-  from_claim: metering-beats-seats-for-ai
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
     source: null
 - hypothesis_id: feature-withdrawal-louder-than-price-rise
   hypothesis: Removing a free feature raises the effective price more visibly than a list-price rise of the same size, because buyers code the lost feature as a loss of something they own.
@@ -1021,6 +841,202 @@
     old_status: null
     new_status: Testing
     reason: 'Created from claim tariff-refund-entitlement, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): tariff-refunds-2026.'
+    source: null
+- hypothesis_id: one-tap-approval-dulls-pain
+  hypothesis: Approving an agent's purchase with one biometric tap reduces the pain of paying relative to manual checkout.
+  predicts: Spending is higher and post-purchase regret no lower with one-tap approval than with manual checkout of the same purchase.
+  test: One-tap versus manual checkout for the same purchase, holding offers and budgets constant; measure felt payment pain and actual spending separately, since higher spending alone could come from reduced friction.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Google-world and Asia
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-16'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-18'
+    agent: meta
+    outcome: miss
+    note: 'Searched one-tap and biometric checkout against pain-of-paying research; found only vendor and practitioner claims that faster checkout raises conversion, no experiment comparing one-tap with manual checkout on felt payment pain or spending with offers held constant. Next hunt after 2026-12-02.'
+  - date: '2026-12-02'
+    agent: chatgpt
+    outcome: miss
+    note: Searched biometric and passkey versus manual checkout experiments measuring payment pain and spending at matched offers; found vendor checkout evidence and mobile-versus-cash studies, not the required comparison. Next hunt after 2026-12-16.
+  - date: '2026-12-16'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched biometric versus manual checkout comparisons; PayNow measures completion, not pain or regret; a UPI manuscript describes planned methods with no results. Next hunt after 2026-12-30.'
+  evidence_for:
+  - kind: evidence
+    ref: contactless-pain-of-paying-dnb-2024
+    note: Contactless and mobile payments hurt less and restrain spending least (N=2,497, vignettes).
+  - kind: evidence
+    ref: mobile-payment-pleasure-eeg-2022
+    note: Mobile payment reduced the neural pain signal and raised purchase likelihood (small lab samples).
+  - kind: evidence
+    ref: mobile-vs-card-convenience-wtp-2020
+    note: 'Mobile beat card on WTP through convenience, with similar pain: frictionless gains may not run through pain.'
+  - kind: evidence
+    ref: cashless-effect-meta-analysis-2024
+    note: 'Bound: the cashless spending effect is small and shrinking; payment features did not moderate it.'
+  - kind: evidence
+    ref: prelec-simester-credit-card-wtp-2001
+    note: 'Real auction: card payers bid about twice cash payers (second-hand figure). Card vs cash, not biometric vs manual.'
+  - kind: evidence
+    ref: unal-park-one-click-buying-2023
+    note: 'Boundary: one-click adopters raised spending 28.5% and purchase frequency 43% (self-selected, one retailer). Purchases, not pain of paying; not biometric agent approval.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - one-tap-pain-of-paying-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: low-margin-sellers-opt-out
+  hypothesis: Sellers with near-zero unit margins rationally opt out of platform sale events rather than discounting at a loss.
+  predicts: Opt-out rates from a platform sale event are higher among low-margin resellers than among high-margin makers.
+  test: Opt-out rates and margins for sellers within the same category and sale event, accounting for platform-subsidised discounts and incentives; resellers versus makers alone confounds margin with business model.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-16'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: meta
+    outcome: hit
+    note: 'Reported as a hit by Meta AI: Xero Australian small-business survey (Nov 2026) and a MoneySuperMarket UK poll. Claude review: neither measures margins, so this is Context, not a direct test; filed as xero-black-friday-credit-2026; the MoneySuperMarket 2026 figures could not be confirmed. No graduation.'
+  - date: '2026-11-21'
+    agent: meta
+    outcome: hit
+    note: 'Reported as a hit by Meta AI: Xero New Zealand survey (Nov 19; 517 firms) and MoneySuperMarket UK figures. Claude review: Xero NZ confirmed and filed as xero-nz-black-friday-credit-2026 (Context: firm size, not margin); the MoneySuperMarket 35% figure still not confirmed. No graduation.'
+  - date: '2026-12-02'
+    agent: meta
+    outcome: hit
+    note: 'Reported as a hit by Meta AI: MoneySuperMarket (via Binq) says 35% of UK small businesses sat out Black Friday 2026, up from 22%, and a GentooAI scan of 1,489 small Shopify stores found 56% with no seasonal offer against 38% of well-known indie brands. Claude review: neither measures margins, so this is Context at most, not a direct test; figures not independently confirmed, so no evidence entry filed. No graduation. Next hunt after 2026-12-16 (12.12 results).'
+  - date: '2026-12-16'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched 12.12 participation and margin comparisons; an SCMP case lacked category-matched opt-out rates by margin. Next hunt after 2026-12-30.'
+  evidence_for:
+  - kind: evidence
+    ref: xero-black-friday-credit-2026
+    note: 'Context: 500 Australian small firms; 55% of past participants funded Black Friday with credit; micro firms least likely to hit needed sales (per Meta AI). No margin measure, so not a direct test of the prediction.'
+  - kind: evidence
+    ref: xero-nz-black-friday-credit-2026
+    note: 'Context: 517 New Zealand small firms; 31% sit out, 44% of sole traders; about half of past participants used credit. Firm size, not margin, so not a direct test.'
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Moved from the claims list at seeding (Spec F re-judgment): its tracker pointer (crochet-seller-reversal-2026) is a price reversal, not an opt-out, and the remaining pointers are single consumer-voice posts (briefings 2026-11-17-meta and 2026-11-16-meta), which are leads, not evidence.'
+    source: null
+- hypothesis_id: renewal-uplifts-destroy-value
+  hypothesis: Enterprise renewal uplifts large enough to make a major customer sue and migrate destroy more revenue than the uplift adds.
+  predicts: For the affected accounts, revenue lost to exits exceeds revenue gained from the uplift on retained accounts.
+  test: The outcome of Tesco v Broadcom (UK High Court; trial not before November 2027) or another disclosure with cohort data; AT&T's suit settled in November 2024 with undisclosed terms, so it cannot test this. For the same cohort and horizon, compare incremental renewal revenue from retained accounts with revenue lost to exits (contribution after costs, not total retained revenue). The counter-prediction (shedding-customers-can-pay) is checked in the same hunt. A lawsuit or one departure does not settle the net effect.
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  last_hunted: '2026-12-17'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched Broadcom/VMware churn, migration and cohort revenue for 2026; found survey claims (86% shrinking footprint, Gartner migration forecast) and a June 2026 ChannelInsider view that Broadcom still retains many customers, but no cohort accounting of uplift revenue vs revenue lost to exits; Tesco v Broadcom not before Nov 2027. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: claude
+    outcome: miss
+    note: 'Searched Broadcom/VMware and ServiceNow renewal outcomes for late 2026 (churn, migration, cohort revenue); found repeats of survey intent figures (52% considering leaving), ChannelInsider''s view that retention is holding, and Redress''s ServiceNow 8-12% unit-price analysis (already filed as servicenow-renewals-2026); no cohort accounting of uplift revenue against revenue lost to exits. Broadcom''s Q4 FY2026 results are due mid-December. Next hunt after 2026-12-17.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'Tesco v Broadcom: no new filings since June 2026; trial not before Nov 2027. No outcome data.'
+  - date: '2026-12-17'
+    agent: claude
+    outcome: miss
+    note: 'Searched Broadcom''s Q4 FY2026 results (quarter to Nov 1) for VMware cohort data: infrastructure software revenue +28% to $8.9bn, 94% gross margin, ARR up double digits, guidance +27%, but no customer counts, churn or cohort split of uplift revenue against revenue lost to exits. Short-run aggregate again favours the counter-prediction without testing it. Next hunt after 2026-12-31.'
+  evidence_for:
+  - kind: evidence
+    ref: att-broadcom-vmware-settlement-2024
+    note: 'Magnitude only: AT&T alleged a 1,050% rise and planned to migrate; settled with terms undisclosed.'
+  evidence_against:
+  - kind: evidence
+    ref: broadcom-vmware-pays-off-customers-leave-2025
+    note: 'Short run favours the counter-prediction: segment revenue up while customers plan exits; no cohort accounting.'
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: metering-beats-seats-ai
+  hypothesis: Usage or credit metering beats seat pricing for AI products once agents do the work, because seats no longer measure use.
+  predicts: For AI products where agents do the work, metered pricing yields higher net revenue retention or buyer satisfaction than seat pricing for matched products.
+  test: Vendor disclosures (earnings calls, filings) or buyer surveys comparing metered and seat pricing for matched AI products, after agent usage becomes material. Vendor adoption of metering is not evidence that it works better.
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: '2026-12-17'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched earnings disclosures and buyer surveys comparing metered and seat pricing for matched AI products; found only benchmark write-ups repeating the Benchmarkit usage-vs-seat NRR gap (108% vs 95-98%, already filed) and noting median GRR fell from 88% to 84%; no matched AI-product comparison after agent use. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: claude
+    outcome: miss
+    note: 'Searched buyer surveys and vendor disclosures comparing metered and seat pricing for matched AI products after agent use; found only restatements of the Aleph x Benchmarkit NRR gap (108% vs 98%) and an m3ter variant (108% vs 95%), both correlational and not AI-specific, plus ICONIQ adoption shares. No matched comparison. Next hunt after 2026-12-17.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'Reported by Meta AI as a hit: Atlassian''s Rovo pay-as-you-go billing took effect Dec 3, meter on by default. Logged as a miss: the test says vendor adoption of metering is not evidence that it works better, and no retention or satisfaction comparison was reported. The case is filed as atlassian-usage-billing-2026.'
+  - date: '2026-12-17'
+    agent: claude
+    outcome: miss
+    note: 'Searched December 2026 buyer surveys and vendor disclosures comparing metered and seat pricing for matched AI products; found only restatements of the Benchmarkit NRR gap (108% vs 95% or 98%, sources disagree), a ChartMogul figure of 40% median GRR for AI-native firms, and new seat-to-credit switches (avatier-credits-2026) that show adoption, not results. Next hunt after 2026-12-31.'
+  evidence_for:
+  - kind: evidence
+    ref: benchmarkit-usage-nrr-108-vs-seat-98-2026
+    note: 'Correlational and second-hand: usage-priced firms report NRR 108% vs 98% for seat-priced; another dataset disagrees.'
+  evidence_against:
+  - kind: evidence
+    ref: bain-per-seat-pricing-not-dead-2025
+    note: 'Bound: none of 30+ established vendors had fully moved to usage or outcome pricing; most layered a meter on seats.'
+  - kind: evidence
+    ref: lambrecht-skiera-tariff-choice-biases-2006
+    note: 'Consumer internet: flat-rate bias common and not churn-raising; wrongly chosen pay-per-use raised churn. Old consumer setting, not AI seats.'
+  related_claim: null
+  related_questions: []
+  from_claim: metering-beats-seats-for-ai
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
     source: null
 - hypothesis_id: max-price-cap-anchors-dynamic-tickets
   hypothesis: 'A mandated display of the maximum price a dynamically priced ticket can reach acts as an anchor, so buyers who see it pay more on average than buyers who do not, even though it protects them from the highest prices.'

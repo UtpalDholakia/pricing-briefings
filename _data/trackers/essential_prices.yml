@@ -1,5 +1,104 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: namibia-bulk-tariff-2026
+  mechanism_codes: [dual-entitlement]
+  date: '2026-12-15'
+  sector: Energy
+  firm_or_place: Electricity Control Board and NamPower (Namibia, bulk tariff 2026/27)
+  change: 'NamPower asked for 8.4% (its filing said 30.4% would be cost-reflective); the ECB approved 4.8%; N$90 million from the LRMC Fund (N$50m) and National Energy Fund (N$40m) brought the bulk increase to 3.7% from Aug 1, 2026. Use of the funds disclosed Dec 15'
+  magnitude_pct: 3.7
+  magnitude_note: bulk tariff increase as stated; consumer tariffs set later by distributors
+  who_pays: 'Distributors and, through them, end users; social-tariff pensioners and low-income households exempt'
+  explanation: 'Regulator moderated the request; government funds covered the gap to 3.7%'
+  reaction: null
+  outcome: Mitigated
+  outcome_note: 'Multi-year determinations from Jul 1, 2027'
+  source: https://thebrief.com.na/2026/12/ecb-taps-n90-million-from-energy-funds-to-limit-electricity-tariff-hike/
+  related_source: https://www.we.com.na/mw-main/government-cushions-bulk-electricity-increase-NMH013941-3015-17244
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in The Namibian, New Era and Windhoek Express; some reports attribute the 3.7% to the ECB, others the cut from 4.8% to the government.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-07-01'
+- case_id: kenya-epra-power-dec-2026
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-11'
+  sector: Energy
+  firm_or_place: Kenya (EPRA monthly electricity pass-through charges)
+  change: 'Gazette notices of Dec 11: fuel energy cost charge KSh 3.51 per kWh plus forex adjustment KSh 0.8871, total KSh 4.3971 per kWh on December readings; base tariff unchanged'
+  magnitude_pct: null
+  magnitude_note: 'November total given only as about KSh 4.56, so no percentage computed'
+  who_pays: All Kenya Power customers
+  explanation: 'Thermal fuel costs and forex losses, mostly from independent power producers, passed through monthly'
+  reaction: null
+  outcome: Ongoing
+  source: https://kenyans.co.ke/news/130271-epra-announces-ksh439-additional-charge-unit-electricity-december
+  related_source: https://ficanews.com/a/kenya-adds-ksh-4-3971-a-unit-to-december-electricity-bills
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Components confirmed in Kenyans.co.ke and The Kenya Times. The KSh 1.008bn forex loss figure was not confirmed.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+- case_id: korea-intl-tuition-2026
+  mechanism_codes: [dual-entitlement, personalization-fairness]
+  date: '2026-12-10'
+  sector: Tuition
+  firm_or_place: Korean private universities (Ewha, Korea University, Yonsei), international students
+  change: 'International-student tuition rising faster than domestic: Ewha +8% (2024), +7% (2025), +7% (2026) against domestic frozen then +3.17% and +2.957%; Korea University +5.5/+9/+9% against 0/+5/+2.9%; Yonsei +6% against +2.6% for 2026 (per Meta AI from JoongAng Daily)'
+  magnitude_pct: null
+  magnitude_note: 'Several schools and years; see change'
+  who_pays: International students, who fall outside the legal cap on domestic tuition rises
+  explanation: 'The Education Ministry abolished the cap on international tuition; domestic tuition was frozen for years'
+  reaction: 'Protests at Ewha joined by SNU and Yonsei students; complaints about scholarship access'
+  outcome: Ongoing
+  source: https://www.koreajoongangdaily.com/korea/international-students-protest-steep-tuition-hikes-at-korean-universities/13023639
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The JoongAng Daily report on the protests is confirmed; the year-by-year percentages are Meta AI''s reading and were not seen in the indexed text.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-02-15'
+- case_id: addis-rent-cap-2026
+  mechanism_codes: [reference-price]
+  date: '2026-07-08'
+  sector: Housing
+  firm_or_place: Addis Ababa city administration (private residential rents)
+  change: 'Annual rent rises on renewed leases capped at 11.5% for 2026/27 (registration from Jul 8, 2026), based on a city study assuming inflation below 10%'
+  magnitude_pct: null
+  magnitude_note: 'A cap, not a realised rise; one report gives 11.25%'
+  who_pays: Tenants on renewed private leases; landlords say the 2025 baseline disadvantages them
+  explanation: 'Study estimated natural rent growth of about 11.24% if inflation stayed under 10%; headline inflation was 14.9% in September 2026'
+  reaction: 'Commentators say the cap cannot fix supply; landlord objections'
+  outcome: Ongoing
+  source: https://addisfortune.news/addis-abeba-caps-annual-rent-increases-at-11-5pc
+  related_source: https://shega.co/news/the-11-5-percent-question-a-rent-ceiling-calibrated-to-an-inflation-rate-addis-ababa-no-longer-has
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Cap and study assumption confirmed in Addis Fortune and Shega; Meta AI''s 15.2% housing-inflation and 36.5% rent-share figures were not confirmed.'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+- case_id: fairtrade-coffee-floor-2026
+  mechanism_codes: [reference-price]
+  date: '2026-12-01'
+  sector: Food
+  firm_or_place: Fairtrade International (coffee minimum prices)
+  change: 'Minimum price for washed Arabica $1.80 to $2.00 a pound from Dec 1, 2026; natural Robusta $1.20 to $1.30, washed Robusta to $1.35, natural Arabica to $1.95; Premium (20 cents) and organic differential (40 cents) unchanged'
+  price_before: 1.80
+  price_after: 2.00
+  currency: USD
+  price_basis: 'Fairtrade minimum price, washed Arabica, per pound'
+  magnitude_pct: 11.1
+  who_pays: 'Buyers of Fairtrade coffee, only when the market falls below the floor; contracts priced before Dec 1 may keep the old floor'
+  explanation: 'Stronger safety net against rising production and climate costs'
+  reaction: null
+  outcome: Held
+  outcome_note: 'The floor does not bind while market prices stay above $2.00 a pound (Meta AI: since March 2024)'
+  source: https://www.fairtrade.net/uk-en/get-involved/resources/media-centre/fairtrade-international-secures-a-stronger-safety-net-for-coffee.html
+  related_source: https://dailycoffeenews.com/2026/08/04/fairtrade-international-raises-price-minimums-again/
+  digest: '2026-12-16'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices confirmed in Fairtrade''s announcement and FAQ (announced Jul 30, 2026; effective Dec 1). Filed here rather than in stories.yml because it is a single dated price change.'
+  last_checked: '2026-12-17'
+  follow_up_date: null
 - case_id: energisa-ac-ro-tariffs-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-12-08'
@@ -599,8 +698,10 @@
   source: https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/
   digest: '2026-11-17'
   agent: meta
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: no 2027 sign-up totals yet. Federal enrollment runs to Jan 15 (a court vacated the Dec 15 cutoff); plans picked from Dec 16 start Feb 1. KFF''s 13% average benchmark rise unchanged.'
+  follow_up_source: https://www.managedhealthcareexecutive.com/view/aca-enrollment-deadline-for-jan-1-coverage-arrives-as-premiums-rise-for-a-second-year
 - case_id: nepra-fuel-adjustment-2026
   date: '2026-11-07'
   sector: Energy
@@ -615,8 +716,10 @@
   source: https://customstoday.media/nepra-hikes-electricity-tariff-by-rs2-37-for-november-bills/
   digest: '2026-11-17'
   agent: meta
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  follow_up_note: '2026-12-17: new charges. NEPRA approved a forward-looking fuel charge of Rs2.86 a unit for December 2026 to February 2027 bills (Power Division asked Rs3.04) and, on Dec 6, a quarterly adjustment of Rs1.19 a unit for the same months; reports put the two together at about Rs4.06 a unit before taxes, K-Electric included. Some reports date the Rs2.86 differently, so the official notification should be checked.'
+  follow_up_source: https://www.techjuice.pk/nepra-approves-rs2-86-per-unit-fuel-charge-for-three-months/
 - case_id: laugfs-lpg-2026
   date: '2026-11-13'
   sector: Energy
@@ -627,12 +730,14 @@
   who_pays: Sri Lankan households on LAUGFS cooking gas (about 10% share vs Litro's 90%, per one report)
   explanation: Break-even price after world LPG, freight, insurance, exchange-rate and tax costs; apology for the shortage only
   reaction: Consumer Affairs Authority summons; criticism in Parliament
-  outcome: Ongoing
+  outcome: Partially reversed
   source: https://www.newswire.lk/2026/11/14/laugfs-gas-ceo-apologises-for-shortage-defends-rs-1775-price-hike/
   digest: '2026-11-17'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-17'
-  follow_up_date: '2026-12-17'
+  last_checked: '2026-12-17'
+  follow_up_date: '2027-01-16'
+  outcome_note: 'Partially reversed on Nov 17: after the Trade Minister intervened, LAUGFS cut the 12.5 kg price by Rs 745 to Rs 5,995, still Rs 1,030 (20.7%) above the pre-rise Rs 4,965. A Dec 6 Sunday Observer report says prices were later cut slightly again (figure not seen). The Consumer Affairs Authority said domestic LPG has had no maximum retail price since 2023, so it could not act legally'
+  follow_up_source: https://adaderana.lk/news/251850
 - case_id: japan-food-price-rises-2026
   date: '2026-11-06'
   sector: Food

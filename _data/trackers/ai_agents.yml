@@ -1,5 +1,19 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: bichler-llm-pricing-agents-2026
+  mechanism_codes: [algorithm-attribution]
+  date: '2026-12'
+  kind: Agent research
+  title: LLM pricing agents hold prices up, punish only weakly, and undercut just before a known end
+  who: Martin Bichler, Philip Hierhager, Kassian Köck and Fabian Pieroth (arXiv 2612.15329)
+  finding: 'Repeated Bertrand duopoly with homogeneous goods; firms choose among twelve pricing algorithms (four LLM deployments, eight tuned standard methods) and all Nash equilibria of the adoption game are computed. Forced price cuts from identical logged states draw a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond. Told the market rules and an announced end, agents first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every horizon from 2 to 300, where backward induction prescribes marginal-cost pricing from the start'
+  source: https://arxiv.org/abs/2612.15329
+  related_source: https://www.opentrain.ai/papers/would-firms-adopt-llm-pricing-agents-algorithm-choice-equilibria-punishment-test--arxiv-2612.15329/
+  digest: '2026-12-17'
+  agent: claude
+  verification_note: 'Unreviewed preprint, December 2026. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Read from the arXiv abstract as indexed and an aggregator listing; which algorithm profile is the equilibrium, the price levels reached and the models used were not seen.'
+  last_checked: '2026-12-17'
+  follow_up_date: null
 - case_id: reusens-agentic-demand-curves-2026
   mechanism_codes: [reference-price, algorithm-attribution]
   date: '2026-12'
