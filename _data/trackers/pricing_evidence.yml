@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: healthcare-tier-savings-display-2027
+  case_id: healthcare-tier-savings-display-2027
+  date: '2027-02'
+  mechanism: 'Salience of existing cross-tier savings; no exact registry code'
+  mechanism_codes: []
+  comparison: Greater versus lesser exposure to discount display after interface redesign
+  design: Intensity-based difference-in-differences; 3375 physicians over ten weeks
+  setting: Chinese online healthcare subscription platform
+  outcome: Subscription volume
+  result_kind: Association
+  result: 'Subscriptions increased; platform endorsement did not significantly moderate the effect'
+  boundary: Bundled redesign, not randomized isolated label; no verified effect size
+  source: https://www.sciencedirect.com/science/article/pii/S0969698926004017
+  verification_note: 'Indexed publisher preview only; full text inaccessible. Forthcoming February 2027 issue; first-online date unverified.'
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+  follow_up_date: null
+- id: coffee-flexible-linear-utility-2026
+  case_id: coffee-flexible-linear-utility-2026
+  date: '2026-12'
+  mechanism: 'Model-dependent price response; psychological process not experimentally identified'
+  mechanism_codes: []
+  comparison: Constrained Bayesian neural-network utility versus linear utility
+  design: IRI coffee purchase panel modeling and counterfactual promotion simulations
+  setting: Coffee purchases
+  outcome: Out-of-sample prediction and estimated price elasticities
+  result_kind: Model
+  result: 'Flexible model improves prediction and estimates lower own- and cross-price elasticities'
+  boundary: Model outputs, not a randomized promotion or verified realized profit gain
+  source: https://www.sciencedirect.com/science/article/abs/pii/S1755534526000394
+  verification_note: 'Publisher highlights, abstract and introduction read; full text not read. DOI 10.1016/j.jocm.2026.100633.'
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+  follow_up_date: null
 - id: paynow-deep-linking-completion-2026
   case_id: paynow-deep-linking-2026
   date: '2026-11-18'

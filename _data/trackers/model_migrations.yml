@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: apple-icloud-shared-ai-allowance
+  case_id: apple-icloud-ai-limits-2027
+  offer: Apple iCloud+ increased AI access
+  announced: '2026-12-14'
+  from_model: Standard device daily limits; prior policy not reconstructed.
+  to_model: 'Eligible plans from 200 GB unlock increased access after device limits, shared across account devices and family first come, first served.'
+  new_customers: Published policy starts with software release 27.3 in 2027; regional exclusions apply.
+  existing_customers: Same eligible-plan policy described; actual rollout unobserved.
+  first_bill_timing: Not a verified price change; first usage and billing outcomes unobserved.
+  status: Future policy published
+  next_check: '2027-01-17'
+  question: Has rollout timing or shared allowance accounting been clarified?
+  source: https://support.apple.com/en-us/127901
+  updates:
+    - date: '2026-12-17'
+      note: 'Support terms verified; policy is future-dated, not a live limit change.'
+      source: https://support.apple.com/en-us/127901
+  digest: '2026-12-17'
+  agent: chatgpt
 - id: vercel-global-config-allowance-rebalance
   case_id: vercel-global-config-allowances-2026
   offer: Vercel Global Config Hobby included allowances
