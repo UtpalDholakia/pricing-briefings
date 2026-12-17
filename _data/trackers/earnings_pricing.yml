@@ -8,6 +8,166 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: gis-fy2027-q2
+  ticker: GIS
+  company: General Mills
+  period: FY2027 Q2
+  period_end: '2026-11-29'
+  call_date: '2026-12-17'
+  case_id: null
+  price_metric_label: Organic Price/Mix
+  metric_family: price-mix
+  price_effect_pct: 1
+  volume_effect_pct: -3
+  organic_growth_pct: -2
+  metric_note: Organic price/mix combines price realization and product mix and contributed 1 percentage point to organic net sales growth; organic volume contributed negative 3 points.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management is considering price-pack architecture, mix, trade optimization and selective list-price increases, with greater effects expected in FY2028 than FY2027.
+  explanation_category: Cost
+  explanation: Management cited elevated input costs when discussing possible future pricing and revenue-management actions.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said price/mix generally affects volume and that the impact varies across brands and products; it did not quantify a price-driven volume loss for the quarter.
+  promo_signal: not-discussed
+  hidden_signals:
+    - pack-price-architecture
+  pricing_questions: 3
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Reports-Fiscal-2027-Second-quarter-Results-and-Reaffirms-Full-year-Outlook/default.aspx
+    - type: prepared-remarks
+      url: https://s29.q4cdn.com/993087495/files/content_files/General-Mills-F27-Q2-Earnings-Transcript.pdf
+    - type: transcript
+      url: https://stockanalysis.com/stocks/gis/transcripts/758923-q2-2027-q-a/
+  verification_note: Management described future list-price increases as under consideration rather than announced actions; volume is the organic sales contribution in percentage points.
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+
+- id: uber-2025-q4
+  ticker: UBER
+  company: Uber Technologies
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-04'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: The company discussed stable UberX pricing but did not state a quarterly price-effect percentage or a take-rate measure.
+  price_signal: holding
+  price_actions:
+    - Held US consumer prices relatively consistent during 2025
+    - Expanded Uber One family sharing during Q4 at no additional cost
+  guidance: Management said lower insurance costs and product savings would allow flat or better consumer prices in certain markets.
+  explanation_category: Restraint
+  explanation: Management said steadier prices support demand and lower insurance costs help it hold prices.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: significant
+  elasticity_note: Management said earlier US insurance-cost increases passed to consumers had slowed the business; Q4 trips increased 22% year over year.
+  promo_signal: not-discussed
+  hidden_signals:
+    - membership
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025/default.aspx
+    - type: prepared-remarks
+      url: https://s23.q4cdn.com/407969754/files/doc_earnings/2025/q4/transcript/Uber-Q4-25-Prepared-Remarks.pdf
+    - type: transcript
+      url: https://s23.q4cdn.com/407969754/files/doc_events/2026/Feb/04/Uber-Q4-25-Earnings-Call-Transcript.pdf
+    - type: transcript
+      url: https://stockanalysis.com/stocks/uber/transcripts/409804-q4-2025/
+  verification_note: The company-hosted transcript omits a sentence about earlier insurance-cost pass-through that appears in the public alternative transcript; both were read.
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+
+- id: googl-2025-q4
+  ticker: GOOGL
+  company: Alphabet
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-04'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: No company-wide quarterly price-effect measure was stated.
+  price_signal: not-discussed
+  price_actions:
+    - Added a lower-priced YouTube TV sports tier
+  guidance: null
+  explanation_category: Value / quality
+  explanation: Management said its subscription offerings were intended to meet consumers where they are.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: not-discussed
+  hidden_signals:
+    - membership
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Fourth-Quarter-2025-and-Fiscal-Year-Results-2026-KEvZIMKBLS/default.aspx
+    - type: transcript
+      url: https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx
+  verification_note: The lower-priced sports tier is a new option and no change to an existing plan price was stated; the pricing-power question concerned software customers rather than Alphabet pricing.
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+
+- id: pep-2025-q4
+  ticker: PEP
+  company: PepsiCo
+  period: 2025 Q4
+  period_end: '2025-12-27'
+  call_date: '2026-02-03'
+  case_id: pepsico-price-cut-2026
+  price_metric_label: Effective net pricing
+  metric_family: price-mix
+  price_effect_pct: 4.5
+  volume_effect_pct: -2
+  organic_growth_pct: 2.1
+  metric_note: Effective net pricing includes price actions, sales incentives and mix across products, packages and countries; organic volume contributed negative 2 percentage points.
+  price_signal: cutting
+  price_actions:
+    - Implemented targeted North America foods affordability investments in selected brands, formats and channels
+  guidance: Management planned additional targeted affordability investments during 2026 and expected North American food volume growth early in the year.
+  explanation_category: Lower list price
+  explanation: Management said lower- and middle-income consumers faced affordability barriers and targeted price investments were designed to increase purchase frequency.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said tested affordability investments produced good volume returns; it did not quantify the response.
+  promo_signal: not-discussed
+  hidden_signals:
+    - pack-price-architecture
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-earnings-release.pdf
+    - type: prepared-remarks
+      url: https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-prepared-management-remarks.pdf
+    - type: transcript
+      url: https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-pep_transcript.pdf
+  verification_note: The quoted 4.5 is the company-stated contribution of effective net pricing, including mix; the targeted US price cuts and their scale are distinct from that global quarterly metric.
+  digest: '2026-12-17'
+  agent: chatgpt
+  last_checked: '2026-12-17'
+
 - id: orcl-fy2027-q2
   ticker: ORCL
   company: Oracle
