@@ -1,5 +1,26 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: delta-ai-fare-lawsuit-2026
+  mechanism_codes: [personalization-fairness, algorithm-attribution]
+  story: 'Forman v. Delta Air Lines (N.D. Ga., No. 1:26-cv-07320): eight customers allege Delta feeds customer profiles to Fetcherr and Sabre AI tools that set the fares each person sees, breaching its contract of carriage and privacy policy'
+  status: Open
+  started: '2026-12-01'
+  next_milestone: 'Defendants'' response to the complaint (motion to dismiss likely); class not certified'
+  milestone_date: null
+  why_it_matters: 'The first US damages case to put individualized fares to proof. Delta says no fare product it has used, tests or plans targets individuals with prices based on personal data; plaintiffs cite an investor remark about a price available to you, the individual. Discovery, if it comes, would show what the pricing inputs actually are'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-01'
+    note: 'Complaint filed against Delta, Fetcherr and Sabre; claims under the contract of carriage, the privacy policy and state privacy and computer laws (CA, PA, FL, NY, GA). Delta denies using personal data to individualize fares; no response filed as of Dec 7'
+    source: https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/
+  source: https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/
+  related_source: https://www.atlantanewsfirst.com/2026/12/08/class-action-lawsuit-claims-delta-uses-ai-price-customers-tickets-differently/
+  digest: '2026-12-18'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Case number from OpenClassActions; the complaint itself was not read.'
 - case_id: etsy-ai-terms-2026
   mechanism_codes: [dual-entitlement]
   story: 'Etsy''s revised terms let Etsy and its partners train AI on seller listing content under the existing perpetual licence, with no clear opt-out, effective Dec 16, 2026'
@@ -255,14 +276,17 @@
   story: New York MTA's next fare and toll increase (4% yield target for March 2027)
   status: Open
   started: '2026-11-18'
-  next_milestone: MTA board vote on the 2027 budget, then a specific fare proposal and public hearings
+  next_milestone: 'Specific fare and toll proposal, public hearings, then a board vote (early 2027)'
   milestone_date: null
   why_it_matters: 'The budget books the revenue before any fare is proposed; the eventual fare structure (base fare vs caps and discounts) decides who pays the 4%, with about one in five riders saying they cannot afford the current $3 fare'
-  last_checked: '2026-11-27'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-16'
+    note: 'MTA board passes the roughly $23 billion 2027 operating budget, which assumes fare increases across subways, buses and commuter rail early in 2027; the fare itself still needs a proposal, hearings and a separate vote. Melva Miller cast the only no vote, objecting to another fare rise of undetermined size'
+    source: https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/
   - date: '2026-11-18'
     note: 'November Financial Plan proposes fare and toll changes in March 2027 and March 2029, each designed to yield a 4% increase in farebox and toll revenue; no specific fare proposed; projected gaps of $160M (2027), $243M (2028) and $306M (2029) even with the increases'
     source: https://www.mta.info/document/192536

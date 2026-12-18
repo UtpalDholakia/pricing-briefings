@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-18'
+  question_id: headline-vs-bill-increase-2026
+  question: 'When a regulator announces an average tariff rise but fixed charges and new levies move individual bills by very different amounts, which number do customers use as the reference for judging fairness, and does the gap between the headline and their own bill predict complaints?'
+  context: 'NERSA''s market inquiry (final report Dec 11, 2026) found approved average increases a poor predictor of individual Eskom bills, citing a new legacy charge and time-of-use changes; it approved 8.83% for 2027/28 on Dec 17 (nersa-tariff-review-2026). Testable with complaint records matched to bill changes, or a survey experiment that varies the headline-bill gap.'
+  digest: '2026-12-18'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-17'
   question_id: llm-agent-endgame-undercutting-2026
   question: 'Do LLM pricing agents that hold prices above cost in repeated play start undercutting when they know the relationship is about to end (a contract expiry, a seasonal close, a platform exit), and do human pricing managers do the same?'

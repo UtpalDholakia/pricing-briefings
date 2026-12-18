@@ -90,11 +90,14 @@
   existing_customers: "Migration cohorts and protections unverified."
   first_bill_timing: "Review usage; effective date and actual invoices unverified."
   status: "Terms published"
-  next_check: "2026-12-18"
+  next_check: "2027-01-18"
   question: "What are extra-repository rates and existing-customer transition rules?"
   source: "https://www.coderabbit.ai/pricing"
   related_source: "https://pricingsaas.com/news"
   updates:
+    - date: "2026-12-18"
+      note: 'Check (search-indexed text; pricing page fetch blocked): no extra-repository rate or existing-customer transition rule found. CodeRabbit''s docs still describe fixed per-plan linked-repository caps (Essentials 1, Team 5, Advanced 10, Enterprise 20), which conflicts with the per-review wording PricingSaaS logged on Dec 9-10. Status unchanged.'
+      source: "https://docs.coderabbit.ai/management/plans"
     - date: "2026-12-11"
       note: "Primary allowance wording verified; fixed-to-per-review history attributed to Pulse."
       source: "https://www.coderabbit.ai/pricing"
@@ -130,11 +133,14 @@
   existing_customers: "Grandfathering or renewal treatment undisclosed."
   first_bill_timing: "No verified billing transition; page removal detected December 10."
   status: "Published offer removed; billing unverified"
-  next_check: "2026-12-18"
+  next_check: "2027-01-18"
   question: "Is student pricing still available elsewhere, and are existing subscriptions protected?"
   source: "https://mistral.ai/pricing/"
   related_source: "https://pricingsaas.com/news/article/mistral-removed-its-pro-student-discount"
   updates:
+    - date: "2026-12-18"
+      note: 'Check (search-indexed text; mistral.ai fetch blocked): conflicting signals. Mistral''s help-center student article is still indexed, and third-party pages checked in November still list a USD 5.99 student rate; one guide says the student offer was renamed an Education plan when Le Chat became Mistral Vibe. No primary confirmation either way. Status unchanged.'
+      source: "https://help.mistral.ai/en/articles/347553-as-a-student-am-i-eligible-for-a-discount-when-subscribing-to-le-chat-pro"
     - date: "2026-12-11"
       note: "Current page has no student reference. Not evidence all students now pay regular Pro."
       source: "https://mistral.ai/pricing/"

@@ -625,8 +625,9 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Two-link limit and $49.99 Advanced price confirmed in several sources; Advanced link count disputed. 2026-12-07 (from Meta AI''s 2026-12-06 suggestion): Metricool''s 2026 study of 317.6 million posts reports Facebook link clicks per post down 52% while interactions per post rose 34% (confirmed in one German-language report, onlinemarketing.de; causality to the link limit not shown). A report that deleted link posts still count against the allowance was not confirmed.'
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-18'
   follow_up_date: '2026-12-21'
+  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): Press Gazette confirms Essential ($14.99) adds no links; Blotato and Mimikama give Advanced ($49.99) eight; Meta AI reports Expert $149.99 for 20 and Max $499.99 unlimited, consistent with AdLibrary''s figures for those tiers. Meta calls the limit a test, and some sources say it is not applied to every account.'
 - case_id: harvest-usage-billing-2026
   mechanism_codes: [partitioned-pricing, usage-anxiety, subscription-inertia]
   date: '2026-08-20'
@@ -757,8 +758,10 @@
   related_source: https://www.nit.pt/compras/lojas-e-marcas/deco-alerta-para-descontos-da-black-friday-estes-produtos-estavam-mais-baratos-antes
   digest: '2026-11-18'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: DECO ran a second round of checks on Nov 24-25 (e.g. a FNAC dishwasher at EUR 499.99 that cost EUR 100.99 less on Nov 9) and says it reported misleading Black Friday campaigns to ASAE (DN; article undated, year not confirmed). In DECO''s poll of 2,000, 78% believe some stores raise prices before Black Friday to simulate discounts. No ASAE action found yet.'
+  follow_up_source: https://www.deco.proteste.pt/familia-consumo/direitos-consumidor/noticias/black-friday-2026-nem-todas-promocoes-dao-descontos-reais
 - case_id: shoprime-black-friday-index-2026
   date: '2026-11-17'
   kind: Inflated reference price

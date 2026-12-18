@@ -1,5 +1,23 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: flogas-jan-2027
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-16'
+  firm: Flogas Energy (Ireland)
+  change: 'Variable electricity and gas prices up from Jan 18, 2027 (about 14%; more than EUR 240 a year on the average gas bill); see essential_prices'
+  explanation: 'Blames an erratic global natural gas supply market and higher wholesale costs in the second half of 2026'
+  category: Cost
+  reaction: 'Press coverage advises switching; no count'
+  outcome: Ongoing
+  outcome_note: 'Watch whether rivals (Bord Gais, Electric Ireland, SSE Airtricity) follow before Jan 18, which would test whether the cost account is read as market-wide'
+  outcome_date: null
+  magnitude_pct: null
+  source: https://www.irishexaminer.com/news/arid-41951239.html
+  digest: '2026-12-18'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-19'
 - case_id: shoprite-esl-pledge-2026
   mechanism_codes: [personalization-fairness, price-change-communication, dual-entitlement]
   date: '2026-12-07'

@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: logicmonitor-ai-credit-labels-2026
+  mechanism_codes: [usage-anxiety, price-change-communication]
+  date: '2026-12-06'
+  kind: AI product pricing
+  title: LogicMonitor replaces its published Edwin AI credit allowances with tier labels
+  who: LogicMonitor (Edwin AI, Synthetics; Essentials, Advanced and Signature packages)
+  finding: 'Pricing-page captures show the per-package allowances (20, 75 and 150 AI credits and 100, 250 and 500 Synthetics points per Hybrid Unit) replaced by unquantified labels (UsagePricing names them Introductory, Standard and Enterprise Scale). Package prices did not change in that window; PricingSaaS logged Essentials and Advanced rising to $19 and $37 per Hybrid Unit and Signature falling to $50 in November. A buyer can no longer read from the page how much AI usage a package covers'
+  source: https://pricingsaas.com/companies/logicmonitor/diffs/2026W50
+  related_source: https://www.usagepricing.com/blueprint/activity/logicmonitor-2026-12-14-ai-credit-allowances-unpublished
+  digest: '2026-12-18'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The two trackers disagree on dates (PricingSaaS logs the swap in the week to Dec 7; UsagePricing compares Nov 23 and Dec 14 captures). The original allowances are confirmed in IT Brief''s launch coverage. No LogicMonitor statement found; PricingSaaS files a related page under Catchpoint, a LogicMonitor product.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
 - case_id: gemini-4-cache-write-2027
   mechanism_codes: [partitioned-pricing, usage-anxiety, price-change-communication]
   date: '2026-12-11'
@@ -779,8 +793,9 @@
   digest: '2026-11-18'
   follow_up_source: https://slack.com/help/articles/53579676130195-Slackbot-limits-and-credit-usage
   verification_note: 'Direct page fetches were blocked in this run; details read from search-indexed text of secondary sources that cite Slack''s help center. The Nov 11 date comes from a third-party pricing tracker. 2026-11-23 (Meta AI suggestion, Nov 22): Slack''s help center confirms the 15-message weekly cap (Monday reset), Flex Credits overage through a connected Salesforce org with admin approval, and Standard vs Advanced action pricing on the Flex Credits rate card; the 40 and 200 credits per action were not found in search text.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: no change found. Slack''s help center still states 15 Slackbot messages a week on Business+ with a Monday reset. Techzine reports Salesforce''s Parker Harris calling the 15-message cap a first attempt that needs revisiting (undated in search text; no new figure).'
 - case_id: salesforce-agentforce-coworker-2027
   mechanism_codes: [usage-anxiety]
   date: '2026-11-05'

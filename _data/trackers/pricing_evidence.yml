@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: osu-nonrounded-small-plates-2026
+  case_id: osu-nonrounded-small-plates-2026
+  date: '2026-11'
+  mechanism: 'Just-below ending signals a discount and repairs the perceived unfairness of a reduced portion'
+  mechanism_codes: [left-digit, dual-entitlement]
+  comparison: 'Nonrounded ($7.99) vs rounded ($8.00) price for a small serving; same contrast for a regular serving ($11.99 vs $12.00)'
+  design: 'Mixed methods: 36 consumer interviews and an online scenario experiment with 244 US adults (small vs regular portion x nonrounded vs rounded price)'
+  setting: 'Hypothetical soup-and-sandwich lunch at a fictitious US restaurant'
+  outcome: 'Ordering intention; perceived price fairness as mediator'
+  result_kind: Experiment
+  result: 'Nonrounded price raised ordering intention for the small serving, through perceived fairness; no detected difference for the regular serving in this study'
+  boundary: 'Stated intention, hypothetical restaurant; effect sizes not seen; one-cent contrast only'
+  source: https://news.osu.edu/secret-to-selling-small-plates-at-restaurants-nonrounded-pricing/
+  related_source: https://www.eurekalert.org/news-releases/1151556
+  verification_note: 'Filed from Meta AI''s 2026-12-17 suggestion. Read from search-indexed text of the Ohio State news release and EurekAlert; the Journal of Hospitality and Tourism Management article itself was not read, so sample details and effect sizes are unverified.'
+  digest: '2026-12-17'
+  agent: meta
+  last_checked: '2026-12-18'
+  follow_up_date: null
 - id: healthcare-tier-savings-display-2027
   case_id: healthcare-tier-savings-display-2027
   date: '2027-02'

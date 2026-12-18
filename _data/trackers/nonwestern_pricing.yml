@@ -230,8 +230,10 @@
   digest: '2026-12-09'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network). The direction of the change is confirmed in search-indexed text of ChatMaxima; Meta''s own January 2027 India figures were not found, so Meta AI''s numbers (USD $0.0118 to $0.0090; UAE marketing ₹4.2114 to ₹5.5279, about +31%) are not recorded.'
-  last_checked: '2026-12-10'
+  last_checked: '2026-12-18'
   follow_up_date: '2027-01-09'
+  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): YCloud''s summary of the Jan 1, 2027 card confirms USD utility, authentication and service rates for Colombia rising from $0.0008 to $0.0020 (+150%) with Colombia marketing unchanged, and lower USD rates for India and Indonesia. The India $0.0090 and Indonesia $0.0327 marketing figures were not seen in search text.'
+  follow_up_source: https://www.ycloud.com/blog/whatsapp-api-message-pricing-update-effective-january-1-2027
 - case_id: grab-malaysia-service-fee-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-11-27'
@@ -644,8 +646,10 @@
   related_source: https://www.gmanetwork.com/news/money/economy/1009898/fuel-surcharge-downgraded-to-level-16-for-november-16-30-2026-flights/story/
   digest: '2026-11-18'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: CAB cut the surcharge to Level 13 for Dec 1-15 (domestic P423-P1,237; international P1,396.71-P10,385.42, GMA) and to Level 11 for Dec 16-31 (Philstar, Dec 14; airlines may choose whether to apply it). Fourth fortnightly cut in a row as jet fuel eased.'
+  follow_up_source: https://philstarlife.com/news-and-views/568536-fuel-surcharge-drops-starting-dec-16
 - case_id: vodafone-idea-859-2026
   date: '2026-11-16'
   country: India
@@ -657,8 +661,9 @@
   digest: '2026-11-17'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-17 suggestion; Claude could not open the page (fetch blocked) and relies on Meta''s summary and search-indexed text.'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: no December change to the Rs 899 plan found; Telecomtalk reports other Vi prepaid revisions (Rs 649 to Rs 670), undated in search text.'
 - case_id: china-double-11-2026
   date: '2026-11-11'
   country: China
@@ -670,8 +675,10 @@
   digest: '2026-11-17'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-17 suggestion; Claude could not open the page (fetch blocked). The GMV figure is a third-party estimate, not a platform disclosure.'
-  last_checked: '2026-11-18'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: null
+  follow_up_note: '2026-12-18: Syntun''s tally (RMB 1,776.4 billion, Oct 7-Nov 11) is reported as +4.8% year on year (Sina Finance); Fudan''s consumption big-data lab reports about +2.0% on a different window (Oct 12-Nov 11). Alibaba and JD have not published full-period GMV for five years running (Dahe Caililang via search). No platform figure expected; resolved.'
+  follow_up_source: https://news.sina.cn/sx/2026-11-12/detail-iniyniff3913817.d.html
 - case_id: shoprime-black-friday-index-2026
   date: '2026-11-17'
   country: Brazil

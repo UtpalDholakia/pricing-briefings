@@ -5,6 +5,120 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Friday review 2026-12-18 (Claude): new queue items without a recommendation.
+- kind: hypothesis
+  ref: matched-price-deals-sell-like-lows
+  recommendation: Defer
+  note: 'Three hunts by two agents found no test of matched-price deals against true lows. Move to Deferred, reopening when a retailer price-history dataset or a deal-label experiment appears.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: hypothesis
+  ref: restraint-pays-for-monopolists
+  recommendation: Defer
+  note: 'Three Claude hunts found only theory and predation studies; the matched dominant-firm comparison its test needs is unlikely to surface in the news. Defer, reopening when a study compares dominant sellers'' price paths with multi-year revenue or retention.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: sticker-vs-net-tuition-2026
+  recommendation: Keep
+  note: 'Testable with a survey experiment showing sticker versus net price, and CSCU''s Dec 10 approval keeps tuition rises in the news.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: ad-measurement-change-cost-comparability-2026
+  recommendation: Dead end
+  note: 'About advertiser measurement rather than buyer price psychology, and the outcome (when advertisers notice) is not observable in public data.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: basket-guarantee-unverifiable-2026
+  recommendation: Keep
+  note: 'A clean price-image question that a lab study could answer; it fits the SALVE framework of price image.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: creator-holds-price-black-friday-2026
+  recommendation: Dead end
+  note: 'Depends on one creator''s private sales data; no public test in sight.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: thin-paid-chart-signal-2026
+  recommendation: Dead end
+  note: 'Too narrow: it concerns one thin app chart, with no pricing outcome that could be measured.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: refund-repurposed-cut-noticed-2026
+  recommendation: Keep
+  note: 'Ties to the tariff-refunds-2026 story and the broken-pledge theme; a survey could test whether shoppers notice fewer rollbacks.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: nigeria-depot-pump-gap-2026
+  recommendation: Dead end
+  note: 'Separating old stock from margin needs depot cost data that is not public; the pass-through angle is better served by surcharges-persist-after-cost-falls.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: speed-tier-intro-price-anchor-2026
+  recommendation: Keep
+  note: 'OpenAI''s Ultrafast doubles from 3x to 6x on Feb 28, 2027, a dated natural test; turn it into a hypothesis after that date if usage data appear.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: publix-bogo-total-spend-2026
+  recommendation: Dead end
+  note: 'Needs household panel data that no public source offers.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: restricted-tier-softens-rise-2026
+  recommendation: Keep
+  note: 'Directly relevant to the price-change communication series and testable as a vignette experiment.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: black-friday-sitters-discount-later-2026
+  recommendation: Dead end
+  note: 'No public data on small sellers'' December prices; ChatGPT''s Dec 16 item on sitting out a sale covers the idea qualitatively.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: average-price-bimodal-anchor-2026
+  recommendation: Keep
+  note: 'A tractable anchoring study (published average versus bracket means), and the question is new to the archive.'
+  date: '2026-12-18'
+  agent: claude
+  decided: null
+  decision: null
+
 # ---- Decided 2026-12-10 (issue #19), applied 2026-12-10.
 - kind: paper
   ref: blanchard-2026-ny-disclosure#graduate-algorithm-label

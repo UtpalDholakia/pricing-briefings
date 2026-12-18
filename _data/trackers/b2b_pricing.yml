@@ -2,6 +2,78 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: ifttt-starter-2026
+  related_case_id: null
+  mechanism_codes: [reference-price, context-effects]
+  date: '2026-12-14'
+  firm: IFTTT
+  product: IFTTT Starter plan (5,000 credits a month)
+  change: 'Starter rose from $2.99 to $4.99 a month billed monthly, and from $25.08 to $41.88 a year billed annually, between early and mid-December 2026 captures; the 5,000-credit allowance and Pro and Pro+ prices were unchanged, narrowing the step from Starter to Pro'
+  old_price: '$2.99 a month (monthly billing)'
+  new_price: '$4.99 a month (monthly billing)'
+  price_before: 2.99
+  price_after: 4.99
+  currency: USD
+  price_basis: 'Starter plan, one month, billed monthly'
+  effective: null
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 66.9
+  source: https://pricingsaas.com/companies/ifttt/diffs/2026W51
+  related_source: https://www.usagepricing.com/blueprint/activity/ifttt-2026-12-16-starter-price-rise
+  digest: '2026-12-17'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-17 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in PricingSaaS Pulse (week 51) as well as UsagePricing; IFTTT gives no date or announcement, and an older indexed IFTTT plans snapshot still shows $2.09 a month billed annually.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+- case_id: splunk-activity-pricing-2026
+  related_case_id: null
+  mechanism_codes: [usage-anxiety, mental-accounting]
+  date: '2026-12-13'
+  firm: Splunk (Cisco)
+  product: Splunk Cloud Platform pricing models
+  change: 'Activity-based pricing is generally available as a third model beside ingest-based and workload-based pricing: a yearly dollar commitment drawn down by ingest and search, alongside a Machine Data Lake that indexes data when it is searched (GA Aug 4, 2026)'
+  old_price: null
+  new_price: null
+  effective: null
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Splunk publishes no per-unit rates for search or indexing under the model. Meta AI''s reseller list figure ($1,265 per GB per day per year at 50-99 GB a day) and the 47% unread-ingest estimate are from Spectrum Security and were not confirmed'
+  source: https://www.splunk.com/en_us/blog/platform/keep-your-splunk-investment-aligned-with-what-matters-most.html
+  related_source: https://www.spectrum.security/blog/splunk-pricing
+  digest: '2026-12-17'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-17 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. GA status confirmed from Splunk''s own blog in search text; exact GA date of the pricing model not found.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+- case_id: vmware-vcf-core-minimum-2026
+  related_case_id: null
+  mechanism_codes: [reference-price, partitioned-pricing]
+  date: '2026-12-04'
+  firm: Broadcom (VMware)
+  product: VMware Cloud Foundation subscription
+  change: 'List price held at about $350 per core per year since January 2024 while the unit changed: per-core subscriptions only, a 16-core minimum per CPU (a host with two 8-core CPUs bills as 32 cores, $700 per physical core at list), and the end of perpetual licences and support renewals'
+  old_price: null
+  new_price: '$350 per core per year (list)'
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'VendorBenchmark''s reported first quotes at 2-4 times the prior run rate were not confirmed. Negotiation consultancies put realised prices at roughly $185-275 per core against the $350 list (vendor estimates)'
+  source: https://vendorbenchmark.com/blog-next/virtualization-price-index
+  related_source: https://redresscompliance.com/vmware-cloud-foundation-cost-per-core.html
+  digest: '2026-12-17'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-17 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The $350 list and the 16-core-per-CPU minimum are confirmed in several sources (Redress Compliance, UK G-Cloud listing); the VendorBenchmark index itself was not found in search text. Related evidence rows: att-broadcom-vmware-settlement-2024, broadcom-vmware-pays-off-customers-leave-2025.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
 - case_id: avatier-credits-2026
   related_case_id: null
   mechanism_codes: [mental-accounting, usage-anxiety]

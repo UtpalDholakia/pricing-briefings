@@ -1,5 +1,24 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: flogas-jan-2027
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-16'
+  sector: Energy
+  firm_or_place: Flogas Energy (Ireland)
+  change: 'Variable-rate electricity and gas prices rise from Jan 18, 2027, adding more than EUR 240 a year to the average gas bill; pay-as-you-go and fixed-rate customers are not affected. Flogas''s third rise announced in 2026'
+  magnitude_pct: null
+  magnitude_note: 'Headline reported as 14% (Irish Examiner); a second report gives about 14.1% for electricity and 14.6% for gas. Two figures and a rounded headline, so no single percentage is recorded'
+  who_pays: 'Flogas customers on standard variable electricity and gas plans'
+  explanation: 'An erratic global natural gas supply market; wholesale prices in July-December 2026 were 60% higher than in January-June, as reported'
+  reaction: 'Coverage urges switching; no count'
+  outcome: Ongoing
+  source: https://www.irishexaminer.com/news/arid-41951239.html
+  related_source: https://www.thejournal.ie/flogas-price-increases-7260795-Dec2026/
+  digest: '2026-12-18'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Flogas''s own announcement was not read.'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-19'
 - case_id: namibia-bulk-tariff-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-12-15'
@@ -348,16 +367,17 @@
   who_pays: 'Students at CSCU''s state universities and community college from 2027-28, if approved'
   explanation: 'Budget gap: CSCU''s CFO said the legislature would have to provide an additional USD 22 million to keep tuition level'
   reaction: 'Students and faculty spoke against the rise and asked the board to press the state for more funding instead; no count'
-  outcome: Ongoing
-  outcome_note: 'Full Board of Regents vote scheduled for Dec 10, 2026. Dec 11 check: no report of the vote outcome yet; a petition for a two-year freeze and a state senator''s criticism (WFSB, Dec 8) preceded the meeting'
-  follow_up_source: https://www.wfsb.com/2026/12/08/petition-seeks-tuition-freeze-cscu-proposes-two-3-increases/
+  outcome: Held
+  outcome_note: 'Full Board of Regents approved the 3% tuition and fee rise on Dec 10, 2026, over student objections (CT Mirror). The board chair framed it as an increase below the past year''s inflation rate (a reference-point reframing); state Sen. Jeff Gordon called the board ''tone deaf''. Vote count not seen.'
+  follow_up_source: https://ctmirror.org/2026/12/10/cscu-raises-tuition-fees-above-students-objections/
   source: https://www.wfsb.com/2026/12/03/cscu-subcommittee-approves-tuition-increase/
   related_source: https://ctmirror.org/2026/11/19/potential-tuition-hike-program-cuts-rattle-cscu-students-and-faculty/
   digest: '2026-12-06'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of WFSB and CT Mirror. The deficit figure (USD 204.7 million), the state-share figures and the per-student dollar amounts in Meta AI''s note were not found. Western Illinois''s freeze, in the same suggestion, was not filed.'
-  last_checked: '2026-12-11'
-  follow_up_date: '2026-12-18'
+  last_checked: '2026-12-18'
+  follow_up_date: null
+  outcome_date: '2026-12-10'
 - case_id: usu-tuition-model-2027
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-12-03'
@@ -803,10 +823,13 @@
   who_pays: Electricity customers; consultation asks how solar homes and grid defectors should share network costs
   explanation: Cost of supply; separating network from retail charges
   reaction: null
-  outcome: Ongoing
+  outcome: Held
   source: https://energybee.co.za/news/nersa-municipal-tariff-review-solar-homes-2026
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-12-15'
-  follow_up_date: '2027-01-14'
-  follow_up_note: '2026-12-15: no decision or report of the Dec 14 hearing found; no official source found that confirms a Dec 14 hearing. Coverage says Eskom''s 8.83% for April 2027 was already set by NERSA''s re-determination earlier in 2026'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: check NERSA''s published reasons for the fixed-charge (structural adjustment) decision.'
+  outcome_note: 'NERSA approved an average 8.83% rise for Eskom direct customers from Apr 1, 2027 and 8.84% for municipalities from Jul 1, 2027 (decided Dec 10, announced Dec 17). Whether the Homepower fixed-charge rise was approved as proposed is not reported; reasons to be published on NERSA''s site. NERSA''s Dec 11 market inquiry found approved average increases a poor predictor of individual bills.'
+  outcome_date: '2026-12-17'
+  follow_up_source: https://witness.co.za/news/2026/12/17/breaking-news-nersa-approves-eskom-electricity-tariff-hikes-of-nearly-9/

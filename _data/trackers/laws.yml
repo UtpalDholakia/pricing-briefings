@@ -596,13 +596,14 @@
   scope: Standardise 500+ municipal electricity charge types; separate network from retail charges; how rooftop solar, wheeling and grid defection are reflected in tariffs
   carve_outs: null
   status: Proposed
-  status_note: 'Consultation published Nov 6, 2026; comments close Dec 7, 2026; hearing Dec 14; Eskom 2027/28 retail tariff decision Nov 26, 2026. 2026-11-26 check: no published decision yet. 2026-12-03 check: still none found in search; next check Dec 15 after the Dec 14 hearing'
+  status_note: 'Consultation published Nov 6, 2026; comments closed Dec 7. Eskom''s 2027/28 revenue decision: NERSA approved an average 8.83% for direct customers (Apr 1, 2027) and 8.84% for municipalities (Jul 1, 2027), decided Dec 10 and announced Dec 17, 2026; the structural (fixed-charge) ruling and the municipal tariff standardisation are not yet reported. NERSA''s market inquiry final report (Dec 11) found approved averages a poor predictor of bills and recommended studies, not cuts'
   effective: null
   enforcement: null
   source: https://energybee.co.za/news/nersa-municipal-tariff-review-solar-homes-2026
-  updated: '2026-11-15'
+  updated: '2026-12-18'
   agent: meta
   digest: '2026-11-15'
-  last_checked: '2026-12-15'
-  follow_up_date: '2027-01-14'
-  follow_up_note: '2026-12-15: no decision found; no official source found confirming the Dec 14 hearing'
+  last_checked: '2026-12-18'
+  follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-18: revenue decision announced; structure and municipal standardisation still pending'
+  follow_up_source: https://www.greenbuildingafrica.co.za/nersa-inquiry-finds-approved-tariff-increases-no-longer-predict-actual-electricity-bills/

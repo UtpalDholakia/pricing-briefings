@@ -416,8 +416,8 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-12-03'
-  hunt_count: 3
+  last_hunted: '2026-12-17'
+  hunt_count: 4
   hunts:
   - date: '2026-11-19'
     agent: chatgpt
@@ -431,6 +431,10 @@
     agent: meta
     outcome: miss
     note: 'No direct test found; ChatGPT''s coupon-acceptance item measures code acceptance, not perceived savings.'
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched equal-value clip-to-activate versus automatic coupon tests; found clipping-cost research, not the specified perceived-savings and redemption comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
   evidence_for: []
   evidence_against:
   - kind: evidence
@@ -456,8 +460,8 @@
   lanes:
   - Industries the others ignore
   - Small business and creator economy
-  last_hunted: '2026-12-03'
-  hunt_count: 3
+  last_hunted: '2026-12-17'
+  hunt_count: 4
   hunts:
   - date: '2026-11-19'
     agent: chatgpt
@@ -471,6 +475,10 @@
     agent: meta
     outcome: miss
     note: 'No direct test found in Meta AI''s lanes.'
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched irregular versus scheduled promotions at matched depth and frequency; found frequency and depth studies, not the specified schedule comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
   evidence_for:
   - kind: evidence
     ref: raghubir-three-faces-promotions-2004
@@ -580,8 +588,8 @@
   lanes:
   - B2B and enterprise pricing
   - Primary documents instead of news
-  last_hunted: '2026-12-04'
-  hunt_count: 2
+  last_hunted: '2026-12-18'
+  hunt_count: 3
   hunts:
   - date: '2026-11-20'
     agent: claude
@@ -591,6 +599,10 @@
     agent: claude
     outcome: miss
     note: 'Searched for multi-year comparisons of dominant sellers with restrained vs aggressive price rises (revenue, retention, profit); found only a consultancy survey of self-reported pushback (not dominant firms), a sequential-pricing paper on leader followership and theory. No matched comparison. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: claude
+    outcome: miss
+    note: 'Searched for multi-year comparisons of dominant sellers with restrained versus aggressive price rises (revenue, retention, profit); found predation studies, learning-curve pricing theory and DOJ single-firm-conduct material noting long-run effects are hard to measure. No matched comparison. Next hunt after 2027-01-01.'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -644,8 +656,8 @@
   lanes:
   - Outside the US/UK/EU
   - Primary documents instead of news
-  last_hunted: '2026-12-03'
-  hunt_count: 3
+  last_hunted: '2026-12-18'
+  hunt_count: 4
   hunts:
   - date: '2026-11-19'
     agent: meta
@@ -659,6 +671,10 @@
     agent: meta
     outcome: miss
     note: 'No NERSA decision on Eskom''s 2027/28 tariffs published; next check after the Dec 14 hearing.'
+  - date: '2026-12-18'
+    agent: claude
+    outcome: miss
+    note: 'Searched NERSAs Eskom 2027/28 decision: an average 8.83% (direct customers, Apr 2027) and 8.84% (municipalities, Jul 2027) were approved on Dec 10 and announced Dec 17, but no report says whether the proposed fixed-charge rise (Homepower to the full Retail Tariff Plan level) was approved; reasons are still to be published. NERSAs Dec 11 market inquiry warns of a tariff-demand feedback loop (fixed costs, 22.2% of costs, spread over fewer units as customers leave the grid), a context statement, not the predicted reallocation. Next hunt after 2027-01-01, once the reasons are out.'
   evidence_for:
   - kind: evidence
     ref: sims-solar-cost-shift-2025
