@@ -1,4 +1,22 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: ridehailing-fairness-parity-model-2026
+  case_id: ridehailing-fairness-parity-model-2026
+  date: '2026-11'
+  mechanism: Endogenous fairness concerns affect modeled demand across income groups
+  mechanism_codes: [personalization-fairness]
+  comparison: Endogenous fairness demand versus additional inter-group price-gap constraints
+  design: Mathematical model and numerical experiments; bandit-based revenue optimization
+  setting: Simulated ride-hailing zones with different income compositions
+  outcome: Modeled prices, consumer surplus and platform revenue
+  result_kind: Model
+  result: 'Smaller price gaps need not raise welfare. In high-income-majority zones, stringent parity can induce uniformly high prices and lower consumer surplus and revenue.'
+  boundary: Assumption-dependent simulation; not observed rider behavior or experimental fairness judgments
+  source: https://www.sciencedirect.com/science/article/abs/pii/S0968090X26003529
+  verification_note: Publisher abstract, introduction and section snippets read; full text not read
+  digest: '2026-12-18'
+  agent: chatgpt
+  last_checked: '2026-12-18'
+  follow_up_date: null
 - id: osu-nonrounded-small-plates-2026
   case_id: osu-nonrounded-small-plates-2026
   date: '2026-11'

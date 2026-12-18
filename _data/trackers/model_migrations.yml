@@ -1,4 +1,24 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: postman-agent-pcu-track
+  case_id: postman-agent-pcu-2026
+  offer: Postman agent cloud usage
+  announced: null
+  from_model: Human per-seat plans remain; prior agent terms not reconstructed.
+  to_model: 'One PCU equals USD 1. Table lists mocks at 0.0002 PCU per call and simulations at 0.0005; cards instead say Free and Coming Soon.'
+  new_customers: Agent cards offer 50 PCU for free accounts and 200 for paid teams, one time.
+  existing_customers: Plan allowances used before PCU; conflicting feature terms unresolved.
+  first_bill_timing: No verified affected bill; feature availability and effective rates unresolved.
+  status: Published terms conflict; billing unverified
+  next_check: '2026-12-22'
+  question: Have rate-table and feature-card descriptions been reconciled?
+  source: https://www.postman.com/pricing/
+  related_source: https://pricingsaas.com/news/article/postman-launched-a-for-agents-pricing-track
+  updates:
+    - date: '2026-12-18'
+      note: Verified contradictory primary-page terms; not a confirmed replacement of human seats.
+      source: https://www.postman.com/pricing/
+  digest: '2026-12-18'
+  agent: chatgpt
 - id: apple-icloud-shared-ai-allowance
   case_id: apple-icloud-ai-limits-2027
   offer: Apple iCloud+ increased AI access
