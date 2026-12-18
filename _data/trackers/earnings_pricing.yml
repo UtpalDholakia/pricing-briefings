@@ -8,6 +8,165 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: dri-fy2027-q2
+  ticker: DRI
+  company: Darden Restaurants
+  period: FY2027 Q2
+  period_end: '2026-11-29'
+  call_date: '2026-12-18'
+  case_id: null
+  price_metric_label: blended pricing
+  metric_family: rate-change
+  price_effect_pct: 3.5
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: The CFO stated blended quarterly pricing of 3.5%; Olive Garden pricing was 3%, while LongHorn pricing was described as a little over 4%.
+  price_signal: raising
+  price_actions:
+    - Olive Garden menu pricing increased 3% in Q2
+    - LongHorn menu pricing increased a little over 4% in Q2
+  guidance: Management expects blended pricing to moderate toward 3% in the second half and be 3% to 3.5% for the full year; the Uber Eats marketplace will show a menu premium alongside the in-restaurant price.
+  explanation_category: Cost
+  explanation: Management expects full-year pricing to be in line with overall inflation and said delivery customers would pay for the delivery service.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Olive Garden traffic increased 2.7% and average check rose 2.5% on a comparable calendar basis; management attributed the gap versus 3% pricing mostly to lighter portions, without attributing that choice to prices.
+  promo_signal: not-discussed
+  hidden_signals:
+    - fees
+  pricing_questions: 7
+  mechanism_codes:
+    - partitioned-pricing
+  sources:
+    - type: press-release
+      url: https://www.prnewswire.com/news-releases/darden-restaurants-reports-fiscal-2027-second-quarter-results-declares-quarterly-dividend-and-updates-fiscal-2027-outlook-302971276.html
+    - type: transcript
+      url: https://stockanalysis.com/stocks/dri/transcripts/759152-q2-2027/
+  verification_note: Olive Garden and LongHorn figures are brand-level rates, not the consolidated figure; management did not give the size of the upcoming marketplace premium.
+  digest: '2026-12-18'
+  agent: chatgpt
+  last_checked: '2026-12-18'
+
+- id: nke-fy2027-q2
+  ticker: NKE
+  company: Nike
+  period: FY2027 Q2
+  period_end: '2026-11-30'
+  call_date: '2026-12-17'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed full-price realization and discounting without stating a quarterly percentage price effect.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: Management plans to reduce supply and promotional activity to improve full-price realization, including a reset of Greater China digital distribution.
+  explanation_category: Capacity / market
+  explanation: Management said reducing excess supply and discounting would improve marketplace health and full-price sales.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: null
+  promo_signal: increasing
+  hidden_signals: []
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000222/q2fy27exhibit991er.htm
+    - type: prepared-remarks
+      url: https://investors.nike.com/_assets/_b89754ba6b522bc2f6b02f80291b1330/nike/db/939/9680/file/NIKE_Inc._Q2FY27_UNOFFICIAL_Transcript.pdf
+    - type: transcript
+      url: https://www.benzinga.com/content/64279945/nike-q2-2027-earnings-call-complete-transcript
+  verification_note: Higher discounting affected Q2 gross margin; reducing discounts is the forward strategy, not a reported Q2 decrease.
+  digest: '2026-12-18'
+  agent: chatgpt
+  last_checked: '2026-12-18'
+
+- id: mdlz-2025-q4
+  ticker: MDLZ
+  company: Mondelez International
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-03'
+  case_id: hershey-mondelez-cocoa-2026
+  price_metric_label: Pricing
+  metric_family: price-only
+  price_effect_pct: 9.9
+  volume_effect_pct: -4.8
+  organic_growth_pct: 5.1
+  metric_note: Pricing is reported separately from volume/mix, rather than the combined price/mix described in the watch-list hint; the negative 4.8-point volume/mix contribution includes 1.3 points attributed to price-pack architecture.
+  price_signal: mixed
+  price_actions:
+    - Raised chocolate prices in 2025 to address cocoa costs
+    - Adjusted chocolate price points in some northern European markets in early 2026
+  guidance: Management expects broadly flat chocolate pricing in 2026, with selective price investments and more promotions in Europe.
+  explanation_category: Cost
+  explanation: Management said chocolate price increases addressed record cocoa input costs and that some price investments responded to greater-than-expected elasticity.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: significant
+  elasticity_note: Management attributed part of the volume/mix decline to chocolate price elasticity and described higher-than-expected elasticity in northern Europe with reduced purchase frequency and quantity.
+  promo_signal: decreasing
+  hidden_signals:
+    - pack-price-architecture
+  pricing_questions: 6
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q4-and-fy-2025-results/
+    - type: prepared-remarks
+      url: https://ir.mondelezinternational.com/static-files/2449b56f-ced9-4fe9-bb52-d806f7964e9d
+    - type: transcript
+      url: https://stockanalysis.com/stocks/mdlz/transcripts/399092-q4-2025/
+  verification_note: North American promotions were reduced in the second half of 2025, while management planned more promotions in Europe for 2026.
+  digest: '2026-12-18'
+  agent: chatgpt
+  last_checked: '2026-12-18'
+
+- id: dis-fy2026-q1
+  ticker: DIS
+  company: Walt Disney
+  period: FY2026 Q1
+  period_end: '2025-12-27'
+  call_date: '2026-02-02'
+  case_id: null
+  price_metric_label: null
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Disney stopped reporting quarterly Disney+ and Hulu average revenue per paid subscriber starting in FY2026 Q1; no replacement price-effect percentage was stated.
+  price_signal: not-discussed
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: not-discussed
+  elasticity_note: Management said streaming bundles reduced churn, without attributing churn to a price change.
+  promo_signal: not-discussed
+  hidden_signals:
+    - membership
+  pricing_questions: 1
+  mechanism_codes:
+    - bundling
+  sources:
+    - type: press-release
+      url: https://investors.thewaltdisneycompany.com/news/news-details/2026/The-Walt-Disney-Company-Reports-First-Quarter-Earnings-for-Fiscal-2026/default.aspx
+    - type: transcript
+      url: https://investors.thewaltdisneycompany.com/files/doc_events/2026/Feb/02/q1-fy26-earnings-transcript.pdf
+    - type: prepared-remarks
+      url: https://thewaltdisneycompany.com/app/uploads/2025/08/q3-fy25-executive-commentary.pdf
+  verification_note: The 2025 commentary documents the disclosure change; the FY2026 Q1 call did not state an exact quarterly price effect.
+  digest: '2026-12-18'
+  agent: chatgpt
+  last_checked: '2026-12-18'
+
 - id: gis-fy2027-q2
   ticker: GIS
   company: General Mills
