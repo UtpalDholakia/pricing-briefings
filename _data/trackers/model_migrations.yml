@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: japan-tax-free-refund-method
+  case_id: japan-tax-free-refund-2026
+  offer: Eligible visitor purchases at Japanese tax-free shops
+  announced: '2025-04'
+  from_model: Prior tax-free sales system; individual shops' checkout and refund arrangements not reconstructed.
+  to_model: Tax-inclusive payment, followed by a consumption-tax-equivalent refund after customs export confirmation within 90 days of purchase.
+  new_customers: Rules apply to qualifying sales from November 1, 2026.
+  existing_customers: Purchase-date cutoff, not a subscription migration; pre-cutoff transactions not reconstructed.
+  first_bill_timing: Tax paid at purchase; actual refund amounts, delivery times and completion rates unobserved.
+  status: Published rules; transaction outcomes unverified
+  next_check: '2027-01-19'
+  question: Is public evidence available on refund completion and delivery times after implementation?
+  source: https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf
+  updates:
+    - date: '2026-12-19'
+      note: Read NTA's April 2025 explanation and effective-date rule; no buyer receipts or refund outcomes verified.
+      source: https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf
+  digest: '2026-12-19'
+  agent: chatgpt
 - id: postman-agent-pcu-track
   case_id: postman-agent-pcu-2026
   offer: Postman agent cloud usage

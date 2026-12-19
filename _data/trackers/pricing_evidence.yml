@@ -1,4 +1,22 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: vomberg-dynamic-pricing-deferrals-study2-2025
+  case_id: vomberg-dynamic-pricing-trust-search-2025
+  date: '2025-12'
+  mechanism: 'Changing prices create an incentive to wait; not an isolated algorithm-label test. No exact registry code.'
+  mechanism_codes: []
+  comparison: Dynamic versus static TV prices
+  design: Randomized incentivized online simulation; 361 Prolific participants
+  setting: Simulated TV purchase with a GBP 400 budget and savings-linked bonus
+  outcome: Purchase deferrals
+  result_kind: Experiment
+  result: 'Mean deferrals 5.03 versus 4.37; difference 0.66, p < .05.'
+  boundary: Simulated choices, not television transactions; treatment changes both price stability and search opportunities
+  source: https://www.sciencedirect.com/science/article/pii/S0167811624000946
+  verification_note: Study 2 methods and results read in publisher full-text HTML; appendices not read. Date is issue month, not first-online date.
+  digest: '2026-12-19'
+  agent: chatgpt
+  last_checked: '2026-12-19'
+  follow_up_date: null
 - id: mccarthy-subscription-value-misalignment-2026
   case_id: mccarthy-subscription-value-misalignment-2026
   date: '2026-11'
