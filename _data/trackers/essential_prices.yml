@@ -29,7 +29,7 @@
   magnitude_note: bulk tariff increase as stated; consumer tariffs set later by distributors
   who_pays: 'Distributors and, through them, end users; social-tariff pensioners and low-income households exempt'
   explanation: 'Regulator moderated the request; government funds covered the gap to 3.7%'
-  reaction: null
+  reaction: 'Per the Windhoek Observer (Dec 17-18, 2026, via Meta AI): demands that the ECB withdraw the 3.7% adjustment, with nationwide protests threatened from Jan 18, 2027; the regulator says some of the public read the months-old adjustment as a new increase. Not independently confirmed; no count'
   outcome: Mitigated
   outcome_note: 'Multi-year determinations from Jul 1, 2027'
   source: https://thebrief.com.na/2026/12/ecb-taps-n90-million-from-energy-funds-to-limit-electricity-tariff-hike/
@@ -37,8 +37,8 @@
   digest: '2026-12-16'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-16 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in The Namibian, New Era and Windhoek Express; some reports attribute the 3.7% to the ECB, others the cut from 4.8% to the government.'
-  last_checked: '2026-12-17'
-  follow_up_date: '2027-07-01'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-19'
 - case_id: kenya-epra-power-dec-2026
   mechanism_codes: [partitioned-pricing]
   date: '2026-12-11'
@@ -375,9 +375,10 @@
   digest: '2026-12-06'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of WFSB and CT Mirror. The deficit figure (USD 204.7 million), the state-share figures and the per-student dollar amounts in Meta AI''s note were not found. Western Illinois''s freeze, in the same suggestion, was not filed.'
-  last_checked: '2026-12-18'
+  last_checked: '2026-12-19'
   follow_up_date: null
   outcome_date: '2026-12-10'
+  follow_up_note: '2026-12-19 (from Meta AI''s Dec 18 notes): per-year totals before aid are tuition +USD 210 at the four universities plus fee rises of USD 152 (Southern), 151 (Western), 142 (Central) and 0 (Eastern), giving USD 362, 361, 352 and 210; community colleges +USD 144 tuition and 24 fees (168); Charter Oak +244 and 16 (260). Component figures confirmed in CT Mirror; totals are the sums. CT Mirror gives Eastern''s overall rise as 1.7%, against about 3% elsewhere'
 - case_id: usu-tuition-model-2027
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-12-03'
@@ -686,8 +687,10 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion; read from search-indexed text (fetch blocked). The Supreme Court remark was not independently checked.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: no December news found. Medical Dialogues reports the NPPA told state drug controllers to monitor compliance with the 30% cap, including hospital supply, and warned of penal action; manufacturers had seven days from the Gazette notification to file revised prices. No enforcement case or price audit published yet'
+  follow_up_source: https://medicaldialogues.in/news/industry/pharma/nppa-orders-strict-monitoring-of-30-trade-margin-cap-on-137-cancer-drugs-warns-of-penal-action-183260
 - case_id: wvu-early-tuition-2026
   date: '2026-11-13'
   sector: Tuition

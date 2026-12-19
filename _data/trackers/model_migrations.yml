@@ -402,7 +402,11 @@
   existing_customers: "Annual terms honored; no annual renewal from November 5. Continuing requires monthly signup."
   first_bill_timing: "Depends on membership expiry."
   status: "Terms published"
-  next_check: "2026-12-19"
+  next_check: "2027-01-18"
+  updates:
+    - date: "2026-12-19"
+      note: "No closure date found. Fresh search returned no coverage of a Perks Plus end date; hy-vee.com is outside this session's network, so the membership terms page was not reopened. Status unchanged."
+      source: "https://www.hy-vee.com/corporate/policy/membership-terms/"
   question: "Has Hy-Vee specified the closure date?"
   source: "https://www.hy-vee.com/corporate/policy/membership-terms/"
   digest: "2026-11-19"

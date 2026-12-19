@@ -248,3 +248,14 @@
   - Amazon Prime (monthly)
   first_seen: '2025-07-20'
   notes: 'Raised prices on about 1,200 essentials while stressing low prices; added a 3.5% fuel and logistics surcharge on seller fees in April 2026 and extended it from Feb 1, 2027. Added from the 2026-12-11 email audit.'
+- firm_id: monday-com
+  name: monday.com
+  sector: Work management software (SaaS)
+  case_ids:
+  - monday-ai-credits-2025
+  - monday-discount-flip-2026
+  aliases:
+  - monday.com
+  - monday.com (work management; Basic, Standard, Pro, Enterprise)
+  first_seen: '2026-05'
+  notes: 'AI credits added to seat plans, then a Dec 2026 swing from a first-year-only discount back to lower annual totals with an ongoing offer within six days.'

@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: mccarthy-subscription-value-misalignment-2026
+  case_id: mccarthy-subscription-value-misalignment-2026
+  date: '2026-11'
+  mechanism: 'Subscribers who self-select into a fee-waiver subscription on expected demand often fail to save enough to cover the fee; value to subscriber and to platform rarely align'
+  mechanism_codes: [subscription-inertia, mental-accounting]
+  comparison: 'Realised lifetime savings (fees waived minus subscription cost) per subscription relationship, and the share of relationships that pay off for both subscriber and platform'
+  design: 'Observational panel of roughly half a million subscribers to six food-delivery subscription programmes (SSRN abstract; an author post says eight), matched-relationship analysis'
+  setting: 'US food-delivery subscriptions (author post names DashPass and Instacart+)'
+  outcome: 'Subscriber net savings; platform direct profit at assumed contribution margins'
+  result_kind: Observational
+  result: 'About half of subscription relationships produce no positive lifetime savings for the subscriber, and only about one in sixteen to one in six are win-win for subscriber and platform, depending on the margin assumed. Author post: mean net saving USD 6.24 a month but the median relationship loses USD 1.35 a month'
+  boundary: 'Unreviewed working paper; observational, so self-selection and later usage changes are not separated; platform profit depends on assumed margins; mean and median figures are from an author post, not the abstract'
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7525743
+  related_source: https://www.linkedin.com/posts/danielmcc_working-paper-alert-really-excited-share-7509464514946322432-f_14/
+  verification_note: 'Read from search-indexed text of the SSRN abstract page (dated Nov 13, 2026 in one listing; another gives a Sep 28 posting revised in November) and the lead author''s post; the paper itself was not read (papers.ssrn.com outside this session''s network). Programme count differs between abstract (six) and post (eight).'
+  digest: '2026-12-19'
+  agent: claude
+  last_checked: '2026-12-19'
+  follow_up_date: null
 - id: ridehailing-fairness-parity-model-2026
   case_id: ridehailing-fairness-parity-model-2026
   date: '2026-11'

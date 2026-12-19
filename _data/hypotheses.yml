@@ -375,8 +375,8 @@
   lanes:
   - Outside the US/UK/EU
   - Meta-platform consumer voice
-  last_hunted: '2026-12-04'
-  hunt_count: 2
+  last_hunted: '2026-12-19'
+  hunt_count: 3
   hunts:
   - date: '2026-11-20'
     agent: meta
@@ -386,6 +386,10 @@
     agent: chatgpt
     outcome: miss
     note: 'Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.'
+  - date: '2026-12-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched for experiments that highlight the median versus the worst-hit buyer of a personalised price; nearest is Campbell, Pomerance and Percival Carter''s JCR moral-harm model (inferred harm to vulnerable buyers lowers perceived fairness of differential prices), which does not vary which outcome is highlighted and was read only in press summaries, so not filed as a test. Next hunt after 2027-01-02.'
   evidence_for:
   - kind: evidence
     ref: zhang-cheng-algorithm-human-price-discrimination
@@ -506,8 +510,8 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-12-04'
-  hunt_count: 2
+  last_hunted: '2026-12-18'
+  hunt_count: 3
   hunts:
   - date: '2026-11-20'
     agent: chatgpt
@@ -517,6 +521,10 @@
     agent: chatgpt
     outcome: miss
     note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options with paid retention at 90 days; found surveys and vendor cases, not the stored comparison. Next hunt after 2027-01-01.'
   evidence_for:
   - kind: evidence
     ref: churnkey-offer-durability-2025
@@ -544,8 +552,8 @@
   confidence: Low
   lanes:
   - Industries the others ignore
-  last_hunted: '2026-12-04'
-  hunt_count: 2
+  last_hunted: '2026-12-18'
+  hunt_count: 3
   hunts:
   - date: '2026-11-20'
     agent: chatgpt
@@ -555,6 +563,10 @@
     agent: meta
     outcome: miss
     note: 'Landmark Theatres'' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched Landmark paid-renewal and complaint outcomes against its auto-renewal baseline; found membership terms, not outcome data. Next hunt after 2027-01-01.'
   evidence_for:
   - kind: evidence
     ref: sophisticated-consumers-inertia-field-experiment-2026
@@ -624,8 +636,8 @@
   lanes:
   - Google-world and Asia
   - Meta-platform consumer voice
-  last_hunted: '2026-12-04'
-  hunt_count: 2
+  last_hunted: '2026-12-19'
+  hunt_count: 3
   hunts:
   - date: '2026-11-20'
     agent: claude
@@ -635,6 +647,10 @@
     agent: meta
     outcome: miss
     note: 'Searched AI agent subscription cancellation (Quartz Nov 21, Rocket Money, Bundled); the tools exist and sellers respond (Amazon barred Meta''s Muse agent), but first retention readings show no impact yet (Antenna September, NYT Q3 remarks), so no retention fall has been measured. Next hunt after 2026-12-18.'
+  - date: '2026-12-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched December 2026 retention or churn data after agent cancellation tools (Meta Muse, Rocket Money''s Rowan); found a Churnkey vendor post (Dec 4) saying no published figures isolate agent-driven churn, and RevenueCat and NBER figures on AI-app churn in general, but no retention change against a matched control. Third miss with no evidence; Defer recommended. Next hunt after 2027-01-02.'
   evidence_for: []
   evidence_against: []
   related_claim: null

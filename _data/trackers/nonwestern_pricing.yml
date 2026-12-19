@@ -1,5 +1,20 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: hk-bus-fares-2027
+  mechanism_codes: [price-change-communication, dual-entitlement]
+  date: '2026-12-08'
+  country: Hong Kong
+  language: English (Hong Kong press)
+  firm_or_place: Franchised bus operators (Citybus, KMB, New Lantao Bus, Long Win Bus), approved by the Chief Executive in Council
+  change: 'Weighted-average fare rises from Jan 3, 2027: Citybus urban and New Territories +9.0%, KMB +7.3% (7.5% before 0.2 points of relief from its toll-exemption fund), New Lantao Bus +8.5%; Long Win Bus''s application rejected. Operators had asked for more (Citybus 17.7%, KMB 16%, as reported)'
+  context: 'Government says rises on daily commuter routes were set lower, so over 90% of commuter trips rise by HK$1 or less, per Meta AI''s source; stated pressures are diesel costs, patronage below pre-pandemic levels, new-energy buses and wages. The weighted average and the typical trip tell different stories'
+  source: https://www.chinadailyhk.com/hk/article/643939
+  related_source: https://piqmarkets.com/story/hong-kong-approves-bus-fare-rises-of-up-to-9-from-january-3-2027
+  digest: '2026-12-18'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-18 suggestion. Direct page fetches were blocked in this run (session network); percentages and the Long Win rejection confirmed in search-indexed text of China Daily HK, SCMP and The Standard. The 90%-of-trips figure was not seen outside Meta AI''s source.'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
 - case_id: namibia-bulk-tariff-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-12-15'
@@ -321,8 +336,10 @@
   digest: '2026-12-02'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-02 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Rates and dates confirmed across Nation Thailand, Pattaya Mail, MLex and Relevant Audience; no official ministry release read. Sources differ on Lazada''s maximum reduction (one says 42.9%), so it is not recorded.'
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-19'
   follow_up_date: '2027-01-04'
+  follow_up_note: '2026-12-19 (from Meta AI''s Dec 18 notes): on Dec 14 Commerce Minister Suphajee Suthumpun asked TikTok Shop, Lazada and Shopee to restore Jan 1, 2026 commission rates and hold fees until May 1, 2027, and said the government has no legal power to force them; a 180-day notice rule for fee rises is under study. Whether the request covers all sellers or extends the SME rollback is unclear in the reports read. TikTok Shop said on Dec 12 that a rumoured 5% fee rise in 2027 was untrue. No platform acceptance reported'
+  follow_up_source: https://www.nationthailand.com/business/40074612
 - case_id: ownly-delivery-fee-2026
   mechanism_codes: [partitioned-pricing, reference-price]
   date: '2026-11-30'
@@ -591,8 +608,10 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion (BioSpectrum India). Claude could not open the pages (fetch blocked); facts confirmed through search-indexed text of several Indian outlets. Sources differ on whether the 30% is computed on MRP excluding GST.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: no December news found. Medical Dialogues reports the NPPA told state drug controllers to monitor compliance with the 30% cap, including hospital supply, and warned of penal action; manufacturers had seven days from the Gazette notification to file revised prices. No enforcement case or price audit published yet'
+  follow_up_source: https://medicaldialogues.in/news/industry/pharma/nppa-orders-strict-monitoring-of-30-trade-margin-cap-on-137-cancer-drugs-warns-of-penal-action-183260
 - case_id: swiggy-zomato-platform-fee-2026
   date: '2026-11-01'
   country: India
@@ -605,8 +624,10 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion; the reported festive-season freeze was not confirmed.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: no change found since March 2026. An explainer with figures checked Dec 11, 2026 (oriz.in, from Meta AI''s Dec 18 notes) still gives Rs 14.90 plus 18% GST, or Rs 17.58, on both apps. The festive-season freeze remains unconfirmed'
+  follow_up_source: https://oriz.in/blog/food/food-delivery-app-bill-fees-gst-india/
 - case_id: google-one-pakistan-2027
   date: '2026-11-16'
   country: Pakistan
@@ -632,8 +653,9 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion; Claude could not open the press release (fetch blocked) and relies on Meta''s summary.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: null
+  follow_up_note: '2026-12-19: no final or independent Singapore total found; Shopee''s later releases add only interim and Malaysia figures (Shopee Live sales 8x a normal day on Nov 11, Malaysia). Company-reported savings stay unverified; follow-up closed'
 - case_id: ph-fuel-surcharge-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-11-16'

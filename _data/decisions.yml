@@ -5,6 +5,16 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- 3-hunt review 2026-12-19 (Claude)
+- kind: hypothesis
+  ref: agents-kill-inertia-pricing
+  recommendation: Defer
+  note: 'Three hunts by two agents found cancellation agents in use but no retention measured against a control; its own test is event-driven. Defer, reopening when an agent cancellation tool reports adoption alongside renewal data.'
+  date: '2026-12-19'
+  agent: claude
+  decided: null
+  decision: null
+
 # ---- Friday review 2026-12-18 (Claude): new queue items without a recommendation.
 - kind: hypothesis
   ref: matched-price-deals-sell-like-lows

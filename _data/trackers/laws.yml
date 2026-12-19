@@ -188,8 +188,10 @@
   agent: claude
   digest: '2026-12-04'
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Nation Thailand, Tilleke & Gibbins, Lexbangkok and The Thaiger. The deemed-approval rule (no TCCT action within 30 days) is in one source only and not recorded as fact. Final text and Royal Gazette publication not seen.'
-  last_checked: '2026-12-04'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: no Royal Gazette publication or signed final notification found; the Dec 18 target date passed without a report of entry into force. Status stays Proposed. Separately, on Dec 14 the commerce minister said a 180-day notice rule for e-commerce fee rises is under study (see thailand-platform-fee-rollback-2026)'
+  follow_up_source: https://khaosodenglish.com/tech/2026/12/14/thailand-weighs-180-day-notice-for-online-marketplace-fee-hikes
 - case_id: vodafone-de-change-clause-2026
   jurisdiction: Germany (courts, applying the EU telecoms code)
   topic: Unilateral price changes in existing telecom contracts
@@ -442,15 +444,15 @@
   scope: Mandated 'price set by an algorithm using your personal data' notice; One Fair Price package awaited the governor
   carve_outs: null
   status: Under challenge
-  status_note: 'Label under Second Circuit challenge. The One Fair Price Act (passed both chambers in June 2026) still awaits Governor Hochul, who has until Dec 31, 2026 to sign, veto or let it lapse into law; some trackers wrongly report it signed. In late November the Business Council of NYS and a trade coalition pressed for a veto or amendments, arguing it would sweep in personalised discounts and loyalty offers; the sponsor and the Attorney General say bona fide discounts are protected'
+  status_note: 'Label under Second Circuit challenge. The One Fair Price Act (passed both chambers in June 2026) still awaits Governor Hochul, who has until Dec 31, 2026 to sign, veto or let it lapse into law; some trackers wrongly report it signed. In late November the Business Council of NYS and a trade coalition pressed for a veto or amendments, arguing it would sweep in personalised discounts and loyalty offers; the sponsor and the Attorney General say bona fide discounts are protected. Dec 16, 2026: The American Prospect reports Hochul has proposed chapter amendments that strike every reference to services, exempt gambling companies and would preempt New York City''s Local Law 176; the sponsor has suggested a veto would be better than signing as amended. Reports give her deadline as Dec 23 or early January; starting the chapter-amendment process adds 30 days. Consumer Reports and EPIC lead a coalition urging her to strengthen it'
   effective: null
   enforcement: null
   source: https://www.courthousenews.com/retailers-slam-surveillance-pricing-warning-label-in-second-circuit-appeal/
-  updated: '2026-10-31'
-  last_checked: '2026-11-26'
+  updated: '2026-12-19'
+  last_checked: '2026-12-19'
   follow_up_date: '2027-01-02'
-  follow_up_source: https://spectrumlocalnews.com/nys/central-ny/ny-state-of-politics/2026/11/23/one-fair-price-act
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Spectrum News page was identified in search results but its text was not indexed; the Business Council position is from its own memos (bcnys.org) and the veto-push coverage (CBS6 Albany, PYMNTS)'
+  follow_up_source: https://prospect.org/2026/12/16/hochul-poised-to-gut-state-surveillance-pricing-bill/
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Spectrum News page was identified in search results but its text was not indexed; the Business Council position is from its own memos (bcnys.org) and the veto-push coverage (CBS6 Albany, PYMNTS). 2026-12-19: Hochul redline details read from search-indexed text of The American Prospect, WSHU/WRVO and the Consumer Reports coalition page; the redline itself was not seen'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Michigan
   topic: Personalized pricing

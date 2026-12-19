@@ -2,6 +2,33 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: monday-discount-flip-2026
+  related_case_id: monday-ai-credits-2025
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-17'
+  firm: monday.com
+  product: monday.com work management, Basic, Standard and Pro plans (annual billing)
+  change: 'Two changes six days apart. PricingSaaS reported on Dec 11 that annual totals rose and each plan''s permanent discount became a first-year-only discount that reverts to a higher rate from year two. Its Dec 17 capture shows the totals cut back (Basic $100 to $90, Standard $140 to $120, Pro $220 to $190) and the first-year discount ($30/$40/$50) replaced by an ongoing ''Special offer'' (-$10/-$20/-$30 a month)'
+  old_price: '$220 (Pro, annual billing, 10-seat monthly total, Dec 11 capture)'
+  new_price: '$190 (Pro, annual billing, 10-seat monthly total, Dec 17 capture)'
+  price_before: 220
+  price_after: 190
+  currency: USD
+  price_basis: 'Pro plan, 10 seats, monthly total, billed annually, as shown on the pricing page'
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: -13.6
+  magnitude_note: 'Pro only; Basic -10.0% (100 to 90) and Standard -14.3% (140 to 120) on the same basis. Year-two rate under the Dec 11 structure not published'
+  source: https://pricingsaas.com/companies/monday/diffs/2026D351
+  related_source: https://pricingsaas.com/news/article/monday-com-raised-annual-prices-across-its-paid-plans
+  digest: '2026-12-19'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the two PricingSaaS pages. monday.com''s own pricing page was not read and the company made no statement. Most third-party guides still list Pro at $19 a seat a month billed annually, which matches the $190 ten-seat total.'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
 - case_id: ifttt-starter-2026
   related_case_id: null
   mechanism_codes: [reference-price, context-effects]
@@ -1282,8 +1309,10 @@
   digest: '2026-11-19'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run; read from search-indexed text of third-party breakdowns, which disagree on new plan prices. Only the Studio price is reported as published by Vimeo. Recheck Vimeo''s pricing page at follow-up.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: search-indexed text of Vimeo''s blog and UsagePricing (lineup dated Oct 28, 2026) gives Creator $9, Core $24.50, Professional $71 and Studio $400 a month billed annually ($16, $40, $120 and $600 billed monthly); sources checked in November and December agree. Legacy-plan prices not recorded, so no magnitude. Vimeo''s own pricing page not opened (vimeo.com outside this session''s network)'
+  follow_up_source: https://www.usagepricing.com/blueprint/activity/vimeo-2026-10-28-new-individual-plans-and-studio
 - case_id: servicenow-renewals-2026
   related_case_id: null
   date: '2026-11-09'

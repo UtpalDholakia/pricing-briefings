@@ -1,5 +1,23 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: wolt-finland-drip-2026
+  mechanism_codes: [drip-pricing, partitioned-pricing, reference-price]
+  date: '2026-12-11'
+  kind: Fee
+  product: Wolt food-delivery orders in Finland (service fee and other charges; Wolt+ member prices)
+  change: 'Finland''s Consumer Ombudsman (KKV) found that Wolt''s basket showed only meal prices and added the service fee and other charges at checkout, where the total could rise significantly, which it treated as unlawful drip pricing. It also objected to showing the lower Wolt+ member price at checkout to non-members, who could take it for their own price. Wolt committed to show the total price early in the order and to change how member prices are presented'
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'Fee amounts not stated in the sources read; a commitment on presentation, not a price change'
+  industry: Food delivery platforms
+  geography: Finland
+  source: https://www.kkv.fi/ajankohtaista/tiedotteet/kuluttaja-asiamies-puuttui-woltin-harhaanjohtaviin-hintatietoihin-ja-kohtuuttomiin-sopimusehtoihin/
+  related_source: https://ppc.land/wolt-agrees-to-show-finns-the-full-order-price-from-the-start-by-mid-2027/
+  digest: '2026-12-19'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the KKV release and of Yle, Verkkouutiset, Stara and PPC Land coverage. The deadline differs across reports (early 2027 in Finnish coverage; mid-2027 in the PPC Land headline), so no date is recorded. No fine; the ombudsman also addressed liability and refund terms, not filed here.'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-03-01'
 - case_id: facebook-marketplace-selling-fee-2026
   mechanism_codes: [partitioned-pricing, drip-pricing]
   date: '2024-04-15'
@@ -719,8 +737,10 @@
   related_source: https://coag.gov/press-releases/attorney-general-weiser-announces-48-million-multistate-settlement-with-progress-residential-for-false-advertising-charging-hidden-fees/
   digest: '2026-11-19'
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up. Settlement needs court approval; no admission of wrongdoing; refund process not yet announced.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: the federal court in Georgia entered the stipulated order on Dec 2, 2026 (FTC docket copy stamped that day), so the all-in rent advertising requirement is now binding. As of Dec 4 the FTC refunds list showed no Progress Residential programme; refund method and timing not announced. Next check: FTC refunds page'
+  follow_up_source: https://www.ftc.gov/system/files/ftc_gov/pdf/ProgressResidential-StipOrder.pdf
 - case_id: swiggy-zomato-platform-fee-2026
   mechanism_codes: [drip-pricing, partitioned-pricing]
   date: '2026-11-01'
@@ -741,8 +761,10 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion. Claude could not open longpress.news (fetch blocked); the Rs 17.58 level and March 2026 timing are confirmed by Inc42 and other Indian trade press in search results. Meta''s claim that Zomato is holding the fee during the 2026 festive season was not confirmed by any source found.'
-  last_checked: '2026-11-19'
-  follow_up_date: '2026-12-19'
+  last_checked: '2026-12-19'
+  follow_up_date: '2027-01-18'
+  follow_up_note: '2026-12-19: no change found since March 2026. An explainer with figures checked Dec 11, 2026 (oriz.in, from Meta AI''s Dec 18 notes) still gives Rs 14.90 plus 18% GST, or Rs 17.58, on both apps. The festive-season freeze remains unconfirmed'
+  follow_up_source: https://oriz.in/blog/food/food-delivery-app-bill-fees-gst-india/
 - case_id: deco-black-friday-2026
   mechanism_codes: [reference-price, transaction-utility]
   date: '2026-11-03'

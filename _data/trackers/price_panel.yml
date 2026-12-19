@@ -69,8 +69,14 @@
   profile: Eligible new member, USD 600 per year on eligible food; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-19'
+  next_check: '2026-12-23'
   observations:
+    - date: '2026-12-19'
+      basis: Failed check
+      change: null
+      amount: null
+      note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
+      source: https://www.chewy.com/app/membership/sign-up
     - date: '2026-12-15'
       basis: Failed check
       change: null
@@ -94,8 +100,14 @@
   profile: Eligible new member, USD 600 per year on products eligible for the 2% rate; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-19'
+  next_check: '2026-12-23'
   observations:
+    - date: '2026-12-19'
+      basis: Failed check
+      change: null
+      amount: null
+      note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
+      source: https://www.chewy.com/app/membership/sign-up
     - date: '2026-12-15'
       basis: Failed check
       change: null
