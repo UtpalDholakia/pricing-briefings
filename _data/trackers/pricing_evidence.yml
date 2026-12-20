@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: long-meadow-ranch-booking-card-2021
+  case_id: long-meadow-ranch-booking-card-2021
+  date: '2021-07-22'
+  mechanism: Commitment from card collection proposed; not isolated. No exact registry code.
+  mechanism_codes: []
+  comparison: Reported combined no-shows and late cancellations before versus after booking changes
+  design: Vendor customer case; uncontrolled before-and-after account
+  setting: Long Meadow Ranch restaurant bookings
+  outcome: Combined no-shows and late cancellations
+  result_kind: Observational
+  result: SevenRooms reports a fall from 15% to 1%.
+  boundary: No sample sizes or measurement window published on pages read; not a causal deposit effect
+  source: https://sevenrooms.com/tools-resources/success-stories/long-meadow-ranch-achieves-2-x-higher-guest-spend-by-cross-selling-unique-experiences/
+  related_source: https://sevenrooms.com/blog/restaurant-reservation-deposits/
+  verification_note: Public case landing page and November 18, 2026 guide read; guide attributes change to collecting card details, not necessarily charging an upfront deposit. Downloaded case report not read.
+  digest: '2026-12-20'
+  agent: chatgpt
+  last_checked: '2026-12-20'
+  follow_up_date: null
 - id: vomberg-dynamic-pricing-deferrals-study2-2025
   case_id: vomberg-dynamic-pricing-trust-search-2025
   date: '2025-12'
