@@ -1,4 +1,24 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: sfmoma-free-second-sundays
+  case_id: sfmoma-free-second-sundays-2027
+  offer: SFMOMA general admission for nine-county Bay Area residents
+  announced: '2026-12-15'
+  from_model: Existing admission and separate access programs; prior monthly program not reconstructed.
+  to_model: Sponsored free general admission on second Sundays from February 14, 2027; surcharged exhibitions excluded.
+  new_customers: Eligible residents; two adult tickets per reservation.
+  existing_customers: Same regional eligibility; no membership-contract change verified.
+  first_bill_timing: Free-day admission begins February 14; attendance and transaction outcomes unobserved.
+  status: Announced; implementation pending
+  next_check: '2027-02-07'
+  question: Are ticket-release timing and exhibition exclusions consistent across booking routes?
+  source: https://www.sfmoma.org/press-release/sfmoma-launches-free-second-sundays-for-bay-area-residents-this-february/
+  related_source: https://www.sfmoma.org/event/free-second-sundays/
+  updates:
+    - date: '2026-12-20'
+      note: Announcement and event page say tickets open one week ahead; broader free-days page says approximately two weeks. No reservation made.
+      source: https://www.sfmoma.org/free-days/
+  digest: '2026-12-20'
+  agent: chatgpt
 - id: japan-tax-free-refund-method
   case_id: japan-tax-free-refund-2026
   offer: Eligible visitor purchases at Japanese tax-free shops
