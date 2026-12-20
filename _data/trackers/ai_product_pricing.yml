@@ -1,5 +1,19 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: hy-omr-ai-pricing-report-2027
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-20'
+  kind: AI product pricing
+  title: Survey finds 80% of SaaS and AI vendors plan or are weighing a price change, citing compute costs
+  who: hy Consulting Group, OMR Reviews and Appinio (SaaS & AI Pricing Report 2027)
+  finding: 'Survey of 153 software and AI companies, 23 expert interviews and an analysis of 4,400 software profiles on OMR Reviews, all from 2026. 80% plan or are evaluating a price change within twelve months; the report attributes the pressure to AI interactions carrying real marginal compute cost, unlike classic SaaS. Pure subscription is still the most common primary model (40%), ahead of hybrid (34%), but 63% expect hybrid models to matter most over the next two years, against 22% for pure subscription and 13% for pure usage. 88% name AI visibility a top priority, and none has a dedicated budget for it'
+  source: https://omr.com/en/reviews/b2b/growthhub/saas-and-ai-pricing-2027-report-en
+  related_source: https://www.trendingtopics.eu/80-der-saas-und-ai-firmen-pruefen-preiserhoehungen-wegen-compute-kosten/
+  digest: '2026-12-20'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The full report PDF was not read; all figures are the publishers'' own as summarised on OMR''s page and by Trending Topics. Publication date not shown in the text read. A vendor-side survey of intentions, not observed prices.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-03-20'
 - case_id: logicmonitor-ai-credit-labels-2026
   mechanism_codes: [usage-anxiety, price-change-communication]
   date: '2026-12-06'

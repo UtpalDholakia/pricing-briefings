@@ -343,8 +343,8 @@
   lanes:
   - Google-world and Asia
   - Small business and creator economy
-  last_hunted: '2026-12-03'
-  hunt_count: 2
+  last_hunted: '2026-12-19'
+  hunt_count: 3
   hunts:
   - date: '2026-11-26'
     agent: chatgpt
@@ -354,6 +354,10 @@
     agent: meta
     outcome: miss
     note: 'No new data: 12.12 still running; results expected after Dec 12.'
+  - date: '2026-12-19'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched post-sale target-ROAS changes against unchanged campaigns and brand break-even; JXT''s Dec 16 guidance lacks the comparison and Sellforte''s Nov 4 examples are simulated. Third miss with no evidence; flagged for review. Next hunt after 2027-01-02 (logged by Claude 2026-12-20 from ChatGPT''s 2026-12-19 briefing).'
   evidence_for: []
   evidence_against: []
   related_claim: null

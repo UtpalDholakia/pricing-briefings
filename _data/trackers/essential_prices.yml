@@ -1,5 +1,25 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: bangladesh-medicine-prices-2026
+  mechanism_codes: [dual-entitlement, price-change-communication]
+  date: '2026-12-17'
+  sector: Healthcare
+  firm_or_place: Bangladesh, 57 pharmaceutical companies (about 1,200 medicine brands)
+  change: 'Reports that 57 companies raised prices of about 1,200 medicines in recent months, some by more than 50% and a few doubling; on Dec 17 three Supreme Court lawyers served legal notices on six government offices and regulators demanding the rises be cancelled and maximum retail prices be set under section 30 of the Drugs and Cosmetics Act 2023, and citing possible collusion under the Competition Act 2012'
+  magnitude_pct: null
+  magnitude_note: 'Brand-level rises vary (Meta AI''s source: 10% to 100%); no average stated'
+  who_pays: Patients and households buying medicines out of pocket
+  explanation: 'Industry association (BAPI) cites dollar, gas and raw-material costs and calls it an adjustment, not a rise; it says the 1,200 brands are 2.8% of the total'
+  reaction: 'Legal notices (Dec 17) with a writ petition threatened; Jamaat-e-Islami called the rises anti-people'
+  outcome: Ongoing
+  outcome_note: 'Watch for a government response to the notices or a High Court writ'
+  source: https://www.dhakatribune.com/bangladesh/427816/legal-notice-seeks-rollback-of-price-hikes-for
+  related_source: https://banglarpotrika.com/news/20261219022?lang=en
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Counts and the legal notice confirmed in Dhaka Tribune and Financial Express text; the Tk 10 to Tk 18 and Tk 1,000 examples are from Meta AI''s source only.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: flogas-jan-2027
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-16'
@@ -650,8 +670,10 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The word indefensible was not found in the sources read. Separate from nersa-tariff-review-2026.'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-20'
+  follow_up_note: '2026-12-20: no remedy judgment found. BusinessTech (Nov 15) reports NERSA conceded some households are owed refunds and argued corrections should apply to all customers in the affected municipalities; Ekurhuleni says it cannot afford refunds, and a business chamber reports members deducting what they believe they are owed. Read from search-indexed text (businesstech.co.za not reachable from this session). Outcome stays Ongoing.'
+  follow_up_source: https://businesstech.co.za/news/energy/884152/nersa-admits-some-households-owed-refunds-for-paying-unlawful-electricity-tariffs/
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: beacons-closet-premium-2026
   date: '2026-11-13'
   sector: Healthcare
@@ -668,8 +690,9 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The meaning of the 8.3% figure is disputed.'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-20'
+  follow_up_note: '2026-12-20: no news on the premium finally agreed for 2027. The Marketplace story remains the only source: Anthem first offered nearly 60%, the cheapest alternative was 34%, and the 8.3% figure is the 2026 rise (against a 5% KFF employer average). Outcome stays Unknown.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: india-cancer-drug-margin-cap-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-11-09'

@@ -1,5 +1,27 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: optimum-ct-junk-fee-2026
+  mechanism_codes: [partitioned-pricing, drip-pricing, reference-price]
+  date: '2026-12-16'
+  kind: Fee
+  product: Optimum Online home internet in Connecticut (Network Enhancement Fee)
+  change: 'Connecticut AG settlement with Optimum (Altice USA). The state says the undisclosed monthly Network Enhancement Fee began in January 2019 at $2.50 and rose to $6.00, collecting at least $39.1 million. Optimum must offer every Connecticut customer in its footprint a fixed $15-a-month, 100 Mbps plan with equipment for five years regardless of need, refund certain customers one year of the $2.50 fee, report complaint data and pay a $200,000 penalty'
+  price_before: 2.50
+  price_after: 6.00
+  currency: USD
+  price_basis: 'Network Enhancement Fee, per month, as stated by the Connecticut AG'
+  unit_price_effect: null
+  magnitude_pct: 140.0
+  magnitude_note: 'Rise in the fee itself, not in the total bill. One outlet gives the starting fee as $2 a month; the AG figures are used'
+  industry: Broadband / cable
+  geography: Connecticut, US
+  source: https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlement-with-optimum-online
+  related_source: https://ppc.land/optimum-settles-connecticut-junk-fee-suit-with-a-15-plan-for-five-years/
+  digest: '2026-12-20'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The AG release was seen only as search snippets; the $2,000 five-year saving is the state''s estimate. The state says Optimum is expected to file for Chapter 11, which may affect how the settlement is carried out.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: wolt-finland-drip-2026
   mechanism_codes: [drip-pricing, partitioned-pricing, reference-price]
   date: '2026-12-11'

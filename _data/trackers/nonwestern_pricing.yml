@@ -1,5 +1,50 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: uj-fees-2027
+  mechanism_codes: [partitioned-pricing]
+  date: '2026-12-02'
+  country: South Africa
+  language: English
+  firm_or_place: University of Johannesburg (student finance circular)
+  change: 'Tuition fees up 3.2% across the board for 2027 and residence fees up 5.2%; refundable residence deposit unchanged at R1,220; minimum upfront tuition payment R5,950'
+  context: 'Residence rises faster than tuition; the circular gives percentages, not rand totals. For 2025 the rises were 4.6% (tuition) and 6.6% (residence)'
+  source: https://www.uj.ac.za/wp-content/uploads/2022/01/2027-tution-fee-increase-circular.pdf
+  related_source: https://studyabroad.ac/uj-raises-2027-tuition-fees-3-2-percent-residence-fees-5-2-percent/
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Percentages and deposit confirmed in search-indexed text of UJ''s own circular.'
+  last_checked: '2026-12-20'
+  follow_up_date: null
+- case_id: andhra-tod-peak-2027
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-17'
+  country: India
+  language: English (Indian press)
+  firm_or_place: Andhra Pradesh distribution companies (filings to APERC for 2027-28)
+  change: 'Proposal, not an order: time-of-day peak extended from four to eight hours (5-8am and 7pm-midnight) at an extra Rs 1.50 a unit, with a Rs 0.60 a unit rebate from 8am to 4pm, for consumers other than LT domestic and agricultural; basic domestic tariffs unchanged'
+  context: 'APERC rejected a similar time-of-day change in its FY2026-27 order. Reports disagree on the current peak window. If approved, from Apr 1, 2027. A no-hike headline with a structure change'
+  source: https://www.deccanchronicle.com/southern-states/andhra-pradesh/discoms-propose-doubling-peak-hours-to-8-in-tod-tariff-changes-2014682
+  related_source: https://urbanacres.in/andhra-power-plan-shifts-pea-ua1d28bd5409b4c761/
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Peak hours, surcharge and rebate confirmed in Deccan Chronicle text; the EV charging and railway figures are from Meta AI''s source only.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-03-01'
+- case_id: bangladesh-medicine-prices-2026
+  mechanism_codes: [dual-entitlement]
+  date: '2026-12-17'
+  country: Bangladesh
+  language: English (Bangladeshi press)
+  firm_or_place: 57 pharmaceutical companies; legal notices to six government offices
+  change: 'About 1,200 medicine brands repriced upward in recent months; legal notices of Dec 17 demand rollback and state-set maximum retail prices (see essential_prices)'
+  context: 'The dispute is over who sets the ceiling: the notices cite the state''s duty under the Drugs and Cosmetics Act 2023; the industry calls the changes adjustments'
+  source: https://www.dhakatribune.com/bangladesh/427816/legal-notice-seeks-rollback-of-price-hikes-for
+  related_source: https://thefinancialexpress.com.bd/health/three-sc-lawyers-urge-government-action-over-increases-in-medicine-prices
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: hk-bus-fares-2027
   mechanism_codes: [price-change-communication, dual-entitlement]
   date: '2026-12-08'
@@ -564,8 +609,10 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Household 22-cent figure unconfirmed.'
-  last_checked: '2026-11-20'
-  follow_up_date: '2026-12-20'
+  follow_up_note: '2026-12-20: no PPA review or base-tariff change announced. EPRA''s Gazette notice of Dec 11 sets pass-through charges for December meter readings of about KSh 4.3971/kWh (fuel energy cost KSh 3.51 plus forex adjustment KSh 0.8871), before the base tariff, levies and VAT; the government had earlier withdrawn Kenya Power''s March 2026 tariff review application. Read from search-indexed text (kenyans.co.ke not reachable from this session).'
+  follow_up_source: https://kenyans.co.ke/news/130271-epra-announces-ksh439-additional-charge-unit-electricity-december
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: india-upi-mdr-2026
   date: '2026-10-13'
   country: India

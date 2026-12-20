@@ -1,5 +1,24 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: california-surveillance-pricing-2027
+  mechanism_codes: [personalization-fairness]
+  jurisdiction: California
+  topic: Surveillance pricing (individualized prices from personal data)
+  approach: Ban (bill; intent language only so far)
+  scope: 'AB 78 (2027-28 session) as introduced states only the Legislature''s intent to enact legislation prohibiting surveillance pricing; the operative text is still to come. Successor to AB 446 (2025-26), which passed the Assembly but was not enacted'
+  carve_outs: null
+  status: Proposed
+  status_note: 'Introduced Dec 11, 2026; may be heard in committee from Jan 11, 2027. LegiScan lists Asm. Josh Lowenthal first, with Asm. Chris Ward, Asm. Liz Ortega and Sen. Jerry McNerney. An intent-only bill holds the bill number until text is added by amendment'
+  effective: null
+  enforcement: null
+  source: https://calmatters.digitaldemocracy.org/bills/b-421538
+  related_source: https://legiscan.com/CA/bill/AB78/2027
+  updated: '2026-12-20'
+  digest: '2026-12-20'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text not read in full; author order as listed by LegiScan snippets. Why AB 446 stalled in the Senate was not confirmed.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: uk-fake-reference-pricing-2026
   jurisdiction: United Kingdom (DMCC Act, Schedule 20)
   topic: Reference prices (was/now prices, invented discounts, RRPs)

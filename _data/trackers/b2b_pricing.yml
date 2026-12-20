@@ -2,6 +2,33 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-copilot-credit-pack-2027
+  related_case_id: microsoft-2027-prices
+  mechanism_codes: [mental-accounting, usage-anxiety]
+  date: '2026-12-04'
+  firm: Microsoft
+  product: Copilot Credits capacity pack (25,000 credits per tenant per month; Copilot Studio and Microsoft 365 Copilot agents)
+  change: 'From Jan 1, 2027 the standard commercial list price of the 25,000-credit monthly pack rises from $200 to $250; pay-as-you-go stays at $0.01 a credit, so a fully used pack now costs the metered rate and the prepayment discount disappears, while unused pack credits still expire monthly. Meta AI''s source adds that education and nonprofit pack discounts end on new purchases and renewals and that pre-purchase plans move to eligible Enterprise Agreements only'
+  old_price: '$200 per tenant per month (25,000 credits)'
+  new_price: '$250 per tenant per month (25,000 credits)'
+  price_before: 200
+  price_after: 250
+  currency: USD
+  price_basis: 'Copilot Credits capacity pack, 25,000 credits, per tenant per month, commercial list price'
+  effective: '2027-01-01'
+  announced: '2026-12-04'
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 25.0
+  magnitude_note: 'Effective per-credit price of a fully used pack $0.008 to $0.010. Enterprise Agreement price protection holds to term end (per Meta AI''s source)'
+  source: https://www.eweek.com/news/copilot-studio-credit-pack-price-increase-2027/
+  related_source: https://www.disrupsoft.cl/es/blog/precio-copilot-credits-enero-2027
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. eWEEK attributes the $250 price to Microsoft''s Dec 4 purchasing notice, which was not found; Microsoft''s own licensing pages still showed $200 in indexed text. Education/nonprofit and channel changes come from the Disrupsoft partner post only. Microsoft is outside the AI pricing database scope, so nothing was logged there.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-05'
 - case_id: monday-discount-flip-2026
   related_case_id: monday-ai-credits-2025
   mechanism_codes: [reference-price, price-change-communication]
@@ -1026,8 +1053,10 @@
   digest: '2026-11-29'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text. PricingSaaS shows a one-day flip back (Oct 16), which conflicts with Meta AI''s source on how long the test ran; whether $89/$359 is still shown to anyone is unconfirmed.'
-  last_checked: '2026-11-30'
-  follow_up_date: '2026-12-30'
+  follow_up_note: '2026-12-20 (from Meta AI''s Dec 19 notes): Digital Boom reports archived US captures showing yearly Grow at $79 and Advanced at $299 on Dec 8 and $89 and $359 on Dec 9, with Basic and monthly prices unchanged and no announcement; the same page served outside the US showed Basic at $19. Not confirmed here beyond search-indexed text; whether this is a rollout or another test is unknown.'
+  follow_up_source: https://adigitalboom.com/guides/shopify-pricing/
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: ibm-price-harmonization-2027
   related_case_id: null
   date: '2026-08-31'

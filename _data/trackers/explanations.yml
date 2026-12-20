@@ -1,5 +1,28 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: booksy-price-rise-2027
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-15'
+  firm: Booksy (US salon and barber booking software)
+  change: 'Base subscription $29.99 to $34.99 a month plus tax: new businesses from Dec 15, 2026; existing ones from the first billing date on or after Jan 11, 2027 (Jan 14 through Google Play), or when a promotional period ends. The $20 per additional staff member, processing rates and add-ons unchanged'
+  explanation: 'Years of added features included at no extra charge (loyalty programmes, booking through ChatGPT and Google, among others), with only the base price moving'
+  category: Value / quality
+  reaction: 'No count of reactions found'
+  outcome: Ongoing
+  outcome_note: 'Meta AI reports Booksy calls it the first increase since 2018; that history was not confirmed in the sources read'
+  outcome_date: null
+  price_before: 29.99
+  price_after: 34.99
+  currency: USD
+  price_basis: 'Base subscription, one business, per month, before tax (US)'
+  magnitude_pct: 16.7
+  source: https://support.booksy.com/hc/en-us/articles/41607237732114-Is-the-Booksy-subscription-price-changing
+  related_source: https://biz.booksy.com/blog/booksy-subscription-pricing-for-2027
+  digest: '2026-12-19'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices and dates confirmed in Booksy''s own blog post; the eight-year freeze is Meta AI''s reading of the help-centre notice.'
+  last_checked: '2026-12-20'
+  follow_up_date: '2027-01-19'
 - case_id: flogas-jan-2027
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-16'
