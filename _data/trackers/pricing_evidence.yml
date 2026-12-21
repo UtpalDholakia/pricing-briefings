@@ -1,4 +1,58 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: tian-fortified-food-information-packages-2026
+  case_id: tian-fortified-food-information-2026
+  date: '2026-12-21'
+  mechanism: Information packages interact with consumer characteristics; individual package components not isolated
+  mechanism_codes: []
+  comparison: Five information packages combining content, source and format
+  design: Discrete-choice study; 2379 Chinese respondents; subgroup WTP models
+  setting: Nutritionally fortified foods
+  outcome: Estimated willingness to pay; trust and readability
+  result_kind: Experiment
+  result: TA led WTP in eight of nine categories; TB led for low-income respondents; TE was most trusted and readable.
+  boundary: Stated preferences; bundled treatments; assignment procedure and effect sizes not verified
+  source: https://link.springer.com/article/10.1186/s40100-026-00539-x
+  verification_note: Indexed publisher abstract read; direct full-text retrieval failed.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+  follow_up_date: null
+- id: chiu-build-your-own-bundle-models-2026
+  case_id: chiu-build-your-own-bundle-2026
+  date: '2026-12'
+  mechanism: Product interdependence and preference heterogeneity in bundle modeling
+  mechanism_codes: [bundling]
+  comparison: Aggregate and enriched build-your-own-bundle models versus choice-based conjoint
+  design: Empirical power-tool bundle application and model comparison
+  setting: Retail bundle research
+  outcome: Aggregate and segment-level insights
+  result_kind: Model
+  result: Authors report comparable aggregate insights; preference rankings add segmentation insights.
+  boundary: Not realized sales or profit; sample details and numerical performance unverified
+  source: https://www.sciencedirect.com/science/article/pii/S0167811626000315
+  verification_note: Publisher abstract and introduction preview read; full paper not read. Date is issue month.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+  follow_up_date: null
+- id: wuepper-coffee-water-label-hypothetical-field-2019
+  case_id: wuepper-coffee-water-label-2019
+  date: '2019-02'
+  mechanism: Hypothetical bias; self-image and self-control proposed as moderators
+  mechanism_codes: []
+  comparison: Water-saving label premium in hypothetical choices versus actual shop implementation
+  design: Choice experiment with bias warning; separate shop difference-in-differences analysis
+  setting: Online customers of a small Munich coffee seller
+  outcome: Stated premium and shop label effect
+  result_kind: Mixed
+  result: Stated premium detected; corresponding label effect not detected in the shop.
+  boundary: Different elicitation settings; not proof of zero field effect or universal label failure; precision unverified
+  source: https://www.sciencedirect.com/science/article/pii/S0167268118303433
+  verification_note: Publisher abstract, introduction and snippets read; full paper not read. Date is issue month.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+  follow_up_date: null
 - id: hasan-starlink-pricing-census-2026
   case_id: starlink-congestion-2026
   date: '2026-11'
