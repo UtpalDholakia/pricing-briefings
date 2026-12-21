@@ -1271,8 +1271,10 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Oracle''s blog confirms lower SMB pricing for under 3,000 employees; its rate table did not render in search text.'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+  follow_up_note: '2026-12-21: no further change found. Oracle''s blog band table now read in search text: up to 10 employees $100 a year, up to 100 $1,000, up to 500 $10,000, 501-2,999 $10,000 plus $147.20 a year per additional employee; 3,000 or more on enterprise pricing, which Oracle''s FAQ starts at $10.50 per employee per month. Still metered on total headcount'
+  follow_up_source: https://blogs.oracle.com/java/new-lower-smb-pricing-and-easier-online-purchasing-of-java-se-universal-subscription
 - case_id: tropic-ai-renewal-uplift-2026
   related_case_id: null
   date: '2026-11-01'
@@ -1293,8 +1295,10 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Figures confirmed on Tropic''s own pages (vendor data, no independent check); date is approximate. Vertice and Zylo figures in the roundup not checked.'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+  follow_up_note: '2026-12-21: a Tropic intelligence-hub page (search text) gives a Q3 2026 update in which AI-driven renewal uplifts held at 10-30% against the standard 3-9%; this is a different measure from the earlier 20-37% opening asks, so the two are not compared. Vendor data, not independently checked'
+  follow_up_source: https://www.tropicapp.io/intelligence-hub
 - case_id: atlassian-usage-billing-2026
   related_case_id: null
   date: '2026-11-18'

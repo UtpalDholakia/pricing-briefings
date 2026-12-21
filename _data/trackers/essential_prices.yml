@@ -643,15 +643,17 @@
   who_pays: University of Hawaii students
   explanation: 'Freeze now, raise later; tuition reported lower in real terms than a decade ago'
   reaction: 'Meta AI reports all 35 public testifiers opposed any increase (not confirmed)'
-  outcome: Ongoing
-  outcome_note: 'The September proposal is confirmed (UH News, Sept 11); the Nov 19 regents vote (Meta AI: 7-2) could not be confirmed in this run'
+  outcome: Held
+  outcome_note: 'Confirmed 2026-12-21: regents approved the four-year schedule 7-2 on Nov 19 despite opposition from about 35 testifiers, mostly Manoa students. Manoa resident undergraduate tuition stays at $11,760 in 2027-28 and 2028-29, with rises from fall 2029 and fall 2030; UH Hilo rises 3% in 2029-30 (resident undergraduate $7,632 to $7,872); Hilo pharmacy rises 5% a year from fall 2027. Takes effect fall 2027'
   source: https://www.hawaii.edu/news/2026/11/19/bor-approves-tuition-schedule/
   related_source: https://www.hawaii.edu/news/2026/09/11/uh-proposed-tuition-schedule/
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Only the September proposal was found in search.'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: null
+  outcome_date: '2026-11-19'
+  follow_up_source: https://civilbeat.org/2026/11/university-of-hawaii-regents-approve-tuition-hikes-beginning-in-2029
 - case_id: nersa-unlawful-metro-tariffs-2026
   mechanism_codes: [dual-entitlement]
   date: '2026-11-11'

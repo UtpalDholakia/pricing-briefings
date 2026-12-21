@@ -1,5 +1,33 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: stripe-agent-referral-fees-2026
+  mechanism_codes: [motive-attribution]
+  date: '2026-12-18'
+  kind: Firm policy
+  title: Stripe tests referral fees that pay AI shopping agents a cut of the purchases they complete
+  who: Stripe (reported by The Information; relayed by eMarketer and PYMNTS)
+  finding: 'Stripe is testing a feature that lets an AI shopping agent collect a referral fee when it completes a purchase for a consumer. Merchants opt in and agree to the fee in advance; an agent can buy from a merchant only after that agreement. It is a test, not a launch; rates and terms were not stated in the confirmed reports. A reported cap of 50% on the fee appears in one summary only and is not confirmed'
+  source: https://www.emarketer.com/content/stripe-ai-shopping-agents-referral-fees-agentic-commerce-retailers
+  related_source: https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/
+  digest: '2026-12-21'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Information''s original article is paywalled and was not read; reports disagree on whether it ran on Dec 18. The 50% cap is unconfirmed.'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+- case_id: adobe-agent-pricing-2026
+  mechanism_codes: [personalization-fairness]
+  date: '2026-12-16'
+  kind: Firm policy
+  title: Adobe sells merchants a tool that recognises shoppers' AI agents and offers them tailored prices and promotions
+  who: Adobe (Commerce Business Agent, part of its CX Enterprise line)
+  finding: 'The Commerce Business Agent is built to recognise personal shopping agents, extract signals about what the shopper wants and, with merchant and shopper consent, offer recommendations, prices and promotions through the agent. Merchants choose which products, offers, prices and actions agents can reach. It supports the Personal Agent Protocol so verified agents are not blocked as bots (Meta''s Muse already uses it). One source says a limited set of Adobe Commerce customers have it in December 2026, with wider access in 2027; TechRepublic says Adobe gave no availability date or price. Adobe also reports that about 10% of retail pages and 12.5% of agent searches during Cyber Week ended in errors or blocked interactions (not checked)'
+  source: https://www.techrepublic.com/article/news-adobe-commerce-ai-shopping-agents/
+  related_source: https://www.unite.ai/adobe-unveils-commerce-business-agent-for-ai-shopping-agents/
+  digest: '2026-12-21'
+  agent: claude
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Adobe''s own release was not read; availability details differ between sources.'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
 - case_id: bichler-llm-pricing-agents-2026
   mechanism_codes: [algorithm-attribution]
   date: '2026-12'

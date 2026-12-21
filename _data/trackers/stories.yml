@@ -484,11 +484,14 @@
   next_milestone: Next quarterly price review (no dated milestone — check monthly)
   milestone_date: null
   why_it_matters: Surge logic on an ongoing subscription; capacity justification vs captive customers
-  last_checked: '2026-12-15'
+  last_checked: '2026-12-21'
   follow_up_date: '2027-01-14'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-18'
+    note: 'A Virginia Tech national census of posted new-customer offers (162,027 addresses, arXiv 2611.34050) finds the November move to location-based pricing raised the effective first-year cost at 35.6 million locations and lowered it at 3.6 million; about 27 million households face non-promotional prices above 2% of income. Existing subscribers not observed (pricing_evidence.yml hasan-starlink-pricing-census-2026)'
+    source: https://mobilesyrup.com/2026/12/18/starlink-dynamic-pricing-raised-costs/
   - date: '2026-12-10'
     note: 'Location-based pricing reported raising bills for some rural users while prices fall in competitive urban markets; a Navi analysis of about 4,396 US homes (date not shown) says two-thirds of new subscribers can get discounts, some of 30-50%. Separately, Priority plans were renamed Business and Global Business from Dec 1, with Global Business data up about 50% (no raw prices found). Read from search-indexed text'
     source: https://americanbazaaronline.com/2026/12/10/starlink-dynamic-pricing-rural-internet-costs-494350/

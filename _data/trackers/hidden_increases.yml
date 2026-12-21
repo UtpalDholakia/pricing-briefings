@@ -1,5 +1,27 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: fedex-one-rate-2027
+  mechanism_codes: [reference-price, partitioned-pricing]
+  date: '2026-12-18'
+  kind: Average-rate framing
+  product: FedEx One Rate flat-rate shipping (US domestic), 2027 rate sheet
+  change: 'FedEx''s announced 2027 increase is a 5.9% average on standard list rates from Jan 4; One Rate flat prices change separately on Jan 18 with no published average. Fee and Net, dividing all 144 cells of the new sheet by the September 2026 sheet, reports an 8.63% average and 8.91% median rise, with 133 of 144 cells above 5.9% (the exceptions all First Overnight); a 2Day Medium Box to any zone goes from $24.35 to $26.50'
+  unit_price_effect: null
+  magnitude_pct: 8.8
+  price_before: 24.35
+  price_after: 26.50
+  currency: USD
+  price_basis: 'FedEx One Rate, 2Day, Medium Box, any zone, list price (as reported by Fee and Net)'
+  magnitude_note: 'Magnitude is for the one reported cell; the 8.63% average across cells is Fee and Net''s calculation. Kind is a misfit: a rise hidden behind a lower headline average, not a fee'
+  industry: Parcel shipping
+  geography: United States
+  source: https://feeandnet.com/posts/fedex-one-rate-2027-prices
+  related_source: https://www.fedex.com/en-us/shipping/rate-changes.html
+  digest: '2026-12-20'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-20 suggestion. Direct page fetches were blocked in this run (session network). FedEx''s rate-change page (search text) confirms the 5.9% average from Jan 4 and that 2027 One Rate rates were posted for preview on Dec 18; the cell prices and averages are Fee and Net''s and were not checked against FedEx''s sheet. Logistics Management separately reports the 2027 rise outpacing 5.9% for many shippers.'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
 - case_id: optimum-ct-junk-fee-2026
   mechanism_codes: [partitioned-pricing, drip-pricing, reference-price]
   date: '2026-12-16'
@@ -629,8 +651,9 @@
   digest: '2026-11-23'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filing, 11%, Jan 17 date and 5.9% confirmed via USPS newsroom text, Supply Chain Dive and FreightWaves; the small-seller anecdotes in Waybill Wire were not checked.'
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   follow_up_date: '2027-01-17'
+  follow_up_note: '2026-12-21 (Meta AI''s 2026-12-20 suggestion): Meta AI reports PRC Order No. 9841 of Dec 15 and an initial weekly surcharge of 11% for Jan 17-23, which with the 5.9% base rise takes a $10 parcel to about $11.75 (+8.8% effective) in launch week, plus new $5 unreadable-barcode and 20% wrong-weight fees. Order 9841 and the new fees were not confirmed in search text; PRC Order 9804 (Docket CP2027-1) and Federal Register notices confirm the 11% surcharge and the plan to adjust it weekly on EIA fuel prices'
 - case_id: amazon-fba-fees-2027
   mechanism_codes: [partitioned-pricing]
   date: '2026-11-05'
@@ -665,8 +688,8 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Two-link limit and $49.99 Advanced price confirmed in several sources; Advanced link count disputed. 2026-12-07 (from Meta AI''s 2026-12-06 suggestion): Metricool''s 2026 study of 317.6 million posts reports Facebook link clicks per post down 52% while interactions per post rose 34% (confirmed in one German-language report, onlinemarketing.de; causality to the link limit not shown). A report that deleted link posts still count against the allowance was not confirmed.'
-  last_checked: '2026-12-18'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
   follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): Press Gazette confirms Essential ($14.99) adds no links; Blotato and Mimikama give Advanced ($49.99) eight; Meta AI reports Expert $149.99 for 20 and Max $499.99 unlimited, consistent with AdLibrary''s figures for those tiers. Meta calls the limit a test, and some sources say it is not applied to every account.'
 - case_id: harvest-usage-billing-2026
   mechanism_codes: [partitioned-pricing, usage-anxiety, subscription-inertia]
@@ -684,8 +707,9 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The BBC article itself was not found; its figures are as cited by Subscription Insider.'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+  follow_up_note: '2026-12-21: no news since the August-September coverage; Harvest told the BBC the largest rises hit legacy plans dating back to 2011 (as relayed by competitor blogs)'
 - case_id: tribeca-service-charge-2026
   mechanism_codes: [drip-pricing, social-norms]
   date: '2026-11-18'

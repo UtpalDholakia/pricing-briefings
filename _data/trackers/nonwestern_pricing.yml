@@ -1,5 +1,50 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: nothing-phone-4a-india-2026
+  mechanism_codes: [dual-entitlement, reference-price]
+  date: '2026-12-17'
+  country: India
+  language: Hindi and English (Indian press)
+  firm_or_place: Nothing (Phone 4a and Phone 4a Pro)
+  change: 'Flat Rs 2,000 rise on every RAM and storage variant from Dec 23, 2026, for stock retailers buy from that date: Phone 4a 8GB/128GB Rs 44,999 to Rs 46,999 (+4.4%); Phone 4a Pro 8GB/128GB Rs 54,999 to Rs 56,999 (+3.6%)'
+  context: 'Linked to memory-chip costs; Samsung, Xiaomi, iQOO and Motorola have also raised phone prices in India. Not the first rise: earlier rounds took effect in June and August 2026. A flat rupee rise is a smaller percentage on dearer variants, so the ladder compresses'
+  source: https://www.91mobiles.com/hindi/nothing-phone-4a-and-phone-4a-pro-price-hike-in-india-from-23-december-2026/
+  related_source: https://www.gizbot.com/mobile/news/nothing-phone-4a-4a-pro-price-hike-india-december-23-new-prices-130479.html
+  digest: '2026-12-20'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-20 suggestion. Direct page fetches were blocked in this run (session network); the Rs 2,000 rise, the Dec 23 date and the base prices are confirmed in search-indexed text of Gizbot, The Hans India and Inc42 (citing a retail memo seen by India Today). Percentages computed here.'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+- case_id: aeon-topvalu-new-year-cuts-2026
+  mechanism_codes: [reference-price, price-change-communication]
+  date: '2026-12-17'
+  country: Japan
+  language: Japanese
+  firm_or_place: Aeon (TopValu private label; Aeon, Aeon Style, Maxvalu and others, about 10,000 stores)
+  change: 'Time-limited cuts on 34 TopValu items, mostly Dec 19, 2026 to Jan 3, 2027 (some from Dec 16): for example TopValu Niigata Koshihikari cooked rice (180g x 5) 798 to 698 yen before tax on Dec 29-31; also mochi, chicken nuggets, toilet paper, hand soap and bath salts'
+  context: 'Aeon tied the cuts to Teikoku Databank''s count of more than 20,000 food and drink price rises in Japan in 2026 (per Meta AI''s source; not checked here). Cuts are on items a New Year shopper uses to judge the store; prices may vary by store'
+  source: https://allabout.co.jp/gm/gc/523619/
+  related_source: https://www.floortok.com/journal/aeon-topvalu-new-year-price-cuts-2026
+  digest: '2026-12-20'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-20 suggestion. Direct page fetches were blocked in this run (session network); the 34 items, store count and dates are confirmed in search-indexed text of All About (Japanese). Meta AI''s 5kg rice price (2,780 to 2,480 yen) and mochi prices were not found; the cooked-rice price above is from All About.'
+  last_checked: '2026-12-21'
+  follow_up_date: null
+- case_id: amba-service-basket-2026
+  mechanism_codes: [dual-entitlement]
+  date: '2026-12-18'
+  country: Argentina
+  language: Spanish
+  firm_or_place: Greater Buenos Aires (AMBA) public services basket, IIEP (UBA-Conicet) tariff observatory
+  change: 'Per Meta AI''s source, an unsubsidised AMBA household needs 309,766 pesos a month in December for transport, electricity, water and gas, up 6.4% in the month against estimated inflation of 1.8% and 68% in a year; transport is 54% of the basket; gas spending fell 5.1% despite higher tariffs because use fell'
+  context: 'Confirmed earlier points in the same IIEP series: 183,410 pesos (Dec 2025), 192,665 (Jan 2026), 266,456 (Oct 2026); the basket rose 944% from Dec 2023 to Aug 2026 against about 249% general inflation. A tariff rise and a bill rise can move in opposite directions (gas)'
+  source: https://www.movimientoalternativa.com.ar/l/economia/las-tarifas-se-dispararon-6-4-en-diciembre-en-el-ano-mas-que-duplican-a-la-inflacion-y-con-milei-acumulan-una-suba-de-1-000/
+  related_source: https://economicas.uba.ar/iiep/wp-content/uploads/INFORME-IIEP-AGOSTO-2026.pdf
+  digest: '2026-12-20'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-20 suggestion. Direct page fetches were blocked in this run (session network). The December figures (309,766 pesos, +6.4%, +68%) were not found in search-indexed text and are as reported by Meta AI''s source; the earlier series values are from IIEP reports and press coverage (Perfil, El Economista).'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
 - case_id: uj-fees-2027
   mechanism_codes: [partitioned-pricing]
   date: '2026-12-02'
@@ -366,8 +411,10 @@
   digest: '2026-12-06'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-06 suggestion. Direct page fetches were blocked in this run (session network); the INR 300 fee and the Sept 5, 2027 lock were confirmed in search-indexed text of Jio''s Prime page and Business Today (Aug 18, 2026). The Equirus forecast and the Airtel plan changes were not confirmed.'
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-21'
   follow_up_date: '2027-01-15'
+  follow_up_note: '2026-12-21 (Meta AI''s 2026-12-20 suggestion): no tariff rise announced by Jio, Airtel or Vi as of Dec 18, per A1 Plan API; it reports Equirus expecting the rise in the second half of FY27, DAM Capital within three to six months and Motilal Oswal moving its call from December 2026 to March 2027 (forecast dates not confirmed here)'
+  follow_up_source: https://a1planapi.com/blog/will-recharge-prices-rise-december-2026-confirmed-vs-forecast
 - case_id: thailand-platform-fee-rollback-2026
   mechanism_codes: [partitioned-pricing]
   date: '2026-12-01'
@@ -566,8 +613,9 @@
   digest: '2026-11-20'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Effective from midnight Nov 4 / early Nov 5 (sources differ).'
-  last_checked: '2026-11-21'
-  follow_up_date: '2026-12-21'
+  last_checked: '2026-12-21'
+  follow_up_date: '2027-01-20'
+  follow_up_note: '2026-12-21: no rollback or ridership figures found; fares stand'
 - case_id: tribeca-service-charge-2026
   mechanism_codes: [drip-pricing, social-norms]
   date: '2026-11-18'

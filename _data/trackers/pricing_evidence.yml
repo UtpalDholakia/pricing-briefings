@@ -1,4 +1,61 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: hasan-starlink-pricing-census-2026
+  case_id: starlink-congestion-2026
+  date: '2026-11'
+  mechanism: 'Location-based (dynamic) pricing of an ongoing subscription: who pays more and who pays less after the switch, measured on posted new-customer offers'
+  mechanism_codes: [personalization-fairness, partitioned-pricing]
+  comparison: 'Effective first-year monthly cost of Starlink residential service for new customers, October 2026 offers versus offers after the November 2026 move to location-based pricing, location by location'
+  design: 'National census of advertised offers: 162,027 US addresses sampled Oct 11-26, 2026, extrapolated to all locations; equipment, shipping and demand surcharges spread over 12 months; affordability set at 2% of household income'
+  setting: 'US residential Starlink, new-customer offers only'
+  outcome: 'Number of locations where the effective first-year cost rose or fell; households for which the non-promotional price exceeds 2% of income'
+  result_kind: Observational
+  result: 'First-year cost rose at 35.6 million locations and fell at 3.6 million. Non-promotional prices are unaffordable for about 27 million households as of Dec 1 (25.5 million in October); surcharges and restrictions on cheaper plans account for part of the rise. About 148,000 of 446,000 BEAD award locations already face constrained Starlink pricing'
+  boundary: 'Unreviewed preprint (single author); new-customer posted prices only, so existing subscribers'' bills are not observed; the affordability count depends on the 2% threshold; household figures differ between the v1 text and later coverage (4.3 million made unaffordable by restrictions or surcharges in v1). A Navi analysis of about 4,396 homes reports two-thirds of new subscribers can get discounts, a different measure'
+  source: https://arxiv.org/abs/2611.34050
+  related_source: https://mobilesyrup.com/2026/12/18/starlink-dynamic-pricing-raised-costs/
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the arXiv abstract, the alphaxiv v1 listing and MobileSyrup (Dec 18). Paper not read in full; household counts are version-dependent.'
+  digest: '2026-12-21'
+  agent: claude
+  last_checked: '2026-12-21'
+  follow_up_date: null
+- id: bank-of-canada-dynamic-personalized-review-2026
+  case_id: bank-of-canada-dynamic-personalized-review-2026
+  date: '2026-12-10'
+  mechanism: 'Evidence review: how widely dynamic and personalised pricing are used, and what that means for measured inflation'
+  mechanism_codes: [personalization-fairness]
+  comparison: 'Prices shown to different shoppers for the same product online (from the studies reviewed); not a new comparison'
+  design: 'Central-bank staff review of published studies (Sparks at Bank article with a companion research note), mostly US evidence on airline dynamic pricing and personalised pricing'
+  setting: 'Canada and the US; online retail and travel'
+  outcome: 'Extent of personalised pricing; implications for consumer price measurement'
+  result_kind: Descriptive
+  result: 'Available evidence suggests retailers make limited use of personalised pricing: most shoppers see the same online price for the same product. There is evidence that technology lets prices adjust faster. Evidence for Canada is thin. If the practices spread, measured inflation could represent what consumers actually pay less well, partly because web-scraped prices carry no quantities and miss some personalised offers'
+  boundary: 'A review, not new data; most underlying evidence is from the US and predates 2026; the article gives no estimate of the inflation effect'
+  source: https://www.bankofcanada.ca/2026/12/sparks-at-bank-article-2026-28/
+  related_source: https://www.bankofcanada.ca/wp-content/uploads/2026/12/Research-behind-the-Sparks-at-Bank-article-Dynamic-and-personalized-pricing-What-the-early-evidence-tells-us.pdf
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the article page (dated Dec 10, 2026). The companion research note was not read; authors not seen.'
+  digest: '2026-12-21'
+  agent: claude
+  last_checked: '2026-12-21'
+  follow_up_date: null
+- id: deleteme-personalised-discount-vs-price-2026
+  case_id: deleteme-personalised-discount-vs-price-2026
+  date: '2026-12-10'
+  mechanism: 'The same use of personal data is welcomed as a discount and resented as a price'
+  mechanism_codes: [personalization-fairness]
+  comparison: 'Comfort with personal data used to give personalised discounts versus comfort with firms estimating the maximum price a shopper would pay (same respondents)'
+  design: 'Online survey of 1,500 US adults via Pollfish, Dec 10, 2026; commissioned by DeleteMe (privacy-protection vendor); no margin of error, weighting or question wording published'
+  setting: 'US holiday shopping'
+  outcome: 'Stated comfort and fairness judgements'
+  result_kind: Descriptive
+  result: '59.2% comfortable with personalised discounts; 61.7% uncomfortable with firms estimating their maximum willingness to pay; 81.4% call it unfair to be charged more for the same gift because a retailer thinks they can afford it; 89.2% say an opt-out matters; 63.1% say they would switch retailers on discovering their data set their price'
+  boundary: 'Stated attitudes from an interested sponsor; Meta AI''s figure of 23.1% comfortable with personal data setting prices was not confirmed in sources read, so the discount-versus-price gap is measured here against the willingness-to-pay item'
+  source: https://chainstoreage.com/survey-consumers-take-strong-stance-against-surveillance-pricing
+  related_source: https://www.shahzebspeaks.com/surveillance-pricing-psychology/
+  verification_note: 'Filed from Meta AI''s 2026-12-20 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of Chain Store Age and Yahoo Finance coverage of the Dec 17 release.'
+  digest: '2026-12-20'
+  agent: meta
+  last_checked: '2026-12-21'
+  follow_up_date: null
 - id: long-meadow-ranch-booking-card-2021
   case_id: long-meadow-ranch-booking-card-2021
   date: '2021-07-22'

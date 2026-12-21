@@ -1,6 +1,24 @@
 # Substack pipeline for The Pricing Conundrum. Newest first by created.
 # status: idea / outlining / drafting / ready / published / parked / dead. priority: High / Medium / Low (Utpal sets High).
 # 'published' only with a real Substack URL. Never delete a dead idea; give the reason in notes. See AGENTS.md section 10.
+- created: '2026-12-21'
+  idea: 'Whose agent is it? When sellers pay shopping agents commissions and quote them their own prices'
+  idea_slug: whose-agent-is-it
+  theme: AI shopping agents
+  source_type: briefing
+  source_ref: 2026-12-21-claude
+  question: 'If a shopping agent earns a referral fee from the merchant (Stripe''s test) and receives prices tailored to it (Adobe''s Commerce Business Agent), does the buyer still read its recommendation as advice, and what disclosure would keep it that way?'
+  question_ref: null
+  case_ids: [stripe-agent-referral-fees-2026, adobe-agent-pricing-2026]
+  status: idea
+  priority: Medium
+  owner: null
+  outline: null
+  draft_url: null
+  published_url: null
+  published_date: null
+  revisit_date: null
+  notes: 'Builds on Can a Lesser-Known Retailer Win Over an AI Shopping Agent With a Lower Price? (Oct 31, 2026, https://thepricingconundrum.substack.com/p/can-a-lesser-known-retailer-win-over) and How Much Is an AI Shopping Agent Willing to Pay for a Better Product? (Oct 24, 2026, https://thepricingconundrum.substack.com/p/how-much-is-a-machine-buyer-willing). Those pieces test how agents respond to prices; new here is who pays the agent and who sets the price it sees, which turns a price-response question into a principal-agent one (the persuasion-knowledge problem of commissioned salespeople and travel agents). Not covered by ai-agent-shopper-cost or agents-cancel-subscriptions. Both cases are early (a test and a limited release); wait for disclosed fee terms before drafting.'
 - created: '2026-12-11'
   idea: 'SaaS shrinkflation: when software cuts what a plan includes instead of raising its price'
   idea_slug: saas-shrinkflation
