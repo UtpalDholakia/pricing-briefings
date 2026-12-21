@@ -8,6 +8,155 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: hsy-2025-q4
+  ticker: HSY
+  company: Hershey
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-05'
+  case_id: null
+  price_metric_label: net price realization
+  metric_family: price-only
+  price_effect_pct: 9
+  volume_effect_pct: -3
+  organic_growth_pct: 5.7
+  metric_note: Approximately 9 points of company-wide organic net price realization and minus 3 points of organic volume and mix; the price effect includes reduced promotional investment in North America Salty Snacks.
+  price_signal: raising
+  price_actions:
+    - Began implementing announced pricing in mid-September 2025
+    - Strategic price increases in international markets during 2025
+  guidance: Expects approximately 10 points of net price realization in 2026; previously announced pricing is in the market and none has been rolled back.
+  explanation_category: Cost
+  explanation: Management said 2025 pricing did not fully cover 2026 cocoa cost inflation.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: significant
+  elasticity_note: Management attributed volume declines in North America Confectionery and International to price elasticity; North America Confectionery volume fell about 5 points, partially offset by innovation and an extra shipping day.
+  promo_signal: decreasing
+  hidden_signals: [pack-price-architecture]
+  pricing_questions: 14
+  mechanism_codes: [dual-entitlement]
+  sources:
+    - type: press-release
+      url: https://hershey.gcs-web.com/news-releases/news-release-details/hershey-reports-fourth-quarter-and-full-year-2025-financial
+    - type: prepared-remarks
+      url: https://hershey.gcs-web.com/static-files/bed122b7-f254-45b1-816a-98dc95971e09
+    - type: transcript
+      url: https://hershey.gcs-web.com/static-files/062fa35c-16e8-4fa4-bc3e-7ba9b7a15d49
+  verification_note: Promotional investment fell in North America Salty Snacks; this does not establish a company-wide trend. Question count includes separate analyst follow-ups about price and elasticity.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+- id: lly-2025-q4
+  ticker: LLY
+  company: Eli Lilly
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-04'
+  case_id: null
+  price_metric_label: realized prices
+  metric_family: price-only
+  price_effect_pct: -5
+  volume_effect_pct: 46
+  organic_growth_pct: null
+  metric_note: Worldwide revenue growth included a 5% decline due to lower realized prices and 46% volume growth; US realized prices contributed minus 7%.
+  price_signal: cutting
+  price_actions:
+    - Updated US direct-to-patient Zepbound pricing in December 2025
+  guidance: Expects lower realized prices to be a low-to-mid-teens drag on 2026 revenue growth, reflecting US access agreements and direct-to-patient pricing and China reimbursement.
+  explanation_category: Capacity / market
+  explanation: Management described price concessions as an investment in affordable access that it expects to be more than offset by increased volume over time.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management said utilization of Zepbound vials increased after its entry price was lowered; the public transcript appears to misstate the dollar amount, so it is omitted.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: press-release
+      url: https://investor.lilly.com/static-files/f087574c-4046-4711-8a56-402266f2d424
+    - type: transcript
+      url: https://www.fool.com/earnings/call-transcripts/2026/02/04/eli-lilly-lly-q4-2025-earnings-call-transcript/
+  verification_note: The public transcript renders the Zepbound entry price as $2.99; the amount is not recorded because it may be a transcription error. Separate analyst questions on pricing elasticity and the patient copay are counted.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+- id: novo-b-2025-q4
+  ticker: NOVO-B
+  company: Novo Nordisk
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-04'
+  case_id: null
+  price_metric_label: realized prices
+  metric_family: none
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Management discussed lower realized prices without stating a company-wide quarterly price effect.
+  price_signal: cutting
+  price_actions:
+    - Lowered the US Wegovy injectable cash initiation price to $199
+  guidance: Expects lower realized prices in 2026 as it invests in market access, with effects from the US most-favored-nation agreement and competition.
+  explanation_category: Capacity / market
+  explanation: Management described lower prices as an investment intended to expand patient access and volumes.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: some
+  elasticity_note: Management reported a volume response to lower prices, while saying it was early to assess the full-year effect.
+  promo_signal: not-discussed
+  hidden_signals: []
+  pricing_questions: 7
+  mechanism_codes: []
+  sources:
+    - type: filing
+      url: https://www.sec.gov/Archives/edgar/data/353278/000035327826000006/caq42025.htm
+    - type: presentation
+      url: https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/financial-results/2026/Q4-2025-investor-presentation-4Feb.pdf
+    - type: transcript
+      url: https://www.roic.ai/quote/NVO/transcripts/2025-year/4-quarter
+  verification_note: The company event archive and public transcript date the call February 4; the results filing inconsistently refers to February 3 for the call.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
+- id: cmg-2025-q4
+  ticker: CMG
+  company: Chipotle
+  period: 2025 Q4
+  period_end: '2025-12-31'
+  call_date: '2026-02-03'
+  case_id: null
+  price_metric_label: average check
+  metric_family: ticket
+  price_effect_pct: 0.7
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: Average check reflects spending per visit, including purchasing mix, and is not a pure menu price measure.
+  price_signal: raising
+  price_actions:
+    - Began selective US menu price increases around October or November 2025
+  guidance: Expects pricing to contribute about 70 basis points in Q1 2026 and 1% to 2% for 2026, below anticipated inflation.
+  explanation_category: Restraint
+  explanation: Management said it would raise prices in a measured way below inflation to support customer value.
+  quote: null
+  quote_speaker: null
+  elasticity_signal: none-seen
+  elasticity_note: Management said the selective price rollout was performing as anticipated and reported no meaningful trade-down from its protein menu; comparable transactions declined 3.2% in Q4 without a stated attribution to price.
+  promo_signal: not-discussed
+  hidden_signals: [personalized-pricing]
+  pricing_questions: 8
+  mechanism_codes: [personalization-fairness]
+  sources:
+    - type: press-release
+      url: https://ir.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS
+    - type: transcript
+      url: https://stockanalysis.com/stocks/cmg/transcripts/405038-q4-2025/
+  verification_note: The 2025 rollout timing is management's approximate October-or-November recollection. Personalized offers are based on customer visit history and estimated lifetime value.
+  digest: '2026-12-21'
+  agent: chatgpt
+  last_checked: '2026-12-21'
 - id: dri-fy2027-q2
   ticker: DRI
   company: Darden Restaurants
