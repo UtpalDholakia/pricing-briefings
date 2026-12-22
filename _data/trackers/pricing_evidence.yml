@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: esteves-pasquier-gatekeeper-demand-design-2026
+  case_id: esteves-pasquier-gatekeeper-demand-design-2026
+  date: '2026-12'
+  mechanism: Platform recommendation design alters modeled loyalty and pricing-tool adoption incentives
+  mechanism_codes: []
+  comparison: Endogenous preference distribution versus no-manipulation benchmark
+  design: Hotelling duopoly model with platform personalization fees
+  setting: Modeled gatekeeper platform
+  outcome: Tool adoption incentives and surplus allocation
+  result_kind: Model
+  result: Platform demand design can encourage personalization and shift surplus to the gatekeeper; profit-sharing incentives can reverse the design direction.
+  boundary: Assumption-dependent equilibrium; not observed platform conduct or measured buyer psychology
+  source: https://www.sciencedirect.com/science/article/pii/S016771872600072X
+  verification_note: Publisher abstract, introduction and welfare discussion read; proofs not independently verified. Date is issue month.
+  digest: '2026-12-22'
+  agent: chatgpt
+  last_checked: '2026-12-22'
+  follow_up_date: null
+- id: chen-fairpricing-network-benchmarks-2026
+  case_id: chen-fairpricing-network-2026
+  date: '2026-12-07'
+  mechanism: Local price-comparison penalty in modeled demand; group fairness constraints
+  mechanism_codes: [personalization-fairness]
+  comparison: FairPricing versus benchmark personalized-pricing methods
+  design: Numerical experiments on two real-world social-network datasets
+  setting: Learned personalized-pricing policies
+  outcome: Modeled profitability and individual/group fairness metrics
+  result_kind: Model
+  result: Authors report favorable profitability and fairness performance; numerical sizes not verified.
+  boundary: Not experimental customer fairness ratings; individual response enters through a demand penalty
+  source: https://www.sciencedirect.com/science/article/pii/S092523122602299X
+  verification_note: Indexed publisher abstract, introduction and methods snippets read; direct retrieval failed; full paper not read.
+  digest: '2026-12-22'
+  agent: chatgpt
+  last_checked: '2026-12-22'
+  follow_up_date: null
 - id: thelen-ai-advisor-price-presentation-2026
   case_id: thelen-ai-advisor-price-presentation-2026
   date: '2026-11-13'
