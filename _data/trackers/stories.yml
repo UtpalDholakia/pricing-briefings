@@ -1,5 +1,79 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: dazn-de-price-rises-2021
+  mechanism_codes:
+  - price-change-communication
+  - dual-entitlement
+  story: 'vzbv v DAZN (Higher Regional Court of Hamm, I-12 VKl 1/24): German subscribers seek refunds of price rises DAZN imposed on existing customers in 2021 and 2022'
+  status: Open
+  started: '2026-11-18'
+  next_milestone: Federal Court of Justice (BGH) decides both appeals (no date set)
+  milestone_date: null
+  why_it_matters: If the BGH upholds the ruling, a doubling of a subscription price that customers paid for years becomes refundable because the contract never said when, or by how much, the price could rise
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-18'
+    note: dpa reports that both sides have appealed to the BGH, so the ruling is not final. The vzbv objects to the proof subscribers must supply; DAZN says fundamental legal questions need settling
+    source: https://www.ariva.de/news/streit-um-preiserhoehungen-geht-weiter-revision-nach-12246682
+  - date: '2026-11-18'
+    note: 'The court holds the unilateral 2021 and 2022 rises ineffective: the clause was opaque and did not say under what conditions or by how much prices could rise. Up to 8,800 registered subscribers could benefit'
+    source: https://www.vzbv.de/urteile/sammelklage-gegen-dazn-gericht-kippt-preiserhoehungen
+  source: https://www.vzbv.de/urteile/sammelklage-gegen-dazn-gericht-kippt-preiserhoehungen
+  related_source: https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/dazn-sammelklage-wegen-preiserhoehungen-erfolgreich-127342
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
+- case_id: amazon-prime-de-price-rise-2022
+  mechanism_codes:
+  - price-change-communication
+  - subscription-inertia
+  story: 'Consumer centre NRW v Amazon: Germany''s largest consumer class action seeks refunds of the 2022 Prime price rise'
+  status: Open
+  started: '2026-10-01'
+  next_milestone: Class-action hearing at the Higher Regional Court of Hamm (date not found)
+  milestone_date: null
+  why_it_matters: Amazon has restored the old price for affected long-standing members but is not refunding on its own initiative, so the case tests whether an invalid price rise must be paid back or only stopped
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-02'
+    note: The consumer centre reports more than 520,000 registrations, up from more than 130,000 in June, and calls it the largest consumer class action in Germany by registrations
+    source: https://www.verbraucherzentrale.nrw/pressemitteilungen/amazonprimeklage-eine-halbe-million-menschen-machen-mit-127721
+  - date: '2026-10-01'
+    note: 'BGH (III ZR 205/25) holds Amazon''s price-change clause invalid for lack of transparency: it left unclear whether members could object or only cancel. Amazon later lowers the fee for affected long-standing members to the original level'
+    source: https://www.lto.de/recht/nachrichten/n/bgh-iiizr20525-amazon-prime-preiserhoehung-agb
+  source: https://www.verbraucherzentrale.nrw/pressemitteilungen/amazonprimeklage-eine-halbe-million-menschen-machen-mit-127721
+  related_source: https://www.lto.de/recht/nachrichten/n/bgh-iiizr20525-amazon-prime-preiserhoehung-agb
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
+- case_id: 1und1-price-rises-2026
+  mechanism_codes:
+  - price-change-communication
+  story: 'vzbv v 1&1 Telecom (Higher Regional Court of Koblenz): class action over internet price rises imposed without consent in 2023 and 2026'
+  status: Open
+  started: '2026-12-09'
+  next_milestone: Class-action register opens (vzbv expects spring 2027)
+  milestone_date: null
+  why_it_matters: The fourth German case on the same question (after Vodafone, Amazon and DAZN), and the first to include a rise made in 2026
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-09'
+    note: Suit filed over a rise of EUR 5 a month in 2023 and a further EUR 3 a month in 2026 on DSL, VDSL and fibre contracts. 1&1 says the changes were lawful
+    source: https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-startet-sammelklage-gegen-11
+  source: https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-startet-sammelklage-gegen-11
+  related_source: https://www.computerbase.de/news/wirtschaft/chance-auf-rueckzahlung-verbraucherschuetzer-starten-sammelklage-gegen-1-und-1.100760/
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filing date (Dec 9) from Techbook; other reports date the announcement Dec 10.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: delta-ai-fare-lawsuit-2026
   mechanism_codes: [personalization-fairness, algorithm-attribution]
   story: 'Forman v. Delta Air Lines (N.D. Ga., No. 1:26-cv-07320): eight customers allege Delta feeds customer profiles to Fetcherr and Sabre AI tools that set the fares each person sees, breaching its contract of carriage and privacy policy'
@@ -170,11 +244,14 @@
   next_milestone: Class-action hearing on repayment at the Higher Regional Court of Hamm (reported date)
   milestone_date: '2027-11-03'
   why_it_matters: 'The rise was imposed on existing customers by notice, with a right to cancel as the only protection. The courts now say a right to cancel does not by itself make a mid-contract price change legitimate, which moves the fairness question from how the rise was explained to whether the customer agreed to it'
-  last_checked: '2026-12-03'
-  follow_up_date: '2027-01-04'
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-22'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-22'
+    note: 'Press reports from early December, found today: Vodafone has dropped the EUR 5 surcharge going forward for some fixed-line customers, without saying which contracts, and is not refunding past payments. It maintains that no court has ruled on whether the rises themselves were unlawful.'
+    source: https://www.inside-digital.de/news/vodafone-streicht-5-euro-aufschlag-aber-nicht-fuer-alle
   - date: '2026-11-26'
     note: 'Higher Regional Court of Duesseldorf (I-20 U 35/24) holds Vodafone''s change clause invalid, following the CJEU; no appeal allowed. Vodafone says the court ruled only on the clause, not on whether the 2023 rises were lawful. The vzbv says customers do not get money back automatically; more than 121,000 have joined the Hamm class action'
     source: https://www.vzbv.de/urteile/aenderungsklausel-von-vodafone-unwirksam

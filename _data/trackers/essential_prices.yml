@@ -1,5 +1,51 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: medicare-dialysis-base-rate-2027
+  mechanism_codes:
+  - bundling
+  date: '2026-10-28'
+  sector: Healthcare
+  firm_or_place: United States, Medicare (dialysis)
+  change: Medicare base payment per dialysis treatment rises from $281.71 to $297.52 on Jan 1, 2027; about $12.85 of the $15.81 rise reflects phosphate binders moving into the bundled rate
+  price_before: 281.71
+  price_after: 297.52
+  currency: USD
+  price_basis: Medicare ESRD base rate, one treatment, before adjustments
+  magnitude_pct: 5.6
+  magnitude_note: CMS expects total payments to facilities to rise about 2.7%
+  who_pays: Medicare, and patients through coinsurance
+  explanation: Annual rule update; a drug category is folded into the bundle
+  reaction: null
+  outcome: Held
+  outcome_note: Final rule; effective Jan 1, 2027
+  source: https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f
+  related_source: https://www.thepricer.org/the-cost-of-dialysis/
+  digest: '2026-12-21'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The hospital cash-price range in Meta AI's item was not checked.
+  last_checked: '2026-12-22'
+  follow_up_date: null
+- case_id: uc-tuition-2027
+  mechanism_codes:
+  - personalization-fairness
+  date: 2026-11
+  sector: Tuition
+  firm_or_place: University of California
+  change: The 2027-28 budget plan assumes tuition and fees about 4.5% higher for undergraduates entering in fall 2027, who then keep that rate for up to six years; current undergraduates see no rise
+  magnitude_pct: null
+  magnitude_note: '"About 4.5%" (3.47% inflation adjustment plus one point); a budget assumption, with final rates not yet published. The plan caps rises at 5% a year'
+  who_pays: Incoming undergraduates; graduate students face similar annual rises
+  explanation: Inflation adjustment plus one point for campus priorities, under the Tuition Stability Plan
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Watch for final 2027-28 rates
+  source: https://regents.universityofcalifornia.edu/regmeet/nov26/f4.pdf
+  related_source: https://www.campusreform.org/article/university-california-plans-tuition-hike-despite-533-million-increase-state-funding/31246
+  digest: '2026-12-21'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: bangladesh-medicine-prices-2026
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-17'

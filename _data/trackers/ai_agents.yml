@@ -1,5 +1,21 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: thelen-ai-advisor-price-presentation-2026
+  mechanism_codes:
+  - partitioned-pricing
+  - left-digit
+  date: '2026-11-17'
+  kind: Agent research
+  title: AI shopping advisors do not reliably respond to price presentation, a preregistered audit finds
+  who: Claudius Thelen (University of Greifswald)
+  finding: Four models, 424 frozen prompts and six price-presentation effects, with 1,601 UK adults shown the same offers. Pooled across models, no registered test reached significance in the predicted direction. Commercial models marked down several unconventional price formats; the open-weights model moved the other way. Models used a much narrower part of the rating scale than people did
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758
+  related_source: https://zenodo.org/records/24203801
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and replication-package description only; the full paper was not read. Unreviewed preprint.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-03-22'
 - case_id: stripe-agent-referral-fees-2026
   mechanism_codes: [motive-attribution]
   date: '2026-12-18'
@@ -297,5 +313,5 @@
   finding: Agents fall for just-below prices and promo framing only when search is costly and the goal is vague
   source: https://arxiv.org/abs/2609.28372
   digest: '2026-10-29'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-22'
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'

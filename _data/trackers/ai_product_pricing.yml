@@ -1,5 +1,21 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: octane-ai-quiz-credits-2026
+  mechanism_codes:
+  - mental-accounting
+  - usage-anxiety
+  date: '2026-12-21'
+  kind: AI product pricing
+  title: Octane AI restates how many credits an AI quiz uses, from about 0.3 to between 0.5 and 2
+  who: Octane AI (Shopify quiz app)
+  finding: 'Between captures on Dec 14 and Dec 21, the pricing page''s estimate for Smart Products moved from about 0.3 credits per quiz to 0.5-2, depending on how many AI blocks the results page has. Reported plan terms: Basic $50 a month with 400 credits, Plus $200 with 2,200, extra credits $0.10 each. No change in plan price was reported. Whether the metering changed, or only the published estimate, is not stated'
+  source: https://pricingsaas.com/companies/octaneai/diffs/2026W52
+  related_source: https://www.octaneai.com/pricing
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. PricingSaaS's entry is internally inconsistent about the earlier figure (its change log says 0.5 to 2, +300%; the FAQ and older reviews say about 0.3), so no percentage is recorded.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: hy-omr-ai-pricing-report-2027
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-20'
@@ -707,8 +723,8 @@
   digest: '2026-11-22'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Credits consumed per AI action were not found.'
-  last_checked: '2026-11-22'
-  follow_up_date: '2026-12-22'
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: gemini-neon-launch-2026
   mechanism_codes: [reference-price]
   date: '2026-11-18'

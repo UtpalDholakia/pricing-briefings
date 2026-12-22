@@ -1,5 +1,43 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-21'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude Opus 5.6 (Claude API)
+  case_id: claude-5-6-pricing-2026
+  change_type: new-model
+  what_changed: 'Successor to Claude Opus 5.5 released at an unchanged price: $4 input / $20 output per 1M tokens, cache reads $0.20'
+  old_value: $4.00 input / $20.00 output per 1M tokens (Claude Opus 5.5)
+  new_value: $4.00 input / $20.00 output per 1M tokens (Claude Opus 5.6)
+  magnitude_pct: 0
+  magnitude_note: computed from the provider's stated rates (successor vs predecessor)
+  mechanism: per-token
+  announced: true
+  announced_date: '2026-12-21'
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  related_source: https://platform.claude.com/docs/en/release-notes/overview
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Read directly on the provider pages on 2026-12-22.
+- date: '2026-12-21'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude Sonnet 5.6 (Claude API)
+  case_id: claude-5-6-pricing-2026
+  change_type: new-model
+  what_changed: 'Successor to Claude Sonnet 5.5 released at an unchanged price: $2 input / $10 output per 1M tokens, cache reads $0.10'
+  old_value: $2.00 input / $10.00 output per 1M tokens (Claude Sonnet 5.5)
+  new_value: $2.00 input / $10.00 output per 1M tokens (Claude Sonnet 5.6)
+  magnitude_pct: 0
+  magnitude_note: computed from the provider's stated rates (successor vs predecessor)
+  mechanism: per-token
+  announced: true
+  announced_date: '2026-12-21'
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  related_source: https://platform.claude.com/docs/en/release-notes/overview
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Read directly on the provider pages on 2026-12-22.
 - date: '2027-01-12'
   provider: Google
   provider_slug: google

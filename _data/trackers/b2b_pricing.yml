@@ -2,6 +2,34 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: infomaniak-public-cloud-2027
+  mechanism_codes:
+  - dual-entitlement
+  - price-change-communication
+  date: '2026-11-30'
+  firm: Infomaniak
+  product: Public Cloud instances (Switzerland)
+  change: 'From Jan 1, 2027 new and existing instances are repriced by a multiplier: about 1.3x up to 8 GB of RAM, 3x above 8 GB, 1.5x for GPU instances. Storage, reserved IPv4 and Kubernetes are not included. Infomaniak cites memory costs (96 GB DDR5 modules up 6.2-fold, January 2025 to September 2026)'
+  old_price: EUR 0.02018 per hour (4 CPU, 16 GB RAM, no disk)
+  new_price: EUR 0.06054 per hour (same instance)
+  price_before: 0.02018
+  price_after: 0.06054
+  currency: EUR
+  price_basis: a4_ram16_disk0 instance, per hour, excluding VAT
+  effective: '2027-01-01'
+  announced: '2026-11-30'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 200.0
+  magnitude_note: For the one instance recorded; instances sold with a disk rise less
+  source: https://www.infomaniak.com/en/support/faq/2944/verstandnis-der-preisanderung-ab-dem-1-januar-2027-public-cloud
+  related_source: https://servernewshub.com/infomaniak-public-cloud-price-increase-january-2027/
+  digest: '2026-12-21'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices confirmed in search text of Infomaniak's knowledge base. TipRanks and Zonebourse put the threshold at 4 GB, not 8 GB. The announcement date is that of the first reports.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: microsoft-copilot-credit-pack-2027
   related_case_id: microsoft-2027-prices
   mechanism_codes: [mental-accounting, usage-anxiety]
@@ -1408,8 +1436,8 @@
   related_source: https://theregister.com/off-prem/2026/11/15/microsoft-lifts-indian-cloud-prices-by-15-percent-cuts-costs-in-china/5309993
   digest: '2026-11-16'
   agent: meta
-  verification_note: 'The India +15.7% figure is confirmed by The Register (Nov 15) as part of Microsoft''s annual local-currency realignment (it also covers New Zealand +10% and cuts in China, Australia and Norway). The Azure 8-17% regional rises were not confirmed in Claude''s 2026-11-17 searches; source is luby.co via Meta AI.'
-  last_checked: '2026-11-17'
+  verification_note: 'The India +15.7% figure is confirmed by The Register (Nov 15) as part of Microsoft''s annual local-currency realignment (it also covers New Zealand +10% and cuts in China, Australia and Norway). The Azure 8-17% regional rises were not confirmed in Claude''s 2026-11-17 searches; source is luby.co via Meta AI. 2026-12-22 (from Meta AI''s 2026-12-21 suggestion): the regional rises are now confirmed in several partner write-ups and a Microsoft Q&A thread relaying the Oct 2 Service Health notice: North Europe 17%, France 11% (Torck), West Europe and Norway 9%, Southeast Asia 8%. Sources disagree on a separate rise of about 25% for legacy v1/v2 series.'
+  last_checked: '2026-12-22'
   follow_up_date: '2027-01-05'
 - case_id: salesforce-agentforce-coworker-2027
   date: '2026-11-05'

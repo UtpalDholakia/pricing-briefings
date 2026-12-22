@@ -1,5 +1,55 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: amazon-prime-de-price-rise-2022
+  mechanism_codes:
+  - price-change-communication
+  - subscription-inertia
+  date: 2022-09
+  firm: Amazon (Prime, Germany)
+  change: Annual Prime fee raised from EUR 69 to EUR 89.90 (monthly EUR 7.99 to EUR 8.99) for existing members, on the strength of a price-change clause
+  price_before: 69
+  price_after: 89.9
+  currency: EUR
+  price_basis: annual Prime membership, Germany
+  framing: Imposed by notice under the contract clause
+  backlash: Consumer centre NRW sued; more than 520,000 people have registered for its refund class action (Dec 2, 2026)
+  reversed: Partial
+  reversal_note: Forced by a court, not by public pressure. After the BGH ruling of Oct 1, 2026, Amazon lowered the fee for affected long-standing members to the original level going forward, but is not refunding past payments on its own initiative. The registration figure is "more than", so no exact count is recorded
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: 30.3
+  source: https://www.lto.de/recht/nachrichten/n/bgh-iiizr20525-amazon-prime-preiserhoehung-agb
+  related_source: https://www.verbraucherzentrale.nrw/pressemitteilungen/amazonprimeklage-eine-halbe-million-menschen-machen-mit-127721
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
+- case_id: dazn-de-price-rises-2021
+  mechanism_codes:
+  - price-change-communication
+  - dual-entitlement
+  date: 2022-08
+  firm: DAZN (Germany)
+  change: Monthly price for existing subscribers raised from EUR 14.99 to EUR 29.99 in August 2022, a year after a rise from EUR 11.99 to EUR 14.99
+  price_before: 14.99
+  price_after: 29.99
+  currency: EUR
+  price_basis: one month, existing subscribers, August 2022 rise only
+  framing: Imposed unilaterally under a contract clause
+  backlash: Class action by the vzbv; up to 8,800 registered subscribers could benefit
+  reversed: Pending
+  reversal_note: A court held the rises ineffective on Nov 18, 2026, but both sides have appealed to the BGH, so nothing has been repaid
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: 100.1
+  source: https://www.vzbv.de/urteile/sammelklage-gegen-dazn-gericht-kippt-preiserhoehungen
+  related_source: https://www.ariva.de/news/streit-um-preiserhoehungen-geht-weiter-revision-nach-12246682
+  digest: '2026-12-22'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: laugfs-lpg-2026
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-11-13'

@@ -960,6 +960,8 @@
   - openai-per-job-pricing-2026
   - starlink-congestion-2026
   - chatgpt-pro-allowance-2026
+  - amazon-prime-de-price-rise-2022
+  - vodafone-de-change-clause-2026
   status: outlining
   priority: High
   owner: null
@@ -968,7 +970,7 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Backlash tracker on 2026-11-15: 7 of 11 resolved cases reversed at least partly (5 Yes, 2 Partial, 4 No). Needs more resolved cases before the counts carry weight. 2026-11-16: ChatGPT Pro corrected from Partial to Yes (cut cancelled within days of the backlash), so 7 of 11 is now 6 Yes, 1 Partial, 4 No.'
+  notes: 'Backlash tracker on 2026-11-15: 7 of 11 resolved cases reversed at least partly (5 Yes, 2 Partial, 4 No). Needs more resolved cases before the counts carry weight. 2026-11-16: ChatGPT Pro corrected from Partial to Yes (cut cancelled within days of the backlash), so 7 of 11 is now 6 Yes, 1 Partial, 4 No. 2026-12-22: two German cases add a type of reversal the essay could separate out: reversal ordered by a court rather than won by backlash. After losing in court, Amazon (Prime) and Vodafone both restored the old price going forward for some customers and refunded nothing on their own initiative.'
 - created: '2026-11-15'
   idea: Who bears the cost when an AI agent shops for you?
   idea_slug: ai-agent-shopper-cost

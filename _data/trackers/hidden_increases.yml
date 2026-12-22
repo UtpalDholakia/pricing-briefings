@@ -1,5 +1,43 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: verizon-retired-plans-2027
+  mechanism_codes:
+  - subscription-inertia
+  - price-change-communication
+  date: '2026-12-17'
+  kind: Legacy-plan surcharge
+  product: 11 retired Verizon unlimited phone plans
+  change: From the Jan 7, 2027 bill cycle, retired unlimited plans rise by $1 or $5 a line a month (Get More and Play More Unlimited 3.0 and 4.0 and One Unlimited for iPhone by $5), with extra hotspot data added; current plans are unaffected
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: Before and after plan prices not stated; four lines on a $5 plan pay $240 more a year before taxes
+  industry: Telecom
+  geography: United States
+  source: https://www.verizon.com/support/legacy-plan-price-adjustments-faqs/
+  related_source: https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/
+  digest: '2026-12-21'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Kind is a misfit: an announced rise that falls only on customers who stayed. The date is approximate (December coverage; Verizon''s notice date not found). One outlet reports content costs and network investment as the stated reason.'
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
+- case_id: ebay-below-standard-fee-2026
+  mechanism_codes: []
+  date: '2026-07-01'
+  kind: Conditional fee
+  product: eBay US final value fee surcharge for Below Standard sellers
+  change: Sellers rated Below Standard on the 20th of a month pay an additional 6% final value fee on the next month's sales, rising to 7% after four or more consecutive months from July 1, 2026
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: Guides differ on whether the 6% is points of the sale amount or a share of the fee; the points reading fits the quoted wording
+  industry: Online marketplace
+  geography: United States
+  source: https://feeandnet.com/posts/ebay-below-standard-fees-2026
+  related_source: https://feefigure.com/ebay-seller-fees/
+  digest: '2026-12-21'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in several seller-fee guides; eBay's own page was not seen.
+  last_checked: '2026-12-22'
+  follow_up_date: '2027-01-21'
 - case_id: fedex-one-rate-2027
   mechanism_codes: [reference-price, partitioned-pricing]
   date: '2026-12-18'

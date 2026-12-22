@@ -1,4 +1,80 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: thelen-ai-advisor-price-presentation-2026
+  case_id: thelen-ai-advisor-price-presentation-2026
+  date: '2026-11-13'
+  mechanism: Whether language-model shopping advisors share human responses to price presentation
+  mechanism_codes:
+  - partitioned-pricing
+  - left-digit
+  comparison: Same offer with conventional versus altered price presentation (partitioned, left-digit, unit framing, temporal reframing, precision, notation), alone and beside a comparison offer
+  design: Preregistered (OSF, Oct 31, 2026) audit of four models on 424 frozen prompts, 13,568 draws; the same offers shown to 1,601 UK adults (Prolific, Nov 13, 2026)
+  setting: Hypothetical offers; GPT-6.1 Sol, Claude Opus 5.5, Gemini 4 Argon, gpt-oss-120b
+  outcome: Offer ratings
+  result_kind: Inconclusive
+  result: Pooled across models, no registered test of a presentation effect was significant in the predicted direction. Descriptively, pooled models rated partitioned and precise prices lower, as people did. The open-weights model reversed the partitioned effect beside a comparison offer
+  boundary: Ratings, not purchases; four model versions at one date; unreviewed. Effect sizes not seen
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and replication-package description only.
+  digest: '2026-12-22'
+  agent: claude
+  last_checked: '2026-12-22'
+  follow_up_date: null
+- id: hacioglu-hoke-feler-tariff-sentiment-2026
+  case_id: hacioglu-hoke-feler-tariff-sentiment-2026
+  date: '2026-12-11'
+  mechanism: Worry about future prices and the economy as a driver of spending cuts, beyond the price rise itself
+  mechanism_codes: []
+  comparison: Spending changes of households more versus less worried about tariffs
+  design: Household purchase records linked to a tariff-attitude survey of about 21,200 people, April to June 2025
+  setting: US household purchases (Numerator), 2025
+  outcome: Spending on non-essentials
+  result_kind: Association
+  result: More worried households cut non-essential purchases more, which the note links to beliefs about worsening economic conditions. In related work by the authors (FEDS 2026-035), prices rose 1-2% at mean tariff exposure and spending fell about 4%; that paper does not find sentiment driving cuts on tariff-exposed goods specifically
+  boundary: Worry is not randomly assigned; survey fielded in one quarter. Sentiment-group effect sizes were not seen
+  source: https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  digest: '2026-12-22'
+  agent: claude
+  last_checked: '2026-12-22'
+  follow_up_date: null
+- id: bai-jaccard-stumpner-tariff-shrinkflation-2026
+  case_id: bai-jaccard-stumpner-tariff-shrinkflation-2026
+  date: '2025-12-19'
+  mechanism: Cost pass-through by replacing products with smaller packages
+  mechanism_codes:
+  - quantity-insensitivity
+  comparison: Tariff pass-through measured within a barcode versus in price per unit weight
+  design: Barcode-level country-of-origin data matched to retail scanner data
+  setting: US retail, US-China trade war tariffs
+  outcome: Retail price pass-through
+  result_kind: Association
+  result: Pass-through is 14% within barcodes but 44% in price per unit weight; the gap comes mainly from a shift toward smaller-package barcodes
+  boundary: Observational; figures differ across versions of the paper (SSRN abstract used here)
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5985094
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. SSRN abstract only.
+  digest: '2026-12-22'
+  agent: claude
+  last_checked: '2026-12-22'
+  follow_up_date: null
+- id: harris-surveillance-pricing-awareness-2026
+  case_id: harris-surveillance-pricing-awareness-2026
+  date: '2026-12-17'
+  mechanism: Awareness of personalised pricing and suspicion of having been charged one
+  mechanism_codes:
+  - personalization-fairness
+  comparison: Share of US adults familiar with surveillance pricing, March versus November 2026
+  design: Two nationally representative Harris Poll surveys, as reported in Fortune by a former Harris Poll chief strategy officer
+  setting: US adults, before Black Friday
+  outcome: Stated familiarity, experience and worry
+  result_kind: Descriptive
+  result: Familiarity rose from 37% to 50%. In November 21% said they had recently experienced surveillance pricing and another 51% worried they would
+  boundary: Self-reported experience cannot be verified by the respondent; no sample size or question wording seen
+  source: https://fortune.com/2026/12/17/surveillance-pricing-harris-poll-holiday-shoppers-loyalty/
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  digest: '2026-12-22'
+  agent: claude
+  last_checked: '2026-12-22'
+  follow_up_date: null
 - id: tian-fortified-food-information-packages-2026
   case_id: tian-fortified-food-information-2026
   date: '2026-12-21'

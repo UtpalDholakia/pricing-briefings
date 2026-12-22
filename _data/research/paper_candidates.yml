@@ -206,3 +206,17 @@
   proposed_on: '2026-12-16'
   expires_on: '2027-03-16'
   status: waiting-text
+- candidate_id: thelen-2026-ai-advisor-price-presentation
+  title: 'Do AI Shopping Advisors Respond to Price Presentation as People Do? A Preregistered Audit with a Human Benchmark'
+  authors: [Claudius Thelen]
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758
+  access_route: ssrn
+  touches:
+  - {kind: tracker, ref: thelen-ai-advisor-price-presentation-2026}
+  tier: C
+  reason: 'Context for Utpal''s October 17 agent experiments on price endings and partitioned prices, with a human benchmark those lacked. Preregistered, with open data (Zenodo 24203801). No stored hypothesis tests it.'
+  proposed_by: claude
+  proposed_on: '2026-12-22'
+  expires_on: '2027-03-22'
+  status: candidate

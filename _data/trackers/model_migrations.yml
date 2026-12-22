@@ -48,11 +48,14 @@
   existing_customers: Plan allowances used before PCU; conflicting feature terms unresolved.
   first_bill_timing: No verified affected bill; feature availability and effective rates unresolved.
   status: Published terms conflict; billing unverified
-  next_check: '2026-12-22'
+  next_check: '2027-01-22'
   question: Have rate-table and feature-card descriptions been reconciled?
   source: https://www.postman.com/pricing/
   related_source: https://pricingsaas.com/news/article/postman-launched-a-for-agents-pricing-track
   updates:
+    - date: '2026-12-22'
+      note: 'Not reconciled as far as could be checked. Postman''s billing docs say a team has one PCU balance, separate from AI credits, and that plan allowances are used before PCUs; PricingSaaS (capture of Dec 15) still lists mocks at 0.0002 PCU a call and simulations at 0.0005. The pricing page could not be opened, so the free/coming-soon cards were not rechecked.'
+      source: https://learning.postman.com/docs/billing/resource-usage
     - date: '2026-12-18'
       note: Verified contradictory primary-page terms; not a confirmed replacement of human seats.
       source: https://www.postman.com/pricing/
