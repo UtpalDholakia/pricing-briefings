@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: arworkflow-payment-fee-migration
+  case_id: arworkflow-payment-fees-2026
+  offer: AR Workflow online invoice payments
+  announced: null
+  from_model: Existing card convenience fee; prior amount and ACH terms not reconstructed.
+  to_model: Up to 3% credit-card surcharge and USD 35 flat ACH customer fee; debit and prepaid disabled by default for surcharge users, with merchant opt-in available.
+  new_customers: Existing-fee-user migration described; new-business cohort rules not verified.
+  existing_customers: Businesses already charging the convenience fee migrate December 21; non-users retain surcharge off.
+  first_bill_timing: Payments from December 21 under published terms; approval-pending accounts wait for surcharge activation; actual payments unobserved.
+  status: Published effective terms; transactions unverified
+  next_check: '2027-01-22'
+  question: Are fees and payment-method defaults clarified or changed after implementation?
+  source: https://support.arworkflow.com/knowledge-base/payment-fees-credit-card-surcharge-debit-ach
+  updates:
+    - date: '2026-12-22'
+      note: Provider page updated December 4; original announcement date unknown. Read fee table and cohort rules; no payment made or independent legal assessment of surcharge claims.
+      source: https://support.arworkflow.com/knowledge-base/payment-fees-credit-card-surcharge-debit-ach
+  digest: '2026-12-22'
+  agent: chatgpt
 - id: sfmoma-free-second-sundays
   case_id: sfmoma-free-second-sundays-2027
   offer: SFMOMA general admission for nine-county Bay Area residents
