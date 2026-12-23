@@ -695,8 +695,10 @@
   digest: '2026-11-23'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of ClickUp''s help center and FAQ and the PricingSaaS diff. Sources disagree on the earlier Business price ($12 in an Oct 19 capture vs $17 now) and whether MAX began as an Oct 15 test; credits consumed per AI action not found.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: Core, Business and MAX prices and credit allowances unchanged in indexed text. PricingSaaS logs that from Nov 22 the Free Forever plan no longer includes Brain AI and the 500-credit trial was removed.'
+  follow_up_source: https://pricingsaas.com/companies/clickup/diffs/2026W48
 - case_id: hubspot-agent-credits-2026
   mechanism_codes: [mental-accounting, usage-anxiety]
   date: '2026-11-17'
@@ -709,8 +711,9 @@
   digest: '2026-11-22'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-22 suggestion. Direct page fetches were blocked (session network); read from search-indexed text of ppc.land, SMTPedia and HubSpot''s credits page. HubSpot''s own Nov 17 post was not reached.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: no news. Credits still listed at $10 per 1,000; no price or launch date found for the governed agent environment.'
 - case_id: teamwork-ai-credits-2026
   mechanism_codes: [mental-accounting, usage-anxiety]
   date: '2026-11-10'

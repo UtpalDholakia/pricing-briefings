@@ -1,4 +1,45 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: xu-reference-price-vending-experiment-2026
+  case_id: xu-reference-dependent-pricing-2026
+  date: 2026-08
+  mechanism: Past prices paid set the reference point against which a current price is judged
+  mechanism_codes:
+  - reference-price
+  - transaction-utility
+  comparison: Vending machines randomly assigned to different base prices (original, +3%, +6%) for 3 to 6 months, then given common discounted prices
+  design: Two-stage randomized field experiment across more than 800 vending machines, plus a structural demand model
+  setting: Vending machine purchases
+  outcome: Purchases and net revenue at identical current prices
+  result_kind: Field experiment
+  result: 'A 10% higher reference price produced 1 to 3% more net revenue at the same current price. Purchase arrivals dipped straight after a base-price rise and then recovered. Modelled profit gain from accounting for reference dependence: about 28% against a firm relying on a standard A/B test (dissertation abstract); about 6%, with promotions 38 percentage points less frequent, against a myopic benchmark (author''s page)'
+  boundary: Small base-price rises on low-priced items; the profit figures are model counterfactuals, not observed profits, and the two versions use different figures or benchmarks
+  source: https://knowledge.uchicago.edu/records/8v3yz-xrr12
+  related_source: https://arielnxu.com/research/
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Dissertation abstract, search extracts and the author's research page only; the full PDF was not read. Unpublished.
+  digest: '2026-12-23'
+  agent: claude
+  last_checked: '2026-12-23'
+  follow_up_date: null
+- id: savanta-uk-resale-markup-discount-2026
+  case_id: uk-ticket-resale-cap-2026
+  date: 2026-12
+  mechanism: 'Which reference price is used to judge a resale price: an average primary ticket, or the face value of the same ticket'
+  mechanism_codes:
+  - reference-price
+  comparison: Average resale versus primary ticket price, against resale price versus the same ticket's original face value
+  design: Online survey by Savanta for the UK government, 4,079 valid responses weighted by age, gender and region; fieldwork July 2026
+  setting: UK live-event tickets
+  outcome: Self-reported prices paid and original face values
+  result_kind: Survey
+  result: Average paid £110.75 for resale tickets and £59.27 for primary tickets, but resold tickets had an average original face value of about £114. Discounts to face value were about as common as markups; median markup £27, median discount £30. 93% of resale buyers paid an extra fee (median £13). 86% supported a resale cap
+  boundary: Self-reported and recalled; the two groups mostly attended different events, as the report says. The exact shares above and below face value were not found. The face-value comparison is before resale fees
+  source: https://www.gov.uk/government/publications/live-events-ticket-resale-consumer-survey-findings-2026/live-events-ticket-resale-consumer-survey-findings-2026-executive-summary
+  related_source: https://www.ticketnews.com/2026/12/uk-ticket-resale-study-discounts-markups/
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The gov.uk summary was only partly indexed; the face-value comparison comes from TicketNews (a resale-industry news site) and Order-Order (partisan), which agree with each other. The full report was not read. Reports of the publication date differ (Dec 15 or 17).
+  digest: '2026-12-23'
+  agent: claude
+  last_checked: '2026-12-23'
+  follow_up_date: null
 - id: esteves-pasquier-gatekeeper-demand-design-2026
   case_id: esteves-pasquier-gatekeeper-demand-design-2026
   date: '2026-12'

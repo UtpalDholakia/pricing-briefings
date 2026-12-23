@@ -1,5 +1,32 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: mars-celebrations-de-2026
+  mechanism_codes:
+  - price-change-communication
+  - quantity-insensitivity
+  date: '2026-10-27'
+  firm: Mars (Celebrations, Germany)
+  change: Large box cut from 269 g to 230 g at EUR 5.99; see hidden_increases
+  explanation: Cites current market conditions and a difficult decision; says it tries to absorb rising costs but cannot always do so fully
+  category: Capacity / market
+  reaction: Listed by the Hamburg consumer centre; no count
+  outcome: Ongoing
+  outcome_note: The statement names no specific cost. Filed under market conditions, though it also mentions rising costs
+  outcome_date: null
+  magnitude_pct: 17.0
+  price_before: 5.99
+  price_after: 5.99
+  currency: EUR
+  qty_before: 269
+  qty_after: 230
+  qty_unit: g
+  price_basis: shelf price, one large box, Rewe
+  source: https://www.vzhh.de/mogelpackungsliste
+  digest: '2026-12-23'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
 - case_id: booksy-price-rise-2027
   mechanism_codes: [reference-price, price-change-communication]
   date: '2026-12-15'

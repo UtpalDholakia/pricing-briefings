@@ -2,6 +2,35 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: helply-seat-cut-2026
+  related_case_id: null
+  mechanism_codes:
+  - reference-price
+  - mental-accounting
+  date: '2026-12-20'
+  firm: Helply
+  product: Helply AI help desk (Team, Pro, Growth, Plus plans)
+  change: 'Included seats reduced on every plan while base plan prices stay the same (Team, $499 a month: 10 seats to 5); an extra seat on Team rises from $49 to $79 a month, with Pro and Growth at $59 and Plus newly able to buy extra seats at $79; annual discount cut from 15% to 10%'
+  old_price: 'Team: $499 a month with 10 seats; extra seat $49'
+  new_price: 'Team: $499 a month with 5 seats; extra seat $79'
+  price_before: 49
+  price_after: 79
+  currency: USD
+  price_basis: one extra seat on the Team plan, per month
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 61.2
+  magnitude_note: 'Extra seat only. Computed here: ten people on Team go from $499 to $894 a month ($499 plus five seats at $79), or +79.2%, at an unchanged plan price'
+  source: https://pricingsaas.com/companies/helply/diffs/2026W52
+  related_source: https://helply.com/pricing
+  digest: '2026-12-23'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Change seen between captures of Dec 14 and Dec 21. Helply's own indexed page confirms $79 extra seats on Plus and Team. No announcement and no rule for existing customers found.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
 - case_id: infomaniak-public-cloud-2027
   mechanism_codes:
   - dual-entitlement
@@ -1236,8 +1265,10 @@
   digest: '2026-11-23'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of ClickUp''s help center and FAQ and PricingSaaS. Existing workspaces keep current plans.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: paid prices unchanged. PricingSaaS logged the Core plan at $8 to $9 per user per month (billed yearly) in the week 43 capture, before the MAX launch, and the Free plan losing Brain AI on Nov 22.'
+  follow_up_source: https://pricingsaas.com/companies/clickup/diffs/2026W43
 - case_id: hubspot-agent-credits-2026
   related_case_id: null
   date: '2026-11-17'
@@ -1257,8 +1288,9 @@
   digest: '2026-11-22'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-22 suggestion. Direct page fetches were blocked (session network); read from search-indexed text. HubSpot''s own post not reached.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: no news. Credits still listed at $10 per 1,000; no price or launch date found for the governed agent environment.'
 - case_id: slack-slackbot-cap-2026
   related_case_id: salesforce-agentforce-coworker-2027
   date: '2026-11-11'
@@ -1277,8 +1309,9 @@
   digest: '2026-11-22'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-22 suggestion; matching ai_product_pricing row filed Nov 18. Cap and Flex Credits route confirmed in search-indexed text of Slack''s help center; per-action rates not found.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: no change. Slack''s help centre still states 15 Slackbot messages a week on Business+; the promised revisit of the limit has produced no new figure.'
 - case_id: oracle-java-smb-pricing-2026
   related_case_id: null
   date: '2026-10-08'

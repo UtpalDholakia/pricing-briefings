@@ -298,78 +298,6 @@
     new_status: Testing
     reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
     source: null
-- hypothesis_id: matched-price-deals-sell-like-lows
-  hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.
-  predicts: Sell-through of matched-price deals is statistically indistinguishable from that of genuine year-low deals in the same category and retailer.
-  test: 'Compare unit sales (or sales rank changes) of matched-price versus genuine-low products in a price-history audit sample such as Which?''s Black Friday sample, holding category and retailer fixed; a retailer or marketplace dataset with deal badges and price histories would be stronger. A difference in favour of genuine lows would count against it.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Practitioner craft
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-13'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-28'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched sales-rank and conversion comparisons of repeated versus genuinely new Black Friday lows; no direct matched comparison found. Next hunt after 2026-12-12 (logged by Claude from ChatGPT''s 2026-11-28 briefing).'
-  - date: '2026-12-13'
-    agent: meta
-    outcome: miss
-    note: 'Searched price-match guarantee studies; found theory models and a ratings study where guarantees alone had no effect, nothing on whether matched prices sell like posted lows. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
-  - date: '2026-12-13'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched sales and sales-rank comparisons of repeated versus genuine historic-low deals; found price audits, not the matched sales comparison. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-28'
-  agent: meta
-  history:
-  - date: '2026-11-28'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-27 Hypothesis proposal (states a test); 18 of 20 Testing slots in use after filing. The Which? figures it cites (756 products, 22% at their lowest) could not be confirmed by Claude today.'
-    source: null
-- hypothesis_id: post-festival-roas-cut-loses-money
-  hypothesis: 'After a festival sale, lowering an ad campaign''s ROAS target buys extra sales below break-even, because the retargeting pool is already exhausted.'
-  predicts: In the week after a festival peak, campaigns whose ROAS target is lowered raise spend but deliver ROI below the brand's break-even, more than comparable campaigns whose target is unchanged.
-  test: 'Campaign-level spend, ROAS target and realised ROI before and after a target change in the post-festival week, for the same brand and channel (seller disclosures, agency case data or platform studies); a single seller''s anecdote is a lead, not a test.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Google-world and Asia
-  - Small business and creator economy
-  last_hunted: '2026-12-19'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-26'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched post-sale target changes, retargeting and incremental profit; Sellforte''s Nov 4 examples use simulated data, not an observed test. No qualifying comparison. Next hunt after 2026-12-10 (logged by Claude from ChatGPT''s 2026-11-26 briefing).'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No new data: 12.12 still running; results expected after Dec 12.'
-  - date: '2026-12-19'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched post-sale target-ROAS changes against unchanged campaigns and brand break-even; JXT''s Dec 16 guidance lacks the comparison and Sellforte''s Nov 4 examples are simulated. Third miss with no evidence; flagged for review. Next hunt after 2027-01-02 (logged by Claude 2026-12-20 from ChatGPT''s 2026-12-19 briefing).'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-26'
-  agent: meta
-  history:
-  - date: '2026-11-26'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-25 hypothesis proposal (states a test); 16 of 20 Testing slots now used.'
-    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-25-meta/
 - hypothesis_id: fairness-judged-by-worst-hit
   hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
   predicts: Fairness ratings of the same scheme fall more when the worst-case outcome is highlighted than when the median is.
@@ -595,78 +523,6 @@
     new_status: Testing
     reason: Seeded from the 48-candidate list under Spec F.
     source: null
-- hypothesis_id: restraint-pays-for-monopolists
-  hypothesis: A near-monopolist that restrains its price (modest rises, two-part tariffs) earns more in the long run than one that exploits its position.
-  predicts: Dominant sellers with restrained rises show better multi-year revenue and retention than comparable dominant sellers with exploitative rises.
-  test: A comparison among similarly dominant sellers, with market power measured, over a stated horizon, reporting revenue and profit separately (the TSMC overage-surcharge case once filed is one input). A modest rise by a seller without market power does not test it.
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Primary documents instead of news
-  last_hunted: '2026-12-18'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: claude
-    outcome: miss
-    note: 'Searched for multi-year comparisons of dominant sellers with restrained vs exploitative price rises (revenue, retention, profit); found only competition-law guidance and theory on dominance, no matched comparison. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: claude
-    outcome: miss
-    note: 'Searched for multi-year comparisons of dominant sellers with restrained vs aggressive price rises (revenue, retention, profit); found only a consultancy survey of self-reported pushback (not dominant firms), a sequential-pricing paper on leader followership and theory. No matched comparison. Next hunt after 2026-12-18.'
-  - date: '2026-12-18'
-    agent: claude
-    outcome: miss
-    note: 'Searched for multi-year comparisons of dominant sellers with restrained versus aggressive price rises (revenue, retention, profit); found predation studies, learning-curve pricing theory and DOJ single-firm-conduct material noting long-run effects are hard to measure. No matched comparison. Next hunt after 2027-01-01.'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Moved from the claims list at seeding (Spec F re-judgment): flagged borderline; its only pointer (chipotle-pricing-restraint-2026) is a restraint case but not a near-monopolist, and its outcome is still Ongoing. Lead: the Substack idea tsmc-overage-surcharge.'
-    source: null
-- hypothesis_id: agents-kill-inertia-pricing
-  hypothesis: AI agents that cancel subscriptions for the buyer remove the inertia on which auto-renew pricing depends.
-  predicts: After agent-cancel tools become widely available, auto-renew retention falls (and acquisition may rise) relative to a matched control.
-  test: 'Retention and acquisition for a subscription after an agent-cancel tool becomes widely available, against a matched control. Event-driven: look again when an agent cancellation tool has measurable adoption and renewal data.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Google-world and Asia
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-19'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: claude
-    outcome: miss
-    note: 'Searched for retention or churn data after agent cancellation tools (Meta Muse, Axios Oct 2026 coverage); found forecasts, an Accenture attitude survey and vendor churn claims, but no measured retention change against a control. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: meta
-    outcome: miss
-    note: 'Searched AI agent subscription cancellation (Quartz Nov 21, Rocket Money, Bundled); the tools exist and sellers respond (Amazon barred Meta''s Muse agent), but first retention readings show no impact yet (Antenna September, NYT Q3 remarks), so no retention fall has been measured. Next hunt after 2026-12-18.'
-  - date: '2026-12-19'
-    agent: claude
-    outcome: miss
-    note: 'Searched December 2026 retention or churn data after agent cancellation tools (Meta Muse, Rocket Money''s Rowan); found a Churnkey vendor post (Dec 4) saying no published figures isolate agent-driven churn, and RevenueCat and NBER figures on AI-app churn in general, but no retention change against a matched control. Third miss with no evidence; Defer recommended. Next hunt after 2027-01-02.'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Moved from the claims list at seeding (Spec F re-judgment): both pointers are off target (chatgpt-wallet-2026 is agent checkout, jpmorgan-agent-cards-2026 is a bank blocking agents'' card use); neither involves cancelling. Lead: the Substack idea agents-cancel-subscriptions.'
-    source: null
 - hypothesis_id: solar-grid-cost-shift
   hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
   predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
@@ -758,17 +614,21 @@
   lanes:
   - B2B and enterprise pricing
   - Primary documents instead of news
-  last_hunted: '2026-12-09'
-  hunt_count: 2
+  last_hunted: '2026-12-23'
+  hunt_count: 3
   hunts:
   - date: '2026-11-25'
     agent: claude
     outcome: miss
-    note: 'Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.'
+    note: Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.
   - date: '2026-12-09'
     agent: claude
     outcome: miss
-    note: 'Searched GitHub billing docs, FinOps and analyst write-ups and developer reports for per-developer spend before and after moving to Copilot access (no seat, metered from the first request). Found only bill-shock anecdotes from the June 2026 move to usage-based billing (seat retained, a different transition) and vendor or blog estimates; no same-enterprise before-and-after figures. Next hunt after 2026-12-23.'
+    note: Searched GitHub billing docs, FinOps and analyst write-ups and developer reports for per-developer spend before and after moving to Copilot access (no seat, metered from the first request). Found only bill-shock anecdotes from the June 2026 move to usage-based billing (seat retained, a different transition) and vendor or blog estimates; no same-enterprise before-and-after figures. Next hunt after 2026-12-23.
+  - date: '2026-12-23'
+    agent: claude
+    outcome: miss
+    note: Searched GitHub's billing docs, FinOps guides and surveys for per-developer spend before and after moving to Copilot access. GitHub's docs confirm the terms ($0 seat with an Enterprise Cloud licence, no included usage, no mixing with Business or Enterprise seats), but no source gives a before-and-after figure. The option was announced Oct 28, so no customer has completed a first quarter on it. Third miss with no evidence; flagged for review. Next hunt after 2027-01-06.
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -1074,6 +934,174 @@
     new_status: Testing
     reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
     source: null
+- hypothesis_id: matched-price-deals-sell-like-lows
+  hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.
+  predicts: Sell-through of matched-price deals is statistically indistinguishable from that of genuine year-low deals in the same category and retailer.
+  test: 'Compare unit sales (or sales rank changes) of matched-price versus genuine-low products in a price-history audit sample such as Which?''s Black Friday sample, holding category and retailer fixed; a retailer or marketplace dataset with deal badges and price histories would be stronger. A difference in favour of genuine lows would count against it.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Practitioner craft
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-13'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-28'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched sales-rank and conversion comparisons of repeated versus genuinely new Black Friday lows; no direct matched comparison found. Next hunt after 2026-12-12 (logged by Claude from ChatGPT''s 2026-11-28 briefing).'
+  - date: '2026-12-13'
+    agent: meta
+    outcome: miss
+    note: 'Searched price-match guarantee studies; found theory models and a ratings study where guarantees alone had no effect, nothing on whether matched prices sell like posted lows. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
+  - date: '2026-12-13'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched sales and sales-rank comparisons of repeated versus genuine historic-low deals; found price audits, not the matched sales comparison. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-28'
+  agent: meta
+  history:
+  - date: '2026-11-28'
+    old_status: null
+    new_status: Testing
+    reason: Filed from Meta AI's 2026-11-27 Hypothesis proposal (states a test); 18 of 20 Testing slots in use after filing. The Which? figures it cites (756 products, 22% at their lowest) could not be confirmed by Claude today.
+    source: null
+  - date: '2026-12-23'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Utpal''s decision (issue #20, Defer) after three hunts found no evidence. The misses say nothing about whether it is true.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/20
+  reopen_when: A study or retailer dataset links Black Friday purchases to whether the deal price was the lowest of the year.
+- hypothesis_id: post-festival-roas-cut-loses-money
+  hypothesis: 'After a festival sale, lowering an ad campaign''s ROAS target buys extra sales below break-even, because the retargeting pool is already exhausted.'
+  predicts: In the week after a festival peak, campaigns whose ROAS target is lowered raise spend but deliver ROI below the brand's break-even, more than comparable campaigns whose target is unchanged.
+  test: 'Campaign-level spend, ROAS target and realised ROI before and after a target change in the post-festival week, for the same brand and channel (seller disclosures, agency case data or platform studies); a single seller''s anecdote is a lead, not a test.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Google-world and Asia
+  - Small business and creator economy
+  last_hunted: '2026-12-19'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-26'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched post-sale target changes, retargeting and incremental profit; Sellforte''s Nov 4 examples use simulated data, not an observed test. No qualifying comparison. Next hunt after 2026-12-10 (logged by Claude from ChatGPT''s 2026-11-26 briefing).'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No new data: 12.12 still running; results expected after Dec 12.'
+  - date: '2026-12-19'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched post-sale target-ROAS changes against unchanged campaigns and brand break-even; JXT''s Dec 16 guidance lacks the comparison and Sellforte''s Nov 4 examples are simulated. Third miss with no evidence; flagged for review. Next hunt after 2027-01-02 (logged by Claude 2026-12-20 from ChatGPT''s 2026-12-19 briefing).'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-26'
+  agent: meta
+  history:
+  - date: '2026-11-26'
+    old_status: null
+    new_status: Testing
+    reason: Filed from Meta AI's 2026-11-25 hypothesis proposal (states a test); 16 of 20 Testing slots now used.
+    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-25-meta/
+  - date: '2026-12-23'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Utpal''s decision (issue #20, Defer) after three hunts found no evidence. The misses say nothing about whether it is true.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/20
+  reopen_when: An agency, platform or academic study reports campaign results after a post-festival ROAS-target cut against campaigns whose target did not change.
+- hypothesis_id: restraint-pays-for-monopolists
+  hypothesis: A near-monopolist that restrains its price (modest rises, two-part tariffs) earns more in the long run than one that exploits its position.
+  predicts: Dominant sellers with restrained rises show better multi-year revenue and retention than comparable dominant sellers with exploitative rises.
+  test: A comparison among similarly dominant sellers, with market power measured, over a stated horizon, reporting revenue and profit separately (the TSMC overage-surcharge case once filed is one input). A modest rise by a seller without market power does not test it.
+  status: Deferred
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: '2026-12-18'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-20'
+    agent: claude
+    outcome: miss
+    note: 'Searched for multi-year comparisons of dominant sellers with restrained vs exploitative price rises (revenue, retention, profit); found only competition-law guidance and theory on dominance, no matched comparison. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: claude
+    outcome: miss
+    note: 'Searched for multi-year comparisons of dominant sellers with restrained vs aggressive price rises (revenue, retention, profit); found only a consultancy survey of self-reported pushback (not dominant firms), a sequential-pricing paper on leader followership and theory. No matched comparison. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: claude
+    outcome: miss
+    note: 'Searched for multi-year comparisons of dominant sellers with restrained versus aggressive price rises (revenue, retention, profit); found predation studies, learning-curve pricing theory and DOJ single-firm-conduct material noting long-run effects are hard to measure. No matched comparison. Next hunt after 2027-01-01.'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Moved from the claims list at seeding (Spec F re-judgment): flagged borderline; its only pointer (chipotle-pricing-restraint-2026) is a restraint case but not a near-monopolist, and its outcome is still Ongoing. Lead: the Substack idea tsmc-overage-surcharge.'
+    source: null
+  - date: '2026-12-23'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Utpal''s decision (issue #20, Defer) after three hunts found no evidence. The misses say nothing about whether it is true.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/20
+  reopen_when: A study or case gives multi-year profits for a near-monopolist that restrained prices, against a comparable firm or period that did not.
+- hypothesis_id: agents-kill-inertia-pricing
+  hypothesis: AI agents that cancel subscriptions for the buyer remove the inertia on which auto-renew pricing depends.
+  predicts: After agent-cancel tools become widely available, auto-renew retention falls (and acquisition may rise) relative to a matched control.
+  test: 'Retention and acquisition for a subscription after an agent-cancel tool becomes widely available, against a matched control. Event-driven: look again when an agent cancellation tool has measurable adoption and renewal data.'
+  status: Deferred
+  confidence: Low
+  lanes:
+  - Google-world and Asia
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-19'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-20'
+    agent: claude
+    outcome: miss
+    note: 'Searched for retention or churn data after agent cancellation tools (Meta Muse, Axios Oct 2026 coverage); found forecasts, an Accenture attitude survey and vendor churn claims, but no measured retention change against a control. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: meta
+    outcome: miss
+    note: 'Searched AI agent subscription cancellation (Quartz Nov 21, Rocket Money, Bundled); the tools exist and sellers respond (Amazon barred Meta''s Muse agent), but first retention readings show no impact yet (Antenna September, NYT Q3 remarks), so no retention fall has been measured. Next hunt after 2026-12-18.'
+  - date: '2026-12-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched December 2026 retention or churn data after agent cancellation tools (Meta Muse, Rocket Money''s Rowan); found a Churnkey vendor post (Dec 4) saying no published figures isolate agent-driven churn, and RevenueCat and NBER figures on AI-app churn in general, but no retention change against a matched control. Third miss with no evidence; Defer recommended. Next hunt after 2027-01-02.'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Moved from the claims list at seeding (Spec F re-judgment): both pointers are off target (chatgpt-wallet-2026 is agent checkout, jpmorgan-agent-cards-2026 is a bank blocking agents'' card use); neither involves cancelling. Lead: the Substack idea agents-cancel-subscriptions.'
+    source: null
+  - date: '2026-12-23'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Utpal''s decision (issue #20, Defer) after three hunts found no evidence. The misses say nothing about whether it is true.'
+    source: https://github.com/UtpalDholakia/pricing-briefings/issues/20
+  reopen_when: An agent-based cancellation tool, or a subscription seller, reports renewal or cancellation rates for its users against a comparison group.
 - hypothesis_id: max-price-cap-anchors-dynamic-tickets
   hypothesis: 'A mandated display of the maximum price a dynamically priced ticket can reach acts as an anchor, so buyers who see it pay more on average than buyers who do not, even though it protects them from the highest prices.'
   predicts: 'Where a maximum price must be shown before purchase, the average price paid and the share of tickets bought in the top part of the range rise relative to comparable events without the disclosure, and buyers rate prices below the cap as better deals.'

@@ -1,5 +1,46 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: uk-ticket-resale-cap-2026
+  mechanism_codes:
+  - reference-price
+  - dual-entitlement
+  jurisdiction: United Kingdom
+  topic: Ticket resale (price cap)
+  approach: Price cap at original cost
+  scope: 'Resale of Tickets Bill (HL Bill 72): resale capped at the price first paid plus unavoidable fees and delivery charges; resellers cannot add their own; a limit on the number resold (reported as ten per seller per event)'
+  carve_outs: The cap on marketplace fees is left to later regulations
+  status: Proposed
+  status_note: Introduced in the House of Lords on Dec 15, 2026. Two reports list second reading for Jan 12, 2027 (one says provisional); a third says it is not scheduled. The impact assessment (Dec 14) estimates a £36 saving per ticket and £338 million in benefits to fans over ten years, and projects about 31% more professional resale through unofficial channels
+  effective: null
+  enforcement: null
+  source: https://ppc.land/uk-ticket-bill-holds-resale-platforms-to-ten-tickets-per-seller-per-event/
+  related_source: https://www.ticketnews.com/2026/12/uk-ticket-resale-price-cap-impact-assessment/
+  updated: '2026-12-23'
+  digest: '2026-12-23'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The bill text was not read.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-13'
+- case_id: us-surveillance-pricing-laws-2026
+  mechanism_codes:
+  - personalization-fairness
+  jurisdiction: New York State (One Fair Price Act)
+  topic: Personalized pricing
+  approach: Ban (vetoed)
+  scope: Would have barred companies from using personal data to set individualized prices, enforced by the Attorney General. Passed both chambers in June 2026
+  carve_outs: Sponsors said bona fide discounts were protected; the governor and business groups said they were not. Her proposed amendments would have allowed personalized discounts, covered only goods and excluded many services
+  status: Vetoed
+  status_note: Vetoed by Governor Hochul on Dec 19, 2026, after the sponsors rejected her amendments. She called the bill broader than other states' bans and said talks on keeping personalized discounts while banning data-driven increases had stalled. Supporters plan to reintroduce a statewide ban when the Legislature returns in January 2027. New York City's Local Law 176 is unaffected
+  effective: null
+  enforcement: null
+  source: https://spectrumlocalnews.com/nys/central-ny/news/2026/12/21/gov--hochul-vetoes-bill-to-ban-surveillance-pricing
+  related_source: https://www.insurancejournal.com/news/east/2026/12/22/896785.htm
+  updated: '2026-12-23'
+  digest: '2026-12-23'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The veto message itself was not seen; quotations come from news coverage. Some reports date the decision to late on Dec 18.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
 - case_id: california-surveillance-pricing-2027
   mechanism_codes: [personalization-fairness]
   jurisdiction: California
@@ -321,8 +362,10 @@
   agent: claude
   digest: '2026-11-23'
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of Al Jazeera, The Standard and People Daily. The 96% mobile-data share is Telkom''s figure as reported.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: no movement found. Mzalendo''s bill tracker shows the 2025 amendment bill at First Reading (July 1, 2026), with Second Reading still ahead.'
+  follow_up_source: https://mzalendo.com/legislative-trends/bills/na/500/
 - case_id: texas-personalized-pricing-2027
   mechanism_codes: [personalization-fairness]
   jurisdiction: Texas
@@ -459,18 +502,18 @@
 - case_id: ny-algorithmic-pricing-label-2026
   jurisdiction: New York State
   topic: Personalized pricing
-  approach: Disclosure (label); broader ban pending
-  scope: Mandated 'price set by an algorithm using your personal data' notice; One Fair Price package awaited the governor
+  approach: Disclosure (label)
+  scope: Mandated 'price set by an algorithm using your personal data' notice
   carve_outs: null
   status: Under challenge
-  status_note: 'Label under Second Circuit challenge. The One Fair Price Act (passed both chambers in June 2026) still awaits Governor Hochul, who has until Dec 31, 2026 to sign, veto or let it lapse into law; some trackers wrongly report it signed. In late November the Business Council of NYS and a trade coalition pressed for a veto or amendments, arguing it would sweep in personalised discounts and loyalty offers; the sponsor and the Attorney General say bona fide discounts are protected. Dec 16, 2026: The American Prospect reports Hochul has proposed chapter amendments that strike every reference to services, exempt gambling companies and would preempt New York City''s Local Law 176; the sponsor has suggested a veto would be better than signing as amended. Reports give her deadline as Dec 23 or early January; starting the chapter-amendment process adds 30 days. Consumer Reports and EPIC lead a coalition urging her to strengthen it'
+  status_note: Label under Second Circuit challenge; no decision found. The broader One Fair Price Act, tracked in this entry until Dec 19, 2026, was vetoed that day and now has its own row (us-surveillance-pricing-laws-2026, New York State), so the label is the only statewide rule
   effective: null
   enforcement: null
   source: https://www.courthousenews.com/retailers-slam-surveillance-pricing-warning-label-in-second-circuit-appeal/
-  updated: '2026-12-19'
-  last_checked: '2026-12-19'
-  follow_up_date: '2027-01-02'
-  follow_up_source: https://prospect.org/2026/12/16/hochul-poised-to-gut-state-surveillance-pricing-bill/
+  updated: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_source: https://www.insurancejournal.com/news/east/2026/12/22/896785.htm
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Spectrum News page was identified in search results but its text was not indexed; the Business Council position is from its own memos (bcnys.org) and the veto-push coverage (CBS6 Albany, PYMNTS). 2026-12-19: Hochul redline details read from search-indexed text of The American Prospect, WSHU/WRVO and the Consumer Reports coalition page; the redline itself was not seen'
 - case_id: us-surveillance-pricing-laws-2026
   jurisdiction: Michigan

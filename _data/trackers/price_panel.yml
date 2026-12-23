@@ -69,62 +69,78 @@
   profile: Eligible new member, USD 600 per year on eligible food; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-23'
+  next_check: '2027-01-23'
   observations:
-    - date: '2026-12-19'
-      basis: Failed check
-      change: null
-      amount: null
-      note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
-      source: https://www.chewy.com/app/membership/sign-up
-    - date: '2026-12-15'
-      basis: Failed check
-      change: null
-      amount: null
-      note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
-      source: https://www.chewy.com/app/membership/sign-up
-    - date: '2026-11-15'
-      basis: Posted terms
-      change: baseline
-      posted: USD 59 per year
-      first_payment: USD 0 during the offered 30-day trial, then USD 59 before any applicable tax
-      renewal: Annual; future price not guaranteed
-      included: 5% rewards on eligible food under the published schedule
-      amount: 59
-      note: USD 30 in modeled rewards at the fixed spend. This is separate from the annual fee and assumes all purchases qualify and rewards are used at face value.
-      source: https://www.subscriptioninsider.com/blog/chewy-cuts-chewy-fee-refocuses-rewards-on-pet-essentials
-      primary_terms: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-12-23'
+    basis: Posted terms, as reported
+    change: comparable
+    posted: USD 59 per year
+    amount: 59
+    note: 'Unchanged since the November baseline. Third failed attempt to open chewy.com, so this is a reported price: indexed text of Chewy''s promotional page shows USD 59 a year, and Customer Experience Dive reports the cut from USD 79 to USD 59. One indexed copy of the sign-up page still shows USD 79 and is treated as outdated. 5% rewards on eligible food still listed, USD 30 at the fixed spend. A reported USD 100 annual cap on rewards does not bind here.'
+    source: https://www.customerexperiencedive.com/news/chewy-wants-loyalty-program-touch-all-pet-owners-needs/877090/
+    primary_terms: https://chewy.com/plus
+  - date: '2026-12-19'
+    basis: Failed check
+    change: null
+    amount: null
+    note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
+    source: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-12-15'
+    basis: Failed check
+    change: null
+    amount: null
+    note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
+    source: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-11-15'
+    basis: Posted terms
+    change: baseline
+    posted: USD 59 per year
+    first_payment: USD 0 during the offered 30-day trial, then USD 59 before any applicable tax
+    renewal: Annual; future price not guaranteed
+    included: 5% rewards on eligible food under the published schedule
+    amount: 59
+    note: USD 30 in modeled rewards at the fixed spend. This is separate from the annual fee and assumes all purchases qualify and rewards are used at face value.
+    source: https://www.subscriptioninsider.com/blog/chewy-cuts-chewy-fee-refocuses-rewards-on-pet-essentials
+    primary_terms: https://www.chewy.com/app/membership/sign-up
 - id: chewy-other
   offer: Chewy+
   market: United States
   profile: Eligible new member, USD 600 per year on products eligible for the 2% rate; no other spend
   currency: USD
   unit: annual fee before tax
-  next_check: '2026-12-23'
+  next_check: '2027-01-23'
   observations:
-    - date: '2026-12-19'
-      basis: Failed check
-      change: null
-      amount: null
-      note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
-      source: https://www.chewy.com/app/membership/sign-up
-    - date: '2026-12-15'
-      basis: Failed check
-      change: null
-      amount: null
-      note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
-      source: https://www.chewy.com/app/membership/sign-up
-    - date: '2026-11-15'
-      basis: Posted terms
-      change: baseline
-      posted: USD 59 per year
-      first_payment: USD 0 during the offered 30-day trial, then USD 59 before any applicable tax
-      renewal: Annual; future price not guaranteed
-      included: 2% rewards on other eligible purchases under the published schedule
-      amount: 59
-      note: USD 12 in modeled rewards at the fixed spend. This is separate from the annual fee and assumes all purchases qualify and rewards are used at face value.
-      source: https://www.subscriptioninsider.com/blog/chewy-cuts-chewy-fee-refocuses-rewards-on-pet-essentials
-      primary_terms: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-12-23'
+    basis: Posted terms, as reported
+    change: comparable
+    posted: USD 59 per year
+    amount: 59
+    note: 'Unchanged since the November baseline. Third failed attempt to open chewy.com, so this is a reported price: indexed text of Chewy''s promotional page shows USD 59 a year, and Customer Experience Dive reports the cut from USD 79 to USD 59. One indexed copy of the sign-up page still shows USD 79 and is treated as outdated. 2% rewards on other eligible purchases still listed, USD 12 at the fixed spend. A reported USD 100 annual cap on rewards does not bind here.'
+    source: https://www.customerexperiencedive.com/news/chewy-wants-loyalty-program-touch-all-pet-owners-needs/877090/
+    primary_terms: https://chewy.com/plus
+  - date: '2026-12-19'
+    basis: Failed check
+    change: null
+    amount: null
+    note: 'Second failed check: chewy.com does not resolve from this session. Search-indexed text of the sign-up page shows USD 59 a year after the 30-day trial, and an October 2026 ShopBack guide agrees, but the page was not opened, so no observation is logged. One more failure allows a reported-price observation (tracker methods).'
+    source: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-12-15'
+    basis: Failed check
+    change: null
+    amount: null
+    note: 'Check failed: chewy.com could not be opened from this session (host blocked), and search-indexed snippets conflict (USD 59 on the sign-up page, USD 79 on the membership page and a Slickdeals post, possibly cached from before the cut). No change recorded. Rewards rates in indexed text unchanged (5% eligible food, 2% other).'
+    source: https://www.chewy.com/app/membership/sign-up
+  - date: '2026-11-15'
+    basis: Posted terms
+    change: baseline
+    posted: USD 59 per year
+    first_payment: USD 0 during the offered 30-day trial, then USD 59 before any applicable tax
+    renewal: Annual; future price not guaranteed
+    included: 2% rewards on other eligible purchases under the published schedule
+    amount: 59
+    note: USD 12 in modeled rewards at the fixed spend. This is separate from the annual fee and assumes all purchases qualify and rewards are used at face value.
+    source: https://www.subscriptioninsider.com/blog/chewy-cuts-chewy-fee-refocuses-rewards-on-pet-essentials
+    primary_terms: https://www.chewy.com/app/membership/sign-up
 - id: jetblue-early-december
   offer: JetBlue first checked bag
   market: U.S. domestic

@@ -571,7 +571,7 @@
   - transaction-utility
   test: Festival sales outcomes in a market where pre-festival prices were flat, against Diwali 2026 where they had risen.
   created: '2026-11-17'
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-23'
   evidence_for:
   - kind: tracker
     ref: diwali-smartphones-2026
@@ -588,7 +588,10 @@
   - kind: evidence
     ref: samr-singles-day-raise-then-discount-fines-2020
     note: 'China 2020: complaints about pre-festival hikes led to maximum fines for JD, Tmall and Vipshop; shows detection, not lost sales.'
-  evidence_against: []
+  evidence_against:
+  - kind: evidence
+    ref: xu-reference-price-vending-experiment-2026
+    note: 'Partial test, pointing the other way: after months at a randomly higher base price, buyers bought more, not less, at a common discounted price. Small rises on vending items, not large hikes before a festival sale, and the sale price was the same for both groups, which Diwali prices were not. Abstract only; no status change proposed.'
   related_questions: []
   related_dives: []
   status_history:
@@ -1429,7 +1432,7 @@
   - dual-entitlement
   test: The same rise framed in Japan versus a high-inflation market, measuring backlash; or tolerance tracked across successive Japanese rises.
   created: '2026-11-17'
-  last_updated: '2026-12-10'
+  last_updated: '2026-12-23'
   evidence_for:
   - kind: tracker
     ref: japan-food-price-rises-2026
@@ -1449,6 +1452,9 @@
   - kind: evidence
     ref: fabrizi-prior-exposure-2026
     note: 'Boundary: Italian online-pharmacy field experiment (Fabrizi et al. 2026). Recurring customers who had earlier bought through the platform''s own cart rises lost 10.44 pp less conversion when a new rise was passed on (p = .049). The current rise is randomized; past exposure is not, so familiarity and selection cannot be separated. Consistent with tolerance growing with exposure to one explained mechanism; not the stored test. Paper note in _papers/.'
+  - kind: evidence
+    ref: xu-reference-price-vending-experiment-2026
+    note: 'Partial test: in a randomized vending experiment, purchases dipped after small base-price rises and then recovered, consistent with buyers adopting the new price as their reference. One firm, rises of 3 to 6%; it does not compare markets or successive rises. Abstract only.'
   evidence_against: []
   related_questions:
   - price-rise-tolerance-learned-2026

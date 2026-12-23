@@ -1,5 +1,30 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: mars-celebrations-de-2026
+  mechanism_codes:
+  - quantity-insensitivity
+  - reference-price
+  date: 2026-09
+  kind: Shrinkflation
+  product: Mars Celebrations, large box (Germany, bought at Rewe)
+  change: 269 g to 230 g at an unchanged EUR 5.99; the smaller box went from 186 g to 173 g (listed as +8%)
+  unit_price_effect: +17% per gram
+  price_before: 5.99
+  price_after: 5.99
+  currency: EUR
+  qty_before: 269
+  qty_after: 230
+  qty_unit: g
+  price_basis: shelf price, one large box, Rewe
+  magnitude_pct: 17.0
+  industry: Confectionery
+  geography: Germany
+  source: https://www.vzhh.de/mogelpackungsliste
+  digest: '2026-12-23'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Hamburg consumer centre is the only source found. Mars says it made the change in September 2026; the list entry records a December 2026 purchase.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
 - case_id: verizon-retired-plans-2027
   mechanism_codes:
   - subscription-inertia

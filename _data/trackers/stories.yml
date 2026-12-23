@@ -585,16 +585,19 @@
   story: US city and state surveillance-pricing laws
   status: Open
   started: '2026-10-01'
-  next_milestone: 'NYC ban takes effect about Dec 2027; Michigan Senate committee (no dated milestone — check monthly)'
+  next_milestone: A new statewide bill in New York (January 2027 session); NYC ban takes effect about Dec 2027; Michigan Senate committee
   milestone_date: null
   why_it_matters: Carve-outs define which price differences lawmakers think are fair (see Pricing laws tracker)
-  last_checked: '2026-12-15'
-  follow_up_date: '2027-01-14'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-19'
+    note: Governor Hochul vetoes New York's One Fair Price Act after the sponsors reject amendments that would have kept personalized discounts. With Colorado's June veto, that is two statewide bans vetoed over how they treat individual discounts
+    source: https://spectrumlocalnews.com/nys/central-ny/news/2026/12/21/gov--hochul-vetoes-bill-to-ban-surveillance-pricing
   - date: '2026-12-12'
-    note: 'NYC Int. 891-A becomes law as Local Law 176 of 2026 when the mayor''s 30-day window closes; DCWP enforces, fines up to $1,000 per violation, no private right of action; takes effect one year later (laws.yml updated)'
+    note: NYC Int. 891-A becomes law as Local Law 176 of 2026 when the mayor's 30-day window closes; DCWP enforces, fines up to $1,000 per violation, no private right of action; takes effect one year later (laws.yml updated)
     source: https://www.techtimes.com/articles/332531/20261214/nyc-surveillance-pricing-ban-now-law-shoppers-cannot-sue-companies-under-it.htm
   - date: '2026-11-24'
     note: 'Consumer Reports investigation: Amazon, DoorDash, Instacart and trade groups spent millions lobbying against personalized-pricing bans and narrowed or defeated bills in California, Colorado and Maryland; nearly every fight turned on discounts, with industry arguing bans would end loyalty deals. DoorDash, Instacart and Uber denied using personal data to set prices while acknowledging they use it to personalize discounts. CR objects to bans that cover only higher prices, and to loyalty, membership and subscription carve-outs. Read from search-indexed text; full article not opened'

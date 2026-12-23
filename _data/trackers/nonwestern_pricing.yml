@@ -1,5 +1,53 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: kepco-fuel-adjustment-2027
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-21'
+  country: South Korea
+  language: English (Korean press)
+  firm_or_place: KEPCO (fuel cost adjustment)
+  change: Fuel charge held at +5 won per kWh for January to March 2027, the cap, for a 19th consecutive quarter, although the formula gave +12.9 won
+  context: The government and KEPCO are reportedly considering widening the band from 5 to 10 won either way; each won is worth about 500 billion won a year in revenue. A frozen charge reflects the cap, not steady costs
+  source: https://www.koreatimes.co.kr/economy/policy/20261221/kepcos-financial-strain-deepens-as-power-rates-remain-frozen
+  related_source: https://prod.chosunbiz.com/en/en-industry/2026/12/21/BXFMCPRMIVHNRN7YGOH67EWB6E/
+  digest: '2026-12-22'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-22 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in several Korean outlets.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-03-22'
+- case_id: mexico-visitor-fees-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-11-13'
+  country: Mexico
+  language: English (visa news sites)
+  firm_or_place: Mexican government (visitor entry and visa fees)
+  change: From Jan 1, 2027 the non-resident entry fee rises from 983 to 1,158 pesos (+17.8%); standard visa fees rise by more than 65%
+  context: Air travellers usually pay the entry fee inside the ticket price, per Meta AI's source; the cruise passenger fee is due to rise from USD 10 to USD 15 on July 1, 2027
+  source: https://www.buch-dein-visum.de/en/news/mexiko/mexiko-erhoeht-visagebuehren-und-touristische-einreisesteuer-ab-1-januar-2027-f45253
+  related_source: https://visasnews.com/en/mexico-to-raise-visa-fees-and-tourist-entry-tax-on-january-1-2027/
+  digest: '2026-12-22'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-22 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Entry fee and the size of the visa rise confirmed; the 1,639.80-peso visa fee and the gazette text were not found.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+- case_id: argentina-caba-fare-formula-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-01'
+  country: Argentina
+  language: Spanish
+  firm_or_place: City of Buenos Aires (city buses and subway)
+  change: City bus minimum fare 956.69 to 996.60 pesos (+4.2%) and subway about 4.1% (1,887 to 1,966 pesos) from Dec 1, 2026
+  context: 'Monthly formula: October inflation of 2.2% plus two points, so fares rise faster than prices by design. Perfil puts the city bus fare 27% higher in real terms over a year'
+  source: https://www.perfil.com/noticias/amp/economia/el-colectivo-porteno-aumento-684-en-un-ano-y-viajar-cuesta-27-mas-en-terminos-reales-aJbU69M8sICJ.phtml
+  related_source: https://www.cronista.com/informacion-gral/cuanto-costara-el-boleto-en-subte-en-diciembre-2026-tras-el-nuevo-aumento/
+  digest: '2026-12-22'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-22 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. City fares confirmed; the provincial bus, toll, rent and electricity figures were not checked.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
 - case_id: nothing-phone-4a-india-2026
   mechanism_codes: [dual-entitlement, reference-price]
   date: '2026-12-17'
@@ -566,8 +614,10 @@
   digest: '2026-11-23'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.'
-  last_checked: '2026-11-23'
-  follow_up_date: '2026-12-23'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: no movement found. Mzalendo''s bill tracker shows the 2025 amendment bill at First Reading (July 1, 2026), with Second Reading still ahead.'
+  follow_up_source: https://mzalendo.com/legislative-trends/bills/na/500/
 - case_id: sg-my-cross-border-taxi-2026
   mechanism_codes: [reference-price]
   date: '2026-11-16'
@@ -674,9 +724,10 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The no-pass-through rule and the Supreme Court challenge are from Meta AI''s source, not independently checked.'
-  last_checked: '2026-12-15'
-  follow_up_date: '2027-01-14'
-  follow_up_note: '2026-12-15: no confirmed start date found after the Diwali deferral; coverage of an Oct 15 start reads as pre-start reporting'
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-01-22'
+  follow_up_note: '2026-12-23: still no start date. Meta AI''s Dec 22 source found none as of Dec 18; an earlier Inc42 report of Jan 1, 2027 describes a possibility, not a decision'
+  follow_up_source: https://www.kacchachitta.com/blog/upi-charges-new-rule.html
 - case_id: google-play-fee-split-2026
   date: '2026-11-15'
   country: South Korea, Turkey, South Africa (next wave); India (2027)

@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-23'
+  question_id: increase-only-ban-list-price-2026
+  question: If a law bans personalized price increases but allows personalized discounts, do sellers raise the list price and personalize downward from it, and do shoppers judge the resulting price gaps as fairer than the same gaps described as increases?
+  context: Governor Hochul vetoed New York's One Fair Price Act on Dec 19, 2026 after failing to agree amendments that would keep personalized discounts while banning data-driven increases; Colorado's June veto also turned on individual discounts (us-surveillance-pricing-laws-2026). Testable by comparing list prices and discount depth before and after an increase-only rule takes effect, against a state without one, plus a framing experiment.
+  digest: '2026-12-23'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-19'
   question_id: realised-savings-display-retention-2026
   question: 'When a subscription shows members the fees they actually saved against the fee they paid, do members who are not breaking even cancel sooner, and do members who are break-even renew more, compared with a display of gross savings only?'
@@ -294,7 +303,7 @@
   context: 'Suggested by Meta AI, 2026-11-26 (Falia and PPC Land reporting); the measurement change itself was not confirmed by Claude today'
   digest: '2026-11-26'
   agent: meta
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-26'
@@ -311,7 +320,7 @@
   context: 'Nermin Yusufi, Checkout without a clock (single-creator account); suggested by Meta AI, 2026-11-25'
   digest: '2026-11-25'
   agent: meta
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-25'
@@ -320,7 +329,7 @@
   context: 'DEV Community post on Google Play paid charts; suggested by Meta AI, 2026-11-25'
   digest: '2026-11-25'
   agent: meta
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-25'
@@ -345,7 +354,7 @@
   question: 'When a refinery cuts its petrol price sharply in a week but pump prices fall only a little, how much of the gap is stock bought at higher prices and how much is margin, and does it close by December travel?'
   context: 'Meta AI 2026-11-23; Dangote gantry ₦1,070 vs Abuja pumps ₦1,300-1,385 (dangote-petrol-nov-2026)'
   digest: '2026-11-23'
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-23'
@@ -361,7 +370,7 @@
   question: 'Do shoppers who switch to buying only BOGO items spend less in total, or shift the same spend into promoted weeks?'
   context: 'Meta AI 2026-11-22; TheStreet report of Publix shoppers going BOGO-only'
   digest: '2026-11-22'
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-22'
@@ -377,7 +386,7 @@
   question: 'Do small businesses that sit out Black Friday discount later in December, or hold their prices, and which group keeps more margin?'
   context: 'Meta AI 2026-11-21; Xero New Zealand and Australia surveys; UK small-business opt-out reports'
   digest: '2026-11-21'
-  status: Open
+  status: Dead end
   priority: Medium
   answered_by: null
 - date: '2026-11-21'

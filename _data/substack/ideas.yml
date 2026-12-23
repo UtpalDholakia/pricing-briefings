@@ -39,6 +39,7 @@
   - veed-credit-cut-2026
   - descript-bonus-credits-2026
   - n8n-credit-unit-2026
+  - helply-seat-cut-2026
   status: idea
   priority: Medium
   owner: null
@@ -47,7 +48,7 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Builds on What Consumers Get Wrong About Shrinkflation (Jul 18, 2023, https://thepricingconundrum.substack.com/p/what-consumers-get-wrong-about-shrinkflation) and Why Shrinkflation Works So Well (Nov 17, 2023, https://thepricingconundrum.substack.com/p/why-shrinkflation-works-so-well-and). New: those pieces are about packaged goods; the 2023-2026 software cases (Apollo cutting credits 75% while cutting the price 20%, free AI credits cut from 500 to 5 at Softr and 200 to 20 at Canva, n8n redefining its unit before cutting it) carry the argument to abstract units that buyers cannot weigh. Good Better Best used the term "SaaS shrinkflation" in July 2023. Pairs with hypothesis credit-allowances-shrink-after-adoption. From the 2026-12-11 email audit.'
+  notes: 'Builds on What Consumers Get Wrong About Shrinkflation (Jul 18, 2023, https://thepricingconundrum.substack.com/p/what-consumers-get-wrong-about-shrinkflation) and Why Shrinkflation Works So Well (Nov 17, 2023, https://thepricingconundrum.substack.com/p/why-shrinkflation-works-so-well-and). New: those pieces are about packaged goods; the 2023-2026 software cases (Apollo cutting credits 75% while cutting the price 20%, free AI credits cut from 500 to 5 at Softr and 200 to 20 at Canva, n8n redefining its unit before cutting it) carry the argument to abstract units that buyers cannot weigh. Good Better Best used the term "SaaS shrinkflation" in July 2023. Pairs with hypothesis credit-allowances-shrink-after-adoption. From the 2026-12-11 email audit. 2026-12-23: Helply (Dec 20) is the cleanest case so far: base prices unchanged, included seats on Team halved from 10 to 5, and extra seats up from $49 to $79.'
 - created: '2026-12-11'
   idea: 'When the outcome is guessed: billing for results the vendor infers'
   idea_slug: inferred-outcomes
@@ -208,7 +209,7 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Contrarian third piece. EU requires disclosure only (CRD Art. 6(1)(ea)); the DFA impact assessment dropped bans because evidence of widespread harm was ''not substantial'', banning only harm to minors and vulnerable consumers (Art. 13). US: NY disclosure law, bans in MD, CT and NJ (NJ with a private right of action), NY One Fair Price Act awaiting signature, FTC proposed policy statement (Aug 2026). Overlaps with the nyc-fairness-line idea; could merge.'
+  notes: 'Contrarian third piece. EU requires disclosure only (CRD Art. 6(1)(ea)); the DFA impact assessment dropped bans because evidence of widespread harm was ''not substantial'', banning only harm to minors and vulnerable consumers (Art. 13). US: NY disclosure law, bans in MD, CT and NJ (NJ with a private right of action), NY One Fair Price Act awaiting signature, FTC proposed policy statement (Aug 2026). Overlaps with the nyc-fairness-line idea; could merge. 2026-12-23: update, the NY One Fair Price Act is no longer awaiting signature. Governor Hochul vetoed it on Dec 19 over personalized discounts, as Colorado''s governor did in June. The contrast with Europe is now weaker for statewide US bans, and the discount question explains both vetoes.'
 - created: '2026-11-16'
   idea: Price change communication in the platform era (2008 to now)
   idea_slug: price-change-platform-era
@@ -527,7 +528,8 @@
   source_ref: 2026 TPC Pieces/Ideas/Ideas for a piece 06232026.docx (Claude idea 1; OpenAI ideas 5 and 'Your discount is teaching the customer'); 2026 TPC Pieces/Ideas/Lists of ideas for pricing posts, 04212026.docx (several lists)
   question: null
   question_ref: null
-  case_ids: []
+  case_ids:
+  - xu-reference-dependent-pricing-2026
   status: idea
   priority: Medium
   owner: null
@@ -536,7 +538,7 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Recurs in at least five AI-generated lists. Angle: a discount works like tuition. It trains the timing, the channel and the reference price customers use afterward, so promotion problems are partly memory problems.'
+  notes: 'Recurs in at least five AI-generated lists. Angle: a discount works like tuition. It trains the timing, the channel and the reference price customers use afterward, so promotion problems are partly memory problems. 2026-12-23: Xu''s 800-machine vending experiment (University of Chicago dissertation, August 2026) is direct field evidence that past prices shape the response to the current one, and its model favours fewer promotions than a short-run test would suggest.'
 - created: '2026-11-16'
   idea: Discount leakage is a governance problem, not a sales problem
   idea_slug: discount-leakage-governance

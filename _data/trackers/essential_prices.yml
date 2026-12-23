@@ -1,5 +1,26 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: ghana-purc-q1-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2026-12-22'
+  sector: Energy
+  firm_or_place: Ghana (Public Utilities Regulatory Commission)
+  change: Electricity tariffs up 3.80% and water up 2.35% for January to March 2027, after no adjustment in the fourth quarter of 2026; lifeline electricity goes from about GHS 0.90 to GHS 0.93 per kWh
+  magnitude_pct: 3.8
+  magnitude_note: Electricity; water +2.35%
+  who_pays: All electricity and water customers
+  explanation: 'Quarterly formula: a 3.56% weaker cedi (GHS 11.9760 per dollar) and higher projected inflation (5.37%), with an unchanged generation mix'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Effective Jan 1, 2027; next quarterly review for April
+  source: https://www.graphic.com.gh/news/general-news/utility-tariffs-up-in-10-days-3-80-for-electricity-2-35-for-water.html
+  related_source: https://vozia.africa/story/ghana-purc-raises-electricity-tariffs-3-80-percent-water-2-35-percent-january-2027/
+  digest: '2026-12-22'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-22 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in several Ghanaian outlets.
+  last_checked: '2026-12-23'
+  follow_up_date: '2027-04-01'
 - case_id: medicare-dialysis-base-rate-2027
   mechanism_codes:
   - bundling
