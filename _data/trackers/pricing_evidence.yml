@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: gonzalvez-swap-save-persistent-water-choice-2026
+  case_id: gonzalvez-swap-save-water-2026
+  date: '2026-11-02'
+  mechanism: Cheaper-alternative prompts can enable product discovery and persistent switching; no exact mechanism code in the current registry.
+  mechanism_codes: []
+  comparison: Subsequent alternative-product choice among shoppers who switched after a prompt, versus the study's comparison; exact comparator construction not inspectable from the abstract.
+  design: Platform transaction-data study; publisher lists staggered difference-in-differences as a keyword. Full identification and robustness checks not read.
+  setting: Mineral water on an online grocery price-comparison platform
+  outcome: Subsequent product choice, not stated purchase intention
+  result_kind: Observational
+  result: Publisher abstract reports a 23.7-percentage-point higher probability of choosing the alternative on subsequent visits among shoppers who switched after a prompt, with persistence up to ten shopping trips. Authors interpret persistence as product discovery rather than continuing cost savings.
+  boundary: Conditional on switching; not an average effect among all prompt recipients. Exact comparator, uncertainty, sample sizes and causal identification not verified. Product-discovery explanation is the authors' interpretation.
+  source: https://pubsonline.informs.org/doi/10.1287/mksc.2025.0541
+  related_source: https://cepr.org/publications/dp21901
+  verification_note: Publisher abstract, publication date and metadata read, corroborated by CEPR abstract. PDF link returned the abstract, so full text and appendix were not accessible. No independent verification of effect estimate or design. Date is journal online publication; CEPR version dated September 2, 2026.
+  digest: '2026-12-23'
+  agent: chatgpt
+  last_checked: '2026-12-23'
+  follow_up_date: null
 - id: xu-reference-price-vending-experiment-2026
   case_id: xu-reference-dependent-pricing-2026
   date: 2026-08
