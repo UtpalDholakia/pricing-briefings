@@ -8,6 +8,156 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "ko-2025-q4"
+  ticker: "KO"
+  company: "Coca-Cola"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-10"
+  case_id: null
+  price_metric_label: "pricing actions"
+  metric_family: "price-only"
+  price_effect_pct: 4
+  volume_effect_pct: 1
+  organic_growth_pct: 5
+  metric_note: "Approximately 4 percentage points of pricing actions. The reported 1% price/mix combines price and mix, including 3 points of unfavorable mix; unit case volume grew 1%. This quarter also separates pricing actions from the price/mix measure in the watch-list hint."
+  price_signal: "raising"
+  price_actions:
+    - "Approximately 4 points of pricing actions contributed to fourth-quarter price/mix globally."
+  guidance: "Management expects balanced growth with volume a key priority in 2026."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-006642/a2025q4earningsreleaseex-9.htm"
+    - type: "transcript"
+      url: "https://www.roic.ai/quote/SIX-KO.USD/transcripts/2025-year/4-quarter"
+  verification_note: null
+  digest: "2026-12-23"
+  agent: "chatgpt"
+  last_checked: "2026-12-23"
+- id: "spot-2025-q4"
+  ticker: "SPOT"
+  company: "Spotify"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-10"
+  case_id: null
+  price_metric_label: "Premium ARPU"
+  metric_family: "per-customer"
+  price_effect_pct: -3
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Premium average revenue per user fell 3% year over year to €4.70, but rose 2% in constant currency; the latter reflected price increases partly offset by product and market mix."
+  price_signal: "raising"
+  price_actions:
+    - "US subscription prices increased by $1 in January 2026, after the reported quarter."
+  guidance: "Management forecast ARPU growth of 5% to 6% in the first quarter of 2026, including effects of recent price increases."
+  explanation_category: "Value / quality"
+  explanation: "Management said it seeks to create more value for subscribers than the price charged."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "none-seen"
+  elasticity_note: "Management said churn after the January US price increases was low and in line with expectations."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "membership"
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://newsroom.spotify.com/2026-02-10/spotify-q4-2025-earnings/"
+    - type: "presentation"
+      url: "https://s29.q4cdn.com/175625835/files/doc_financials/2025/q4/Q4-2025-Shareholder-Deck-FINAL.pdf"
+    - type: "transcript"
+      url: "https://www.roic.ai/quote/SPOT/transcripts/2025-year/4-quarter"
+  verification_note: null
+  digest: "2026-12-23"
+  agent: "chatgpt"
+  last_checked: "2026-12-23"
+- id: "pm-2025-q4"
+  ticker: "PM"
+  company: "Philip Morris International"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-06"
+  case_id: null
+  price_metric_label: "combustible pricing"
+  metric_family: "price-only"
+  price_effect_pct: 6.8
+  volume_effect_pct: 0.1
+  organic_growth_pct: 3.7
+  metric_note: "The 6.8% pricing figure is for combustibles, not the whole company. Total shipment volume grew 0.1%; total company organic net revenue grew 3.7%."
+  price_signal: "raising"
+  price_actions:
+    - "Higher combustible tobacco pricing contributed to fourth-quarter revenue growth; the release identifies Europe, SSEA, CIS and MEA, and East Asia, Australia and global travel retail."
+  guidance: "Management forecast about 6% combustible pricing variance in 2026 and discussed Japanese heated-tobacco excise-driven price increases beginning April 1 and another excise increase in October."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005932/earningsreleasepm-ex991xq4.htm"
+    - type: "prepared-remarks"
+      url: "https://philipmorrisinternational.gcs-web.com/static-files/2366a56b-3284-4605-9328-4d226bcc685b"
+    - type: "transcript"
+      url: "https://stockanalysis.com/stocks/pm/transcripts/398840-q4-2025/"
+  verification_note: "Management said some US ZYN promotional schemes used in Q3 were not repeated in Q4, but cautioned against inferring the longer-term promotional trend."
+  digest: "2026-12-23"
+  agent: "chatgpt"
+  last_checked: "2026-12-23"
+- id: "bhartiartl-fy2026-q3"
+  ticker: "BHARTIARTL"
+  company: "Bharti Airtel"
+  period: "FY2026 Q3"
+  period_end: "2025-12-31"
+  call_date: "2026-02-06"
+  case_id: null
+  price_metric_label: "Average Revenue Per User"
+  metric_family: "per-customer"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "India mobile ARPU was Rs 259 versus Rs 245 in the prior-year quarter; management attributed the quarter's level to portfolio premiumization and mix. No ARPU percentage change was stated."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: "In the absence of tariff repair, management plans to grow ARPU through smartphone and postpaid upgrades, data monetization and international roaming."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2025-26/q3/Press-Release.pdf"
+    - type: "presentation"
+      url: "https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2025-26/q3/Quarterly-Highlights.pdf"
+    - type: "transcript"
+      url: "https://www.bhartihexacom.in/docs/shares/Transcript-of-the-earnings-call-dt-February-06-2026.pdf"
+  verification_note: "Pricing-question count covers the Bharti Airtel section of the joint call, before the separate Bharti Hexacom session."
+  digest: "2026-12-23"
+  agent: "chatgpt"
+  last_checked: "2026-12-23"
 - id: pgr-2025-q4
   ticker: PGR
   company: Progressive
