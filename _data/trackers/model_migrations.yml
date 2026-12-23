@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: qwen-token-plan-night-credit-discount
+  case_id: qwen-token-plan-night-discount-2026
+  offer: QwenCloud Token Plan Individual, qwen3.8-max and qwen3.8-flash
+  announced: null
+  from_model: Standard Credit deduction outside the promotional time window; prior policy and exact launch date not reconstructed.
+  to_model: Limited-time 60% reduction in Credits consumed from 22:00 to 08:00 next day UTC+8 on the two named models; no end date stated.
+  new_customers: Documentation states model and time-window eligibility, with no distinct new-customer rule for this discount.
+  existing_customers: Same published model and time-window terms; no separate migration or grandfathering rule verified.
+  first_bill_timing: Credit deduction during eligible calls; subscription-payment reduction and actual consumption outcomes unobserved.
+  status: Published promotional terms; start date and billing outcomes unverified
+  next_check: '2027-01-06'
+  question: Does the promotion remain available, and has an end date or billing example been published?
+  source: https://docs.qwencloud.com/token-plan/personal/token-plan-personal-overview
+  updates:
+    - date: '2026-12-23'
+      note: Primary documentation read. Monthly unused quota expires; interactive programming and agent-tool use permitted, non-interactive batch calls prohibited. No call made. Discovery date is not an announcement date; 60% fewer Credits is not a verified cash-bill reduction.
+      source: https://docs.qwencloud.com/token-plan/personal/token-plan-personal-overview
+  digest: '2026-12-23'
+  agent: chatgpt
 - id: arworkflow-payment-fee-migration
   case_id: arworkflow-payment-fees-2026
   offer: AR Workflow online invoice payments
