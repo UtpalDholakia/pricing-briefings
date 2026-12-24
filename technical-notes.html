@@ -1,0 +1,22 @@
+---
+layout: default
+title: Technical notes
+permalink: /technical-notes/
+---
+{% assign N = site.technical_notes | sort: "date" | reverse %}
+
+<h1 class="page-title">Technical notes</h1>
+<p class="muted">The data, methods and full results behind studies published in <a href="{{ site.brand.substack }}">The Pricing Conundrum</a>. Each note has its data and code alongside it.</p>
+
+<div class="note-list">
+{% for n in N %}
+  <article class="note-row">
+    <time class="muted" datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%B %-d, %Y" }}</time>
+    <h2><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h2>
+    <p>{{ n.summary }}</p>
+    {% if n.companion_posts.size > 0 %}<p class="small muted">Goes with: {% for c in n.companion_posts %}<a href="{{ c.url }}">{{ c.title }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</p>{% endif %}
+  </article>
+{% else %}
+  <p>No technical notes yet.</p>
+{% endfor %}
+</div>

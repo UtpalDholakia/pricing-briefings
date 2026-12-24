@@ -34,6 +34,8 @@ Checks (AGENTS.md sections 2, 6, 8, 10, 11):
     candidate queue for drafts), links resolve with a pointer role, proposals well formed, a checked or
     published note has a complete independent check and an evidence mapping matching the bibliography,
     body headings in order; candidate queue (_data/research/paper_candidates.yml) vocabularies and duplicates
+  * technical notes (_technical_notes/, AGENTS.md section 21): required front matter, slug file name, README.txt
+    beside any data and code
 Needs only Python 3 and PyYAML.
 """
 import datetime
@@ -966,6 +968,32 @@ def row_matches(file_rows, case_id, row):
             return None
     return f"no {case_id} row matches {row!r}"
 
+
+# ---- technical notes (AGENTS.md section 21) ----
+for path in sorted(glob.glob("_technical_notes/*.md")):
+    slug = os.path.basename(path)[:-3]
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    parts = text.split("---", 2)
+    if not text.startswith("---") or len(parts) < 3:
+        err(path, "no front matter")
+        continue
+    try:
+        fm = yaml.safe_load(parts[1]) or {}
+    except yaml.YAMLError as exc:
+        err(path, f"front matter does not parse: {str(exc).splitlines()[0]}")
+        continue
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
+        err(path, "file name must be a lowercase slug with hyphens")
+    for k in ("title", "author", "date", "summary"):
+        if not fm.get(k):
+            err(path, f"{k} is missing")
+    for c in fm.get("companion_posts") or []:
+        if not (isinstance(c, dict) and c.get("title") and c.get("url")):
+            err(path, "each companion_posts entry needs title and url")
+    folder = f"assets/technical-notes/{slug}"
+    if os.path.isdir(folder) and not os.path.isfile(f"{folder}/README.txt"):
+        err(path, f"{folder}/ needs a README.txt")
 
 today = datetime.date.today()
 for path in sorted(glob.glob("_papers/*.md")):

@@ -1,0 +1,27 @@
+== all contested baseline 2-3x: win 0.888 expected award (x QPA) 2.34
+band | n | actual win | median ask | breakeven win (no fees) | breakeven win (with fee) | expected award at actual win
+a <2 422441 0.85 1.58 2.313 1.193 1.49
+b 2-3 665682 0.888 2.51 0.888 0.888 2.34
+c 3-5 884372 0.878 3.85 0.471 0.649 3.5
+d 5-10 848454 0.854 6.8 0.231 0.408 5.96
+e 10-25 512335 0.809 13.89 0.096 0.21 11.45
+f 25-100 235633 0.813 40.84 0.034 0.077 33.38
+g 100+ 78739 0.825 161.09 0.008 0.02 133.0
+== Medical Evaluators of Texas baseline 2-3x: win 0.537 expected award (x QPA) 1.92
+band | n | actual win | median ask | breakeven win (no fees) | breakeven win (with fee) | expected award at actual win
+a <2 11894 0.687 1.0 14.111 0.969 0.98
+b 2-3 12069 0.537 2.51 0.537 0.537 1.92
+c 3-5 12436 0.483 3.82 0.313 0.411 2.39
+d 5-10 13856 0.562 6.89 0.153 0.255 4.32
+e 10-25 5967 0.503 13.47 0.066 0.135 7.33
+f 25-100 3384 0.388 42.01 0.021 0.047 16.93
+g 100+ 1296 0.378 167.75 0.005 0.012 64.11
+== single disputes baseline 2-3x: win 0.892 expected award (x QPA) 2.31
+band | n | actual win | median ask | breakeven win (no fees) | breakeven win (with fee) | expected award at actual win
+a <2 121489 0.872 1.66 1.988 1.151 1.58
+b 2-3 176406 0.892 2.47 0.892 0.892 2.31
+c 3-5 254564 0.881 3.81 0.467 0.65 3.47
+d 5-10 221742 0.839 6.78 0.227 0.406 5.85
+e 10-25 203527 0.804 14.8 0.095 0.202 12.09
+f 25-100 129247 0.833 43.23 0.031 0.072 36.17
+g 100+ 57480 0.841 165.94 0.008 0.019 139.63

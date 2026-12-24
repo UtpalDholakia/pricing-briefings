@@ -24,7 +24,7 @@ h1, h2, h3 { font-family: var(--serif-head); font-weight: 600; color: var(--fg);
 .logo img { width: 40px; height: 40px; border-radius: 8px; display: block; }
 .logo-spacer { width: 40px; }
 .brand { flex: 1; text-align: center; font-family: var(--serif-head); font-weight: 600; font-size: 1.55rem; text-decoration: none; letter-spacing: .005em; }
-.tabs { display: flex; justify-content: center; gap: 28px; font-family: var(--ui); font-size: .95rem; }
+.tabs { display: flex; justify-content: center; gap: 22px; font-family: var(--ui); font-size: .95rem; }
 .tabs a { text-decoration: none; padding: 14px 0 12px; border-bottom: 3px solid transparent; color: var(--fg); }
 .tabs a.on { font-weight: 600; border-bottom-color: var(--fg); }
 .tabs a:hover { border-bottom-color: var(--line); }
@@ -218,3 +218,24 @@ tr.dz-sent td:first-child::after { content: "sent, waiting for Claude"; display:
 .dz-bar #dz-count { font-weight: 600; margin-right: auto; }
 .dz-bar .dz-primary { background: var(--accent); border-color: var(--accent); color: #fff; font-size: .85rem; padding: 5px 12px; }
 .dz-bar .dz-primary:disabled { opacity: .45; cursor: not-allowed; }
+
+/* Technical notes (AGENTS.md section 21) */
+.technical-note .body h3 { font-size: 1.12rem; line-height: 1.35; margin: 1.8em 0 .4em; }
+.technical-note .body h2, .technical-note .body h3, .technical-note .table-title { scroll-margin-top: 20px; }
+.technical-note .body table { display: block; overflow-x: auto; margin: 0 0 .8em; font-family: var(--ui); font-size: .8rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.technical-note .body th, .technical-note .body td { background: var(--card); min-width: 4.3rem; }
+.technical-note .body td:first-child { min-width: 9rem; }
+.technical-note .table-title { margin: 1.6em 0 .6em; }
+.technical-note .body mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.note-links { font-family: var(--ui); font-size: .85rem; margin: 8px 0 28px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.note-links a { margin-right: 18px; text-decoration-color: #bbb; text-underline-offset: 3px; }
+.note-files { font-family: var(--ui); font-size: .85rem; margin: 0 0 8px; }
+.note-files summary { cursor: pointer; }
+.note-files ul { columns: 2; margin: 8px 0 12px; padding-left: 20px; }
+.note-url { overflow-wrap: anywhere; }
+.note-row { max-width: 728px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.note-row time { font-family: var(--ui); font-size: .8rem; }
+.note-row h2 { font-size: 1.3rem; line-height: 1.3; margin: 4px 0 6px; }
+.note-row h2 a { text-decoration: none; }
+.note-row h2 a:hover { color: var(--accent); }
+.note-row p { margin: 0 0 4px; }

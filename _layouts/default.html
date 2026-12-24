@@ -10,8 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=8">
-</head>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=9">
+  {% if page.math %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  {% endif %}</head>
 <body>
   <header class="site-header">
     <div class="masthead">
@@ -26,6 +27,7 @@
       <a href="{{ '/claims/' | relative_url }}" {% if page.url == '/claims/' %}class="on"{% endif %}>Claims</a>
       <a href="{{ '/hypotheses/' | relative_url }}" {% if page.url == '/hypotheses/' %}class="on"{% endif %}>Hypotheses</a>
       <a href="{{ '/papers/' | relative_url }}" {% if page.url == '/papers/' or page.collection == 'papers' %}class="on"{% endif %}>Papers</a>
+      <a href="{{ '/technical-notes/' | relative_url }}" {% if page.url == '/technical-notes/' or page.collection == 'technical_notes' %}class="on"{% endif %}>Technical notes</a>
       <a href="{{ '/basket/' | relative_url }}" {% if page.url == '/basket/' %}class="on"{% endif %}>Basket</a>
       <a href="{{ '/earnings/' | relative_url }}" {% if page.url == '/earnings/' %}class="on"{% endif %}>Earnings</a>
       <a href="{{ '/firms/' | relative_url }}" {% if page.url == '/firms/' %}class="on"{% endif %}>Firms</a>
@@ -41,7 +43,7 @@
   </main>
   <footer class="site-footer">
     <p>A companion to <a href="{{ site.brand.substack }}">The Pricing Conundrum</a> by Utpal Dholakia.</p>
-    <p>Briefings are written by AI agents and may contain errors. Check sources before acting on them.</p>
+    {% if page.url == '/technical-notes/' or page.collection == 'technical_notes' %}<p>Technical notes document the analyses behind published pieces.</p>{% else %}<p>Briefings are written by AI agents and may contain errors. Check sources before acting on them.</p>{% endif %}
   </footer>
 </body>
 </html>

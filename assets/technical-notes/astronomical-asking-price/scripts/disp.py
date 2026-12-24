@@ -1,0 +1,3 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+con.execute("""create or replace table disp as select "Dispute Number" id, any_value(q) q, any_value(dflt) dflt, any_value("Certified IDR Entity") idre, any_value("Provider Email Domain") pdom, any_value("Provider/Facility Group Name") pgrp, any_value("Health Plan/Issuer Name") payer, any_value("Health Plan/Issuer Email Domain") hdom, any_value("Type of Dispute") typ, any_value(fee) fee, any_value(ndays) ndays, avg(pwin::int) pwin, count(*) nli, median(po) po, median(ho) ho, median(wo) wo, any_value("Location of Service") st, any_value("Initiating Party") init, any_value("Health Plan Type") ptype from d group by 1""")

@@ -1,0 +1,6 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+con.execute("""create or replace table qp as select "Dispute Line Item Type" lt, "Year of Service" yos, "Geographical Region" region, "Service Code" code, "Offer Selected from Provider or Issuer" sel, try_cast(QPA as double) q_amt, try_cast("Provider/Facility Offer" as double) p_amt, try_cast("Health Plan/Issuer Offer" as double) h_amt, try_cast("Prevailing Offer" as double) w_amt, try_cast("Initial Payment Amount" as double) i_amt, "Default Decision"='Yes' dflt from read_csv('/root/idr/csv/*[Qq][Pp][Aa]*.csv', all_varchar=true, union_by_name=true, header=true)""")
+print(con.sql("""select lt, count(*) n, median(q_amt) qpa, median(p_amt) pof, median(h_amt) hof, median(w_amt) win, median(p_amt-h_amt) gap, median(i_amt) ipay, round(sum(w_amt-h_amt)/1e6) extra_mm, round(sum(w_amt)/1e6) award_mm, round(sum(q_amt)/1e6) qpa_mm, round(sum(i_amt)/1e6) initpay_mm from qp where p_amt is not null and h_amt is not null and w_amt is not null group by 1"""))
+print(con.sql("""select quantile_cont(p_amt-h_amt,[.1,.25,.5,.75,.9]) gap_q, avg((p_amt-h_amt<615)::int) share_gap_lt_615, avg((w_amt-h_amt<615)::int) share_stake_lt_615 from qp where p_amt is not null and h_amt is not null and lt='Single'"""))
+print(con.sql("""select yos, count(*) from qp group by 1 order by 1"""))

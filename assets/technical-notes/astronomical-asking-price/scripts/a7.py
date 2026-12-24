@@ -1,0 +1,13 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+print("default rate by provider ask in dollars, single line items (QPA file)")
+print(con.sql("""select case when p_amt<500 then 'a <500' when p_amt<1000 then 'b 500-1k' when p_amt<2500 then 'c 1-2.5k' when p_amt<10000 then 'd 2.5-10k' when p_amt<50000 then 'e 10-50k' else 'f 50k+' end b, count(*) n, round(avg(dflt::int),3) dflt, median(q_amt) qpa, median(p_amt) ask from qp where lt='Single' and p_amt is not null group by 1 order by 1"""))
+print("by line type")
+print(con.sql("select lt, count(*), round(avg(dflt::int),3) from qp group by 1"))
+print("insurer expected saving from contesting single disputes: 0.14*(ask - insurer offer)")
+print(con.sql("""with x as (select p_amt-h_amt gap from qp where lt='Single' and not dflt and p_amt is not null and h_amt is not null)
+select count(*), median(gap), median(0.14*gap) med_saving, avg((0.14*gap<615)::int) share_saving_lt_615, avg((0.14*gap<515)::int) share_saving_lt_515_fee_only, avg((0.14*gap<1472)::int) share_lt_615_plus_857_admin, avg((0.14*gap<1357)::int) share_lt_newfee from x"""))
+print("payer win prob when contested, by payer domain; and share offering exactly QPA")
+print(con.sql("""select "Health Plan/Issuer Email Domain" h, count(*) n, round(1-avg(pwin::int),3) payer_win, round(avg((ho=1)::int),3) at_qpa, round(median(ho),2) med_ho, round(median(po),2) med_po from d where not dflt and ho is not null group by 1 having count(*)>40000 order by n desc"""))
+print("Cigna by quarter")
+print(con.sql("""select q, count(*), round(1-avg(pwin::int),3) payer_win, round(median(ho),2) med_ho, round(avg((ho=1)::int),3) at_qpa from d where not dflt and ho is not null and "Health Plan/Issuer Email Domain"='cigna.com' group by 1 order by 1"""))

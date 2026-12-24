@@ -1,0 +1,12 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+print(con.sql("""with x as (select p_amt-h_amt gap from qp where lt='Single' and not dflt and p_amt is not null and h_amt is not null)
+select avg((0.14*gap<545)::int) lt545, avg((0.14*gap<445)::int) lt445, avg((0.14*gap<545+857)::int) lt_with_internal, median(gap) gap, quantile_cont(0.14*gap,[.5,.75,.9]) sav from x"""))
+print("provider side EV single contested: 0.86*(ask-insurer offer) vs cost 115+0.14*500")
+print(con.sql("""select median(0.86*(p_amt-h_amt)) med_gain, avg((0.86*(p_amt-h_amt)>185)::int) share_positive from qp where lt='Single' and not dflt and p_amt is not null and h_amt is not null"""))
+print("Aetna vs Cigna vs UHC within 99284/99285 single contested")
+print(con.sql("""select "Service Code" c, "Health Plan/Issuer Email Domain" h, count(*) n, round(1-avg(pwin::int),3) payer_win, round(median(ho),2) ho, round(avg((ho=1)::int),3) at_qpa, round(median(po),2) po, round(median(wo),2) award from d where not dflt and ho is not null and po is not null and "Service Code" in ('99284','99285') and "Health Plan/Issuer Email Domain" in ('aetna.com','cigna.com','uhc.com','multiplan.com','bcbstx.com') group by 1,2 order by 1,2"""))
+print("payer win by own offer band, within uhc 99284 (a payer that varies)")
+print(con.sql("""select case when ho<1 then 'a <1' when ho=1 then 'b =1' when ho<1.5 then 'c 1-1.5' when ho<2.5 then 'd 1.5-2.5' else 'e 2.5+' end b, count(*) n, round(1-avg(pwin::int),3) payer_win, round(median(po),2) po from d where not dflt and ho is not null and po is not null and "Service Code"='99284' and "Health Plan/Issuer Email Domain"='uhc.com' group by 1 order by 1"""))
+print("default rate by payer and stakes band (QPA file lacks payer) -> use main file po band")
+print(con.sql("""select "Health Plan/Issuer Email Domain" h, case when "Type of Dispute"='Single' then 'single' else 'batched' end t, count(*) n, round(avg(dflt::int),3) dflt from d where "Health Plan/Issuer Email Domain" in ('bcbstx.com','bcbsfl.com','uhc.com','aetna.com') group by 1,2 order by 1,2"""))

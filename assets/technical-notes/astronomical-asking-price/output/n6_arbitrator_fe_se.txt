@@ -1,0 +1,45 @@
+## all cluster f 374 lines 1974423
+C2C Innovative Solutions, Inc.                 vs IPRO   -11.5 se 1.2
+Capitol Bridge, LLC                            vs IPRO   -30.6 se 3.1
+EdiPhy Advisors, L.L.C.                        vs IPRO    -7.3 se 2.7
+Federal Hearings and Appeals Services, Inc.    vs IPRO   -15.8 se 2.0
+Keystone Peer Review Organization, Inc.        vs IPRO   -11.3 se 2.1
+Livanta (DBA:Commence)                         vs IPRO   -35.4 se 2.0
+MCMC Services, LLC                             vs IPRO    -5.4 se 0.9
+Maximus Federal Services, Inc.                 vs IPRO    -2.5 se 2.4
+Medical Evaluators of Texas                    vs IPRO   -45.4 se 5.0
+National Medical Reviews, Inc.                 vs IPRO   -22.1 se 2.4
+Network Medical Review Company, Ltd.           vs IPRO   -26.6 se 3.3
+ProPeer Resources, LLC                         vs IPRO   -42.4 se 5.3
+Provider Resources, Inc.                       vs IPRO    -7.0 se 0.7
+iMPROve Health                                 vs IPRO   -11.6 se 3.3
+## all cluster d 890226 lines 1974423
+C2C Innovative Solutions, Inc.                 vs IPRO   -11.5 se 0.2
+Capitol Bridge, LLC                            vs IPRO   -30.6 se 1.0
+EdiPhy Advisors, L.L.C.                        vs IPRO    -7.3 se 0.3
+Federal Hearings and Appeals Services, Inc.    vs IPRO   -15.8 se 0.3
+Keystone Peer Review Organization, Inc.        vs IPRO   -11.3 se 0.5
+Livanta (DBA:Commence)                         vs IPRO   -35.4 se 0.9
+MCMC Services, LLC                             vs IPRO    -5.4 se 0.3
+Maximus Federal Services, Inc.                 vs IPRO    -2.5 se 0.4
+Medical Evaluators of Texas                    vs IPRO   -45.4 se 0.7
+National Medical Reviews, Inc.                 vs IPRO   -22.1 se 0.6
+Network Medical Review Company, Ltd.           vs IPRO   -26.6 se 0.6
+ProPeer Resources, LLC                         vs IPRO   -42.4 se 0.7
+Provider Resources, Inc.                       vs IPRO    -7.0 se 0.2
+iMPROve Health                                 vs IPRO   -11.6 se 0.3
+## HaloMD cluster d 181702 lines 445018
+C2C Innovative Solutions, Inc.                 vs IPRO   -13.3 se 0.3
+Capitol Bridge, LLC                            vs IPRO   -29.4 se 2.5
+EdiPhy Advisors, L.L.C.                        vs IPRO   -12.9 se 0.5
+Federal Hearings and Appeals Services, Inc.    vs IPRO    -7.5 se 0.9
+Keystone Peer Review Organization, Inc.        vs IPRO   -14.5 se 0.8
+Livanta (DBA:Commence)                         vs IPRO   -40.2 se 2.2
+MCMC Services, LLC                             vs IPRO    -4.5 se 0.6
+Maximus Federal Services, Inc.                 vs IPRO     2.9 se 0.4
+Medical Evaluators of Texas                    vs IPRO   -56.6 se 1.1
+National Medical Reviews, Inc.                 vs IPRO   -28.3 se 1.0
+Network Medical Review Company, Ltd.           vs IPRO   -23.2 se 1.1
+ProPeer Resources, LLC                         vs IPRO   -60.9 se 1.0
+Provider Resources, Inc.                       vs IPRO    -5.4 se 0.3
+iMPROve Health                                 vs IPRO   -20.9 se 1.0

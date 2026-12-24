@@ -1,0 +1,9 @@
+1960518
+y {'offer band only': np.float64(0.0062), 'arbitrator only': np.float64(0.0972), 'controls': np.float64(0.0899), 'controls+offer': np.float64(0.0903), 'controls+arbitrator': np.float64(0.1573), 'all': np.float64(0.1575)}
+y incremental offer over controls+arb 0.0002 incremental arb over controls+offer 0.0673
+law {'offer band only': np.float64(0.614), 'arbitrator only': np.float64(0.051), 'controls': np.float64(0.3686), 'controls+offer': np.float64(0.6399), 'controls+arbitrator': np.float64(0.3864), 'all': np.float64(0.6551)}
+law incremental offer over controls+arb 0.2687 incremental arb over controls+offer 0.0152
+
+real	6m40.759s
+user	25m47.807s
+sys	0m2.718s

@@ -1,0 +1,9 @@
+Model,Provider win,Log of award
+Offer only,0.6,61.4
+Arbitrator only,9.7,5.1
+Controls,9.0,36.9
+Controls and offer,9.0,64.0
+Controls and arbitrator,15.7,38.6
+"Controls, offer, and arbitrator",15.8,65.5
+"Added by offer, given controls and arbitrator",0.02,26.9
+"Added by arbitrator, given controls and offer",6.7,1.5

@@ -1,0 +1,70 @@
+┌──────────────┬─────────────┬─────────────┐
+│ count_star() │ count(qrel) │ count(prel) │
+│    int64     │    int64    │    int64    │
+├──────────────┼─────────────┼─────────────┤
+│      3647656 │     3647634 │     3647579 │
+└──────────────┴─────────────┴─────────────┘
+
+1a. Exhibit 1 restricted to typical QPA (0.8-1.25 of code-region median)
+┌──────────┬────────┬────────┬────────┐
+│    b     │   n    │   w    │  mpo   │
+│ varchar  │ int64  │ double │ double │
+├──────────┼────────┼────────┼────────┤
+│ a <2     │ 176457 │  0.853 │   1.69 │
+│ b 2-3    │ 432355 │  0.905 │   2.53 │
+│ c 3-5    │ 506471 │  0.893 │   3.78 │
+│ d 5-10   │ 461154 │  0.871 │   6.86 │
+│ e 10-25  │ 232864 │  0.824 │  12.99 │
+│ f 25-100 │  87599 │  0.821 │  43.27 │
+│ g 100+   │  29154 │  0.833 │ 151.27 │
+└──────────┴────────┴────────┴────────┘
+
+1b. Win rate by provider offer relative to median provider offer, same code and region
+┌────────────┬─────────┬────────┬────────┬────────┐
+│     b      │    n    │   w    │  mpo   │ mprel  │
+│  varchar   │  int64  │ double │ double │ double │
+├────────────┼─────────┼────────┼────────┼────────┤
+│ a <0.5     │  286104 │  0.862 │   3.26 │   0.32 │
+│ b 0.5-0.8  │  332896 │  0.849 │   3.79 │   0.66 │
+│ c 0.8-1.25 │ 2386230 │  0.876 │   4.37 │    1.0 │
+│ d 1.25-2   │  314643 │  0.798 │   6.69 │    1.5 │
+│ e 2-5      │  237147 │  0.784 │   8.87 │   2.75 │
+│ f 5-20     │   81245 │   0.74 │   8.29 │    7.6 │
+│ g 20+      │    9314 │  0.699 │  12.88 │  28.18 │
+└────────────┴─────────┴────────┴────────┴────────┘
+
+2. Within-cell slope of win on log offer
+"Provider/Facility NPI Number"||"Service Code"||coalesce("He slope per log unit -0.0039 per doubling -0.0027 n 3304882 cells 56284 within sd of log offer 0.48
+"Provider/Facility NPI Number"||"Service Code"||coalesce("He slope per log unit -0.0043 per doubling -0.003 n 3078082 cells 82184 within sd of log offer 0.446
+coalesce("Provider Email Domain",'')||"Service Code"||coales slope per log unit -0.0028 per doubling -0.002 n 3443573 cells 41113 within sd of log offer 0.542
+2b. Within-cell slope by offer range (NPI x code x payer): binned within-cell deviations
+┌───────────────────────────┬─────────┬─────────┐
+│             b             │    n    │ win_dev │
+│          varchar          │  int64  │ double  │
+├───────────────────────────┼─────────┼─────────┤
+│ a ask < half of own usual │  152592 │ -0.0011 │
+│ b lower                   │  599109 │  0.0002 │
+│ c about usual             │ 1805127 │  0.0016 │
+│ d higher                  │  583509 │ -0.0025 │
+│ e ask > 2x own usual      │  164545 │ -0.0083 │
+└───────────────────────────┴─────────┴─────────┘
+
+2c. Within NPI x code x payer, offer relative to regional median provider offer
+┌───────────────────────┬─────────┬───────┐
+│     slope_per_log     │    n    │ cells │
+│        double         │  int64  │ int64 │
+├───────────────────────┼─────────┼───────┤
+│ -0.006778637520633755 │ 3252087 │ 53045 │
+└───────────────────────┴─────────┴───────┘
+
+┌────────────────┬─────────┬─────────┐
+│       b        │    n    │   dev   │
+│    varchar     │  int64  │ double  │
+├────────────────┼─────────┼─────────┤
+│ a < half usual │  123474 │  0.0035 │
+│ b lower        │  372363 │ -0.0025 │
+│ c usual        │ 2226498 │  0.0012 │
+│ d higher       │  421556 │ -0.0007 │
+│ e > 2x usual   │  108196 │ -0.0182 │
+└────────────────┴─────────┴─────────┘
+

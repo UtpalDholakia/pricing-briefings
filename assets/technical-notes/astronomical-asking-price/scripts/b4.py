@@ -1,0 +1,15 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+print("FULLER ARBITRATOR ADJUSTMENT (line level, Q3-Q4 contested): cell = filer|state|payer|type|code|offer band")
+con.execute("""create or replace temp table z as select pwin::int y, "Certified IDR Entity" idre, coalesce("Provider Email Domain",'?')||'|'||"Location of Service"||'|'||coalesce("Health Plan/Issuer Email Domain",'?')||'|'||"Type of Dispute"||'|'||"Service Code"||'|'||(case when po<2 then 'a' when po<3 then 'b' when po<5 then 'c' when po<10 then 'd' when po<25 then 'e' else 'f' end) cell, "Provider Email Domain" pdom, wo from c where q>=3 and "Certified IDR Entity" is not null""")
+con.execute("create or replace temp table z2 as select *, avg(y) over (partition by cell) cm, count(distinct idre) over (partition by cell) ci from z")
+print(con.sql("select idre, count(*) n, round(avg(y),3) raw, round(avg(y-cm)+(select avg(y) from z2 where ci>1),3) adj from z2 where ci>1 group by 1 order by adj desc"))
+print(con.sql("select count(*), sum((ci>1)::int) from z2"))
+print("HaloMD adjusted within its own cells")
+print(con.sql("""select idre, count(*) n, round(avg(y),3) raw, round(avg(y-cm)+(select avg(y) from z2 where ci>1 and pdom='halomd.com'),3) adj, median(wo) award from z2 where ci>1 and pdom='halomd.com' group by 1 order by n desc"""))
+print("LEARNING: within filer x code, Q1 vs Q4 median provider offer")
+print(con.sql("""with a as (select coalesce("Provider Email Domain",'?') pd, "Service Code" code, q, median(po) m, count(*) n from c where q in (1,4) group by all),
+ b as (select a1.pd, a1.code, a1.m m1, a4.m m4, a4.n n4 from a a1 join a a4 on a1.pd=a4.pd and a1.code=a4.code and a1.q=1 and a4.q=4 where a1.n>=20 and a4.n>=20)
+ select count(*) cells, sum(n4) lines, round(exp(sum(n4*ln(m4/m1))/sum(n4)),3) weighted_ratio_q4_over_q1, round(median(m4/m1),3) median_cell_ratio, round(avg((m4>m1)::int),3) share_cells_up from b"""))
+print(con.sql("select q, count(*), median(po), quantile_cont(po,.9) from c group by 1 order by 1"))
+print(con.sql("""select q, round(avg(("Provider Email Domain"='halomd.com')::int),3) halo_share from c group by 1 order by 1"""))

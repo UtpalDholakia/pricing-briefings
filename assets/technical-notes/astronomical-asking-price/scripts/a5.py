@@ -1,0 +1,11 @@
+import duckdb
+con=duckdb.connect('/root/idr/idr.duckdb')
+print("payer offer bins, nondefault, line level")
+print(con.sql("""select case when ho<0.8 then 'a <0.8' when ho<1 then 'b 0.8-1' when ho=1 then 'c =1.00' when ho<1.25 then 'd 1-1.25' when ho<1.5 then 'e 1.25-1.5' when ho<2 then 'f 1.5-2' else 'g 2+' end b, count(*) n, round(1-avg(pwin::int),3) payer_win, round(median(po),2) mpo from d where not dflt and ho is not null and po is not null group by 1 order by 1"""))
+print("quarterly medians, nondefault")
+print(con.sql("select q, median(po), median(ho), median(wo), quantile_cont(po,.9) p90 from d where not dflt group by 1 order by 1"))
+print("payer domains default share (disputes)")
+print(con.sql("""select hdom, count(*) n, round(avg(dflt::int),3) dflt, round(avg(pwin),3) pwin, median(wo) from disp group by 1 having n>15000 order by dflt desc"""))
+print("round number bunching of provider offers")
+print(con.sql("""select round(po,2) v, count(*) n from d where po between 1 and 12 group by 1 order by n desc limit 25"""))
+print(con.sql("""select avg((round(po,2)=round(po,0))::int) share_integer_multiple from d where po between 1 and 12"""))

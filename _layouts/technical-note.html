@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% comment %} Technical note (AGENTS.md section 21). Data and code are listed from assets/technical-notes/<file name>/. {% endcomment %}
+{% assign slug = page.url | split: "/" | last %}
+{% assign dir = "/assets/technical-notes/" | append: slug | append: "/" %}
+{% assign files = site.static_files | where_exp: "f", "f.path contains dir" | sort: "path" %}
+{% assign readme = dir | append: "README.txt" %}
+{% assign full_url = page.url | absolute_url %}
+<article class="briefing technical-note">
+  <a class="back" href="{{ '/technical-notes/' | relative_url }}">← All technical notes</a>
+  <div class="meta"><span class="badge" style="--c: var(--accent)">Technical note</span>
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time></div>
+  <h1>{{ page.title }}</h1>
+  <p class="summary">{{ page.author }}</p>
+  <p class="note-links">{% for c in page.companion_posts %}<a href="{{ c.url }}">Read the post{% if page.companion_posts.size > 1 %}: {{ c.title }}{% endif %}</a>{% endfor %}{% if files.size > 0 %}<a href="#data-and-code">Data and code</a>{% endif %}<a href="#cite">How to cite</a></p>
+  <div class="body">
+    {{ content }}
+    {% if files.size > 0 %}
+    <h2 id="data-and-code">Data and code</h2>
+    <p>{% if page.data_source %}Source data: <a href="{{ page.data_source.url }}">{{ page.data_source.name }}</a>. {% endif %}<a href="{{ readme | relative_url }}">Start with the README</a>, or <a href="https://github.com/utpaldholakia/pricing-briefings/tree/main{{ dir }}">browse the folder on GitHub</a>.</p>
+    {% assign groups = "tables:Tables (CSV),data:Data,scripts:Scripts,output:Script output,materials:Study materials" | split: "," %}
+    {% for g in groups %}{% assign kv = g | split: ":" %}{% assign sub = dir | append: kv[0] | append: "/" %}{% assign gf = files | where_exp: "f", "f.path contains sub" %}{% if gf.size > 0 %}
+    <details class="note-files"><summary>{{ kv[1] }} <span class="muted">({{ gf.size }})</span></summary>
+      <ul>{% for f in gf %}<li><a href="{{ f.path | relative_url }}">{{ f.name }}</a></li>{% endfor %}</ul></details>
+    {% endif %}{% endfor %}
+    {% endif %}
+    <h2 id="cite">How to cite</h2>
+    <p>{{ page.author }} ({{ page.date | date: "%Y" }}). <em>{{ page.title }}</em>. The Pricing Conundrum. <span class="note-url">{{ full_url }}</span></p>
+  </div>
+</article>
