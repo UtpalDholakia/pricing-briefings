@@ -8,6 +8,157 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "ulvr-2025-q4"
+  ticker: "ULVR"
+  company: "Unilever"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-12"
+  case_id: null
+  price_metric_label: "Underlying price growth"
+  metric_family: "price-only"
+  price_effect_pct: 2
+  volume_effect_pct: 2.1
+  organic_growth_pct: 4.2
+  metric_note: "Continuing operations exclude the demerged ice cream business; comparative figures were restated on that basis."
+  price_signal: "raising"
+  price_actions:
+    - "Management reported corrective pricing actions in Brazil fabric cleaning earlier in 2025 to restore competitiveness; it did not specify the size."
+  guidance: "Management expected around 2% pricing in 2026 and said some commodity and wage inflation would be addressed through productivity and pricing."
+  explanation_category: "Capacity / market"
+  explanation: "Management said it corrected Brazil fabric cleaning pricing to restore competitiveness."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "some"
+  elasticity_note: "Management said its home care pricing correction was having an impact on volumes, particularly in Brazil, without quantifying the effect."
+  promo_signal: "increasing"
+  hidden_signals:
+    - "pack-price-architecture"
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.unilever.com/files/ir-q4-2025-full-announcement.pdf"
+    - type: "presentation"
+      url: "https://www.unilever.com/files/q4-2025-presentation.pdf"
+    - type: "prepared-remarks"
+      url: "https://www.unilever.com/files/q4-2025-video-transcript.pdf"
+    - type: "transcript"
+      url: "https://www.roic.ai/quote/UL/transcripts/2025-year/4-quarter"
+  verification_note: "Promotional intensity increased particularly in Foods; management did not see a real increase in emerging markets. The pricing correction was described for earlier in 2025, without a stated quarter or direction."
+  digest: "2026-12-24"
+  agent: "chatgpt"
+  last_checked: "2026-12-24"
+- id: "tmus-2025-q4"
+  ticker: "TMUS"
+  company: "T-Mobile US"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-11"
+  case_id: null
+  price_metric_label: "postpaid ARPA"
+  metric_family: "per-customer"
+  price_effect_pct: 2.7
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Postpaid average revenue per account rose 2.7% year over year, or 3.6% organically; it combines rate plans, fees and customers per account. The company also reported postpaid phone ARPU up 2%."
+  price_signal: "not-discussed"
+  price_actions:
+    - "Higher fee revenue included adoption of plans with taxes and fees charged separately."
+  guidance: "Management anticipated postpaid ARPA growth of 2.5% to 3% in 2026."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "increasing"
+  hidden_signals:
+    - "fees"
+  pricing_questions: 3
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-delivers-best-class-customer-results-q4-translating"
+    - type: "presentation"
+      url: "https://s29.q4cdn.com/310188824/files/doc_financials/2025/q4/Q4-2025-Investor-Factbook.pdf"
+    - type: "transcript"
+      url: "https://docs.publicnow.com/viewDoc?filename=76477%5CEXT%5C7D1CECC8A84A201CC6B874BE1833DF7277784D29_839A6B0C9BA9D0783FA33B9685B2DBF734AF995C.PDF"
+  verification_note: "Factbook described increased promotional activity year over year and sequentially, including bundled offers. The reported ARPA includes changes in account composition and is not a pure price change."
+  digest: "2026-12-24"
+  agent: "chatgpt"
+  last_checked: "2026-12-24"
+- id: "mcd-2025-q4"
+  ticker: "MCD"
+  company: "McDonald's"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-11"
+  case_id: null
+  price_metric_label: "average check"
+  metric_family: "ticket"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management said US check and guest counts both grew; it did not state a percentage for either. US comparable sales rose 6.8%."
+  price_signal: "not-discussed"
+  price_actions:
+    - "US national price points in November 2025 included a $5 Sausage Egg and Cheese McGriddles meal and an $8 10-piece Chicken McNuggets meal."
+  guidance: "Management said McValue would remain the foundation of its US value program in 2026 and that franchisees set prices."
+  explanation_category: "Value / quality"
+  explanation: "Management said value meals were intended to address customer perceptions of value and affordability."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: "Management reported positive US guest-count growth and said value-menu and marketing initiatives supported sales; it also described improving low-income share and units sold for top value meals."
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://corporate.mcdonalds.com/content/mcdonalds/corpmcd/our-stories/article/Q4-full-year-2025-results.html"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/02/11/mcdonalds-mcd-q4-2025-earnings-call-transcript/"
+  verification_note: null
+  digest: "2026-12-24"
+  agent: "chatgpt"
+  last_checked: "2026-12-24"
+- id: "f-2025-q4"
+  ticker: "F"
+  company: "Ford"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-10"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management cited higher net pricing for Ford Blue for full-year 2025 but did not state a fourth-quarter percentage price effect in the materials reviewed."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: "The 2026 outlook assumed flat US industry pricing; Ford Pro said it had not yet seen the small decline in European commercial vehicle pricing it initially expected at the start of the year."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000037996/f7e7ed57-0afa-4d3a-b8e9-d0904737e09d.pdf"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/02/10/ford-f-q4-2025-earnings-call-transcript/"
+  verification_note: "Net-pricing commentary was for the full year; no quarterly price action or percentage was attributed to it."
+  digest: "2026-12-24"
+  agent: "chatgpt"
+  last_checked: "2026-12-24"
 - id: "ko-2025-q4"
   ticker: "KO"
   company: "Coca-Cola"
