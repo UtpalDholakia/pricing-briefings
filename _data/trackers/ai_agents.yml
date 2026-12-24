@@ -303,8 +303,9 @@
   finding: Price sensitivity varies >10x across 28 LLM booking agents; mean booked rate $247-$393; weak models anchor on list position
   source: https://arxiv.org/abs/2609.31468
   digest: '2026-10-21'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-24'
+  last_checked: '2026-12-24'
+  follow_up_date: null
+  follow_up_note: '2026-12-24: accepted to the EMNLP 2026 Industry Track; no change to the findings seen. Follow-up closed.'
 - case_id: wadi-ma-shopping-algorithm-2026
   date: '2026-09-23'
   kind: Agent research

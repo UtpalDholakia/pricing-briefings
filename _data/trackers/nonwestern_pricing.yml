@@ -584,8 +584,10 @@
   digest: '2026-11-23'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. ₦1,070 and the ₦1,300-1,385 Abuja pump range confirmed (BusinessDay, ICIR, Legit.ng, Pen Agency News); outlets date the cut Nov 19 or 20 and give the prior price as ₦1,130 (BusinessDay) rather than Meta AI''s ₦1,210; the station-by-station survey was not checked.'
-  last_checked: '2026-11-24'
-  follow_up_date: '2026-12-24'
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
+  follow_up_note: '2026-12-24: the refinery cut to ₦1,054 on Dec 17, then its marketers raised the price to ₦1,100 on Dec 21, citing crude above $90. A Dec 17-18 survey put Abuja pumps at ₦1,179-1,240, so the gap to the refinery price narrowed from at least ₦230 to about ₦125-186. No pump survey after the Dec 21 rise was found.'
+  follow_up_source: https://businessday.ng/energy/article/dangote-consortium-marketers-raise-petrol-price-to-n1100-per-litre/
 - case_id: korea-grand-festival-2026
   mechanism_codes: [scarcity-urgency, reference-price]
   date: '2026-10-29'

@@ -1,5 +1,78 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: tariff-refunds-2026
+  mechanism_codes:
+  - dual-entitlement
+  - transaction-utility
+  - price-change-communication
+  date: '2026-12-10'
+  firm: Costco
+  change: 'Named price cuts funded by tariff refunds: ribeye, Kirkland bath tissue, coffee, beef sticks, maple syrup, baby wipes, collagen and Christmas trees; Kirkland organic olive oil $16.89 to $15.59, honey three-pack $19.69 to $17.79, shredded Parmesan $19.99 to $17.99, macadamias $15.69 to $13.99'
+  explanation: Puts most of $489 million in tariff refunds and interest into lower prices for members rather than direct refunds; expects its fiscal second quarter to be the last in which refunds affect prices
+  category: Lower list price
+  reaction: CEO says the lower prices drove unit growth north of 100% in many cases; members are suing for direct refunds
+  outcome: Ongoing
+  outcome_note: Watch whether the cut prices rise again after the second fiscal quarter (February 2027)
+  outcome_date: null
+  magnitude_pct: -7.7
+  magnitude_note: Olive oil only; honey -9.6%, Parmesan -10.0%, macadamias -10.8%
+  price_before: 16.89
+  price_after: 15.59
+  currency: USD
+  price_basis: Kirkland Signature organic extra virgin olive oil, one item, Costco first fiscal quarter
+  source: https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/
+  related_source: https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds
+  digest: '2026-12-24'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Before-and-after prices come from ChatGPT's earnings row cost-fy2027-q1, not re-read here. The unit-growth remark is a company statement with no baseline given.
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-03-05'
+- case_id: deutschlandticket-index-2027
+  mechanism_codes:
+  - reference-price
+  - subscription-inertia
+  date: '2027-01-01'
+  firm: Deutschlandticket (German federal and state governments)
+  change: Monthly price of the national local-transport pass rises from EUR 63 to EUR 66.80 on Jan 1, 2027, the first rise set by an index
+  explanation: An agreed index of staff, energy and general costs sets the price
+  category: Cost
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Consent rules differ by seller: Deutschlandticket.de treats not cancelling by Dec 10 as consent, while Deutsche Bahn required active consent for some older subscriptions, which otherwise end on Dec 31'
+  outcome_date: null
+  magnitude_pct: 6.0
+  price_before: 63
+  price_after: 66.8
+  currency: EUR
+  price_basis: one month, standard subscription
+  source: https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074
+  related_source: https://wissen.deutschlandticket.de/hc/de/articles/53061119374737-Preisanpassung-des-Deutschlandtickets-ab-dem-01-01-2027
+  digest: '2026-12-23'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Price and index confirmed on government, ministry and operator pages. Sources disagree on which subscriptions need active consent.
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-22'
+- case_id: circa-illinois-exit-2026
+  mechanism_codes:
+  - partitioned-pricing
+  - price-change-communication
+  date: '2026-12-21'
+  firm: Circa Sports (Illinois)
+  change: Raised its minimum bet to $10 in September 2025 instead of adding a per-bet fee; now stops taking Illinois bets on Dec 31, 2026
+  explanation: Cites the graduated state tax (up to 40%), a 25-cent charge per bet, a Chicago mobile tax of 10.25% and competition from prediction markets
+  category: Cost
+  reaction: Rivals including DraftKings and FanDuel added per-bet fees instead
+  outcome: Held
+  outcome_note: The minimum stayed until the exit; the firm leaves rather than add a surcharge
+  outcome_date: '2026-12-21'
+  magnitude_pct: null
+  source: https://www.legalsportsreport.com/292436/circa-sports-exiting-illinois-over-sports-betting-tax-hikes-prediction-markets/
+  related_source: https://sbcamericas.com/2025/08/18/circa-sports-minimum-bet-illinois/
+  digest: '2026-12-23'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Exit, taxes and minimum confirmed in several outlets. Meta AI's effective-tax figure was not checked.
+  last_checked: '2026-12-24'
+  follow_up_date: null
 - case_id: mars-celebrations-de-2026
   mechanism_codes:
   - price-change-communication

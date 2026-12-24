@@ -405,8 +405,10 @@
   digest: null
   agent: claude
   verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Dec 13, 2024 issue). Confirmed in search-indexed text of the PricingSaaS diff page (Oct 1, 2024 to Jan 1, 2025 captures), Mixpanel''s changelog and an Amplitude post that dates the cut to December. Exact date of the events cut not stated by Mixpanel.'
-  last_checked: '2026-12-11'
-  follow_up_date: null
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
+  follow_up_note: '2026-12-24: PricingSaaS reports that between Dec 14 and Dec 21, 2026 the free events included in the Growth plan doubled to 2 million and 3 million events fell from $378 to $94 a month. Other pages still show 1 million; not confirmed elsewhere.'
+  follow_up_source: https://pricingsaas.com/companies/mixpanel/diffs/2026W52
 - case_id: apollo-credit-cut-2023
   mechanism_codes: [quantity-insensitivity, unit-price-processing, transaction-utility]
   date: '2023-09'

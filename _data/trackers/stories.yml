@@ -1,5 +1,27 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: klarna-ftc-buyer-protection-2026
+  mechanism_codes:
+  - bundling
+  story: 'FTC v Klarna: a $16 million proposed order over buyer protection promised on every purchase'
+  status: Open
+  started: '2026-12-15'
+  next_milestone: A federal judge in New York approves or rejects the proposed order (no date found)
+  milestone_date: null
+  why_it_matters: The protection was part of what a payment method offered at checkout, so the case treats a free benefit as a claim about value that must match its exclusions
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-15'
+    note: The FTC files a complaint and a proposed order. It says checkout promised protection was always included, while tickets, travel, in-store purchases and pickups, One-Time Card purchases and customers not in good standing were excluded. Klarna would pay $16 million. It began changing the wording to 'eligible purchases' in August 2026
+    source: https://ppc.land/klarna-faces-16m-ftc-order-over-always-included-buyer-protection/
+  source: https://consumer.ftc.gov/consumer-alerts/2026/12/ftc-alleges-klarna-made-misleading-claims-about-buyer-protection
+  related_source: https://www.lexology.com/library/detail.aspx?g=1d04bfac-9a49-4f00-bb95-ae6645c65a1c
+  digest: '2026-12-24'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The complaint itself was not read. These are allegations; one report says Klarna neither admits nor denies them.
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
 - case_id: dazn-de-price-rises-2021
   mechanism_codes:
   - price-change-communication
@@ -33,12 +55,15 @@
   story: 'Consumer centre NRW v Amazon: Germany''s largest consumer class action seeks refunds of the 2022 Prime price rise'
   status: Open
   started: '2026-10-01'
-  next_milestone: Class-action hearing at the Higher Regional Court of Hamm (date not found)
-  milestone_date: null
+  next_milestone: Class-action hearing at the Higher Regional Court of Hamm (April 26, 2027)
+  milestone_date: '2027-04-26'
   why_it_matters: Amazon has restored the old price for affected long-standing members but is not refunding on its own initiative, so the case tests whether an invalid price rise must be paid back or only stopped
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-24'
+    note: 'Hearing date found: the Higher Regional Court of Hamm hears the class action on April 26, 2027'
+    source: https://www.verbraucherzentrale.nrw/node/127721
   - date: '2026-12-02'
     note: The consumer centre reports more than 520,000 registrations, up from more than 130,000 in June, and calls it the largest consumer class action in Germany by registrations
     source: https://www.verbraucherzentrale.nrw/pressemitteilungen/amazonprimeklage-eine-halbe-million-menschen-machen-mit-127721
@@ -50,8 +75,8 @@
   digest: '2026-12-22'
   agent: claude
   verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
-  last_checked: '2026-12-22'
-  follow_up_date: '2027-01-21'
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-04-27'
 - case_id: 1und1-price-rises-2026
   mechanism_codes:
   - price-change-communication
@@ -439,11 +464,14 @@
   next_milestone: FTC response to the senators' Nov 11 letter; Logitech class action (N.D. Cal.)
   milestone_date: null
   why_it_matters: A cost-based justification turned into an implied promise; tests whether consumers expect prices to fall when the cited cost is refunded
-  last_checked: '2026-12-16'
+  last_checked: '2026-12-24'
   follow_up_date: '2027-01-15'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-14'
+    note: 'The federal multidistrict panel declines to combine consumer suits against different retailers (In re Retailer Tariff Litigation, MDL 3202), because pass-through and refunds must be shown firm by firm. Separately, an Oregon magistrate judge recommends dismissing claims against On, reasoning that keeping a refund is not enough without a misrepresentation or defect'
+    source: https://www.retailconsumerproductslaw.com/2026/12/two-consumer-tariff-refund-class-action-decisions-signal-momentum-for-defendants/
   - date: '2026-12-10'
     note: 'Costco Q1 FY2027 call: CFO Gary Millerchip says $305 million in tariff refunds and interest arrived in the quarter, $489 million in all; most goes into lower prices on high-volume items, and Q2 is the last quarter he expects refunds and the matching price investments to affect results. Members suing for direct refunds are not offered them'
     source: https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/

@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-24'
+  question_id: refund-as-price-cut-or-cash-2026
+  question: 'When a retailer returns a cost refund as temporary lower prices rather than as money to the customers who paid the earlier increase, do those customers judge it as fair, and do they read the end of the lower prices as a price increase?'
+  context: 'Costco is putting most of $489 million in tariff refunds into named price cuts and expects its fiscal second quarter to be the last affected, while members sue for direct refunds (tariff-refunds-2026). Testable with an experiment that holds the amount constant and varies the form (cash to past buyers or lower prices for all), then removes the lower price. Differs from tariff-refund-expectations-2026, which asks whether buyers expect a cut at all.'
+  digest: '2026-12-24'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-23'
   question_id: increase-only-ban-list-price-2026
   question: If a law bans personalized price increases but allows personalized discounts, do sellers raise the list price and personalize downward from it, and do shoppers judge the resulting price gaps as fairer than the same gaps described as increases?

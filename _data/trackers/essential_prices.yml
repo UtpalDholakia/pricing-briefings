@@ -1,5 +1,30 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: kff-employer-premiums-2026
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-10-22'
+  sector: Healthcare
+  firm_or_place: United States (employer health plans)
+  change: Workers pay $7,471 a year on average toward family coverage, up from $6,850 in 2025; the total family premium averages $28,303, up 5%
+  price_before: 6850
+  price_after: 7471
+  currency: USD
+  price_basis: worker's annual contribution to family coverage, average
+  magnitude_pct: 9.1
+  magnitude_note: Worker's share; the full premium rose 5%
+  who_pays: Employees and employers
+  explanation: null
+  reaction: null
+  outcome: Held
+  outcome_note: Annual survey average; the next survey is due in autumn 2027
+  source: https://www.kff.org/private-insurance/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/
+  related_source: https://www.statnews.com/2026/10/22/kff-2026-benefits-survey-9-percent-premium-increase/
+  digest: '2026-12-23'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in KFF's own release. The publication date is taken from STAT's coverage.
+  last_checked: '2026-12-24'
+  follow_up_date: null
 - case_id: ghana-purc-q1-2027
   mechanism_codes:
   - dual-entitlement
@@ -654,8 +679,10 @@
   digest: '2026-11-23'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. See the nonwestern_pricing entry for date and prior-price discrepancies.'
-  last_checked: '2026-11-24'
-  follow_up_date: '2026-12-24'
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
+  follow_up_note: '2026-12-24: the refinery cut to ₦1,054 on Dec 17, then its marketers raised the price to ₦1,100 on Dec 21, citing crude above $90. A Dec 17-18 survey put Abuja pumps at ₦1,179-1,240, so the gap to the refinery price narrowed from at least ₦230 to about ₦125-186. No pump survey after the Dec 21 rise was found.'
+  follow_up_source: https://businessday.ng/energy/article/dangote-consortium-marketers-raise-petrol-price-to-n1100-per-litre/
 - case_id: uk-energy-cap-jan-2027
   mechanism_codes: [reference-price]
   date: '2026-11-19'

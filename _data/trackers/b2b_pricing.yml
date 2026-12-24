@@ -2,6 +2,35 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: make-price-flip-2026
+  related_case_id: null
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  date: '2026-12-21'
+  firm: Make
+  product: Make automation platform (Core, Pro and Teams plans)
+  change: Prices shown on the pricing page fell between the Dec 7 and Dec 14 captures (Core $12 to $11, Pro $21 to $20, Teams $38 to $36) and were back at the old level by Dec 21; the annual discount went from 25% to 29-31% and back to 25%
+  old_price: Core $11, Pro $20, Teams $36 a month (Dec 14 capture)
+  new_price: Core $12, Pro $21, Teams $38 a month (Dec 21 capture)
+  price_before: 11
+  price_after: 12
+  currency: USD
+  price_basis: Core plan, per month, as shown on the pricing page
+  effective: null
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 9.1
+  magnitude_note: The Dec 21 change only; it restores the price shown before Dec 14. Pro +5.0%, Teams +5.6%
+  source: https://pricingsaas.com/companies/make/diffs/2026W52
+  related_source: https://pricingsaas.com/companies/make/diffs/2026W51
+  digest: '2026-12-24'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. PricingSaaS is the only source and no statement from Make was found. A price test, or a page shown to some visitors only, cannot be ruled out.
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
 - case_id: helply-seat-cut-2026
   related_case_id: null
   mechanism_codes:

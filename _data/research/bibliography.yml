@@ -1008,3 +1008,13 @@
   evidence_ids: [fabrizi-pass-through-purchase-2026, fabrizi-rise-size-cart-value-2026, fabrizi-removal-pathway-2026, fabrizi-later-purchasing-2026, fabrizi-prior-exposure-2026, fabrizi-revision-vs-price-level-2026, fabrizi-selective-absorption-2026]
   added: '2026-12-10'
   agent: claude
+- bib_id: hollenbeck-hristakeva-uetake-2026
+  citation: 'Hollenbeck, Hristakeva & Uetake (2026), "Retailer Price Competition and Assortment Differentiation: Evidence from Entry Lotteries", *Marketing Science*, published online December 17'
+  title: 'Retailer Price Competition and Assortment Differentiation: Evidence from Entry Lotteries'
+  authors: [Brett Hollenbeck, Sylvia Hristakeva, Kosuke Uetake]
+  year: 2026
+  doi: 10.1287/mksc.2024.0902
+  url: https://pubsonline.informs.org/doi/10.1287/mksc.2024.0902
+  evidence_ids: [hollenbeck-entry-lottery-markups-2026]
+  added: '2026-12-24'
+  agent: claude

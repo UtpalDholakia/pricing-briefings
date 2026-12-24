@@ -1,5 +1,21 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gemini-helium-launch-2026
+  mechanism_codes:
+  - unit-price-processing
+  - reference-price
+  date: '2026-12-18'
+  kind: AI product pricing
+  title: Google launches Gemini Helium at Hydrogen's token price; the cost of a job depends on the effort setting
+  who: Google (Gemini API)
+  finding: Helium costs $1.50 input and $7.50 output per 1M tokens, the same as Gemini 4 Hydrogen. Google says its default setting matches Hydrogen's top score with over 40% fewer output tokens. Artificial Analysis puts that comparison at $2.28 against $3.61 per task (about 37% less), attributes it to running one effort level lower, and measures Helium at its top setting at $3.80 with a higher score (55 against 50)
+  source: https://artificialanalysis.ai/articles/gemini-helium
+  related_source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+  digest: '2026-12-24'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Google's launch post and Artificial Analysis were both read as indexed text.
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
 - case_id: octane-ai-quiz-credits-2026
   mechanism_codes:
   - mental-accounting
@@ -667,8 +683,9 @@
   digest: '2026-11-23'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-23 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices confirmed in several third-party pages; Alibaba''s own Model Studio pricing page did not show the Qwen4-Max rows in search text. Alibaba is not a provider in the AI pricing database scope, so no price_changes.yml entry.'
-  last_checked: '2026-11-24'
-  follow_up_date: '2026-12-24'
+  last_checked: '2026-12-24'
+  follow_up_date: '2027-01-23'
+  follow_up_note: '2026-12-24: no price change found; third-party pages still list $1.50 / $4.50.'
 - case_id: openai-gpt-6-2-speed-tiers-2026
   mechanism_codes: [impatience-self-selection, reference-price]
   date: '2026-11-17'

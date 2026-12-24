@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-18'
+  provider: Google
+  provider_slug: google
+  product_or_model: Gemini Helium (Gemini API)
+  case_id: gemini-helium-launch-2026
+  change_type: new-model
+  what_changed: 'Successor to Gemini 4 Hydrogen released at an unchanged price: $1.50 input / $7.50 output per 1M tokens'
+  old_value: $1.50 input / $7.50 output per 1M tokens (Gemini 4 Hydrogen)
+  new_value: $1.50 input / $7.50 output per 1M tokens (Gemini Helium)
+  magnitude_pct: 0
+  magnitude_note: Per token only; the cost of a task varies with the model's effort setting
+  mechanism: per-token
+  announced: true
+  announced_date: '2026-12-18'
+  source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+  related_source: https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second
+  digest: '2026-12-24'
+  agent: claude
+  verification_note: Read from the indexed text of Google's launch post; the pricing page could not be opened, so no snapshot was taken. Check at the 2027-01-01 snapshot.
 - date: '2026-12-21'
   provider: Anthropic
   provider_slug: anthropic

@@ -1,4 +1,23 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: hollenbeck-entry-lottery-markups-2026
+  case_id: hollenbeck-entry-lotteries-2026
+  date: '2026-12-17'
+  mechanism: Nearby rivals limit markups; differentiated assortments weaken that limit
+  mechanism_codes: []
+  comparison: Retailers with more versus fewer nearby competitors, where licences were allocated by lottery
+  design: Natural experiment using lottery-assigned retail licences
+  setting: Legal cannabis retail in Washington State
+  outcome: Markups and product assortment
+  result_kind: Positive in this setting
+  result: More nearby competitors lowered markups, with nearly all of the effect coming from the first two. Retailers facing more local competition differentiated their assortments, which softened price competition
+  boundary: One regulated product with capped entry. Effect sizes were not read
+  source: https://pubsonline.informs.org/doi/10.1287/mksc.2024.0902
+  related_source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4857371
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and author pages only; the full paper was not read.
+  digest: '2026-12-24'
+  agent: claude
+  last_checked: '2026-12-24'
+  follow_up_date: null
 - id: gonzalvez-swap-save-persistent-water-choice-2026
   case_id: gonzalvez-swap-save-water-2026
   date: '2026-11-02'
