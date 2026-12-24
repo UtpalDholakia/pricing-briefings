@@ -1,4 +1,41 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: friedman-shaddy-bundle-halo-bids
+  case_id: friedman-shaddy-bundle-halo
+  date: null
+  mechanism: Collection framing connects an individual item to a shared goal.
+  mechanism_codes: [bundling]
+  comparison: Same university gym bag shown within a merchandise bundle versus alone
+  design: Hourly alternating display conditions; consequential second-price auction, 277 MBA students
+  setting: Business-school campus
+  outcome: Bids for the bag alone
+  result_kind: Field experiment
+  result: 'Means USD 18.30 versus 13.03; p=.004, d=.34. Excluding 24 above-retail bids leaves an 18% difference, p=.085.'
+  boundary: One campus; assignment by hour, not individual randomization. Bids are not retail revenue.
+  source: https://franklinshaddy.com/assets/bundle_halo.pdf
+  verification_note: Study 1 methods, results, footnote and discussion read (PDF pp.12-15,40), not entire paper or supplement. Undated in-press manuscript; original publication date unknown. Columbia reported it December 21, 2026.
+  digest: '2026-12-24'
+  agent: chatgpt
+  last_checked: '2026-12-24'
+  follow_up_date: null
+- id: li-variety-seeking-probabilistic-model-2026
+  case_id: li-variety-seeking-probabilistic-2026
+  date: '2026-03-10'
+  mechanism: Prior consumption changes modeled preferences and the value of an opaque offer; no exact registry code.
+  mechanism_codes: []
+  comparison: Named products alone versus named products plus a probabilistic offer
+  design: Two-period Hotelling model
+  setting: Stylized variety-seeking market
+  outcome: Equilibrium profit advantage
+  result_kind: Model
+  result: Variety seeking increases probabilistic-selling benefits for myopic and strategic consumers.
+  boundary: Assumption-dependent; not measured consumer behavior.
+  source: https://researchportal.hkust.edu.hk/en/publications/probabilistic-selling-in-a-variety-seeking-market/
+  related_source: https://doi.org/10.1016/j.jretai.2026.03.002
+  verification_note: Institutional abstract and metadata read; publisher introduction read through indexed text. Full proofs not checked. Date is first online publication, not December issue month.
+  digest: '2026-12-24'
+  agent: chatgpt
+  last_checked: '2026-12-24'
+  follow_up_date: null
 - id: hollenbeck-entry-lottery-markups-2026
   case_id: hollenbeck-entry-lotteries-2026
   date: '2026-12-17'
