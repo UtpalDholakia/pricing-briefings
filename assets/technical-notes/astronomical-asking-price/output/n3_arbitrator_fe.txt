@@ -1,0 +1,52 @@
+## all overlap lines 1644785 of 1974423 cells w/2+ arbs 65715 mean 0.85
+Island Peer Review Organization                n= 208663 raw=0.994 archived=0.914 FE=0.973
+Maximus Federal Services, Inc.                 n=  95846 raw=0.901 archived=0.934 FE=0.948
+MCMC Services, LLC                             n= 107885 raw=0.923 archived=0.906 FE=0.919
+Provider Resources, Inc.                       n= 212611 raw=0.956 archived=0.880 FE=0.904
+EdiPhy Advisors, L.L.C.                        n= 105774 raw=0.890 archived=0.892 FE=0.900
+Keystone Peer Review Organization, Inc.        n=  36809 raw=0.836 archived=0.878 FE=0.860
+C2C Innovative Solutions, Inc.                 n= 216347 raw=0.868 archived=0.844 FE=0.858
+iMPROve Health                                 n=  84591 raw=0.867 archived=0.867 FE=0.857
+Federal Hearings and Appeals Services, Inc.    n= 321516 raw=0.786 archived=0.839 FE=0.815
+National Medical Reviews, Inc.                 n=  55624 raw=0.748 archived=0.801 FE=0.752
+Network Medical Review Company, Ltd.           n=  80995 raw=0.661 archived=0.759 FE=0.707
+Capitol Bridge, LLC                            n=  14186 raw=0.603 archived=0.726 FE=0.668
+Livanta (DBA:Commence)                         n=  12996 raw=0.605 archived=0.660 FE=0.619
+ProPeer Resources, LLC                         n=  36302 raw=0.547 archived=0.606 FE=0.548
+Medical Evaluators of Texas                    n=  54640 raw=0.561 archived=0.604 FE=0.519
+## HaloMD overlap lines 409797 of 445018 cells w/2+ arbs 18069 mean 0.866
+Maximus Federal Services, Inc.                 n=  32632 raw=0.929 archived=1.003 FE=0.992
+Island Peer Review Organization                n= 127650 raw=0.997 archived=0.919 FE=0.962
+MCMC Services, LLC                             n=  12594 raw=0.893 archived=0.947 FE=0.918
+Provider Resources, Inc.                       n=  27314 raw=0.927 archived=0.897 FE=0.908
+Federal Hearings and Appeals Services, Inc.    n=  15534 raw=0.784 archived=0.919 FE=0.888
+EdiPhy Advisors, L.L.C.                        n=  28387 raw=0.761 archived=0.835 FE=0.833
+C2C Innovative Solutions, Inc.                 n= 107444 raw=0.849 archived=0.834 FE=0.829
+Keystone Peer Review Organization, Inc.        n=  12250 raw=0.793 archived=0.869 FE=0.817
+iMPROve Health                                 n=   7547 raw=0.736 archived=0.815 FE=0.753
+Network Medical Review Company, Ltd.           n=   8813 raw=0.707 archived=0.789 FE=0.730
+National Medical Reviews, Inc.                 n=   8030 raw=0.672 archived=0.747 FE=0.679
+Capitol Bridge, LLC                            n=   1666 raw=0.626 archived=0.731 FE=0.669
+Livanta (DBA:Commence)                         n=   2786 raw=0.552 archived=0.633 FE=0.561
+Medical Evaluators of Texas                    n=   9072 raw=0.371 archived=0.486 FE=0.397
+ProPeer Resources, LLC                         n=   8078 raw=0.339 archived=0.455 FE=0.354
+## all but HaloMD overlap lines 1234988 of 1529405 cells w/2+ arbs 47646 mean 0.844
+Island Peer Review Organization                n=  81013 raw=0.989 archived=0.927 FE=0.970
+EdiPhy Advisors, L.L.C.                        n=  77387 raw=0.937 archived=0.914 FE=0.929
+MCMC Services, LLC                             n=  95291 raw=0.927 archived=0.897 FE=0.922
+Maximus Federal Services, Inc.                 n=  63214 raw=0.887 archived=0.901 FE=0.915
+Provider Resources, Inc.                       n= 185297 raw=0.960 archived=0.875 FE=0.905
+Keystone Peer Review Organization, Inc.        n=  24559 raw=0.857 archived=0.885 FE=0.878
+C2C Innovative Solutions, Inc.                 n= 108903 raw=0.887 archived=0.865 FE=0.876
+iMPROve Health                                 n=  77044 raw=0.880 archived=0.868 FE=0.876
+Federal Hearings and Appeals Services, Inc.    n= 305982 raw=0.786 archived=0.830 FE=0.814
+National Medical Reviews, Inc.                 n=  47594 raw=0.761 archived=0.807 FE=0.772
+Network Medical Review Company, Ltd.           n=  72182 raw=0.655 archived=0.752 FE=0.709
+Capitol Bridge, LLC                            n=  12520 raw=0.600 archived=0.723 FE=0.672
+Livanta (DBA:Commence)                         n=  10210 raw=0.620 archived=0.667 FE=0.638
+ProPeer Resources, LLC                         n=  28224 raw=0.607 archived=0.648 FE=0.608
+Medical Evaluators of Texas                    n=  45568 raw=0.598 archived=0.626 FE=0.551
+
+real	0m3.470s
+user	0m3.416s
+sys	0m0.375s

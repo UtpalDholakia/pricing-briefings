@@ -1,0 +1,81 @@
+FULLER ARBITRATOR ADJUSTMENT (line level, Q3-Q4 contested): cell = filer|state|payer|type|code|offer band
+┌─────────────────────────────────────────────┬────────┬────────┬────────┐
+│                    idre                     │   n    │  raw   │  adj   │
+│                   varchar                   │ int64  │ double │ double │
+├─────────────────────────────────────────────┼────────┼────────┼────────┤
+│ Maximus Federal Services, Inc.              │  95846 │  0.901 │  0.934 │
+│ Island Peer Review Organization             │ 208663 │  0.994 │  0.914 │
+│ MCMC Services, LLC                          │ 107885 │  0.923 │  0.906 │
+│ EdiPhy Advisors, L.L.C.                     │ 105774 │   0.89 │  0.892 │
+│ Provider Resources, Inc.                    │ 212611 │  0.956 │   0.88 │
+│ Keystone Peer Review Organization, Inc.     │  36809 │  0.836 │  0.878 │
+│ iMPROve Health                              │  84591 │  0.867 │  0.867 │
+│ C2C Innovative Solutions, Inc.              │ 216347 │  0.868 │  0.844 │
+│ Federal Hearings and Appeals Services, Inc. │ 321516 │  0.786 │  0.839 │
+│ National Medical Reviews, Inc.              │  55624 │  0.748 │  0.801 │
+│ Network Medical Review Company, Ltd.        │  80995 │  0.661 │  0.759 │
+│ Capitol Bridge, LLC                         │  14186 │  0.603 │  0.726 │
+│ Livanta (DBA:Commence)                      │  12996 │  0.605 │   0.66 │
+│ ProPeer Resources, LLC                      │  36302 │  0.547 │  0.606 │
+│ Medical Evaluators of Texas                 │  54640 │  0.561 │  0.604 │
+└─────────────────────────────────────────────┴────────┴────────┴────────┘
+  15 rows                                                      4 columns
+
+┌──────────────┬────────────────────────────────┐
+│ count_star() │ sum(CAST((ci > 1) AS INTEGER)) │
+│    int64     │             int128             │
+├──────────────┼────────────────────────────────┤
+│      1974423 │                        1644785 │
+└──────────────┴────────────────────────────────┘
+
+HaloMD adjusted within its own cells
+┌─────────────────────────────────────────────┬────────┬────────┬────────┬────────┐
+│                    idre                     │   n    │  raw   │  adj   │ award  │
+│                   varchar                   │ int64  │ double │ double │ double │
+├─────────────────────────────────────────────┼────────┼────────┼────────┼────────┤
+│ Island Peer Review Organization             │ 127650 │  0.997 │  0.919 │    6.4 │
+│ C2C Innovative Solutions, Inc.              │ 107444 │  0.849 │  0.834 │   3.86 │
+│ Maximus Federal Services, Inc.              │  32632 │  0.929 │  1.003 │   7.22 │
+│ EdiPhy Advisors, L.L.C.                     │  28387 │  0.761 │  0.835 │   6.42 │
+│ Provider Resources, Inc.                    │  27314 │  0.927 │  0.897 │   7.14 │
+│ Federal Hearings and Appeals Services, Inc. │  15534 │  0.784 │  0.919 │  5.395 │
+│ MCMC Services, LLC                          │  12594 │  0.893 │  0.947 │   5.68 │
+│ Keystone Peer Review Organization, Inc.     │  12250 │  0.793 │  0.869 │   5.16 │
+│ Medical Evaluators of Texas                 │   9072 │  0.371 │  0.486 │   2.12 │
+│ Network Medical Review Company, Ltd.        │   8813 │  0.707 │  0.789 │   4.34 │
+│ ProPeer Resources, LLC                      │   8078 │  0.339 │  0.455 │   1.25 │
+│ National Medical Reviews, Inc.              │   8030 │  0.672 │  0.747 │   3.44 │
+│ iMPROve Health                              │   7547 │  0.736 │  0.815 │   5.19 │
+│ Livanta (DBA:Commence)                      │   2786 │  0.552 │  0.633 │    2.7 │
+│ Capitol Bridge, LLC                         │   1666 │  0.626 │  0.731 │   3.79 │
+└─────────────────────────────────────────────┴────────┴────────┴────────┴────────┘
+  15 rows                                                               5 columns
+
+LEARNING: within filer x code, Q1 vs Q4 median provider offer
+┌───────┬────────┬───────────────────────────┬───────────────────┬────────────────┐
+│ cells │ lines  │ weighted_ratio_q4_over_q1 │ median_cell_ratio │ share_cells_up │
+│ int64 │ int128 │          double           │      double       │     double     │
+├───────┼────────┼───────────────────────────┼───────────────────┼────────────────┤
+│  1956 │ 805702 │                     0.979 │               1.0 │          0.467 │
+└───────┴────────┴───────────────────────────┴───────────────────┴────────────────┘
+
+┌───────┬──────────────┬────────────┬───────────────────────┐
+│   q   │ count_star() │ median(po) │ quantile_cont(po, .9) │
+│ int32 │    int64     │   double   │        double         │
+├───────┼──────────────┼────────────┼───────────────────────┤
+│     1 │       692623 │       4.46 │                 19.59 │
+│     2 │       980610 │       4.36 │                 18.27 │
+│     3 │       977991 │       4.47 │                 22.25 │
+│     4 │       996432 │       4.98 │                 25.77 │
+└───────┴──────────────┴────────────┴───────────────────────┘
+
+┌───────┬────────────┐
+│   q   │ halo_share │
+│ int32 │   double   │
+├───────┼────────────┤
+│     1 │      0.144 │
+│     2 │      0.141 │
+│     3 │      0.223 │
+│     4 │      0.228 │
+└───────┴────────────┘
+

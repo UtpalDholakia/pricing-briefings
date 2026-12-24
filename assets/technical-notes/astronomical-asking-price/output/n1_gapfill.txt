@@ -1,0 +1,183 @@
+## Table1 (d, incl po=0)
+          b       n       w      po    ho      wo    disp  filers
+0      a <2  423344  0.8498    1.58  1.00    1.51  212470     308
+1     b 2-3  665682  0.8884    2.51  1.00    2.46  314004     271
+2     c 3-5  884372  0.8775    3.85  1.00    3.76  442041     289
+3    d 5-10  848454  0.8544    6.80  1.00    6.42  404678     304
+4   e 10-25  512335  0.8090   13.89  1.11   12.46  314937     302
+5  f 25-100  235633  0.8127   40.84  1.00   35.65  176499     261
+6    g 100+   78739  0.8245  161.09  1.00  144.03   70501     187
+## overall
+         n         w  median(po)  median(ho)  median(wo)     disp  filers      atq       leq
+0  3648559  0.855976        4.56         1.0        3.85  1663137     456  0.43963  0.535445
+## po=0 rows
+   count_star()
+0           903
+## exactly QPA win
+     atq  count_star()   planwin
+0  False       2044542  0.162993
+1   True       1604017  0.119844
+## single only
+          b       n       w
+0      a <2  121520  0.8725
+1     b 2-3  176406  0.8924
+2     c 3-5  254564  0.8806
+3    d 5-10  221742  0.8394
+4   e 10-25  203527  0.8039
+5  f 25-100  129247  0.8327
+6    g 100+   57480  0.8405
+## excl Halo & IPRO (idre null in H1)
+          b       n       w
+0      a <2  357461  0.8441
+1     b 2-3  572027  0.8887
+2     c 3-5  745335  0.8768
+3    d 5-10  630249  0.8443
+4   e 10-25  350745  0.7896
+5  f 25-100  169293  0.7956
+6    g 100+   47829  0.8076
+## excl Halo & IPRO H2
+          b       n       w
+0      a <2  178646  0.8304
+1     b 2-3  276410  0.8674
+2     c 3-5  353267  0.8513
+3    d 5-10  304110  0.8152
+4   e 10-25  188611  0.7654
+5  f 25-100  104157  0.7898
+6    g 100+   32188  0.7994
+## by arbitrator x band
+                                              a  a <2_w  a <2_n  b 2-3_w  b 2-3_n  c 3-5_w  c 3-5_n  d 5-10_w  d 5-10_n  e 10-25_w  e 10-25_n  f 25-100_w  f 25-100_n  g 100+_w  g 100+_n
+0                C2C Innovative Solutions, Inc.   0.870   41412    0.874    42820    0.879    60699     0.869     50970      0.844      30704       0.832       13981     0.894      2737
+1                           Capitol Bridge, LLC   0.661    1381    0.542     2178    0.484     3311     0.557      3612      0.679       2650       0.739        2821     0.771      1168
+2                       EdiPhy Advisors, L.L.C.   0.931   13247    0.954    19309    0.933    24981     0.885     25987      0.720      17148       0.883       11101     0.926      4535
+3   Federal Hearings and Appeals Services, Inc.   0.804   51387    0.839    74325    0.809   101893     0.770    113164      0.739     101320       0.716       33332     0.699      5160
+4               Island Peer Review Organization   0.989   18113    0.994    37870    0.993    46752     0.995     70139      0.994      39574       0.984       12863     0.974      3891
+5       Keystone Peer Review Organization, Inc.   0.856    3929    0.875     6716    0.846     9079     0.851     10689      0.783       5856       0.750        3311     0.742      1284
+6                        Livanta (DBA:Commence)   0.646    2205    0.650     2592    0.661     3625     0.658      2650      0.525       1791       0.406        1394     0.309       586
+7                            MCMC Services, LLC   0.939   15399    0.953    22578    0.935    34381     0.910     31466      0.866      13804       0.884        7588     0.889      2791
+8                Maximus Federal Services, Inc.   0.842    8741    0.876    12524    0.892    17421     0.926     23709      0.929      20390       0.935       19351     0.813      9124
+9                   Medical Evaluators of Texas   0.686   11901    0.537    12069    0.483    12436     0.562     13856      0.503       5967       0.388        3384     0.378      1296
+10               National Medical Reviews, Inc.   0.835   11761    0.872    16359    0.785    15755     0.664     14583      0.545       6419       0.525        3708     0.558      1219
+11         Network Medical Review Company, Ltd.   0.638   12420    0.636    16116    0.646    20551     0.690     21641      0.683      12717       0.697        5113     0.726      1680
+12                       ProPeer Resources, LLC   0.514    4412    0.587     7518    0.569     9021     0.527     10171      0.467       5478       0.521        3445     0.599      1432
+13                     Provider Resources, Inc.   0.915   20204    0.966    57266    0.959    64950     0.963     53462      0.933      20117       0.955       15516     0.972      7459
+14                               iMPROve Health   0.896   13524    0.913    20233    0.911    30380     0.797     14877      0.723       6616       0.693        4476     0.696      1809
+## arb null
+   q  count_star()  count("Certified IDR Entity")
+0  1       1089806                              0
+1  2       1560072                              0
+2  3       1484161                        1484161
+3  4       1306913                        1306913
+## plan type all d
+                                                                                     t        n         s
+0  Either partially or fully self-insured private (employment-based) group health plan  3725168  0.684654
+1                                              Fully insured private group health plan   672864  0.123667
+2                                                              No Plan/Issuer Response   429257  0.078894
+3                                                   Individual health insurance issuer   362699  0.066661
+4                      Non-federal government plan (or state or local government plan)   155294  0.028542
+5                                     Federal Employees Health Benefits (FEHB) Carrier    94853  0.017433
+6                                                                          Church Plan      817  0.000150
+## plan type oon
+                                                                                     t        n         s
+0  Either partially or fully self-insured private (employment-based) group health plan  3954136  0.690300
+1                                              Fully insured private group health plan   690897  0.120615
+2                                                              No Plan/Issuer Response   431198  0.075277
+3                                                   Individual health insurance issuer   380484  0.066424
+4                      Non-federal government plan (or state or local government plan)   174016  0.030379
+5                                     Federal Employees Health Benefits (FEHB) Carrier    96539  0.016853
+6                                                                          Church Plan      869  0.000152
+## plan type contested
+                                                                                     t        n         s
+0  Either partially or fully self-insured private (employment-based) group health plan  2730730  0.748441
+1                                              Fully insured private group health plan   425395  0.116593
+2                                                   Individual health insurance issuer   165832  0.045451
+3                      Non-federal government plan (or state or local government plan)   129066  0.035375
+4                                                              No Plan/Issuer Response   120280  0.032966
+5                                     Federal Employees Health Benefits (FEHB) Carrier    76603  0.020995
+6                                                                          Church Plan      653  0.000179
+## default outcome
+    dflt  count_star()  avg(CAST(pwin AS INTEGER))  avg(CAST(dflt AS INTEGER))
+0  False       4184140                    0.852267                         0.0
+1   True       1256812                    0.904066                         1.0
+## filers disputes all
+                    pdom       n         s  contested
+0             halomd.com  407381  0.186792   316983.0
+1         teamhealth.com  292536  0.134133   270173.0
+2             saparm.com  117793  0.054010   104452.0
+3            fam-llc.com  112757  0.051701    78000.0
+4          agshealth.com   98276  0.045061    74420.0
+5         scp-health.com   93861  0.043037    71665.0
+6           qmacsmso.com   81397  0.037322    56148.0
+7  mdcapitaladvisors.com   67863  0.031116    60833.0
+## filers lines contested, median ask
+                     f       n    po      w    wo
+0           halomd.com  683217  6.89  0.858  5.85
+1       teamhealth.com  466365  2.72  0.929  2.62
+2           saparm.com  349398  6.22  0.949  5.52
+3          fam-llc.com  230542  8.84  0.708  5.77
+4  primehealthcare.com  123323  2.94  0.861  2.67
+5        agshealth.com  107447  3.67  0.909  3.52
+6        sonoranrm.com  104102  6.10  0.917  5.81
+7       scp-health.com  103068  3.68  0.915  3.55
+## ER 10k qpa file
+    dflt  hasplan      n         w         q          p        h
+0  False    False      3  1.000000  2982.110  15341.030      NaN
+1   True     True      2  0.500000  3485.895  17050.000  3660.19
+2   True    False   6124  0.996408  2137.000  13675.195      NaN
+3  False     True  24993  0.675709  2137.000  14597.700  1515.50
+## ER 200M
+    dflt                                        sel   code                                region    q_amt        p_amt   h_amt        w_amt
+0  False  In Favor of Provider/Facility/AA Provider  99285  Houston-The Woodlands-Sugar Land, TX   442.57  251309588.0  442.57  251309588.0
+1  False  In Favor of Provider/Facility/AA Provider  99284      Austin-Round Rock-Georgetown, TX   111.06  203034904.0  111.06  203034904.0
+2  False  In Favor of Provider/Facility/AA Provider  99284      Austin-Round Rock-Georgetown, TX   225.69  213160160.0  225.69  213160160.0
+3   True  In Favor of Provider/Facility/AA Provider  99284                                   N/R   219.99  254755174.0     NaN  254755174.0
+4   True  In Favor of Provider/Facility/AA Provider  99283                                   N/R  1987.77  250107266.0     NaN  250107266.0
+5  False  In Favor of Provider/Facility/AA Provider  99283  Houston-The Woodlands-Sugar Land, TX   705.47  254968053.0  705.47  254968053.0
+6  False  In Favor of Provider/Facility/AA Provider  99283         San Antonio-New Braunfels, TX    73.26  235278203.0   73.26  235278203.0
+7  False  In Favor of Provider/Facility/AA Provider  99284                          Victoria, TX   288.72  259600953.0  288.72  259600953.0
+8  False  In Favor of Provider/Facility/AA Provider  99284  Houston-The Woodlands-Sugar Land, TX   341.94  263442351.0  341.94  263442351.0
+## H2 disputes contested by arb
+   count_star()
+0        935149
+## NPI null-ish
+            n       c
+0  1538107875  349189
+1         N/R  333172
+2  1033745708  103938
+3  1093782070   66591
+## states
+    s  (count_star() / sum(count_star()) OVER ())
+0  TX                                    0.443040
+1  AZ                                    0.076868
+2  FL                                    0.066935
+3  TN                                    0.040410
+## init
+                                 init  (count_star() / sum(count_star()) OVER ())
+0                Health care provider                                    0.799697
+1                Health care facility                                    0.200258
+2                   Group health plan                                    0.000027
+3  Individual health insurance issuer                                    0.000014
+## specialty/code
+       s  (count_star() / sum(count_star()) OVER ())
+0  99284                                    0.184897
+1  99285                                    0.107502
+2  99283                                    0.049447
+3  71045                                    0.020527
+4  74177                                    0.016875
+5  85025                                    0.015173
+## qpa missing contested
+     v      m       n         w
+0    +   True  534946  0.827027
+1  N/R  False     109  0.412844
+2  N/R   True      82  0.707317
+[1]+  Done                    ( time python3 -I scripts/b3.py ) > out/b3.txt 2>&1
+1960518
+y {'offer band only': np.float64(0.0062), 'arbitrator only': np.float64(0.0972), 'controls': np.float64(0.0899), 'controls+offer': np.float64(0.0903), 'controls+arbitrator': np.float64(0.1573), 'all': np.float64(0.1575)}
+y incremental offer over controls+arb 0.0002 incremental arb over controls+offer 0.0673
+law {'offer band only': np.float64(0.614), 'arbitrator only': np.float64(0.051), 'controls': np.float64(0.3686), 'controls+offer': np.float64(0.6399), 'controls+arbitrator': np.float64(0.3864), 'all': np.float64(0.6551)}
+law incremental offer over controls+arb 0.2687 incremental arb over controls+offer 0.0152
+
+real	6m40.759s
+user	25m47.807s
+sys	0m2.718s
+
+[exited with code 0]

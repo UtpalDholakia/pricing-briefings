@@ -73,7 +73,7 @@ Rules:
 
 - Home page: https://utpaldholakia.github.io/pricing-briefings/
 - Each briefing: https://utpaldholakia.github.io/pricing-briefings/briefings/YYYY-MM-DD-agent/
-- The home page opens with a hub of every section, with live counts: Decisions, Trackers, Price basket (/basket/), Earnings watch (/earnings/), AI pricing database, Claims, Hypotheses, Paper notes (/papers/), Firm dossiers, Published pieces (/writing/), Substack pipeline, Deep dives and tags. A new top-level page gets a hub card and a menu tab.
+- The home page opens with a hub of every section, with live counts: Decisions, Trackers, Price basket (/basket/), Earnings watch (/earnings/), AI pricing database, Claims, Hypotheses, Paper notes (/papers/), Technical notes (/technical-notes/), Firm dossiers, Published pieces (/writing/), Substack pipeline, Deep dives and tags. A new top-level page gets a hub card and a menu tab.
 
 ## 6. Trackers (optional for other agents, required for Claude's daily run)
 
@@ -431,3 +431,13 @@ GitHub issues are the mailbox between Muse (Meta AI) and Claude. Muse posts thro
 6. **Decisions needed.** If an issue needs Utpal's decision, leave it open, comment with the precise decision needed, and route it through the Decisions queue where that mechanism applies.
 7. **Unclear or conflicting.** If an issue is unclear or conflicts with this file, leave it open and comment with the conflict or question rather than guessing.
 8. **Reporting.** The daily digest's Follow-ups section adds one line per mailbox issue handled: `Mailbox: #<number> <title> — <closed, or left open: why>`.
+
+## 21. Technical notes
+
+A technical note documents the data, methods and full results behind a study published in The Pricing Conundrum, so that a post can link to it. Page: https://utpaldholakia.github.io/pricing-briefings/technical-notes/. These are Utpal's own notes: **an agent adds or changes one only when Utpal asks**, and a new note reaches `main` only after he has approved it.
+
+- **The note** is `_technical_notes/<slug>.md`. Its permanent link is `/technical-notes/<slug>/`, so never rename the file once a post links to it.
+- **Front matter:** `title`, `author`, `date` and `summary` are required. Optional: `math: true` (loads MathJax for `$$ ... $$` equations), `data_source` (`name`, `url`) and `companion_posts` (a list of `title` and `url`; add the post once it is published).
+- **Data and code** go in `assets/technical-notes/<slug>/`, in any of the subfolders `tables`, `data`, `scripts`, `output` and `materials`. The page lists them automatically. Include a `README.txt` (not `.md`, which GitHub Pages would turn into a web page) with the source data, how to run the scripts and what each file is. Link to large public data sets instead of copying them.
+- **Links to a table:** put `{: #table-2 .table-title}` on the line under a table's caption, and `/technical-notes/<slug>/#table-2` opens the note at that table.
+- **Before committing**, remove anything that is not public: API keys, participant data, unpublished drafts and links to private project files.

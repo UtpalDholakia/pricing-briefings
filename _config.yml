@@ -23,6 +23,9 @@ collections:
   papers:
     output: true
     permalink: /papers/:name/
+  technical_notes:
+    output: true
+    permalink: /technical-notes/:name/
 
 defaults:
   - scope:
@@ -35,6 +38,11 @@ defaults:
       type: papers
     values:
       layout: paper
+  - scope:
+      path: ""
+      type: technical_notes
+    values:
+      layout: technical-note
   - scope:
       path: ""
       type: briefings

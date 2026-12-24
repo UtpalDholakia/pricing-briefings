@@ -1,0 +1,55 @@
+## lines
+   po_rep  ho_rep       n         w  planwins
+0    True   False  918032  0.997675    2134.0
+1   False   False  215063  0.957505    9139.0
+2   False    True  123413  0.114923  109230.0
+3    True    True     304  0.776316      68.0
+## all
+         n         w
+0  1256812  0.904066
+## disputes
+        n        w   provall
+0  425569  0.90813  386368.0
+## raw codes in default lines
+   qpa_missing  prov_nr  plan_nr        n         w
+0        False    False    False  1025432  0.893413
+1         True    False    False   213808  0.957869
+2        False     True    False    15307  1.000000
+3        False    False     True     2265  0.000000
+## from QPA file
+   p_offer  h_offer        n         w
+0     True    False  1091607  0.997554
+1    False     True   126683  0.129646
+2    False    False    47032  0.818528
+3     True     True      300  0.763333
+## by payer: plan-side default = provider won by default
+                    hdom       n  any_default  provider_won_by_default
+0             bcbsfl.com   34039        0.742                    0.733
+1            centene.com   21484        0.468                    0.447
+2             bcbsil.com   32714        0.426                    0.415
+3             bcbstx.com  373648        0.386                    0.374
+4              cigna.com   78779        0.179                    0.153
+5          multiplan.com  221077        0.132                    0.102
+6              aetna.com  316766        0.116                    0.106
+7             anthem.com  167450        0.113                    0.087
+8                uhc.com  551055        0.103                    0.082
+9            clearhs.com  111241        0.077                    0.057
+10  clearhealthcloud.com   59596        0.070                    0.058
+11            azblue.com   44173        0.041                    0.022
+## disputes distinct
+   count(DISTINCT "Dispute Number")
+0                           2180938
+## outcomes text
+                                           s   dflt  count_star()
+0  In Favor of Provider/Facility/AA Provider  False       3566006
+1                    In Favor of Plan/Issuer   True        120571
+2  In Favor of Provider/Facility/AA Provider   True       1136241
+3                    In Favor of Plan/Issuer  False        618134
+## single-dispute default by $ band, who won
+   b       n      d
+0  a  129261  0.095
+1  b  337384  0.129
+2  c  307472  0.191
+3  d  354834  0.217
+4  e  128321  0.158
+5  f   24012  0.127
