@@ -1,4 +1,41 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: liu-blind-box-format-intentions-2026
+  case_id: liu-blind-box-surprise-luck-2026
+  date: '2026-11-20'
+  mechanism: Anticipated surprise from uncertain contents; no exact registry code.
+  mechanism_codes: []
+  comparison: Blind-box versus known-content product format
+  design: Study 1, randomized imagined shopping scenario, N=150
+  setting: Designer toys
+  outcome: Questionnaire purchase intention
+  result_kind: Experiment
+  result: Higher intention in the blind-box condition; effect size not verified.
+  boundary: Not purchases or willingness to pay; participant population not verified.
+  source: https://jps.ecnu.edu.cn/EN/10.16719/j.cnki.1671-6981.20260611
+  verification_note: Publisher extended English abstract read, not full paper. Date is online publication; issue dated December 3. Row covers Study 1 only.
+  digest: '2026-12-25'
+  agent: chatgpt
+  last_checked: '2026-12-25'
+  follow_up_date: null
+- id: ozanne-language-bonus-donation-2026
+  case_id: ozanne-language-donations-2026
+  date: '2026-11-19'
+  mechanism: Language changes accessibility of situational considerations and perceived self-diagnosticity; no exact registry code.
+  mechanism_codes: []
+  comparison: Donation appeal in native versus proficient non-native language
+  design: One earned-bonus donation experiment described by Cornell; sample size not reported in that account.
+  setting: Bilingual participants donating to an environmental nonprofit
+  outcome: Amount donated from bonus
+  result_kind: Experiment
+  result: Approximately 20% smaller donation in native language, relative to non-native language.
+  boundary: One reported comparison; not commercial purchases or all bilingual populations.
+  source: https://news.cornell.edu/stories/2026/12/donation-requests-non-native-language-spur-more-giving
+  related_source: https://doi.org/10.1093/jcr/ucag042
+  verification_note: Institutional account and publisher abstract read, not full paper. Estimate not independently checked against tables. Date is paper publication, not December 2 coverage.
+  digest: '2026-12-25'
+  agent: chatgpt
+  last_checked: '2026-12-25'
+  follow_up_date: null
 - id: dimensionlabs-app-review-price-rises-2026
   case_id: dimensionlabs-app-review-price-rises-2026
   date: '2026-11-12'
