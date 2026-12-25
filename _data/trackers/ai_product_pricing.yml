@@ -1,5 +1,22 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: vercel-token-pass-2026
+  mechanism_codes:
+  - reference-price
+  - transaction-utility
+  - usage-anxiety
+  date: '2026-12-18'
+  kind: AI product pricing
+  title: Vercel replaces its $30 Token Pass with $5 and $20 passes sold by the dollar value of usage inside
+  who: Vercel (AI Gateway; Hobby and Pro teams)
+  finding: 'The $5 pass covers up to $100 a month of open-weight model usage, with no more than 20% of the allowance in any five-hour window. Token Pass Plus is $20 for up to $200 with no window cap. They replace a $30 pass that covered $150; existing subscribers keep it at launch. The amount depends on the model: the holiday page lists up to $100 for GLM 5.3 and DeepSeek V4.1 Flash 1214 and $25 for others. No overage charges. A bundle with Pro is $10 for the first month, then $25'
+  source: https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens
+  related_source: https://vercel.com/get/token-pass
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Vercel changelog, docs and offer page read as indexed text.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: gemini-helium-launch-2026
   mechanism_codes:
   - unit-price-processing

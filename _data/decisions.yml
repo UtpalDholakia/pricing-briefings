@@ -5,6 +5,72 @@
 # When Utpal decides, Claude applies it in the data file the same day, sets decided (date) and decision (his words, short),
 # and leaves the row here as the record. Never delete a row. Newest first.
 
+# ---- Friday review 2026-12-25 (Claude): new queue items without a recommendation.
+- kind: hypothesis
+  ref: feature-withdrawal-louder-than-price-rise
+  recommendation: Defer
+  note: Three hunts found scattered complaints but no counts, and the grandfathering of existing users weakens the Zoom comparison. Defer, reopening when a study or vendor dataset compares complaints after a feature removal and a matched price rise.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: default-on-meter-invoice-surprise-2026
+  recommendation: Keep
+  note: Central to the credits work, and a vendor billing survey could answer it.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: platform-fee-cut-passthrough-2026
+  recommendation: Keep
+  note: Regulators keep pressing marketplaces on seller fees, so a before-and-after price test is likely to become possible.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: premium-tier-up-or-down-2026
+  recommendation: Dead end
+  note: The decoy and compromise literatures already address it; as worded it is too broad for one test.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: coffee-wholesale-retail-gap-2026
+  recommendation: Dead end
+  note: A standard cost pass-through question with an existing economics literature and little consumer psychology.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: fuel-levy-cut-capture-2026
+  recommendation: Dead end
+  note: The incidence half is routine tax economics; the noticing half overlaps with refund-repurposed-cut-noticed-2026, which you kept.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: list-cut-cash-unchanged-who-benefits-2026
+  recommendation: Keep
+  note: The Wegovy list-price cut gives a dated case, and whether patients see a price cut is testable in a survey.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: extended-temporary-surcharge-becomes-price-2026
+  recommendation: Keep
+  note: A clean reference-price question that an experiment could test, with several tracked surcharges as cases.
+  date: '2026-12-25'
+  agent: claude
+  decided: null
+  decision: null
+
 # ---- 3-hunt review 2026-12-23 (Claude)
 - kind: hypothesis
   ref: zero-seat-meter-raises-ai-spend

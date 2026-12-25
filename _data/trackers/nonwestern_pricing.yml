@@ -1,5 +1,86 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: curitiba-bus-fare-2027
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-17'
+  country: Brazil
+  language: Portuguese
+  firm_or_place: Curitiba (city buses)
+  change: Fare cut from R$6.00 to R$5.90 from Jan 1, 2027
+  context: The city extended operator contracts by 15 years to 2041 instead of holding a tender. It announced a two-year freeze, but Plural reports that the contract amendment guarantees only a R$0.10 discount on the rate paid to operators and sets no two-year term
+  source: https://www.plural.jor.br/curitiba/passagem-590-nao-esta-aditivo-onibus-curitiba-2041/
+  related_source: https://diariodotransporte.com.br/2026/12/17/curitiba-prorrogacontratos-de-onibus-ate-2041-reduz-tarifa-para-r-590-e-preve-r-3029-milhoes-em-investimentos/
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Fare confirmed by decree (Plural); the contract text was not read.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+- case_id: quito-bus-fare-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2027-01-01'
+  country: Ecuador
+  language: Spanish
+  firm_or_place: Quito (urban buses)
+  change: Fare rises from $0.35 to $0.40 on Jan 1, 2027 (+14.3%)
+  context: The national diesel compensation ended. Operating contracts expire the same day and the city plans a one-year extension. Critics note the rise does not depend on operators first delivering the promised improvements
+  source: https://www.primicias.ec/quito/contratos-buses-alza-pasajes-permisos-operacion-controles-139221/
+  related_source: https://www.expatecuador.com/en/articles/quito-bus-contracts-extension-2027
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in Primicias and La Hora.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+- case_id: venezuela-bus-fare-cap-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-16'
+  country: Venezuela
+  language: Spanish
+  firm_or_place: Fontur / transport ministry (urban fare cap)
+  change: Maximum urban fare raised from 240 to 260 bolivares on Dec 16 (+8.3%), 15 days after the previous cap
+  context: Presented as a holiday-season measure; operators had asked for about 320 bolivares
+  source: https://eldiario.com/2026/12/16/tarifa-pasaje-urbano-260-bolivares/
+  related_source: https://livecast.news/caribbean/news/the-ministry-of-transport-and
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. December figures confirmed; the June to November series was not checked.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+- case_id: pakistan-rlng-dec-2026
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-01'
+  country: Pakistan
+  language: English (Pakistani press)
+  firm_or_place: OGRA (regasified LNG, December 2026)
+  change: RLNG prices cut by up to 7.97% for December; Sui Southern distribution about $16.61 per mmBtu
+  context: Household gas tariffs are set separately. Meta AI reports that a fuel adjustment of Rs2.86 a unit offsets much of the saving in power bills
+  source: https://bloompakistan.com/ogra-cuts-rlng-prices-pakistan-december-2026/
+  related_source: https://www.pakistanmorningpost.com/ogra-cuts-rlng-prices-7-97-percent-december-sui-northern-southern/
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Cut confirmed; the Rs2.86 offset was not.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+- case_id: ghana-data-bundles-2026
+  mechanism_codes:
+  - quantity-insensitivity
+  - unit-price-processing
+  date: '2026-12-16'
+  country: Ghana
+  language: English
+  firm_or_place: Telecel, AT and MTN (GHS 10 data bundles)
+  change: The same GHS 10 buys 1,000 MB for 15 days at Telecel, 891 MB without expiry at AT and 826.72 MB plus a GHS 1 fee at MTN
+  context: A cross-section of offers at one price point, not a price change
+  source: https://ghanaguardian.com/telecel-leads-mtn-and-at-on-key-data-prices-weekly-check-finds/
+  related_source: https://www.modernghana.com/news/1550601/if-half-a-days-wage-buys-826-megabytes-who-set.amp
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Amounts match a second article dated December 2; operators' own pages were not read.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: kepco-fuel-adjustment-2027
   mechanism_codes:
   - reference-price
@@ -973,10 +1054,10 @@
   source: https://news.mynavi.jp/article/20261106-5268845/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-12-15'
-  follow_up_date: '2027-01-14'
-  follow_up_note: 'Teikoku Databank survey published Nov 30, 2026: 167 items raised in December 2026 against 217 a year earlier, the first year-on-year fall in six months, average rise 11%, mostly seasonings; 20,368 items raised in 2026 and 4,144 already announced for Jan-Apr 2027. One outlet gives about 154 for December; the totals were not checked against Teikoku''s own release'
-  follow_up_source: https://www.nippon.com/en/articles/-/58171
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+  follow_up_note: 'Teikoku Databank survey published Nov 30, 2026: 167 items raised in December 2026 against 217 a year earlier, the first year-on-year fall in six months, average rise 11%, mostly seasonings; 20,368 items raised in 2026 and 4,144 already announced for Jan-Apr 2027. One outlet gives about 154 for December; the totals were not checked against Teikoku''s own release Dec 25: by month, 1,620 items in January, 1,725 in February, 329 in March and 470 in April (average rise 10%); the consumption tax on food is due to be cut in April 2027, and Teikoku Databank expects the peak to come before it.'
+  follow_up_source: https://www.advertimes.com/20261201/article566057/
 - case_id: saizeriya-apology-2026
   date: '2026-11-09'
   country: Japan

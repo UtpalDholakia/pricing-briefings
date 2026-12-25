@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-25'
+  question_id: exit-fee-clawback-vs-remaining-2026
+  question: Do subscribers judge an early-exit fee as fairer, and cancel at different times, when it repays the discount already received (rising each month) than when it is a share of the remaining commitment (falling each month), at equal average cost?
+  context: Shutterstock's old fee repaid the annual-plan discount, so leaving in month nine cost $180 with only $87 of payments left; a later version is reported as 50% of the remaining commitment (shutterstock-subscription-fees-2026). Testable with a vignette or signup experiment varying the formula and whether the dollar amount by month is shown.
+  digest: '2026-12-25'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-24'
   question_id: refund-as-price-cut-or-cash-2026
   question: 'When a retailer returns a cost refund as temporary lower prices rather than as money to the customers who paid the earlier increase, do those customers judge it as fair, and do they read the end of the lower prices as a price increase?'

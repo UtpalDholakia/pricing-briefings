@@ -1,4 +1,25 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: dimensionlabs-app-review-price-rises-2026
+  case_id: dimensionlabs-app-review-price-rises-2026
+  date: '2026-11-12'
+  mechanism: Reaction to a price change concentrates when the new price is paid, then fades
+  mechanism_codes:
+  - price-change-communication
+  - reference-price
+  comparison: Google Play reviews mentioning a price rise before and after 24 public increases, with placebo dates; announcement versus effective date where both were separable
+  design: Observational before-after text analysis with keyword rules
+  setting: Consumer apps and services, 2022-2026
+  outcome: Share of reviews saying the price went up
+  result_kind: Descriptive
+  result: The share rose after 21 of 23 measurable increases, by a median of 1.5 points and at most 9. It peaked in the first two weeks at the new price and was mostly gone by week nine. In 6 of 8 cases with a gap of a month or more and a clear rise, talk rose more when the price applied than when it was announced. Longer notice showed no clear benefit
+  boundary: Reviews, not cancellations. Vendor study, not peer reviewed; increases were not randomly assigned and the 8 cases are few
+  source: https://www.dimensionlabs.io/blog/price-increase-study-customer-reaction
+  related_source: https://www.dimensionlabs.io/blog/price-increase-notice-customer-reaction
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The full tables were not seen. Dimension Labs sells customer-text analytics.
+  digest: '2026-12-25'
+  agent: claude
+  last_checked: '2026-12-25'
+  follow_up_date: null
 - id: friedman-shaddy-bundle-halo-bids
   case_id: friedman-shaddy-bundle-halo
   date: null

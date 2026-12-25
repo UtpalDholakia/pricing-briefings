@@ -1018,3 +1018,15 @@
   evidence_ids: [hollenbeck-entry-lottery-markups-2026]
   added: '2026-12-24'
   agent: claude
+- bib_id: dimensionlabs-price-increase-study-2026
+  citation: 'Dimension Labs (2026), "Price Increase Study: What 24 Increases Did to Customers", company blog, November'
+  title: 'Price Increase Study: What 24 Increases Did to Customers'
+  authors:
+  - Dimension Labs
+  year: 2026
+  doi: null
+  url: https://www.dimensionlabs.io/blog/price-increase-study-customer-reaction
+  evidence_ids:
+  - dimensionlabs-app-review-price-rises-2026
+  added: '2026-12-25'
+  agent: claude

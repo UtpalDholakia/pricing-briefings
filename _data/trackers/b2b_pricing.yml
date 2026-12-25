@@ -2,6 +2,32 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: monday-ai-credits-2025
+  mechanism_codes:
+  - bundling
+  - usage-anxiety
+  - price-change-communication
+  related_case_id: monday-discount-flip-2026
+  date: '2026-12-25'
+  firm: monday.com
+  product: monday.com work management, Basic, Standard and Pro (included AI credits)
+  change: AI credits moved from a flat pool per account to an amount per seat. Annual totals for 10 seats are back at $100, $140 and $220 a month, after swapping with the lower offer prices between Dec 17 and Dec 25
+  old_price: 'Pooled credits a month: Basic 1,000, Standard 2,000, Pro 3,000'
+  new_price: 'Per seat a month: Basic 600, Standard 1,000, Pro 1,500 plus a shared 2,000'
+  effective: null
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: At 10 seats the included credits go from 1,000 to 6,000 (Basic), 2,000 to 10,000 (Standard) and 3,000 to 17,000 (Pro); the change depends on seat count
+  source: https://pricingsaas.com/news/article/monday-com-tied-ai-credit-allotments-to-seat-count
+  related_source: https://management.org/monday-com-pricing
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. PricingSaaS, with a second site matching the per-seat amounts; monday.com's own blog still lists the pools.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-18'
 - case_id: make-price-flip-2026
   related_case_id: null
   mechanism_codes:
@@ -117,30 +143,32 @@
   follow_up_date: '2027-01-05'
 - case_id: monday-discount-flip-2026
   related_case_id: monday-ai-credits-2025
-  mechanism_codes: [reference-price, price-change-communication]
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
   date: '2026-12-17'
   firm: monday.com
   product: monday.com work management, Basic, Standard and Pro plans (annual billing)
-  change: 'Two changes six days apart. PricingSaaS reported on Dec 11 that annual totals rose and each plan''s permanent discount became a first-year-only discount that reverts to a higher rate from year two. Its Dec 17 capture shows the totals cut back (Basic $100 to $90, Standard $140 to $120, Pro $220 to $190) and the first-year discount ($30/$40/$50) replaced by an ongoing ''Special offer'' (-$10/-$20/-$30 a month)'
-  old_price: '$220 (Pro, annual billing, 10-seat monthly total, Dec 11 capture)'
-  new_price: '$190 (Pro, annual billing, 10-seat monthly total, Dec 17 capture)'
+  change: Two changes six days apart. PricingSaaS reported on Dec 11 that annual totals rose and each plan's permanent discount became a first-year-only discount that reverts to a higher rate from year two. Its Dec 17 capture shows the totals cut back (Basic $100 to $90, Standard $140 to $120, Pro $220 to $190) and the first-year discount ($30/$40/$50) replaced by an ongoing 'Special offer' (-$10/-$20/-$30 a month)
+  old_price: $220 (Pro, annual billing, 10-seat monthly total, Dec 11 capture)
+  new_price: $190 (Pro, annual billing, 10-seat monthly total, Dec 17 capture)
   price_before: 220
   price_after: 190
   currency: USD
-  price_basis: 'Pro plan, 10 seats, monthly total, billed annually, as shown on the pricing page'
+  price_basis: Pro plan, 10 seats, monthly total, billed annually, as shown on the pricing page
   effective: null
   announced: null
   mechanism: seat-based
   price_type: list
   net_disclosed: false
   magnitude_pct: -13.6
-  magnitude_note: 'Pro only; Basic -10.0% (100 to 90) and Standard -14.3% (140 to 120) on the same basis. Year-two rate under the Dec 11 structure not published'
+  magnitude_note: Pro only; Basic -10.0% (100 to 90) and Standard -14.3% (140 to 120) on the same basis. Year-two rate under the Dec 11 structure not published
   source: https://pricingsaas.com/companies/monday/diffs/2026D351
   related_source: https://pricingsaas.com/news/article/monday-com-raised-annual-prices-across-its-paid-plans
   digest: '2026-12-19'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the two PricingSaaS pages. monday.com''s own pricing page was not read and the company made no statement. Most third-party guides still list Pro at $19 a seat a month billed annually, which matches the $190 ten-seat total.'
-  last_checked: '2026-12-19'
+  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the two PricingSaaS pages. monday.com''s own pricing page was not read and the company made no statement. Most third-party guides still list Pro at $19 a seat a month billed annually, which matches the $190 ten-seat total. 2026-12-25: PricingSaaS reports the two sets of totals swapped back and forth between Dec 17 and Dec 25; the latest is the higher one (Pro $220). See the new monday-ai-credits-2025 row.'
+  last_checked: '2026-12-25'
   follow_up_date: '2027-01-18'
 - case_id: ifttt-starter-2026
   related_case_id: null
@@ -1258,9 +1286,9 @@
   date: '2026-11-01'
   firm: Microsoft
   product: Power Platform and Dynamics 365 licences (seeded AI Builder credits)
-  change: 'Seeded AI Builder credits removed for new and existing customers from Nov 1, 2026 (honoured to the end of the current contract term); AI Builder then runs on Copilot Credits or remaining AI Builder add-ons; AI Builder trials discontinued; capacity add-ons only as renewals or true-ups'
-  old_price: 'AI Builder capacity included (seeded) with qualifying licences'
-  new_price: 'Copilot Credits bought separately (metered)'
+  change: Seeded AI Builder credits removed for new and existing customers from Nov 1, 2026 (honoured to the end of the current contract term); AI Builder then runs on Copilot Credits or remaining AI Builder add-ons; AI Builder trials discontinued; capacity add-ons only as renewals or true-ups
+  old_price: AI Builder capacity included (seeded) with qualifying licences
+  new_price: Copilot Credits bought separately (metered)
   effective: '2026-11-01'
   announced: null
   mechanism: credits
@@ -1271,9 +1299,9 @@
   related_source: https://erpsoftwareblog.com/2026/11/reduce-microsoft-licensing-costs-2027/
   digest: '2026-11-24'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-11-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Removal date and contract-term carve-out confirmed in Microsoft Learn and message-center text (MC1526652). Not filed: Agent 365 ($15) and Microsoft 365 E7 ($99), which are list prices set at the May 1, 2026 launch, not Ignite changes; and the 5% cost-of-capital uplift on monthly-billed annual CSP terms, not confirmed today.'
-  last_checked: '2026-11-25'
-  follow_up_date: '2026-12-25'
+  verification_note: 'Filed from Meta AI''s 2026-11-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Removal date and contract-term carve-out confirmed in Microsoft Learn and message-center text (MC1526652). Not filed: Agent 365 ($15) and Microsoft 365 E7 ($99), which are list prices set at the May 1, 2026 launch, not Ignite changes; and the 5% cost-of-capital uplift on monthly-billed annual CSP terms, not confirmed today. 2026-12-25 check: Microsoft''s documentation still gives the Nov 1 removal; no extension or customer cost data found.'
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: clickup-ai-credits-2026
   related_case_id: null
   date: '2026-11-02'

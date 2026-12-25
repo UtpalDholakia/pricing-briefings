@@ -1,5 +1,31 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: shutterstock-subscription-fees-2026
+  mechanism_codes:
+  - drip-pricing
+  - subscription-inertia
+  story: Shutterstock pays the FTC ($35 million) and New York ($600,000) over trial terms and an early-exit fee it did not explain
+  status: Open
+  started: '2026-05-13'
+  next_milestone: Refund process for the $35 million FTC fund (no date published)
+  milestone_date: null
+  why_it_matters: The old fee clawed back the annual-plan discount, so it grew each month while the remaining commitment shrank; a rare public look at how an exit fee is calculated
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-05-13'
+    note: The FTC announces a $35 million settlement over subscription and cancellation practices. Shutterstock does not admit liability
+    source: https://www.consumerfinancialserviceslawmonitor.com/2026/05/ftc-targets-shutterstocks-negative-option-subscriptions-in-35-million-settlement/
+  - date: '2026-12-23'
+    note: 'New York''s Attorney General announces a $600,000 settlement; findings neither admitted nor denied. From February 2021 to May 2024 customers were told a cancellation fee could apply but not how it was calculated. Example: on a $29-a-month annual plan, against a $49 month-to-month price, cancelling in month nine cost $180. A summary of the settlement document says the fee has since May 2024 been 50% of the remaining commitment'
+    source: https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers
+  source: https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers
+  related_source: https://www.recordinglaw.com/news/ny-ag-shutterstock-free-trial-assurance/
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The settlement document was not read; the 50% formula rests on one secondary summary.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: klarna-ftc-buyer-protection-2026
   mechanism_codes:
   - bundling
@@ -159,14 +185,17 @@
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filing date reported as Nov 25 (Fortune, Top Class Actions) or Dec 11 (WiseVoter); the Canadian settlement is mentioned in one summary and was not checked against the Bureau''s release.'
 - case_id: siriusxm-annual-price-rises-2027
-  mechanism_codes: [reference-price, price-change-communication, subscription-inertia]
-  story: 'SiriusXM raises subscription rates for a third year running (Mar 2025, Feb 2026, Jan 12, 2027), announcing the 2027 rise without stating new prices'
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  - subscription-inertia
+  story: SiriusXM raises subscription rates for a third year running (Mar 2025, Feb 2026, Jan 12, 2027), announcing the 2027 rise without stating new prices
   status: Open
   started: '2025-03-04'
-  next_milestone: 'Rise takes effect Jan 12, 2027; Q4 2026 and Q1 2027 results (churn, self-pay subscribers, ARPU)'
+  next_milestone: Rise takes effect Jan 12, 2027; Q4 2026 and Q1 2027 results (churn, self-pay subscribers, ARPU)
   milestone_date: '2027-01-12'
-  why_it_matters: 'A rare seller turning price rises into an annual routine; tests whether a predictable cadence dulls churn response, and whether a rise announced without amounts lets renewal bills set the new reference price'
-  last_checked: '2026-12-14'
+  why_it_matters: A rare seller turning price rises into an annual routine; tests whether a predictable cadence dulls churn response, and whether a rise announced without amounts lets renewal bills set the new reference price
+  last_checked: '2026-12-25'
   follow_up_date: '2027-01-13'
   closed_date: null
   outcome_summary: null
@@ -175,13 +204,16 @@
     note: 'Q1 2026 release: churn improved to 1.5% after the first back-to-back annual rise took effect in February across full-price plans; ARPU up 1% to $14.99; self-pay subscribers down about 111,000 in the quarter'
     source: https://investor.siriusxm.com/sec-filings/all-sec-filings/content/0000908937-26-000010/siriq12026earningsrelease.htm
   - date: '2026-12-09'
-    note: 'CFO Zac Coughlin (conference remarks, secondary write-up) says another increase will roll through the base from January and that higher chip costs will weigh on equipment revenue and profit through at least 2028; the rate-change FAQ says select plans rise from Jan 12, 2027 at the first full-price renewal on or after that date, with no mid-cycle charge, and lists no new prices'
+    note: CFO Zac Coughlin (conference remarks, secondary write-up) says another increase will roll through the base from January and that higher chip costs will weigh on equipment revenue and profit through at least 2028; the rate-change FAQ says select plans rise from Jan 12, 2027 at the first full-price renewal on or after that date, with no mid-cycle charge, and lists no new prices
     source: https://www.siriusxm.com/rates/2027/jan
+  - date: '2026-12-24'
+    note: All Access goes from $25.99 to $26.99, a figure that appears in SiriusXM's own offer terms. Its royalty-fee chart (fee of 19.98%) implies about $33.99 for Platinum, up from $31.99; that is a calculation, not an announced price. Three All Music plans get cheaper
+    source: https://tradeoffdesk.com/articles/siriusxm-price-increase-january-2027-new-prices/
   source: https://www.siriusxm.com/rates/2027/jan
   related_source: https://www.defenseworld.net/2026/12/09/sirius-xm-sees-chip-cost-headwinds-through-2028-plans-more-buybacks-in-2027.html
   digest: '2026-12-14'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the SiriusXM rates FAQ, the Q1 2026 earnings release and a Defense World write-up of the CFO''s remarks (no transcript read). The Q1 release date is approximate (late April 2026). New 2027 prices not found.'
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the SiriusXM rates FAQ, the Q1 2026 earnings release and a Defense World write-up of the CFO's remarks (no transcript read). The Q1 release date is approximate (late April 2026). New 2027 prices not found.
 - case_id: defector-price-rise-2026
   story: 'Defector, a worker-owned subscription sports and culture site, raises its subscription price for the first time since its 2020 launch'
   status: Open

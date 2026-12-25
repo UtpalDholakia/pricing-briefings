@@ -1,5 +1,24 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: kirrin-finch-shipping-threshold-2026
+  mechanism_codes:
+  - partitioned-pricing
+  - reference-price
+  date: '2026-12-23'
+  kind: Fee
+  product: Kirrin Finch menswear-inspired clothing (US online orders)
+  change: Held item prices steady through the 2026 holidays, after raising some by 10% in 2025, but raised the order value needed for free US shipping
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: The old and new thresholds were not seen
+  industry: Apparel
+  geography: United States
+  source: https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The passage on the threshold was cut off in the indexed text. The date is the AP report, not the change.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: mars-celebrations-de-2026
   mechanism_codes:
   - quantity-insensitivity

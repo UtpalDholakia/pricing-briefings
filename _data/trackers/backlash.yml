@@ -453,16 +453,16 @@
   framing: Streaming exclusive
   backlash: 'Leafs fans revolt: what was included became an add-on'
   reversed: 'No'
-  reversal_note: '2026-11-25 check: no reversal or statement found; the Monday package is still C$12.99 a month for non-Rogers TV subscribers (free for Rogers TV customers with Sportsnet), and Toronto has 13 streaming-only Monday games this season'
+  reversal_note: '2026-12-25 check: the C$12.99 Monday add-on is unchanged. From Dec 10 to Dec 29 Rogers sells annual Sportsnet+ plans at 20% off (standard C$269.99 to C$215.99, premium C$344.99 to C$275.99), one report says for the first year only. The Toronto Sun, as cited by blogTO, says better options for non-subscribers are being explored. Cogeco, Eastlink and SaskTel complained to the CRTC in November; no ruling found. A temporary sale is not counted as a reversal'
   days_to_reversal: null
   outcome_date: null
   magnitude_pct: 30
   source: https://www.iphoneincanada.ca/2026/10/21/leafs-fans-sportsnet-plus-monday-night-hockey-cost/
-  follow_up_source: https://thehockeynews.com/nhl/toronto-maple-leafs/latest-news/watching-13-maple-leafs-games-just-got-more-expensive-for-non-rogers-subscribers
+  follow_up_source: https://www.blogto.com/sports_play/2026/12/sportsnet-discounting-online-streaming-platform/
   digest: '2026-10-26'
   magnitude_note: ~30% earlier price increase; add-on C$12.99/month
-  last_checked: '2026-11-25'
-  follow_up_date: '2026-12-25'
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: sam-fender-tour-2026
   date: '2026-10-24'
   firm: Sam Fender

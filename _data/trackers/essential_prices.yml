@@ -1,5 +1,48 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: korea-tuition-cap-2027
+  mechanism_codes:
+  - reference-price
+  - dual-entitlement
+  date: '2026-12-24'
+  sector: Tuition
+  firm_or_place: South Korea (Ministry of Education, university tuition cap)
+  change: Legal cap on 2027 tuition rises set at 2.84%, down from 3.19% for 2026
+  magnitude_pct: null
+  magnitude_note: A cap, not a realised rise
+  who_pays: Domestic students; international students admitted outside the quota are not covered
+  explanation: 'Formula: 1.2 times average consumer inflation over the previous three years'
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Each university sets its own rise within the cap
+  source: https://www.koreaherald.com/article/10979611
+  related_source: https://www.ajupress.com/view/20261224110070780
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in several Korean outlets.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-02-15'
+- case_id: tamil-nadu-power-2026
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-07'
+  sector: Energy
+  firm_or_place: Tamil Nadu, India (TNERC)
+  change: Tariffs raised 3.48% for 2026-27, backdated to July 1, 2026, with the state paying the increase so that household bills do not rise
+  magnitude_pct: 3.5
+  magnitude_note: The ordered rise is 3.48%; protected consumers pay 0%
+  who_pays: The state budget, for five subsidised categories
+  explanation: Annual revision linked to consumer prices, capped at 6%
+  reaction: null
+  outcome: Mitigated
+  outcome_note: Bills unchanged through a state subsidy
+  source: https://www.dtnext.in/news/tamilnadu/tnerc-clears-348-power-tariff-hike-but-tamil-nadu-govt-to-absorb-rs-1054-crore-burden
+  related_source: https://www.thehindubusinessline.com/news/national/tnerc-hikes-power-tariff-by-348-for-2026-27-state-to-absorb-1054-crore-cost-to-spare-consumers/article71788593.ece
+  digest: '2026-12-24'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-24 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The subsidy is Rs 1,054 crore in most reports; Mercom gives Rs 791 crore.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: kff-employer-premiums-2026
   mechanism_codes:
   - partitioned-pricing

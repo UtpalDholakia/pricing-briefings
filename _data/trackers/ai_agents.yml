@@ -1,5 +1,19 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lambin-abada-rival-response-2026
+  mechanism_codes:
+  - algorithm-attribution
+  date: '2026-12-11'
+  kind: Agent research
+  title: Pricing algorithms that learn how rivals respond can reach monopoly-level prices without punishment or communication
+  who: Xavier Lambin and Ibrahim Abada
+  finding: 'Theory and simulations: when firms estimate rivals'' reactions from data they jointly create, a firm partly picks up its own responsiveness, estimated reactions drift toward one-for-one and prices toward the joint-profit level. LLM pricing agents given intuitive response-learning instructions also kept prices above competitive levels. Firms can privately prefer such algorithms'
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772099
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract only. Unreviewed preprint.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-03-25'
 - case_id: thelen-ai-advisor-price-presentation-2026
   mechanism_codes:
   - partitioned-pricing
@@ -293,8 +307,9 @@
   finding: 8 of 13 models recommended pricier options to wealthier personas; blocking attributes sometimes widened the gap
   source: https://arxiv.org/pdf/2609.24927
   digest: '2026-11-07'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-25'
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
+  verification_note: '2026-12-25 check: still a preprint; wide press coverage, but no peer-reviewed version, replication or vendor response found.'
 - case_id: pricebench-2026
   date: '2026-09-25'
   kind: Agent research

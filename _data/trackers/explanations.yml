@@ -1,5 +1,31 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lifestyle-solutions-sofas-2026
+  mechanism_codes:
+  - reference-price
+  - left-digit
+  date: 2026-04
+  firm: Lifestyle Solutions Ventures (sofas sold through US retailers)
+  change: Charged retailers 15% more in January 2026 and another 5% in April; retailers then raised shelf prices, with sofas that sold for $299 reaching $429
+  explanation: Component, shipping and tariff costs
+  category: Cost
+  reaction: The chief executive says retail sales of its lower-priced sofas immediately fell 30% to 40%
+  outcome: Ongoing
+  outcome_note: No later price or sales figure found
+  outcome_date: null
+  price_before: 299
+  price_after: 429
+  currency: USD
+  price_basis: retail price, one lower-priced sofa, as described by the supplier
+  magnitude_pct: 43.5
+  magnitude_note: Retail price; the supplier's own two increases compound to about 21%
+  source: https://abcnews.com/Business/wireStory/retailers-cut-costs-avoid-holiday-price-hikes-turn-139162424
+  related_source: https://finance.yahoo.com/economy/articles/retailers-cut-costs-avoid-holiday-013419703.html
+  digest: '2026-12-25'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. All figures are the chief executive's account to the AP, without a control or dates for the retail changes. The date given is the second supplier increase.
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: tariff-refunds-2026
   mechanism_codes:
   - dual-entitlement
@@ -910,14 +936,14 @@
   category: Cost
   reaction: Reddit 'offenders list'
   outcome: Ongoing
-  outcome_note: 'Justification has drifted: surcharges kept while menu prices also rose. 2026-11-25 check: Axios Chicago (Oct 28) reports operators still defending surcharges by a 36% rise in operating costs since 2019; no new Chicago or Los Angeles rule found'
+  outcome_note: 'Justification has drifted: surcharges kept while menu prices also rose. 2026-11-25 check: Axios Chicago (Oct 28) reports operators still defending surcharges by a 36% rise in operating costs since 2019; no new Chicago or Los Angeles rule found 2026-12-25 check: no new rule or change of practice found.'
   follow_up_source: https://www.axios.com/local/chicago/2026/10/28/chicago-restaurant-surcharges-annoy-consumers-
   outcome_date: null
   magnitude_pct: null
   source: https://kitgraham.substack.com/p/squeezed-increased-menu-prices-and
   digest: '2026-10-26'
-  last_checked: '2026-11-25'
-  follow_up_date: '2026-12-25'
+  last_checked: '2026-12-25'
+  follow_up_date: '2027-01-24'
 - case_id: united-middle-seat-2026
   date: '2026-10-22'
   firm: United Airlines

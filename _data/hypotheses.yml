@@ -576,14 +576,14 @@
 - hypothesis_id: feature-withdrawal-louder-than-price-rise
   hypothesis: Removing a free feature raises the effective price more visibly than a list-price rise of the same size, because buyers code the lost feature as a loss of something they own.
   predicts: Complaint and downgrade mentions spike more after a feature withdrawal than after a matched list-price rise at the same vendor.
-  test: 'Counts of community complaint threads and downgrade or cancellation mentions after Zoom''s October 23, 2026 Scheduler Basic withdrawal versus after its March 2026 Pro price rise (same vendor, same forum, same window length); a second vendor pair or a vignette experiment matching the money value of the feature to the price rise would strengthen it. Grandfathered users must be separated out.'
+  test: Counts of community complaint threads and downgrade or cancellation mentions after Zoom's October 23, 2026 Scheduler Basic withdrawal versus after its March 2026 Pro price rise (same vendor, same forum, same window length); a second vendor pair or a vignette experiment matching the money value of the feature to the price rise would strengthen it. Grandfathered users must be separated out.
   status: Testing
   confidence: Low
   lanes:
   - B2B and enterprise pricing
   - Small business and creator economy
-  last_hunted: '2026-12-11'
-  hunt_count: 2
+  last_hunted: '2026-12-25'
+  hunt_count: 3
   hunts:
   - date: '2026-11-27'
     agent: claude
@@ -592,7 +592,11 @@
   - date: '2026-12-11'
     agent: claude
     outcome: miss
-    note: 'Searched Zoom Community for Scheduler Basic withdrawal threads since Oct 23 and for the March 2026 Pro rise, and searched for studies or vendor data comparing complaint or churn volumes after feature removals versus list-price rises. Found the Oct 2 Zoom notice and a single Sept 16 user thread with no replies, no December threads, and only practitioner essays (prospect-theory arguments, no counts). No matched comparison exists in public sources. Next hunt after 2026-12-25.'
+    note: Searched Zoom Community for Scheduler Basic withdrawal threads since Oct 23 and for the March 2026 Pro rise, and searched for studies or vendor data comparing complaint or churn volumes after feature removals versus list-price rises. Found the Oct 2 Zoom notice and a single Sept 16 user thread with no replies, no December threads, and only practitioner essays (prospect-theory arguments, no counts). No matched comparison exists in public sources. Next hunt after 2026-12-25.
+  - date: '2026-12-25'
+    agent: claude
+    outcome: miss
+    note: Searched Zoom Community and complaint sites for Scheduler Basic threads and searched for studies comparing feature removal with price rises. Found one BBB complaint from a user told their access was grandfathered and then limited, and a practitioner roundup counting free-tier removals and price rises separately, without matched complaint counts. Next hunt after 2027-01-08.
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -603,7 +607,7 @@
   - date: '2026-11-27'
     old_status: null
     new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.'
+    reason: Filed from Meta AI's 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.
     source: null
 - hypothesis_id: zero-seat-meter-raises-ai-spend
   hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
