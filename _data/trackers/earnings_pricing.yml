@@ -8,6 +8,162 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "vmc-2025-q4"
+  ticker: "VMC"
+  company: "Vulcan Materials"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-17"
+  case_id: null
+  price_metric_label: "aggregates mix-adjusted price"
+  metric_family: "unit-revenue"
+  price_effect_pct: 5
+  volume_effect_pct: 2
+  organic_growth_pct: null
+  metric_note: "Freight-adjusted aggregates selling prices rose 5% on a mix-adjusted basis; the company reported 2% growth without mix adjustment. Price per ton and shipment growth are aggregates-segment measures."
+  price_signal: "raising"
+  price_actions:
+    - "Fixed-plant price increases announced in the second half of 2025 for January 2026; management did not state the size."
+  guidance: "For 2026 management forecast 4% to 6% growth in aggregates freight-adjusted average selling price, with growth likely toward the lower end in the first half and higher later."
+  explanation_category: "Capacity / market"
+  explanation: "Management said growing demand supported the pricing environment."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "none-seen"
+  elasticity_note: "Management said the fixed-plant increases for January had largely been accepted; this relates to the subsequent period."
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 5
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.sec.gov/Archives/edgar/data/1396009/000114036126005605/ef20065685_ex99-1.htm"
+    - type: "presentation"
+      url: "https://assets.contentstack.io/v3/assets/bltfd7cf707acd5b8e3/bltdc396b2ac609b2c0/6993a83260af9b0008db52ad/VMC_4Q_2025_Supplemental_Information.pdf"
+    - type: "transcript"
+      url: "https://www.roic.ai/quote/LSE-0LRK/transcripts/2025-year/4-quarter"
+  verification_note: null
+  digest: "2026-12-25"
+  agent: "chatgpt"
+  last_checked: "2026-12-25"
+- id: "hindunilvr-fy2026-q3"
+  ticker: "HINDUNILVR"
+  company: "Hindustan Unilever"
+  period: "FY2026 Q3"
+  period_end: "2025-12-31"
+  call_date: "2026-02-12"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: 4
+  organic_growth_pct: 5
+  metric_note: "Underlying sales and volume growth are for continuing operations excluding the demerged ice cream business. Management did not state a company-wide numerical pricing contribution."
+  price_signal: "mixed"
+  price_actions:
+    - "India tea price reductions taken in a deflationary commodity environment, with timing and size unspecified."
+    - "India home care pricing had begun to increase by the call date; size unspecified."
+    - "India launched an entry-level Surf Excel Easy Wash pack at a new price point, with size unspecified."
+  guidance: "Management expected low single-digit price increases over the year and gradual increases in home care while remaining competitive."
+  explanation_category: "Cost"
+  explanation: "Management linked tea price reductions to deflationary commodity costs and home care pricing to some rising input costs and competitive conditions."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "pack-price-architecture"
+  pricing_questions: 9
+  mechanism_codes: []
+  sources:
+    - type: "filing"
+      url: "https://www.hul.co.in/files/dq25-results.pdf"
+    - type: "presentation"
+      url: "https://www.hul.co.in/files/investor-presentation-12-02-2026.pdf"
+    - type: "transcript"
+      url: "https://www.hul.co.in/files/hul-dq25-earnings-call-transcript.pdf"
+  verification_note: "The tea reductions were reported as previously taken and management did not identify a precise effective date. Management did not confirm a numerical price or size for the Easy Wash pack."
+  digest: "2026-12-25"
+  agent: "chatgpt"
+  last_checked: "2026-12-25"
+- id: "cart-2025-q4"
+  ticker: "CART"
+  company: "Maplebear (Instacart)"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-12"
+  case_id: null
+  price_metric_label: "transaction revenue as a percent of GTV"
+  metric_family: "take-rate"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Transaction revenue was 7.1% of gross transaction value and flat year over year; this is a level, not a stated percentage change. Advertising and other revenue was 3.0% of GTV versus 3.1% in Q4 2024. Average order value declined 1% year over year, reflecting growth in restaurant orders."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: "Value / quality"
+  explanation: "Management said price parity retailers had stronger performance and retention and that affordability was a barrier to online grocery adoption."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "some"
+  elasticity_note: "Management said price-parity retailers had better retention and outperformed retailers with markups; it did not quantify the difference."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "membership"
+    - "fees"
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://company.instacart.com/pressreleases/instacart-announces-fourth-quarter-and-full-year-2025-financial-results"
+    - type: "prepared-remarks"
+      url: "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000006/cartfourthquarter2025sha.htm"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/02/12/instacart-cart-q4-2025-earnings-call-transcript/"
+  verification_note: "Retailer item-price changes are not classified as Instacart platform price changes. The company did not state a percentage change for its transaction revenue as a share of GTV."
+  digest: "2026-12-25"
+  agent: "chatgpt"
+  last_checked: "2026-12-25"
+- id: "abnb-2025-q4"
+  ticker: "ABNB"
+  company: "Airbnb"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-12"
+  case_id: null
+  price_metric_label: "ADR"
+  metric_family: "unit-revenue"
+  price_effect_pct: 6
+  volume_effect_pct: 10
+  organic_growth_pct: null
+  metric_note: "Average daily rate increased 6% year over year to $168; excluding currency it rose 3%, largely due to price appreciation. Nights and seats booked grew 10%; hosts set listing prices."
+  price_signal: "not-discussed"
+  price_actions:
+    - "Beginning October 2025 Airbnb migrated API-connected hosts from split host and guest fees to a single service fee; management described the previous host fee as 3% with a variable guest fee."
+  guidance: "Airbnb plans to migrate more hosts to the single-service-fee structure in 2026 and expected a moderate first-quarter ADR increase due to price appreciation and currency."
+  explanation_category: "Value / quality"
+  explanation: "Management said the single service fee simplifies pricing and helps hosts price their listings competitively."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "some"
+  elasticity_note: "Management said many migrated hosts did not raise their rates and the effective ADR paid by guests fell modestly, contributing to fourth-quarter growth; no percentage was given."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "fees"
+    - "dynamic-pricing"
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: "filing"
+      url: "https://www.sec.gov/Archives/edgar/data/1559720/000119312526048670/d58192dex991.htm"
+    - type: "transcript"
+      url: "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q4/Airbnb-Q4-25-Earnings-Call-Transcript.pdf"
+  verification_note: null
+  digest: "2026-12-25"
+  agent: "chatgpt"
+  last_checked: "2026-12-25"
 - id: "ulvr-2025-q4"
   ticker: "ULVR"
   company: "Unilever"
