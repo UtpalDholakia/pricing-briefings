@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: sokolova-visible-memory-left-digit-study1
+  case_id: sokolova-left-digit-evaluation-2020
+  date: '2020-06-17'
+  mechanism: Visible versus remembered reference prices
+  mechanism_codes: [left-digit, reference-price]
+  comparison: '$4.01/$3.00 versus $4.00/$2.99, displayed together or sequentially'
+  design: 'Randomized 2x2, MTurk, N=145'
+  setting: Peanut butter
+  outcome: Price evaluation, 1 low to 7 high
+  result_kind: Experiment
+  result: 'Together 3.43 versus 2.58 (p=.005); sequential 2.83 versus 2.92 (p=.782); interaction p=.029.'
+  boundary: Judgments, not purchases; sequential display included masking.
+  source: https://journals.sagepub.com/doi/full/10.1177/0022243720932532
+  verification_note: Study 1 methods/results read, not entire paper. Null is not equivalence.
+  digest: '2026-12-26'
+  agent: chatgpt
+  last_checked: '2026-12-26'
+  follow_up_date: null
+- id: rivalsweeper-boxing-day-matched-markdowns-2026
+  case_id: rivalsweeper-boxing-day-2026
+  date: '2026-12-26'
+  mechanism: Posted reference prices
+  mechanism_codes: [reference-price]
+  comparison: December 18 versus 25, 2026
+  design: Vendor panel, 54 stores
+  setting: Online retail
+  outcome: Presence and depth of advertised markdowns
+  result_kind: Descriptive
+  result: 'Stores marked down 36 to 32; median depth among 32 marked down both dates 26.5% to 28.5%.'
+  boundary: Unnamed, nonrandom stores; reference prices unvalidated; no transactions.
+  source: https://www.rivalsweeper.com/blog/boxing-day-2026-sales-started-before-christmas
+  verification_note: Primary indexed table/methods read; direct fetch failed. Not the separate verified-price-cut series.
+  digest: '2026-12-26'
+  agent: chatgpt
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - id: vassilikopoulou-ai-human-drip-betrayal-2026
   case_id: vassilikopoulou-ai-human-drip-2026
   date: '2026-09-27'
