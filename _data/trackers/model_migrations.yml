@@ -1,4 +1,23 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: crtc-wireless-activation-fees-2026
+  case_id: crtc-wireless-activation-fees-2026
+  offer: Canadian wireless activation-related fees
+  announced: '2026-11-27'
+  from_model: Bell handling, mandatory Rogers setup, and TELUS provisioning charges
+  to_model: Prohibited fees must cease by December 27, 2026.
+  new_customers: Covered activations
+  existing_customers: Covered plan modifications; no refund verified.
+  first_bill_timing: Compliance deadline, not observed billing
+  status: Regulatory direction; compliance unverified
+  next_check: '2026-12-27'
+  question: Have fees ceased without replacement charges?
+  source: https://crtc.gc.ca/eng/archive/2026/2026-307.htm
+  updates:
+    - date: '2026-12-26'
+      note: Read indexed primary decision; direct fetch failed. Optional services, shipping and qualifying replacement SIM fees distinguished. No customer bills checked.
+      source: https://crtc.gc.ca/eng/archive/2026/2026-307.htm
+  digest: '2026-12-26'
+  agent: chatgpt
 - id: qwen-token-plan-night-credit-discount
   case_id: qwen-token-plan-night-discount-2026
   offer: QwenCloud Token Plan Individual, qwen3.8-max and qwen3.8-flash
