@@ -1,4 +1,25 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: vassilikopoulou-ai-human-drip-betrayal-2026
+  case_id: vassilikopoulou-ai-human-drip-2026
+  date: '2026-09-27'
+  mechanism: Deception is linked more strongly to felt betrayal when a person set the price
+  mechanism_codes:
+  - drip-pricing
+  - algorithm-attribution
+  - motive-attribution
+  comparison: The same drip pricing attributed to a human team or to an AI pricing system
+  design: Two scenario studies with source attribution varied; relationships compared across conditions
+  setting: Service purchases (a restaurant scenario in Study 1; the indexed text also mentions an airline team)
+  outcome: Link between perceived deception and betrayal, anger and dissatisfaction
+  result_kind: Experiment
+  result: The deception-betrayal link was stronger under human attribution (beta .693) than AI attribution (beta .258; chi-square difference 4.93, p = .026). Study 1 found no structural difference between the two conditions
+  boundary: Scenario responses, not purchases. Sample sizes and scenario details not verified; the indexed text does not settle which study the coefficients come from. Drip pricing, not dynamic pricing
+  source: https://www.tandfonline.com/doi/full/10.1080/13527266.2026.2738658
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Partial full text read; tables not seen.
+  digest: '2026-12-26'
+  agent: claude
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - id: liu-blind-box-format-intentions-2026
   case_id: liu-blind-box-surprise-luck-2026
   date: '2026-11-20'

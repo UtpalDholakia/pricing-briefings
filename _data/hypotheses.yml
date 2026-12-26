@@ -13,13 +13,17 @@
   - B2B and enterprise pricing
   - Small business and creator economy
   - Primary documents instead of news
-  last_hunted: '2026-12-12'
-  hunt_count: 1
+  last_hunted: '2026-12-26'
+  hunt_count: 2
   hunts:
   - date: '2026-12-12'
     agent: claude
     outcome: miss
     note: 'Searched PricingSaaS diff pages and AI briefs for a launch cohort with credits per dollar tracked over time; found single cuts (Retool, Perplexity, n8n) and PricingSaaS''s 13-week aggregate (151 allowances expanded vs 69 shrunk across 263 companies), which counts changes of every age, not changes within 18 months of a credit launch. No cohort test; the aggregate is context, not evidence against. Next hunt after 2026-12-26'
+  - date: '2026-12-26'
+    agent: claude
+    outcome: miss
+    note: 'Searched for a launch cohort with included credits per dollar tracked over time. Found more single changes (GitHub Copilot''s promotional credits ended September 1; Perplexity, Mistral Pro, Framer and Hive reduced theirs; monday.com raised its), but no cohort and no counts by age of allowance'
   evidence_for: []
   evidence_against: []
   related_claim: null
@@ -69,13 +73,17 @@
   lanes:
   - B2B and enterprise pricing
   - Primary documents instead of news
-  last_hunted: '2026-12-12'
-  hunt_count: 1
+  last_hunted: '2026-12-26'
+  hunt_count: 2
   hunts:
   - date: '2026-12-12'
     agent: claude
     outcome: miss
     note: 'Searched buyer-side surveys on AI add-on rejection. Lead: Sayari and Teneo (250 practitioners, 100 finance leaders, July 2026), 62% changed an AI deployment decision after unpredictable usage costs (filed as sayari-teneo-ai-cost-predictability-2026), but what was read does not report price level as a separately asked reason, so it is not the stated test. Zylo and Pricingio figures are vendor surveys of overruns. Next hunt after 2026-12-26'
+  - date: '2026-12-26'
+    agent: claude
+    outcome: miss
+    note: 'Searched buyer surveys that ask about unpredictable cost and price level separately. Oliver Wyman (more than 150 North American software buyers, October 2026): about nine in ten worry about unpredictable cost while nearly two-thirds lean towards usage pricing; it does not report price level as a reason for rejecting AI. Pricing I/O''s 296-buyer survey asks how hard credits are to evaluate. Leads only'
   evidence_for: []
   evidence_against: []
   related_claim: null

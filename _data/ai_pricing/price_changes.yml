@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-22'
+  provider: Mistral
+  provider_slug: mistral
+  product_or_model: Mistral Vibe Max (individual subscription)
+  case_id: mistral-vibe-max-2026
+  change_type: new-tier
+  what_changed: 'New individual plan above Pro: five times Pro''s Vibe usage, with a weekly limit whose size is not published'
+  old_value: No individual plan above Pro ($14.99 a month)
+  new_value: Max at $74.99 a month, before tax
+  magnitude_pct: null
+  magnitude_note: New tier, so there is no earlier price
+  mechanism: flat-subscription
+  announced: true
+  announced_date: '2026-12-22'
+  source: https://mistral.ai/pricing/
+  related_source: https://limitdigest.com/guides/mistral-max-plan/
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Read from search-indexed text of Mistral's own pricing and docs pages on 2026-12-26 (direct fetch blocked). Some coverage dates the launch December 23. Check at the 2027-01-01 snapshot.
 - date: '2026-12-18'
   provider: Google
   provider_slug: google

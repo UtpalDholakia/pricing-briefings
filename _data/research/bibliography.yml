@@ -1030,3 +1030,17 @@
   - dimensionlabs-app-review-price-rises-2026
   added: '2026-12-25'
   agent: claude
+- bib_id: vassilikopoulou-argyropoulou-korfiatis-2026
+  citation: Vassilikopoulou, Argyropoulou & Korfiatis (2026), "AI vs. Human deception in drip pricing outcomes", *Journal of Marketing Communications*, published online September 27
+  title: AI vs. Human deception in drip pricing outcomes
+  authors:
+  - Vassilikopoulou
+  - Argyropoulou
+  - Korfiatis
+  year: 2026
+  doi: 10.1080/13527266.2026.2738658
+  url: https://www.tandfonline.com/doi/full/10.1080/13527266.2026.2738658
+  evidence_ids:
+  - vassilikopoulou-ai-human-drip-betrayal-2026
+  added: '2026-12-26'
+  agent: claude

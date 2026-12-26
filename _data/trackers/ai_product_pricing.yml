@@ -1,5 +1,22 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: mistral-vibe-max-2026
+  mechanism_codes:
+  - quantity-insensitivity
+  - usage-anxiety
+  - reference-price
+  date: '2026-12-22'
+  kind: AI product pricing
+  title: Mistral adds a $74.99 Max plan at five times the Pro price for five times the usage
+  who: Mistral AI (Vibe)
+  finding: Max is $74.99 a month before tax, against $14.99 for Pro, with five times Pro's Vibe usage across the CLI, IDE and web, so there is no volume discount (5 x $14.99 = $74.95). Pro and Max also have a weekly Vibe limit whose size is not published. A Mistral product manager put the included Vibe usage at about $1,500 a month, plus $75 in API credits
+  source: https://mistral.ai/pricing/
+  related_source: https://limitdigest.com/guides/mistral-max-plan/
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices, the 5x multiple and the weekly limit read from indexed text of mistral.ai; the $1,500 and $75 figures are as reported from a post on X. One outlet dates the launch December 23.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
 - case_id: vercel-token-pass-2026
   mechanism_codes:
   - reference-price
@@ -802,10 +819,10 @@
   digest: '2026-11-21'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Help Center update date given as Oct 31 or Nov 2 in coverage. Read the subscriptions page at the Dec 1 snapshot.'
-  last_checked: '2026-12-03'
-  follow_up_date: '2027-01-04'
-  follow_up_note: '2026-12-03 check: coverage says the shared ChatGPT-Codex allowance applies from December for Plus, Pro and Business, Instant chats exempt; OpenAI still has not published pool sizes or the chat-to-allowance conversion. No plan price change'
-  follow_up_source: https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
+  follow_up_note: '2026-12-26: live. OpenAI''s Dec 14 release notes say ChatGPT and Codex now share one allowance; ghacks (Dec 21) lists Plus, Pro and Business, with text chats on Instant exempt. Pool sizes still unpublished; reports differ on the order of the rollout'
+  follow_up_source: https://www.ghacks.net/2026/12/21/chatgpt-usage-limits-shared-codex-instant-unlimited/
 - case_id: claude-fable-5-2-pricing-2026
   mechanism_codes: [reference-price, context-effects]
   date: '2026-11-09'

@@ -2,6 +2,84 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: lookback-quote-only-plans-2026
+  related_case_id: null
+  mechanism_codes:
+  - reference-price
+  - motive-attribution
+  date: '2026-12-21'
+  firm: Lookback
+  product: Lookback user-research platform (team plans)
+  change: Between captures on Dec 14 and Dec 21 the Team, Insights Hub and Enterprise cards were replaced by one Contact us card and the free trial offer was removed. Two weeks earlier the $299 Freelance plan had been replaced by a $35 a month usage-based plan, now the only self-serve option
+  old_price: Team $148.50, Insights Hub $343.50 (as captured; billing basis not verified)
+  new_price: Contact us; usage plan $35 a month
+  effective: null
+  announced: null
+  mechanism: usage-based
+  price_type: quote
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: Team prices are no longer shown, so no change can be computed
+  source: https://pricingsaas.com/companies/lookback/diffs/2026W52
+  related_source: https://pricingsaas.com/companies/lookback/diffs/2026W50
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Lookback's own page, as indexed, shows the $35 plan and team pricing by contact, and says a trial may be available on request.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
+- case_id: salesforce-slack-agentforce-bundle-2026
+  related_case_id: salesforce-core-first-5000-2026
+  mechanism_codes:
+  - bundling
+  - reference-price
+  date: '2026-12-25'
+  firm: Salesforce
+  product: Slack Enterprise+, Sales Cloud Core and Agentforce for Sales bundle (small business)
+  change: Three products sold together at $175 per user a month, presented as 55% off a combined list price of $390, through Jan 31, 2027; includes unmetered employee agent usage. Meta AI reports that it is for new customers only
+  old_price: $390 per user a month (combined list, as stated by Salesforce)
+  new_price: $175 per user a month (promotional bundle)
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: A promotional price against a combined list price, not a price change over time
+  source: https://www.salesforce.com/small-business/slackforce-promo/
+  digest: '2026-12-25'
+  agent: meta
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filed from Meta AI's 2026-12-25 suggestion. Price, discount and deadline confirmed in indexed text of the Salesforce page. The offer was already running on Dec 2.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-02-02'
+- case_id: intuit-accountant-accelerate-2027
+  related_case_id: null
+  mechanism_codes:
+  - reference-price
+  - subscription-inertia
+  date: '2026-12-01'
+  firm: Intuit
+  product: Intuit Accountant Suite, Accelerate tier (US)
+  change: The free beta of Accelerate ends January 19, 2027; from January 20 it costs $149 a month. It stays free for ProPartner accountants at the Premier tier and above, and the Core tier stays free. The start of billing had been planned for July 2026
+  old_price: $0 (beta)
+  new_price: $149 a month
+  effective: '2027-01-20'
+  announced: null
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  price_before: 0
+  price_after: 149
+  currency: USD
+  price_basis: one firm, per month
+  magnitude_pct: null
+  magnitude_note: No percentage from a zero price
+  source: https://www.backofficebeat.com/items/quickbooks-accelerate-149-jan-20-2027
+  related_source: https://sagnikbhattacharya.com/blog/intuit-accountant-suite-pricing-accelerate
+  digest: '2026-12-25'
+  agent: meta
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filed from item 8 of Meta AI's 2026-12-25 post. Price, date and Premier exemption agree across several indexed guides; Intuit's own pricing page was not read.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
 - case_id: monday-ai-credits-2025
   mechanism_codes:
   - bundling

@@ -1,5 +1,81 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: canal-plus-vat-rise-2027
+  mechanism_codes:
+  - motive-attribution
+  - dual-entitlement
+  - price-change-communication
+  date: '2026-12-22'
+  firm: Canal+ (France)
+  change: Subscriptions rise by about 10% from February 1, 2027, for most subscribers at contract renewal; the first offer goes from EUR 19.99 to EUR 21.99 a month. One subscriber reported by AFP goes from EUR 27.99 to EUR 32.30 (+15.4%)
+  explanation: Says it must pass on the VAT rise on pay TV, from 10% to 20%, in the 2027 budget
+  category: Deflect to third party
+  reaction: French press worked out the VAT share and found that some rises exceed it; no count of complaints found
+  outcome: Ongoing
+  outcome_note: Full pass-through of the VAT change is at most 9.1% (1.20/1.10), or EUR 1.82 on the first offer and EUR 2.54 on the AFP example, against rises of EUR 2.00 and EUR 4.31. The Constitutional Council had not yet ruled on the budget
+  outcome_date: null
+  price_before: 19.99
+  price_after: 21.99
+  currency: EUR
+  price_basis: first offer, per month, VAT included
+  magnitude_pct: 10.0
+  source: https://www.jechange.fr/telecom/internet/news/canal-plus-hausse-10-pourcent-1er-fevrier-2027-tva-abonnements-resiliation
+  related_source: https://www.clubic.com/actualite-645616-jusqu-a-52-euros-de-plus-par-an-canal-repercute-la-hausse-de-la-tva-a-20-et-parfois-un-peu-plus-que-prevu.html
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The subscriber letter was read only as quoted in the press.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
+- case_id: rationally-greedy-newsletter-2027
+  mechanism_codes:
+  - reference-price
+  - scarcity-urgency
+  date: 2026-12
+  firm: Rationally Greedy (Calvin Blissett, Substack investment newsletter)
+  change: 'New subscribers pay more from January 1, 2027: $25 to $75 a month, $250 to $500 a year, founding tier $500 to $1,000. Current subscribers, and anyone who joins before then, keep the old rate while subscribed'
+  explanation: Compares the new price with a Bloomberg terminal (about $31,980 a year), restates it as $1.37 a day, and says a $50,000 portfolio would need to earn about 1% more a year to cover it
+  category: Reference-point reframing
+  reaction: null
+  outcome: Ongoing
+  outcome_note: A second new-subscribers-only rise after burry-substack-2026; watch whether existing readers object
+  outcome_date: null
+  price_before: 25
+  price_after: 75
+  currency: USD
+  price_basis: one subscription, monthly billing, new subscribers
+  magnitude_pct: 200.0
+  magnitude_note: Yearly and founding tiers rise 100%, so the saving from paying yearly goes from 17% to 44%
+  source: https://nobrainerresearch.substack.com/p/lock-in-your-price-before-january
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The date of the post was not shown.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
+- case_id: journeyman-newsletter-2027
+  mechanism_codes:
+  - reference-price
+  - social-norms
+  date: '2026-10-22'
+  firm: The Journeyman (Marlon Weems, Substack)
+  change: 'From January 1, 2027: $5 to $8 a month and $50 to $80 a year; annual subscribers who joined at $50 keep that rate. The $150 tier goes to $200'
+  explanation: First increase in six years; says it brings the newsletter into line with Substack's current default pricing for new publications
+  category: Reference-point reframing
+  reaction: null
+  outcome: Ongoing
+  outcome_note: The October and November posts describe the $150 to $200 tier differently
+  outcome_date: null
+  price_before: 50
+  price_after: 80
+  currency: USD
+  price_basis: one subscription, yearly billing, new subscribers
+  magnitude_pct: 60.0
+  source: https://thejourneyman.substack.com/p/beyond-the-newsletter-the-future
+  related_source: https://thejourneyman.substack.com/p/a-note-to-subscribers
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Substack's own pricing page says there is no standard price; $8 and $80 appear as a default only in third-party guides.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
 - case_id: lifestyle-solutions-sofas-2026
   mechanism_codes:
   - reference-price
@@ -576,8 +652,8 @@
   explanation: 'Framed as correcting a launch billing mistake that had wrongly discounted usage, not as a cut; OpenAI says allowances still exceed the predecessors'' and adds one banked reset as a make-good, with no retroactive charge'
   category: Apology
   reaction: 'Coverage framed it as limits cut by up to 40%; user reaction not yet measured'
-  outcome: Ongoing
-  outcome_note: 'Category is the closest fit: the message pairs an error-correction frame with a concession (banked reset). Watch whether OpenAI restores any of the allowance, and how the December shared token allowance is sized'
+  outcome: Held
+  outcome_note: 'Category is the closest fit: the message pairs an error-correction frame with a concession (banked reset). 2026-12-26: no report found that the allowance was restored. ChatGPT and Codex moved to one shared allowance from Dec 14, with its size still unpublished; a one-off reset for paid accounts was reported for Dec 2'
   outcome_date: null
   magnitude_pct: null
   source: https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html
@@ -585,8 +661,9 @@
   digest: '2026-11-26'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Quotes from the X post read only as reported by secondary outlets.'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-26'
+  follow_up_source: https://www.ghacks.net/2026/12/21/chatgpt-usage-limits-shared-codex-instant-unlimited/
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - case_id: walmart-rollbacks-diesel-2026
   mechanism_codes: [reference-price, dual-entitlement, price-change-communication]
   date: '2026-11-19'
@@ -921,13 +998,13 @@
   category: Cost
   reaction: Fan backlash after leak
   outcome: Partially reversed
-  outcome_note: 'Repriced: £85 standing, front-standing tier scrapped (old prices incl. fees, new excl.). 2026-11-26 check: no further price change found; seats reported at £95/£75/£55 with £85 standing (secondary sources only); a 10-date North American tour announced'
+  outcome_note: 'Repriced: £85 standing, front-standing tier scrapped (old prices incl. fees, new excl.). 2026-12-26: no further change found; £85 standing and £95/£75/£55 seats before fees remain the reported prices. Treated as resolved'
   outcome_date: null
   magnitude_pct: null
   source: https://faroutmagazine.co.uk/sam-fender-reveals-new-ticket-prices-for-2027-tour-condemning-own-prices/
   digest: '2026-10-27'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-26'
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - case_id: restaurant-surcharges-chicago-la-2026
   date: '2026-10-26'
   firm: Chicago/LA restaurants

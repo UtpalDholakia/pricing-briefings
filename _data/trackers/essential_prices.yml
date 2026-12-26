@@ -1,5 +1,54 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-military-childcare-2027
+  mechanism_codes:
+  - reference-price
+  date: '2026-11-13'
+  sector: Tuition
+  firm_or_place: US military child care programs
+  change: 'Most families pay roughly 15% more from January 3, 2027. Example: a family earning $60,000 paid $100 a week per child in 2021 and $74 after a 2023 cut, and will pay $85. The top weekly family fee is $302'
+  price_before: 74
+  price_after: 85
+  currency: USD
+  price_basis: weekly fee, one child, family income of $60,000
+  magnitude_pct: 14.9
+  magnitude_note: For the $60,000 example; the general figure is roughly 15%
+  who_pays: Military families, on an income scale
+  explanation: Rising operating and labour costs (Air Force)
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 'Sector is the closest fit: childcare has no value of its own'
+  source: https://www.stripes.com/theaters/us/2026-11-13/cost-increase-military-child-care-23454712.html
+  related_source: https://milspouses.com/childcare/childcare-fee-increase
+  digest: '2026-12-25'
+  agent: meta
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filed from Meta AI's 2026-12-25 suggestion. The 24% rise for incomes above $190,000 was not confirmed and is not filed. The fee tables are dated January 1; Stars and Stripes gives January 3.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
+- case_id: west-hollywood-rent-registration-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2027-01-01'
+  sector: Housing
+  firm_or_place: West Hollywood, California (rent-stabilised units)
+  change: The annual rental registration fee goes from $144 to $250 per unit on January 1, 2027. Landlords may pass half on to tenants in 12 equal monthly parts. The permitted rent rise is 2.75% from September 2026 to August 2027
+  price_before: 144
+  price_after: 250
+  currency: USD
+  price_basis: annual registration fee, one unit
+  magnitude_pct: 73.6
+  magnitude_note: The fee, not the rent; the tenant's half goes from $6.00 to about $10.42 a month if passed on in full
+  who_pays: Landlords, with up to half passed to tenants
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  source: https://www.weho.org/city-government/rent-stabilization
+  related_source: https://allowedrent.com/news/
+  digest: '2026-12-25'
+  agent: meta
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Filed from Meta AI's 2026-12-25 suggestion. The fee and the 2.75% adjustment are both in indexed text of the city's own pages; one compliance calendar still lists $144 for July 2027.
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-01-25'
 - case_id: korea-tuition-cap-2027
   mechanism_codes:
   - reference-price
@@ -696,14 +745,17 @@
   who_pays: Japanese households
   explanation: Higher crude-oil procurement costs tied to Middle East turmoil, passed through the fuel-cost adjustment
   reaction: null
-  outcome: Ongoing
+  outcome: Mitigated
   source: https://www.nippon.com/en/articles/-/56597
   related_source: https://selectra.jp/energy/news/electricity-bill-record-high-november-2026
   digest: '2026-11-25'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-25 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Record bills and the TEPCO figure confirmed via Jiji Press on nippon.com and Selectra; Selectra notes the figure was estimated from preliminary trade statistics. Meta AI''s winter subsidy figure (about 7,000 yen per household) and its rice-price figures were not confirmed today and are not filed.'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-26'
+  outcome_note: 'A winter subsidy now lowers bills: 1 yen per kWh for December use and 4.5 yen for January and February. All ten major utilities announced lower standard bills for January use, by 713 to 910 yen; TEPCO falls 780 yen to 8,783 yen. No support for March had been decided'
+  outcome_date: '2026-12-25'
+  follow_up_source: https://www.nippon.com/en/articles/-/59580
+  last_checked: '2026-12-26'
+  follow_up_date: '2027-03-26'
 - case_id: dangote-petrol-nov-2026
   mechanism_codes: [reference-price, motive-attribution]
   date: '2026-11-20'

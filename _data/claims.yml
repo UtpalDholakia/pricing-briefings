@@ -13,7 +13,7 @@
   - motive-attribution
   - left-digit
   created: '2026-11-17'
-  last_updated: '2026-11-29'
+  last_updated: '2026-12-26'
   evidence_for:
   - kind: evidence
     ref: lee-kim-koo-precise-ai-prices-2026
@@ -39,6 +39,9 @@
   - kind: evidence
     ref: leo-huh-ai-price-dispersion-2026
     note: 'Boundary: AI-attributed prices are perceived as less dispersed (resale setting, J. Retailing 2026); a structural belief, not a fairness judgement, so it does not count toward the verdict but suggests a route by which AI attribution could shape fairness.'
+  - kind: evidence
+    ref: vassilikopoulou-ai-human-drip-betrayal-2026
+    note: 'Boundary: drip pricing, not dynamic pricing (J. Marketing Communications, 2026). Perceived deception was linked more strongly to betrayal when a person set the price than when an AI did; one of two studies found no structural difference. Measures betrayal, not fairness.'
   evidence_against: []
   related_questions:
   - ai-price-setter-fairness-2026

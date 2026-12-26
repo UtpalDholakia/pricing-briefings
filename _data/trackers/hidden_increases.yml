@@ -681,8 +681,10 @@
   digest: '2026-11-26'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 72-hour window is on Ryanair''s help pages; the three-hour seat timing rests on passenger reports, and a Romanian outlet says Ryanair has not confirmed it applies to all flights. Ryanair''s Nov 9 confirmation was to the Mirror, read only as reported.'
-  last_checked: '2026-11-26'
-  follow_up_date: '2026-12-26'
+  follow_up_note: '2026-12-26: Ryanair has confirmed the change. It says free seats are now allocated a little over three hours before departure instead of 24 hours, from its winter schedule, because passengers who wanted to buy a particular seat on the day found it already given away as a free random seat. The complaint volume is Ryanair''s own claim'
+  follow_up_source: https://www.rte.ie/news/business/2026/1123/1600279-ryanair-seating-changes/
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - case_id: norway-black-week-preraise-2026
   mechanism_codes: [reference-price, transaction-utility]
   date: '2026-11-23'

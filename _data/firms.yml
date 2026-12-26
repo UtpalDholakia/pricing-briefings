@@ -100,6 +100,7 @@
   - salesforce-core-first-5000-2026
   - salesforce-cyber-week-ai-2026
   - salesforce-renewal-stacking-2026
+  - salesforce-slack-agentforce-bundle-2026
   aliases:
   - Salesforce
   - Slack (Salesforce)
@@ -264,3 +265,17 @@
   - monday.com (work management; Basic, Standard, Pro, Enterprise)
   first_seen: '2026-05'
   notes: 'AI credits added to seat plans, then December 2026 swings between two sets of annual totals; AI credits moved from a pool to an amount per seat by Dec 25.'
+- firm_id: mistral
+  name: Mistral AI
+  sector: AI products
+  case_ids:
+  - mistral-vibe-max-2026
+  - mistral-pro-api-credits-2026
+  - mistral-student-offer-removal-2026
+  - mistral-project-folder-limit-2026
+  aliases:
+  - Mistral
+  - Mistral AI
+  - Mistral AI (Vibe)
+  first_seen: '2026-11-20'
+  notes: 'Pro plan terms trimmed in November and December 2026 (API credits, folders, student offer), then a $74.99 Max plan added December 22.'

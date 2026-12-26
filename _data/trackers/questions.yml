@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-26'
+  question_id: tax-attributed-rise-exceeds-tax-2026
+  question: When a seller blames a price rise on a tax but raises the price by more than the tax, do customers notice, and does showing the tax share in currency change how fair the rise seems?
+  context: Canal+ attributes its February 2027 rise to VAT on pay TV going from 10% to 20%. Full pass-through is at most 9.1%, but its first offer rises 10.0% and one reported subscriber pays 15.4% more (canal-plus-vat-rise-2027). Testable with an experiment holding the rise constant and varying the tax explanation and whether the tax share is shown.
+  digest: '2026-12-26'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-25'
   question_id: exit-fee-clawback-vs-remaining-2026
   question: Do subscribers judge an early-exit fee as fairer, and cancel at different times, when it repays the discount already received (rising each month) than when it is a share of the remaining commitment (falling each month), at equal average cost?

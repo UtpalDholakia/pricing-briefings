@@ -1,5 +1,18 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lee-li-buyer-optimal-search-2026
+  mechanism_codes: []
+  date: '2026-12-19'
+  kind: Research
+  title: A platform that knows what shoppers like can use the order and cost of search to push sellers' prices down
+  who: Joosung Lee and Wenhao Li (arXiv 2612.31792)
+  finding: 'Theory: a platform that knows each consumer''s match values commits to a personalised inspection order and a personalised cost of looking further, and sellers then set prices. Search can be designed to drive prices to zero; the consumer-optimal design mostly ranks by match value and sometimes swaps the top two. In a two-seller example consumer surplus is about 61% above the full-information benchmark. Consumers stop at the first product inspected'
+  source: https://arxiv.org/abs/2612.31792
+  digest: '2026-12-26'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Preprint, version 1; abstract and parts of the HTML text read. No data. Assumes a platform that works for consumers.
+  last_checked: '2026-12-26'
+  follow_up_date: null
 - case_id: lambin-abada-rival-response-2026
   mechanism_codes:
   - algorithm-attribution
