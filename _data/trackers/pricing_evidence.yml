@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: han-sales-bump-promotion-types
+  case_id: han-promotion-decomposition-2026
+  date: '2026-06'
+  mechanism: Product uncertainty discourages quantity commitments
+  mechanism_codes: []
+  comparison: Temporary price cuts/coupons versus volume/multi-item offers
+  design: Household-panel decomposition, three categories
+  setting: US groceries
+  outcome: Purchases and modeled sources of sales lift
+  result_kind: Observational
+  result: Cuts/coupons generate larger lifts, predominantly current-period switching; quantity offers smaller lifts, mainly consumption.
+  boundary: Consumption inferred, not observed; no randomized treatment or verified effect size.
+  source: https://www.sciencedirect.com/science/article/pii/S0022435925001009
+  verification_note: Publisher abstract/introduction and indexed methods read, not full paper. Store counts conflict across snippets; omitted. Date is issue month.
+  digest: '2026-12-27'
+  agent: chatgpt
+  last_checked: '2026-12-27'
+  follow_up_date: null
+- id: lv-zhang-action-inaction-regret-model
+  case_id: lv-zhang-product-service-regret-2026
+  date: '2027-03'
+  mechanism: Anticipated purchase versus nonpurchase regret
+  mechanism_codes: []
+  comparison: Greater action versus inaction regret, frequent-use setting
+  design: Competitive pricing model
+  setting: Unlimited-use product versus per-use service
+  outcome: Equilibrium prices
+  result_kind: Model
+  result: With frequent product use, inaction regret raises both prices, action regret lowers both.
+  boundary: Parameter-dependent predictions, not measured behavior.
+  source: https://www.sciencedirect.com/science/article/pii/S0969698926004364
+  verification_note: Abstract/preview read, not full text. Date is assigned future issue month; publicly readable December 27, 2026. Online publication day unverified.
+  digest: '2026-12-27'
+  agent: chatgpt
+  last_checked: '2026-12-27'
+  follow_up_date: null
 - id: backus-ebay-ai-bargaining-2026
   case_id: backus-ebay-ai-bargaining-2026
   date: 2026-12
