@@ -1769,7 +1769,7 @@
   - partitioned-pricing
   test: Retail product prices and free-shipping thresholds before and after an all-in rule, for the same sellers.
   created: '2026-11-18'
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-27'
   evidence_for:
   - kind: tracker
     ref: stream-auto-outlet-ftc-2026
@@ -1786,6 +1786,9 @@
   - kind: tracker
     ref: illinois-junk-fee-ban-2027
     note: 'Context: Illinois''s all-in rule (HB 228) takes effect Jan 1, 2027 with carve-outs for shipping and (reported) broadband and cable; a new jurisdiction in which to watch for fees moving into base prices or into exempt categories. Not evidence until behaviour is observed.'
+  - kind: tracker
+    ref: crtc-wireless-activation-fees-2026
+    note: 'Context: after Canada banned wireless activation fees, Rogers introduced a $40 device setup charge that the regulator later found prohibited, and then listed a device service charge described as optional. Shows relabelling after a ban on one fee, not after an all-in pricing rule.'
   evidence_against: []
   related_questions:
   - all-in-rules-response-2026

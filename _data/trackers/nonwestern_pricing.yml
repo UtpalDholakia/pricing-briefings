@@ -1,5 +1,84 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: cathay-fuel-surcharge-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-12-23'
+  country: Hong Kong
+  language: English
+  firm_or_place: Cathay Pacific (passenger fuel surcharge)
+  change: Long-haul surcharge falls about 18% for tickets booked from January 1, 2027, from about US$153 to US$125 per sector (HK$1,191 to HK$975 from Hong Kong)
+  context: The booking date decides, not the travel date, and it applies to award tickets too. Reviewed every two weeks. Partner award rates rise on January 5 (cathay-asia-miles-partner-awards-2027)
+  source: https://milelion.com/2026/12/23/cathay-pacific-cuts-fuel-surcharges-again-from-1-january-2027/
+  related_source: https://mainlymiles.com/2026/12/24/cathay-pacific-cuts-fuel-surcharges-by-another-18/
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+- case_id: singapore-after-death-fees-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2027-01-01'
+  country: Singapore
+  language: English
+  firm_or_place: National Environment Agency (cremation and burial services)
+  change: For citizens and permanent residents, cremation rises from S$100 to S$175 on January 1, 2027, the first rise in over 25 years; burial and niche fees also rise, while inland ash scattering falls to S$200
+  context: NEA puts its own cremation cost above S$320. Essential fees are waived for recipients of ComCare or ComLink+
+  source: https://www.asiaone.com/singapore/fee-revision-cremation-burial-niche-services-nea
+  related_source: https://littlebigreddot.com/nea-cremation-burial-niche-fees-january-2027/
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+- case_id: madagascar-visa-fees-2027
+  mechanism_codes: []
+  date: '2027-01-01'
+  country: Madagascar
+  language: French
+  firm_or_place: Madagascar's embassy in France (tourist visas)
+  change: A visa for up to 15 days rises from EUR 14 to EUR 58 on January 1, 2027; up to three months costs EUR 82
+  context: Follows Law 2026-004, which amended the 2026 budget. No change to the e-visa price had been announced
+  source: https://fr.allafrica.com/stories/202612170545.html
+  related_source: https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+- case_id: mexico-ieps-fuel-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-22'
+  country: Mexico
+  language: Spanish
+  firm_or_place: Finance ministry (IEPS excise on fuel)
+  change: 'Excise quotas rise 3.87% from January 1, 2027, the factor 1.0387: MXN 6.9593 a litre on regular petrol, 5.8768 on premium and 7.6483 on diesel'
+  context: Indexed to inflation by formula. The rises are 25.92, 21.89 and 28.49 centavos a litre; pump prices need not move by the same amount
+  source: https://expansion.mx/economia/2026/12/22/hacienda-subira-ieps-gasolinas-refrescos-2027
+  related_source: https://www.bloomberglinea.com/latinoamerica/mexico/ieps-2027-en-mexico-cuales-seran-las-cuotas-sobre-la-gasolina-refrescos-y-cigarros-desde-enero-segun-el-dof/
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+- case_id: argentina-fuel-tax-deferral-2026
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-23'
+  country: Argentina
+  language: Spanish
+  firm_or_place: National government (fuel and carbon taxes)
+  change: Decree 1525/2026 moves the pending increases in fuel and carbon taxes from January 1 to February 1, 2027
+  context: Another in a series of deferrals; it covers updates for 2024, 2025 and the first three quarters of 2026 and gives no figure for the eventual rise
+  source: https://revistapetroquimica.com/impuestos-a-los-combustibles-el-gobierno-postergo-la-suba-hasta-febrero-de-2027/
+  related_source: https://www.elliberal.com.ar/nota/101993/2026/12/el-gobierno-postergo-el-aumento-del-impuesto-a-los-combustibles--hasta-cuando
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-02-02'
 - case_id: curitiba-bus-fare-2027
   mechanism_codes:
   - reference-price
@@ -557,10 +636,10 @@
   digest: '2026-12-02'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-02 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Rates and dates confirmed across Nation Thailand, Pattaya Mail, MLex and Relevant Audience; no official ministry release read. Sources differ on Lazada''s maximum reduction (one says 42.9%), so it is not recorded.'
-  last_checked: '2026-12-19'
+  last_checked: '2026-12-27'
   follow_up_date: '2027-01-04'
-  follow_up_note: '2026-12-19 (from Meta AI''s Dec 18 notes): on Dec 14 Commerce Minister Suphajee Suthumpun asked TikTok Shop, Lazada and Shopee to restore Jan 1, 2026 commission rates and hold fees until May 1, 2027, and said the government has no legal power to force them; a 180-day notice rule for fee rises is under study. Whether the request covers all sellers or extends the SME rollback is unclear in the reports read. TikTok Shop said on Dec 12 that a rumoured 5% fee rise in 2027 was untrue. No platform acceptance reported'
-  follow_up_source: https://www.nationthailand.com/business/40074612
+  follow_up_note: '2026-12-27 (from Meta AI''s Dec 26 suggestion): still no platform acceptance of the Dec 14 request to hold January 2026 rates until May 1, 2027; the minister said the government lacks the legal authority to enforce it, and TikTok Shop says it has no plan for a 5% rise in 2027. Separately, a competition-commission freeze on fee increases runs to Feb 27, 2027. Sources differ on whether the request covers all sellers'
+  follow_up_source: 'https://www.nationthailand.com/business/economy/40074612'
 - case_id: ownly-delivery-fee-2026
   mechanism_codes: [partitioned-pricing, reference-price]
   date: '2026-11-30'

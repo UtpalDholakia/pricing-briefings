@@ -284,8 +284,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Streaming subscription creep; Netflix raises prices most often of the large streamers"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 8.99 per month
+      amount: 8.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. Netflix's help page shows Standard USD 19.99 and Premium USD 26.99; no December change found.
+      source: https://help.netflix.com/en/node/24926
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -303,8 +310,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Music subscription prices; a reference point for bundle and AI-feature pricing"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 12.99 per month after any trial
+      amount: 12.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. No change found since the rise that applied from February 2026 billing dates.
+      source: https://www.nerdwallet.com/article/finance/how-much-does-spotify-cost
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -322,8 +336,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Fourth US rise in four years; tests whether annual rises draw less backlash over time"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 21.49 per month
+      amount: 21.49
+      note: Provider page could not be opened (session network); figure from search-indexed text. No change since September 2026; annual plan USD 214.99. One indexed copy of the help page still shows USD 18.99 and is treated as outdated.
+      source: https://www.themovieblog.com/2026/09/disney-plus-raises-prices-again-with-ad-free-plan-now-over-250-annually/
     - date: "2026-11-27"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -341,8 +362,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Channel-dependent pricing (higher through Apple) and the 2026 rise for existing subscribers"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 15.99 per month
+      amount: 15.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. gHacks (updated Nov 19, 2026) reports no further US change.
+      source: https://www.ghacks.net/2026/06/07/youtube-premium-raises-us-prices-again-individual-plan-now-15-99-per-month/
     - date: "2026-11-27"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -360,8 +388,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "The largest US membership; held at the same price since February 2022 while add-ons rose"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 14.99 per month
+      amount: 14.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. No US rise announced. Analysts at JPMorgan now expect one in 2027. The monthly figure itself did not appear in a dated December source; carried on reports that the US price has not moved since February 2022.
+      source: https://www.moneytalksnews.com/is-an-amazon-prime-price-hike-coming-moves-to-make-before-your-renewal/
     - date: "2026-11-27"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -379,8 +414,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Large 2025 rise and tier restructuring; a gaming reference for subscription creep"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 22.99 per month
+      amount: 22.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. A guide that rechecked Microsoft's US store on Dec 2, 2026 lists USD 22.99.
+      source: https://quietlychanged.com/guides/xbox-game-pass-plans-and-prices-2026-every-price-change/
     - date: "2026-11-30"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -399,8 +441,15 @@
   currency: "USD"
   unit: "12 months, before tax"
   why: "Annual-plan pricing in gaming; Sony also appears in the backlash tracker"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 79.99 for 12 months (1 month USD 10.99; 3 months USD 27.99)
+      amount: 79.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. No change found; source undated.
+      source: https://platprices.com/ps-plus-prices/united-states/
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -417,8 +466,15 @@
   currency: "USD"
   unit: "one year, before tax"
   why: "Consumer software repriced around bundled AI; links to the AI pricing database"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 99.99 per year or USD 9.99 per month
+      amount: 99.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. Microsoft's store page also shows a first-term offer of USD 69.99 a year. See microsoft-365-personal-perks-2026.
+      source: https://www.windowslatest.com/2026/12/19/microsoft-365-personal-now-costs-what-the-whole-family-plan-did-in-2024-but-it-has-since-lost-the-defender-vpn-skype-minutes-and-publisher/
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -466,8 +522,15 @@
   currency: "USD"
   unit: "one year, before tax"
   why: "A membership fee raised rarely and openly; a contrast with frequent subscription rises"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 65 per year plus applicable sales tax
+      amount: 65
+      note: Provider page could not be opened (session network); figure from search-indexed text. Costco's own product page; undated.
+      source: https://www.costco.com/p/-/gold-star-membership---new-member/3164
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -484,8 +547,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Delivery memberships against rising per-order fees"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 9.99 per month; annual plan USD 96
+      amount: 9.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. DoorDash product page; undated.
+      source: https://about.doordash.com/en-us/products/dashpass
     - date: "2026-11-30"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -504,8 +574,15 @@
   currency: "USD"
   unit: "one month, before tax"
   why: "Delivery memberships against rising per-order fees"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 9.99 per month
+      amount: 9.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. Uber US page; undated. Annual plan reported at USD 96.
+      source: https://www.uber.com/us/en/u/uber-one/
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -524,8 +601,15 @@
   currency: "USD"
   unit: "one bag, one way"
   why: "Bag fees raised with a fuel-cost explanation in April 2026; pairs with the JetBlue profiles"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 45 prepaid; USD 50 within 24 hours
+      amount: 45
+      note: Provider page could not be opened (session network); figure from search-indexed text. No change found since April 3, 2026; all sources date from April.
+      source: https://thriftytraveler.com/news/airlines/united-raises-checked-bag-fees
     - date: "2026-11-27"
       basis: "Posted terms, as reported"
       change: "comparable"
@@ -550,8 +634,15 @@
   currency: "USD"
   unit: "one bag, one way"
   why: "Southwest ended free bags in 2025; follow what the new fee becomes"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 45 first checked bag, USD 55 second
+      amount: 45
+      note: Provider page could not be opened (session network); figure from search-indexed text. No change found since April 2026.
+      source: https://www.nerdwallet.com/article/travel/the-guide-to-southwest-baggage-and-other-fees
     - date: "2026-11-30"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -570,8 +661,15 @@
   currency: "USD"
   unit: "one item"
   why: "Bank junk fees under regulatory pressure; a fee that has been cut, not raised"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 10 per overdraft item, at most two per day
+      amount: 10
+      note: Provider page could not be opened (session network); figure from search-indexed text. Announced rise to USD 15 per item from February 19, 2027 (bofa-overdraft-fee-2027).
+      source: https://money.com/bank-of-america-increasing-overdraft-fee-15/
     - date: "2026-11-30"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -590,8 +688,15 @@
   currency: "USD"
   unit: "one month, one line"
   why: "Wireless prices quoted net of discounts and before fees (partitioned pricing)"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: Simplicity Plan USD 30 per month for one line, after AutoPay and the switch discount
+      amount: 30
+      note: Provider page could not be opened (session network); figure from search-indexed text. Standard price reported at USD 45. Whether the offer runs past December is not stated.
+      source: https://www.phonearena.com/news/verizon-simplicity-postpaid-plan_id182760
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -608,8 +713,15 @@
   currency: "USD"
   unit: "one month, one line"
   why: "Wireless prices quoted net of discounts and before fees (partitioned pricing)"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: T-Mix Saver USD 55 per month for one line without AutoPay; USD 45 with AutoPay
+      amount: 55
+      note: 'Provider page could not be opened (session network); figure from search-indexed text. Clarifies the baseline: several guides give USD 55 as the price without AutoPay. One line that brings its number is reported at about USD 30.'
+      source: https://www.budgetseniors.com/telecom/t-mobile-t-mix/
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -647,8 +759,15 @@
   currency: "USD"
   unit: "one ride"
   why: "A public price with a scheduled 2027 rise; who bears it depends on base fare vs caps"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 3 per ride; no more than USD 35 in 7 days on subway and local bus
+      amount: 3
+      note: Provider page could not be opened (session network); figure from search-indexed text. Cap now recorded. The 2027 budget approved in December assumes a rise of about 4% in spring 2027 (sources say March or April); hearings and a separate vote are still needed.
+      source: https://www.mta.info/press-release/mta-board-adopts-fare-and-toll-increases-take-effect-january-2026
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -694,8 +813,15 @@
   currency: "GBP"
   unit: "one stamp"
   why: "A UK counterpart to the USPS stamp; Royal Mail raises it with explicit cost explanations"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: GBP 1.80 per First Class stamp
+      amount: 1.8
+      note: Provider page could not be opened (session network); figure from search-indexed text. No stamp change announced for 2027 in the sources found.
+      source: https://www.moneysavingexpert.com/news/2026/03/royal-mail-stamp-price-rise-april/
     - date: "2026-11-30"
       basis: "Posted terms, as reported"
       change: "baseline"
@@ -714,8 +840,15 @@
   currency: "INR"
   unit: "one month"
   why: "A non-Western price level that was cut, not raised (December 2021); tests whether cuts are noticed"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: Rs 149 per month
+      amount: 149
+      note: Provider page could not be opened (session network); figure from search-indexed text. 2026 guides still list Rs 149; no change found.
+      source: https://www.bajajfinserv.in/netflix-subscription-plans
     - date: "2026-11-27"
       basis: "Posted terms, as reported"
       change: "comparable"
@@ -752,8 +885,15 @@
   currency: "USD"
   unit: "one user per month, billed annually"
   why: "B2B seat price; Slack's AI features are being moved onto metered credits"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 7.25 per user per month billed annually; USD 8.75 billed monthly
+      amount: 7.25
+      note: Provider page could not be opened (session network); figure from search-indexed text. Slack pricing page; undated.
+      source: https://slack.com/pricing/pro
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -770,8 +910,15 @@
   currency: "USD"
   unit: "one user per month, annual commitment"
   why: "B2B seat price now sold only bundled with Copilot plus usage billing; links to the 2027 Microsoft price changes"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 23.50 per user per month, paid yearly
+      amount: 23.5
+      note: Provider page could not be opened (session network); figure from search-indexed text. Microsoft pricing page; undated.
+      source: https://www.microsoft.com/en-us/copilot/pricing/business
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"
@@ -789,8 +936,15 @@
   currency: "USD"
   unit: "one user per month"
   why: "B2B seat price; Zoom unbundled Scheduler from this plan in October 2026"
-  next_check: "2026-12-27"
+  next_check: '2027-01-27'
   observations:
+    - date: '2026-12-27'
+      basis: Posted terms, as reported
+      change: comparable
+      posted: USD 16.99 per user per month billed monthly; USD 14.16 billed annually
+      amount: 16.99
+      note: Provider page could not be opened (session network); figure from search-indexed text. Zoom pricing page and December 2026 guides agree; older Zoom pages show USD 15.99.
+      source: https://zoom.us/pricing
     - date: "2026-11-27"
       basis: "Posted terms"
       change: "baseline"

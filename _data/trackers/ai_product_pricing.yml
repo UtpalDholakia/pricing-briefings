@@ -1,5 +1,22 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: ai-labs-holiday-usage-2026
+  mechanism_codes:
+  - reference-price
+  - usage-anxiety
+  - price-change-communication
+  date: '2026-12-21'
+  kind: AI product pricing
+  title: Three AI labs give extra usage over the holidays and leave subscription prices alone
+  who: Anthropic, xAI and OpenAI
+  finding: Anthropic counts usage at half rate on Pro, Max, Ultra, Team and seat-based Enterprise plans from Dec 21 to Jan 3, 2027, plus one limit reset for existing subscribers. xAI doubled Grok Bot weekly limits from Dec 22 to Jan 4. OpenAI reset Codex limits on Dec 25 and announced further resets for Dec 26 and 27, with no published schedule. No subscription price changed
+  source: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+  related_source: https://www.macobserver.com/news/openai-may-reset-codex-usage-limits-every-day-during-the-holidays/
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Codex and Grok Bot terms are from press reports of posts on X; which Codex plans are covered is not stated. The reset count differs between reports.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-05'
 - case_id: mistral-vibe-max-2026
   mechanism_codes:
   - quantity-insensitivity
@@ -618,8 +635,10 @@
   digest: '2026-11-27'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Musk''s reply and the Nov 9 reset post read only as reported (Forbes, Crypto Briefing, Yahoo Finance, an X repost). Pool multipliers by tier conflict across sources and are not recorded. A forum claim of a ~50% Cursor quota cut is unconfirmed and not filed.'
-  last_checked: '2026-11-27'
-  follow_up_date: '2026-12-27'
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-05'
+  follow_up_note: '2026-12-27: on Dec 22 the Grok Bot account said weekly limits are doubled through Jan 4, 2027. The post says all users; the graphic reportedly says individual plans. No permanent change and no pool sizes published. See ai-labs-holiday-usage-2026'
+  follow_up_source: 'https://teslanorth.com/2026/12/22/grok-bot-double-weekly-usage-holidays/'
 - case_id: xai-x-subscription-2026
   mechanism_codes: [bundling, mental-accounting, reference-price]
   date: '2026-10-12'
@@ -632,8 +651,10 @@
   digest: '2026-11-27'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Cursor''s docs page could not be opened (host blocked); its terms read via search text and several secondary guides, which disagree on some dates and on Plus/Premium details. Launch date Oct 12 per Storyboard18, Technobezz and Digital Today. Not previously filed; ChatGPT mentioned the launch on Oct 24.'
-  last_checked: '2026-11-27'
-  follow_up_date: '2026-12-27'
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+  follow_up_note: '2026-12-27: guides that re-read the xAI pricing docs in mid-December report the same tiers and prices (Plus $8, Premium $30, Super $100, Ultra $200)'
+  follow_up_source: 'https://spiritt.ai/resources/guides/grok-bot-pricing'
 - case_id: openai-gpt-6-2-billing-fix-2026
   mechanism_codes: [reference-price, usage-anxiety, price-change-communication]
   date: '2026-11-26'

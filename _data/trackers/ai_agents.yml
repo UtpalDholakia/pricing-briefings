@@ -1,5 +1,19 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: backus-ebay-ai-bargaining-2026
+  mechanism_codes: []
+  date: 2026-12
+  kind: Agent research
+  title: A small AI trained on eBay's bargaining records beats frontier models and human traders
+  who: Matt Backus, Dirk Bergemann, Soheil Ghili and co-authors (arXiv 2612.31168)
+  finding: A small open-weights model was tuned on about one million Best Offer sessions to imitate eBay buyers and sellers, then used as a simulated market. Frontier models bargain about as well as human sellers, and the strongest better than human buyers. A small agent trained against the simulation beats all of them on both sides; as a seller it closes more deals, raising the surplus of both sides, and it rarely walks away
+  source: https://arxiv.org/abs/2612.31168
+  related_source: https://cowles.yale.edu/sites/default/files/2026-12/d2588.pdf
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read. Outcomes are simulated, not live trades. The title changed between versions.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-03-27'
 - case_id: lee-li-buyer-optimal-search-2026
   mechanism_codes: []
   date: '2026-12-19'

@@ -1,5 +1,53 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: bofa-balance-assist-fee-2026
+  mechanism_codes:
+  - reference-price
+  - context-effects
+  date: '2026-08-14'
+  kind: Fee
+  product: Bank of America Balance Assist (small loan offered as an alternative to overdrafts)
+  change: Flat fee $5 to $15; loan range $300 to $500 and repayment over four monthly payments. From February 19, 2027 the bank charges the same $15 for one overdraft (bofa-overdraft-fee-2027)
+  unit_price_effect: null
+  price_before: 5
+  price_after: 15
+  currency: USD
+  price_basis: flat fee, one loan
+  magnitude_pct: 200.0
+  magnitude_note: The repayment period and loan range changed at the same time, so the fee is not strictly like-for-like
+  industry: Banking
+  geography: United States
+  source: https://rateschaser.com/personal-loans/reviews/bank-of-america-personal-loan/
+  related_source: https://info.bankofamerica.com/en/consumer/community-banking/banking-solutions
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The $15 fee is on the bank's own page. The earlier $5 fee appears in older reviews; the August 14 date rests on one review site.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-02-20'
+- case_id: microsoft-365-personal-perks-2026
+  mechanism_codes:
+  - bundling
+  - reference-price
+  date: '2026-12-19'
+  kind: Unbundling
+  product: Microsoft 365 Personal (US)
+  change: At $9.99 a month since January 2025 (was $6.99), the one-person plan costs what the six-person Family plan cost in 2024. Copilot was added; the Defender VPN (February 2025), Skype minutes (from March 2026) and Publisher (October 2026) have been removed
+  unit_price_effect: null
+  price_before: 69.99
+  price_after: 99.99
+  currency: USD
+  price_basis: Personal, one year, US list price, 2024 against 2026
+  magnitude_pct: 42.9
+  magnitude_note: The January 2025 list-price rise; no value is put on the features added or removed
+  industry: Software
+  geography: United States
+  source: https://www.windowslatest.com/2026/12/19/microsoft-365-personal-now-costs-what-the-whole-family-plan-did-in-2024-but-it-has-since-lost-the-defender-vpn-skype-minutes-and-publisher/
+  related_source: https://www.tomshardware.com/software/microsoft-office/microsoft-365-sees-43-percent-price-hike-thanks-to-copilot-existing-customers-safe-until-renewal
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Removal dates come from press summaries, not Microsoft pages. The date is the article, not the changes.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
 - case_id: kirrin-finch-shipping-threshold-2026
   mechanism_codes:
   - partitioned-pricing
@@ -663,8 +711,9 @@
   digest: '2026-11-26'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Terms from Zoom''s pinned community post (Oct 2, 2026).'
-  last_checked: '2026-11-27'
-  follow_up_date: '2026-12-27'
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-26'
+  follow_up_note: '2026-12-27: no reversal found. A Cal.com (competitor) blog puts the Scheduler add-on at $4.99 and dates the change Nov 3; neither confirmed on a Zoom page'
 - case_id: ryanair-random-seat-timing-2026
   mechanism_codes: [partitioned-pricing, scarcity-urgency]
   date: '2026-11-09'

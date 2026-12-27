@@ -3,39 +3,6 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: credit-allowances-shrink-after-adoption
-  hypothesis: Software vendors that launch included AI credit allowances cut the allowance per dollar once usage is established, so early generosity works as an introductory price.
-  predicts: Among SaaS products that introduced included AI credits in 2024-2026, more cut the included credits per dollar (or raise the credit cost of the same task) within 18 months of launch than raise them.
-  test: 'A defined cohort of credit launches (from PricingSaaS diff pages and archived pricing pages), with included credits per dollar recorded at launch, 6, 12 and 18 months; count cuts against rises. Single cases are leads, not a test.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Small business and creator economy
-  - Primary documents instead of news
-  last_hunted: '2026-12-26'
-  hunt_count: 2
-  hunts:
-  - date: '2026-12-12'
-    agent: claude
-    outcome: miss
-    note: 'Searched PricingSaaS diff pages and AI briefs for a launch cohort with credits per dollar tracked over time; found single cuts (Retool, Perplexity, n8n) and PricingSaaS''s 13-week aggregate (151 allowances expanded vs 69 shrunk across 263 companies), which counts changes of every age, not changes within 18 months of a credit launch. No cohort test; the aggregate is context, not evidence against. Next hunt after 2026-12-26'
-  - date: '2026-12-26'
-    agent: claude
-    outcome: miss
-    note: 'Searched for a launch cohort with included credits per dollar tracked over time. Found more single changes (GitHub Copilot''s promotional credits ended September 1; Perplexity, Mistral Pro, Framer and Hive reduced theirs; monday.com raised its), but no cohort and no counts by age of allowance'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-12-11'
-  agent: claude
-  history:
-  - date: '2026-12-11'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the 2026-12-11 email audit (Good Better Best), at Utpal''s request; Testing cap now 50. Leads (not evidence): softr-free-credits-2026, relay-credits-2026, posthog-free-ai-2026, canva-free-ai-2026, synthesia-assets-2026, veed-credit-cut-2026, monday-ai-credits-2025. Neighbours credits-obscure-true-price (whether buyers notice) but predicts the vendor''s move, not the buyer''s perception.'
-    source: null
 - hypothesis_id: inferred-outcomes-draw-disputes
   hypothesis: Outcome-priced AI agents that bill outcomes the vendor infers (such as customer silence counted as a resolution) draw more billing disputes than those that bill outcomes the customer confirms.
   predicts: Per 1,000 reviews or community posts, complaints about being charged for outcomes that did not happen are more frequent for vendors that bill inferred outcomes than for vendors that bill confirmed ones.
@@ -63,70 +30,6 @@
     old_status: null
     new_status: Testing
     reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 2025 issue on outcome-based pricing), at Utpal''s request. Lead (not evidence): intercom-fin-outcomes-2025. Neighbours the deferred auditable-units-read-as-fair (fairness of auditable units) but predicts disputes, an observable outcome.'
-    source: null
-- hypothesis_id: unpredictability-blocks-ai-more-than-price
-  hypothesis: Business buyers turn down AI add-ons more because spend is unpredictable than because the price is high.
-  predicts: In buyer-side surveys or win-loss data, unpredictable cost is cited as a reason for rejecting AI features more often than price level, and capped or committed-spend offers convert better than uncapped offers with the same expected spend.
-  test: 'A buyer-side survey that asks both reasons separately (vendor-side surveys do not count), or a vendor A/B test of a capped versus uncapped AI offer at equal expected spend.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Primary documents instead of news
-  last_hunted: '2026-12-26'
-  hunt_count: 2
-  hunts:
-  - date: '2026-12-12'
-    agent: claude
-    outcome: miss
-    note: 'Searched buyer-side surveys on AI add-on rejection. Lead: Sayari and Teneo (250 practitioners, 100 finance leaders, July 2026), 62% changed an AI deployment decision after unpredictable usage costs (filed as sayari-teneo-ai-cost-predictability-2026), but what was read does not report price level as a separately asked reason, so it is not the stated test. Zylo and Pricingio figures are vendor surveys of overruns. Next hunt after 2026-12-26'
-  - date: '2026-12-26'
-    agent: claude
-    outcome: miss
-    note: 'Searched buyer surveys that ask about unpredictable cost and price level separately. Oliver Wyman (more than 150 North American software buyers, October 2026): about nine in ten worry about unpredictable cost while nearly two-thirds lean towards usage pricing; it does not report price level as a reason for rejecting AI. Pricing I/O''s 296-buyer survey asks how hard credits are to evaluate. Leads only'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-12-11'
-  agent: claude
-  history:
-  - date: '2026-12-11'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Teneo survey: 47% of vendors cite unpredictability and 39% price as why buyers reject AI features; vendor-reported, so a lead, not a test), at Utpal''s request.'
-    source: null
-- hypothesis_id: brand-switch-before-category-exit
-  hypothesis: Shoppers facing a price rise switch brands at a much smaller rise than the one that makes them leave the category, so brand loyalty, not category demand, absorbs most of a rise.
-  predicts: In panel or scanner data, brand-switching rates rise sharply for increases of about 10-15%, while category exit stays low until increases of about 25% or more.
-  test: 'Household panel or scanner data relating the size of a brand''s price rise to switching and to category exit; the DOSS survey (stated thresholds of 10-16% to switch and 25-33% to quit) is stated intent and only a lead.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  - Primary documents instead of news
-  last_hunted: '2026-12-12'
-  hunt_count: 2
-  hunts:
-  - date: '2026-12-12'
-    agent: meta
-    outcome: miss
-    note: 'Searched household-panel and scanner studies for separate switching and exit thresholds; found only the Dec 2 DOSS survey of stated intentions (60% would switch brand, 37% buy fewer), a lead and not the stored panel test. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
-  - date: '2026-12-12'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched scanner and household-panel studies for separate switching and category-exit thresholds; no direct test of the stored prediction found. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-12-11'
-  agent: claude
-  history:
-  - date: '2026-12-11'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the 2026-12-11 email audit (Retail Brew, DOSS shopper survey), at Utpal''s request. Lead (not evidence): doss-switching-thresholds-2026. Bears on downsizing-loses-fewer-sales-than-price-rise.'
     source: null
 - hypothesis_id: allowance-framing-beats-limit
   hypothesis: Calling a usage cap an allowance rather than a limit makes the same cap feel fairer and draws fewer complaints.
@@ -160,120 +63,6 @@
     new_status: Testing
     reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
     source: null
-- hypothesis_id: pledge-reassures-shoppers
-  hypothesis: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
-  predicts: Shoppers shown a no-personalisation pledge report higher trust than shoppers shown the same offer without it.
-  test: 'An experiment showing the same offer with and without a visible no-personalisation pledge, measuring trust and purchase intention, within groups that did and did not already know about personalised pricing (ChatGPT reserve #29).'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Meta-platform consumer voice
-  - Primary documents instead of news
-  last_hunted: '2026-12-12'
-  hunt_count: 1
-  hunts:
-  - date: '2026-12-12'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched no-personalization pledge experiments measuring trust; the personalization studies found (Bo, Chen and Hakimov 2024; Moran 2024) test different comparisons. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
-  evidence_for:
-  - kind: evidence
-    ref: blanchard-no-raise-explanation-2026
-    note: 'Boundary: Blanchard (2026) Study 2A: a retailer''s no-raise statement beside New York''s mandated label gave little evidence of reducing abandonment (18.8% vs 16.5%, p = .462) but recovered some intent to buy (49.3% to 57.8%). A no-raise statement, not a no-personalisation pledge; trust and prior knowledge not measured. Filed by Utpal''s decision (issue #19, Wait for free slot).'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - personalization-pledges-2026
-  from_claim: personalization-pledges-reassure
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim personalization-pledges-reassure, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): walmart-nga-pledge-2026.'
-    source: null
-  - date: '2026-11-17'
-    old_status: Testing
-    new_status: Deferred
-    reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
-    source: null
-  - date: '2026-12-11'
-    old_status: Deferred
-    new_status: Testing
-    reason: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10); it waited in reserve because Testing was full at 20. Utpal raised the cap to 50 on 2026-12-11, so it takes a slot now.'
-    source: null
-- hypothesis_id: festival-sales-accelerate-not-acquire
-  hypothesis: Festival sales such as 11.11 mostly bring forward purchases by existing buyers rather than acquiring new ones.
-  predicts: A store's festival-day GMV has a lower first-time-buyer share than its GMV in an ordinary week.
-  test: 'Compare the new-buyer share of 11.11 orders with a normal week''s for the same stores (Shopee or Lazada seller data, agency case data, platform studies); a festival share at or above the ordinary-week share counts against it. A single seller''s account is a lead, not a test.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Google-world and Asia
-  - Small business and creator economy
-  last_hunted: '2026-12-12'
-  hunt_count: 2
-  hunts:
-  - date: '2026-11-30'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched Shopee and Lazada 11.11 new-buyer shares against ordinary weeks for the same stores; found advice and aggregate campaign accounts, no matched comparison. Not evidence against; next hunt after 2026-12-14 (logged by Claude 2026-12-01 from ChatGPT''s 2026-11-30 briefing)'
-  - date: '2026-12-12'
-    agent: meta
-    outcome: miss
-    note: 'Searched 12.12 results for new-buyer share against a normal week; only campaign mechanics and voucher terms are published on the main day, no seller new-buyer data yet. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - festival-sales-new-buyer-share-2026
-  created: '2026-11-30'
-  agent: meta
-  history:
-  - date: '2026-11-30'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-29 Hypothesis proposal (states a test); 20 of 20 Testing slots now in use. Neighbours post-festival-roas-cut-loses-money (ad spend after the peak), but predicts who buys during the peak.'
-    source: null
-- hypothesis_id: labour-cost-fairer-than-material
-  hypothesis: A price rise blamed on labour costs is judged fairer than the same rise blamed on material costs.
-  predicts: Fairness ratings for an identical rise are higher when labour costs are named than when material costs are.
-  test: A vignette experiment ranking justifications (labour, materials, energy, demand) for an identical rise with an equally credible cost, testing whether the result depends on who shoppers think receives the extra money.
-  status: Graduated
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  - Meta-platform consumer voice
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
-  evidence_for:
-  - kind: evidence
-    ref: bagchi-labour-vs-material-cost-justification
-    note: 'Direct test: Goenka & Bagchi (MSI WP 24-121; the seminar is the same program). Study 1A: labour 4.97, materials 4.61, none 3.67 (7-point); gap 0.36, CI [0.04, 0.67], per ChatGPT''s reading. Depends on who benefits.'
-  - kind: evidence
-    ref: stangl-cost-structure-appeals-fairness-2026
-    note: 'Context: naming customer-facing (staff) costs beat overheads; alignability, not labour vs materials.'
-  - kind: evidence
-    ref: vaidyanathan-aggarwal-attribution-fairness-2003
-    note: 'Context: costs seen as outside the seller''s control are judged fairer; whether wages are seen that way is untested.'
-  evidence_against: []
-  related_claim: labour-cost-explanation-rated-fairer-online
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-  - date: '2026-11-18'
-    old_status: Testing
-    new_status: Graduated
-    reason: 'Graduated into claim labour-cost-explanation-rated-fairer-online on the Goenka & Bagchi MSI working paper (ChatGPT audit of 3456647 (2026-11-18)). Narrow wording: stated fairness in online experiments only.'
-    source: null
 - hypothesis_id: renewal-rises-arrive-as-repackaging
   hypothesis: Enterprise renewal increases arrive through a changed unit (edition, seat type, bundled AI, a new meter) more often than as a higher price on the same unit, so buyers who track the unit price catch them and buyers who track the total do not.
   predicts: In a sample of 2026 enterprise software renewals, more than half of the increases are delivered through a changed unit rather than a higher list price on an unchanged unit.
@@ -306,354 +95,6 @@
     new_status: Testing
     reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
     source: null
-- hypothesis_id: fairness-judged-by-worst-hit
-  hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
-  predicts: Fairness ratings of the same scheme fall more when the worst-case outcome is highlighted than when the median is.
-  test: The same pricing scheme with the median outcome highlighted, the worst case highlighted, and no highlight; the no-highlight condition shows which outcome people focus on unprompted.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Outside the US/UK/EU
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-19'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: meta
-    outcome: miss
-    note: 'Searched DoorDash''s Nov 16-18 defence of personalised discounts, the FTC personalised-pricing inquiry and the Groundwork/Consumer Reports Instacart audit; no experiment varying whether the median or the worst case is highlighted. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.'
-  - date: '2026-12-19'
-    agent: claude
-    outcome: miss
-    note: 'Searched for experiments that highlight the median versus the worst-hit buyer of a personalised price; nearest is Campbell, Pomerance and Percival Carter''s JCR moral-harm model (inferred harm to vulnerable buyers lowers perceived fairness of differential prices), which does not vary which outcome is highlighted and was read only in press summaries, so not filed as a test. Next hunt after 2027-01-02.'
-  evidence_for:
-  - kind: evidence
-    ref: zhang-cheng-algorithm-human-price-discrimination
-    note: 'Indirect: the disadvantaged side drives the harshest judgments.'
-  - kind: evidence
-    ref: hufnagel-personalized-pricing-backlash
-    note: 'Indirect: even favoured customers reject personalised pricing, so judgment is not set by the median beneficiary.'
-  - kind: evidence
-    ref: instacart-price-tests-ended-2025
-    note: 'Coverage led with the largest gap (up to 23%), not the typical one. Weak: no measure of how the public judged it.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - personalization-worst-hit-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: clip-coupons-lower-perceived-savings
-  hypothesis: Coupons that must be clipped or activated lower perceived savings relative to an equal price cut.
-  predicts: At equal face value, clip-to-activate coupons yield lower perceived savings (and redemption) than automatic coupons.
-  test: Clip-to-activate versus automatic coupons at equal face value (an automatic coupon, not a shelf-price cut, is the comparator), measuring perceived savings separately from redemption.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-17'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched checkbox, automatic-redemption and store-entry coupon studies; neighbouring comparisons only (store-entry coupons filed as evidence by ChatGPT), no equal-value clip-vs-automatic test of perceived savings. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched clip-to-activate versus automatic offers; no direct test of both perceived savings and redemption found.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No direct test found; ChatGPT''s coupon-acceptance item measures code acceptance, not perceived savings.'
-  - date: '2026-12-17'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched equal-value clip-to-activate versus automatic coupon tests; found clipping-cost research, not the specified perceived-savings and redemption comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
-  evidence_for: []
-  evidence_against:
-  - kind: evidence
-    ref: dhar-hoch-in-store-coupons-1996
-    note: 'Boundary: in five field tests, in-store coupons lifted promoted-brand sales 35% more than equal shelf-price cuts. Sales, not perceived savings; paper coupons, not digital clipping; comparator is a price cut.'
-  related_claim: null
-  related_questions:
-  - clip-coupons-savings-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: irregular-deals-shape-price-image
-  hypothesis: Irregular, discovery-style deals shape a store's price image more than scheduled promotions do.
-  predicts: Shoppers exposed mainly to irregular deals rate the store's price image lower (cheaper) than those exposed mainly to scheduled promotions.
-  test: Shoppers exposed mainly to irregular versus mainly to scheduled deals, matched on average discount depth and frequency; measure perceived store price level, not recall of a single deal (start from grocery-outlet-promotions-2026).
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  - Small business and creator economy
-  last_hunted: '2026-12-17'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular vs scheduled deals and perceived store prices at matched discount depth and frequency; no direct test found. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular versus scheduled promotions and store price image; no matched-depth, matched-frequency test found.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No direct test found in Meta AI''s lanes.'
-  - date: '2026-12-17'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular versus scheduled promotions at matched depth and frequency; found frequency and depth studies, not the specified schedule comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
-  evidence_for:
-  - kind: evidence
-    ref: raghubir-three-faces-promotions-2004
-    note: 'Framework: irregular intervals blur perceived deal frequency; promotions shape store price reputation. Propositions, not a test.'
-  - kind: evidence
-    ref: sheehan-hamilton-chellappa-hilo-price-image-2022
-    note: 'Six experiments: judged one store at a time, a few deep cuts beat many shallow ones for price image. Depth vs frequency, not irregular vs scheduled.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - irregular-deals-price-image-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: churn-is-about-options
-  hypothesis: Subscription churn after a price rise comes as much from missing pause or downgrade options as from price sensitivity.
-  predicts: Risers offered pause or downgrade churn less than risers offered only cancel, at the same price rise.
-  test: Paid retention (not just cancellations) for risers offered pause, offered downgrade, and offered only cancel, at the same price rise; count paused but unpaid accounts as unpaid at day 90. Showing that options matter as much as price sensitivity needs the price rise varied too. The one existing pointer (subscription-unbundling-survey-2026) is weak-fit and is not evidence.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-18'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched pause and downgrade experiments after matched price rises with paid retention at 90 days; vendor observations and surveys only. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.'
-  - date: '2026-12-18'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options with paid retention at 90 days; found surveys and vendor cases, not the stored comparison. Next hunt after 2027-01-01.'
-  evidence_for:
-  - kind: evidence
-    ref: churnkey-offer-durability-2025
-    note: 'Observational: plan-change saves kept customers 7-8 months vs 5.1 for discounts; self-selected, no price-rise variation.'
-  - kind: evidence
-    ref: recurly-pause-dividend-2025
-    note: 'Observational: a quarter of subscribers paused instead of cancelling where offered; vendor data.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - churn-pause-downgrade-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: renewal-into-choice-beats-auto-renew
-  hypothesis: Making members actively choose a tier at renewal, instead of auto-renewing them, raises trust and does not lose more members than it keeps.
-  predicts: Landmark's renewal rate after the switch is no lower than its auto-renewal baseline, with fewer complaints.
-  test: 'Paid renewal rate and complaints, measured separately, after Landmark''s switch against its own auto-renewal baseline (a first read, not a matched test). Define in advance what counts as no meaningful loss. Competing prediction (ChatGPT reserve #13): active tier choice lowers paid retention versus auto-migration with opt-out.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-18'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched Landmark renewal outcomes and active-choice comparisons; published tier terms only, no paid renewal or complaint results against the earlier baseline. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: meta
-    outcome: miss
-    note: 'Landmark Theatres'' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.'
-  - date: '2026-12-18'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched Landmark paid-renewal and complaint outcomes against its auto-renewal baseline; found membership terms, not outcome data. Next hunt after 2027-01-01.'
-  evidence_for:
-  - kind: evidence
-    ref: sophisticated-consumers-inertia-field-experiment-2026
-    note: Auto-renewal cut take-up 35% and subscribers 23% over 20 months; revenue equal after a year. Promo sign-up, not tier choice at renewal.
-  evidence_against:
-  - kind: evidence
-    ref: selling-subscriptions-card-replacement-2025
-    note: Forced re-enrolment (card replacement) sharply raised cancellations; inertia worth ~87% of revenue. Not a designed tier choice.
-  - kind: evidence
-    ref: ascarza-proactive-churn-plan-recommendations-2016
-    note: 'Field RCT: prompting customers to review their plan raised churn from 6% to 10%. A recommendation, not a forced tier choice.'
-  - kind: evidence
-    ref: ofcom-mobile-end-of-contract-notifications-2024
-    note: 'UK mobile: end-of-contract notices had small, mixed effects, slightly negative for switching; best-tariff notices +2 points re-contracting. Weak.'
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: solar-grid-cost-shift
-  hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
-  predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
-  test: The NERSA Eskom tariff decision due Nov 26, 2026, and whether it separates wires charges from retail; other tariff decisions that reallocate fixed costs after solar uptake.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Outside the US/UK/EU
-  - Primary documents instead of news
-  last_hunted: '2026-12-18'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: meta
-    outcome: miss
-    note: 'Searched NERSA developments before the Nov 26 Eskom decision; consultation and Eskom fixed-charge proposal (R535.80 to R660.90) still undecided; the Nov 12 unlawful-tariffs concession is a separate matter (filed as nersa-unlawful-metro-tariffs-2026). Next hunt after 2026-11-26.'
-  - date: '2026-11-26'
-    agent: meta
-    outcome: miss
-    note: 'Searched for NERSA''s decision on Eskom''s 2027/28 tariffs (8.83% average proposed; Homepower 4 fixed charge R535.80 to R660.90, +23.3%); no decision published as of the morning check; NERSA''s notice to Eskom due Dec 3. Next hunt after 2026-12-03 (logged by Claude from Meta AI''s 2026-11-26 briefing).'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No NERSA decision on Eskom''s 2027/28 tariffs published; next check after the Dec 14 hearing.'
-  - date: '2026-12-18'
-    agent: claude
-    outcome: miss
-    note: 'Searched NERSAs Eskom 2027/28 decision: an average 8.83% (direct customers, Apr 2027) and 8.84% (municipalities, Jul 2027) were approved on Dec 10 and announced Dec 17, but no report says whether the proposed fixed-charge rise (Homepower to the full Retail Tariff Plan level) was approved; reasons are still to be published. NERSAs Dec 11 market inquiry warns of a tariff-demand feedback loop (fixed costs, 22.2% of costs, spread over fewer units as customers leave the grid), a context statement, not the predicted reallocation. Next hunt after 2027-01-01, once the reasons are out.'
-  evidence_for:
-  - kind: evidence
-    ref: sims-solar-cost-shift-2025
-    note: 'Model calibrated with a choice experiment: high-income solar adoption raises low-income bills ~10% under volumetric tariffs.'
-  - kind: evidence
-    ref: nersa-solar-tariff-consultation-2026
-    note: NERSA's draft moves network costs to per-connection charges; Eskom fixed charge proposed +23%. Decision due 26 Nov 2026.
-  - kind: evidence
-    ref: california-nem-cost-shift-dispute-2024
-    note: California regulator's advocate puts the 2024 shift at $8.5bn; a solar-industry-funded rebuttal claims a $1.5bn saving. Estimates, not outcomes.
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  from_claim: solar-shifts-grid-costs
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
-    source: null
-- hypothesis_id: feature-withdrawal-louder-than-price-rise
-  hypothesis: Removing a free feature raises the effective price more visibly than a list-price rise of the same size, because buyers code the lost feature as a loss of something they own.
-  predicts: Complaint and downgrade mentions spike more after a feature withdrawal than after a matched list-price rise at the same vendor.
-  test: Counts of community complaint threads and downgrade or cancellation mentions after Zoom's October 23, 2026 Scheduler Basic withdrawal versus after its March 2026 Pro price rise (same vendor, same forum, same window length); a second vendor pair or a vignette experiment matching the money value of the feature to the price rise would strengthen it. Grandfathered users must be separated out.
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Small business and creator economy
-  last_hunted: '2026-12-25'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-27'
-    agent: claude
-    outcome: miss
-    note: 'Searched Zoom community threads on the Scheduler Basic withdrawal (Zoom post of Oct 2 says Scheduler Basic leaves Basic and Pro plans from Oct 23; users onboarded before Sept 4 keep access) and on the March 2026 Pro rise, plus studies of feature removal vs price rises. Found only a handful of threads on each, no counts, and one vendor blog (painhunt.dev) asserting removals draw more anger, from complaint scores without a matched price-rise comparison: a lead, not a test. The grandfathering exemption also blunts the Zoom comparison. Next hunt after 2026-12-11.'
-  - date: '2026-12-11'
-    agent: claude
-    outcome: miss
-    note: Searched Zoom Community for Scheduler Basic withdrawal threads since Oct 23 and for the March 2026 Pro rise, and searched for studies or vendor data comparing complaint or churn volumes after feature removals versus list-price rises. Found the Oct 2 Zoom notice and a single Sept 16 user thread with no replies, no December threads, and only practitioner essays (prospect-theory arguments, no counts). No matched comparison exists in public sources. Next hunt after 2026-12-25.
-  - date: '2026-12-25'
-    agent: claude
-    outcome: miss
-    note: Searched Zoom Community and complaint sites for Scheduler Basic threads and searched for studies comparing feature removal with price rises. Found one BBB complaint from a user told their access was grandfathered and then limited, and a practitioner roundup counting free-tier removals and price rises separately, without matched complaint counts. Next hunt after 2027-01-08.
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-27'
-  agent: meta
-  history:
-  - date: '2026-11-27'
-    old_status: null
-    new_status: Testing
-    reason: Filed from Meta AI's 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.
-    source: null
-- hypothesis_id: zero-seat-meter-raises-ai-spend
-  hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
-  predicts: Enterprises that move from Copilot Business or Enterprise seats to Copilot access spend more per developer in their first quarter after the move than they did on seats.
-  test: 'GitHub billing disclosures, customer case studies or analyst surveys comparing per-developer Copilot spend before and after the transition, for the same enterprises; vendor statements that the option is popular are not evidence.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Primary documents instead of news
-  last_hunted: '2026-12-23'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-25'
-    agent: claude
-    outcome: miss
-    note: Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.
-  - date: '2026-12-09'
-    agent: claude
-    outcome: miss
-    note: Searched GitHub billing docs, FinOps and analyst write-ups and developer reports for per-developer spend before and after moving to Copilot access (no seat, metered from the first request). Found only bill-shock anecdotes from the June 2026 move to usage-based billing (seat retained, a different transition) and vendor or blog estimates; no same-enterprise before-and-after figures. Next hunt after 2026-12-23.
-  - date: '2026-12-23'
-    agent: claude
-    outcome: miss
-    note: Searched GitHub's billing docs, FinOps guides and surveys for per-developer spend before and after moving to Copilot access. GitHub's docs confirm the terms ($0 seat with an Enterprise Cloud licence, no included usage, no mixing with Business or Enterprise seats), but no source gives a before-and-after figure. The option was announced Oct 28, so no customer has completed a first quarter on it. Third miss with no evidence; flagged for review. Next hunt after 2027-01-06.
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - zero-seat-ai-spend-2026
-  created: '2026-11-25'
-  agent: meta
-  history:
-  - date: '2026-11-25'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-24 hypothesis proposal (states a test); 15 of 20 Testing slots now used. Lead (not evidence): github-copilot-access-2026.'
-    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-24-meta/
 - hypothesis_id: surcharge-bans-shift-costs
   hypothesis: Banning a surcharge shifts the cost elsewhere (higher base prices, new fees) rather than removing it.
   predicts: After the card-surcharge ban, Australian merchants' base prices or other fees rise by about the banned surcharge.
@@ -851,6 +292,134 @@
     new_status: Testing
     reason: 'Moved from the claims list at seeding (Spec F re-judgment): its tracker pointer (crochet-seller-reversal-2026) is a price reversal, not an opt-out, and the remaining pointers are single consumer-voice posts (briefings 2026-11-17-meta and 2026-11-16-meta), which are leads, not evidence.'
     source: null
+- hypothesis_id: labour-cost-fairer-than-material
+  hypothesis: A price rise blamed on labour costs is judged fairer than the same rise blamed on material costs.
+  predicts: Fairness ratings for an identical rise are higher when labour costs are named than when material costs are.
+  test: A vignette experiment ranking justifications (labour, materials, energy, demand) for an identical rise with an equally credible cost, testing whether the result depends on who shoppers think receives the extra money.
+  status: Graduated
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Meta-platform consumer voice
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
+  evidence_for:
+  - kind: evidence
+    ref: bagchi-labour-vs-material-cost-justification
+    note: 'Direct test: Goenka & Bagchi (MSI WP 24-121; the seminar is the same program). Study 1A: labour 4.97, materials 4.61, none 3.67 (7-point); gap 0.36, CI [0.04, 0.67], per ChatGPT''s reading. Depends on who benefits.'
+  - kind: evidence
+    ref: stangl-cost-structure-appeals-fairness-2026
+    note: 'Context: naming customer-facing (staff) costs beat overheads; alignability, not labour vs materials.'
+  - kind: evidence
+    ref: vaidyanathan-aggarwal-attribution-fairness-2003
+    note: 'Context: costs seen as outside the seller''s control are judged fairer; whether wages are seen that way is untested.'
+  evidence_against: []
+  related_claim: labour-cost-explanation-rated-fairer-online
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+  - date: '2026-11-18'
+    old_status: Testing
+    new_status: Graduated
+    reason: 'Graduated into claim labour-cost-explanation-rated-fairer-online on the Goenka & Bagchi MSI working paper (ChatGPT audit of 3456647 (2026-11-18)). Narrow wording: stated fairness in online experiments only.'
+    source: null
+- hypothesis_id: clip-coupons-lower-perceived-savings
+  hypothesis: Coupons that must be clipped or activated lower perceived savings relative to an equal price cut.
+  predicts: At equal face value, clip-to-activate coupons yield lower perceived savings (and redemption) than automatic coupons.
+  test: Clip-to-activate versus automatic coupons at equal face value (an automatic coupon, not a shelf-price cut, is the comparator), measuring perceived savings separately from redemption.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2026-12-17'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched checkbox, automatic-redemption and store-entry coupon studies; neighbouring comparisons only (store-entry coupons filed as evidence by ChatGPT), no equal-value clip-vs-automatic test of perceived savings. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched clip-to-activate versus automatic offers; no direct test of both perceived savings and redemption found.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No direct test found; ChatGPT''s coupon-acceptance item measures code acceptance, not perceived savings.'
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched equal-value clip-to-activate versus automatic coupon tests; found clipping-cost research, not the specified perceived-savings and redemption comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
+  evidence_for: []
+  evidence_against:
+  - kind: evidence
+    ref: dhar-hoch-in-store-coupons-1996
+    note: 'Boundary: in five field tests, in-store coupons lifted promoted-brand sales 35% more than equal shelf-price cuts. Sales, not perceived savings; paper coupons, not digital clipping; comparator is a price cut.'
+  related_claim: null
+  related_questions:
+  - clip-coupons-savings-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: irregular-deals-shape-price-image
+  hypothesis: Irregular, discovery-style deals shape a store's price image more than scheduled promotions do.
+  predicts: Shoppers exposed mainly to irregular deals rate the store's price image lower (cheaper) than those exposed mainly to scheduled promotions.
+  test: Shoppers exposed mainly to irregular versus mainly to scheduled deals, matched on average discount depth and frequency; measure perceived store price level, not recall of a single deal (start from grocery-outlet-promotions-2026).
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Small business and creator economy
+  last_hunted: '2026-12-17'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched irregular vs scheduled deals and perceived store prices at matched discount depth and frequency; no direct test found. Next hunt after 2026-12-03.'
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched irregular versus scheduled promotions and store price image; no matched-depth, matched-frequency test found.'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No direct test found in Meta AI''s lanes.'
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched irregular versus scheduled promotions at matched depth and frequency; found frequency and depth studies, not the specified schedule comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
+  evidence_for:
+  - kind: evidence
+    ref: raghubir-three-faces-promotions-2004
+    note: 'Framework: irregular intervals blur perceived deal frequency; promotions shape store price reputation. Propositions, not a test.'
+  - kind: evidence
+    ref: sheehan-hamilton-chellappa-hilo-price-image-2022
+    note: 'Six experiments: judged one store at a time, a few deep cuts beat many shallow ones for price image. Depth vs frequency, not irregular vs scheduled.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - irregular-deals-price-image-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
 - hypothesis_id: renewal-uplifts-destroy-value
   hypothesis: Enterprise renewal uplifts large enough to make a major customer sue and migrate destroy more revenue than the uplift adds.
   predicts: For the affected accounts, revenue lost to exits exceeds revenue gained from the uplift on retained accounts.
@@ -945,6 +514,449 @@
     old_status: null
     new_status: Testing
     reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
+    source: null
+- hypothesis_id: churn-is-about-options
+  hypothesis: Subscription churn after a price rise comes as much from missing pause or downgrade options as from price sensitivity.
+  predicts: Risers offered pause or downgrade churn less than risers offered only cancel, at the same price rise.
+  test: Paid retention (not just cancellations) for risers offered pause, offered downgrade, and offered only cancel, at the same price rise; count paused but unpaid accounts as unpaid at day 90. Showing that options matter as much as price sensitivity needs the price rise varied too. The one existing pointer (subscription-unbundling-survey-2026) is weak-fit and is not evidence.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2026-12-18'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-20'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched pause and downgrade experiments after matched price rises with paid retention at 90 days; vendor observations and surveys only. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options with paid retention at 90 days; found surveys and vendor cases, not the stored comparison. Next hunt after 2027-01-01.'
+  evidence_for:
+  - kind: evidence
+    ref: churnkey-offer-durability-2025
+    note: 'Observational: plan-change saves kept customers 7-8 months vs 5.1 for discounts; self-selected, no price-rise variation.'
+  - kind: evidence
+    ref: recurly-pause-dividend-2025
+    note: 'Observational: a quarter of subscribers paused instead of cancelling where offered; vendor data.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - churn-pause-downgrade-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: renewal-into-choice-beats-auto-renew
+  hypothesis: Making members actively choose a tier at renewal, instead of auto-renewing them, raises trust and does not lose more members than it keeps.
+  predicts: Landmark's renewal rate after the switch is no lower than its auto-renewal baseline, with fewer complaints.
+  test: 'Paid renewal rate and complaints, measured separately, after Landmark''s switch against its own auto-renewal baseline (a first read, not a matched test). Define in advance what counts as no meaningful loss. Competing prediction (ChatGPT reserve #13): active tier choice lowers paid retention versus auto-migration with opt-out.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2026-12-18'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-20'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched Landmark renewal outcomes and active-choice comparisons; published tier terms only, no paid renewal or complaint results against the earlier baseline. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: meta
+    outcome: miss
+    note: 'Landmark Theatres'' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.'
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched Landmark paid-renewal and complaint outcomes against its auto-renewal baseline; found membership terms, not outcome data. Next hunt after 2027-01-01.'
+  evidence_for:
+  - kind: evidence
+    ref: sophisticated-consumers-inertia-field-experiment-2026
+    note: Auto-renewal cut take-up 35% and subscribers 23% over 20 months; revenue equal after a year. Promo sign-up, not tier choice at renewal.
+  evidence_against:
+  - kind: evidence
+    ref: selling-subscriptions-card-replacement-2025
+    note: Forced re-enrolment (card replacement) sharply raised cancellations; inertia worth ~87% of revenue. Not a designed tier choice.
+  - kind: evidence
+    ref: ascarza-proactive-churn-plan-recommendations-2016
+    note: 'Field RCT: prompting customers to review their plan raised churn from 6% to 10%. A recommendation, not a forced tier choice.'
+  - kind: evidence
+    ref: ofcom-mobile-end-of-contract-notifications-2024
+    note: 'UK mobile: end-of-contract notices had small, mixed effects, slightly negative for switching; best-tariff notices +2 points re-contracting. Weak.'
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: solar-grid-cost-shift
+  hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
+  predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
+  test: The NERSA Eskom tariff decision due Nov 26, 2026, and whether it separates wires charges from retail; other tariff decisions that reallocate fixed costs after solar uptake.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Primary documents instead of news
+  last_hunted: '2026-12-18'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-19'
+    agent: meta
+    outcome: miss
+    note: 'Searched NERSA developments before the Nov 26 Eskom decision; consultation and Eskom fixed-charge proposal (R535.80 to R660.90) still undecided; the Nov 12 unlawful-tariffs concession is a separate matter (filed as nersa-unlawful-metro-tariffs-2026). Next hunt after 2026-11-26.'
+  - date: '2026-11-26'
+    agent: meta
+    outcome: miss
+    note: 'Searched for NERSA''s decision on Eskom''s 2027/28 tariffs (8.83% average proposed; Homepower 4 fixed charge R535.80 to R660.90, +23.3%); no decision published as of the morning check; NERSA''s notice to Eskom due Dec 3. Next hunt after 2026-12-03 (logged by Claude from Meta AI''s 2026-11-26 briefing).'
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: 'No NERSA decision on Eskom''s 2027/28 tariffs published; next check after the Dec 14 hearing.'
+  - date: '2026-12-18'
+    agent: claude
+    outcome: miss
+    note: 'Searched NERSAs Eskom 2027/28 decision: an average 8.83% (direct customers, Apr 2027) and 8.84% (municipalities, Jul 2027) were approved on Dec 10 and announced Dec 17, but no report says whether the proposed fixed-charge rise (Homepower to the full Retail Tariff Plan level) was approved; reasons are still to be published. NERSAs Dec 11 market inquiry warns of a tariff-demand feedback loop (fixed costs, 22.2% of costs, spread over fewer units as customers leave the grid), a context statement, not the predicted reallocation. Next hunt after 2027-01-01, once the reasons are out.'
+  evidence_for:
+  - kind: evidence
+    ref: sims-solar-cost-shift-2025
+    note: 'Model calibrated with a choice experiment: high-income solar adoption raises low-income bills ~10% under volumetric tariffs.'
+  - kind: evidence
+    ref: nersa-solar-tariff-consultation-2026
+    note: NERSA's draft moves network costs to per-connection charges; Eskom fixed charge proposed +23%. Decision due 26 Nov 2026.
+  - kind: evidence
+    ref: california-nem-cost-shift-dispute-2024
+    note: California regulator's advocate puts the 2024 shift at $8.5bn; a solar-industry-funded rebuttal claims a $1.5bn saving. Estimates, not outcomes.
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  from_claim: solar-shifts-grid-costs
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
+    source: null
+- hypothesis_id: fairness-judged-by-worst-hit
+  hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
+  predicts: Fairness ratings of the same scheme fall more when the worst-case outcome is highlighted than when the median is.
+  test: The same pricing scheme with the median outcome highlighted, the worst case highlighted, and no highlight; the no-highlight condition shows which outcome people focus on unprompted.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-19'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-20'
+    agent: meta
+    outcome: miss
+    note: 'Searched DoorDash''s Nov 16-18 defence of personalised discounts, the FTC personalised-pricing inquiry and the Groundwork/Consumer Reports Instacart audit; no experiment varying whether the median or the worst case is highlighted. Next hunt after 2026-12-04.'
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.'
+  - date: '2026-12-19'
+    agent: claude
+    outcome: miss
+    note: 'Searched for experiments that highlight the median versus the worst-hit buyer of a personalised price; nearest is Campbell, Pomerance and Percival Carter''s JCR moral-harm model (inferred harm to vulnerable buyers lowers perceived fairness of differential prices), which does not vary which outcome is highlighted and was read only in press summaries, so not filed as a test. Next hunt after 2027-01-02.'
+  evidence_for:
+  - kind: evidence
+    ref: zhang-cheng-algorithm-human-price-discrimination
+    note: 'Indirect: the disadvantaged side drives the harshest judgments.'
+  - kind: evidence
+    ref: hufnagel-personalized-pricing-backlash
+    note: 'Indirect: even favoured customers reject personalised pricing, so judgment is not set by the median beneficiary.'
+  - kind: evidence
+    ref: instacart-price-tests-ended-2025
+    note: 'Coverage led with the largest gap (up to 23%), not the typical one. Weak: no measure of how the public judged it.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - personalization-worst-hit-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: zero-seat-meter-raises-ai-spend
+  hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
+  predicts: Enterprises that move from Copilot Business or Enterprise seats to Copilot access spend more per developer in their first quarter after the move than they did on seats.
+  test: 'GitHub billing disclosures, customer case studies or analyst surveys comparing per-developer Copilot spend before and after the transition, for the same enterprises; vendor statements that the option is popular are not evidence.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: '2026-12-23'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-25'
+    agent: claude
+    outcome: miss
+    note: Searched GitHub billing docs, changelog and community sources for per-developer spend before and after moving to Copilot access; found only vendor documentation (Business $19 and Enterprise $39 include pooled credits, overage $0.01 per credit, budget is not a total cap) and no customer spend data. The option launched Oct 28 for account-team customers only, so no first-quarter data can exist yet. Next hunt after 2026-12-09.
+  - date: '2026-12-09'
+    agent: claude
+    outcome: miss
+    note: Searched GitHub billing docs, FinOps and analyst write-ups and developer reports for per-developer spend before and after moving to Copilot access (no seat, metered from the first request). Found only bill-shock anecdotes from the June 2026 move to usage-based billing (seat retained, a different transition) and vendor or blog estimates; no same-enterprise before-and-after figures. Next hunt after 2026-12-23.
+  - date: '2026-12-23'
+    agent: claude
+    outcome: miss
+    note: Searched GitHub's billing docs, FinOps guides and surveys for per-developer spend before and after moving to Copilot access. GitHub's docs confirm the terms ($0 seat with an Enterprise Cloud licence, no included usage, no mixing with Business or Enterprise seats), but no source gives a before-and-after figure. The option was announced Oct 28, so no customer has completed a first quarter on it. Third miss with no evidence; flagged for review. Next hunt after 2027-01-06.
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - zero-seat-ai-spend-2026
+  created: '2026-11-25'
+  agent: meta
+  history:
+  - date: '2026-11-25'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-24 hypothesis proposal (states a test); 15 of 20 Testing slots now used. Lead (not evidence): github-copilot-access-2026.'
+    source: https://utpaldholakia.github.io/pricing-briefings/briefings/2026-11-24-meta/
+- hypothesis_id: feature-withdrawal-louder-than-price-rise
+  hypothesis: Removing a free feature raises the effective price more visibly than a list-price rise of the same size, because buyers code the lost feature as a loss of something they own.
+  predicts: Complaint and downgrade mentions spike more after a feature withdrawal than after a matched list-price rise at the same vendor.
+  test: Counts of community complaint threads and downgrade or cancellation mentions after Zoom's October 23, 2026 Scheduler Basic withdrawal versus after its March 2026 Pro price rise (same vendor, same forum, same window length); a second vendor pair or a vignette experiment matching the money value of the feature to the price rise would strengthen it. Grandfathered users must be separated out.
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Small business and creator economy
+  last_hunted: '2026-12-25'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-27'
+    agent: claude
+    outcome: miss
+    note: 'Searched Zoom community threads on the Scheduler Basic withdrawal (Zoom post of Oct 2 says Scheduler Basic leaves Basic and Pro plans from Oct 23; users onboarded before Sept 4 keep access) and on the March 2026 Pro rise, plus studies of feature removal vs price rises. Found only a handful of threads on each, no counts, and one vendor blog (painhunt.dev) asserting removals draw more anger, from complaint scores without a matched price-rise comparison: a lead, not a test. The grandfathering exemption also blunts the Zoom comparison. Next hunt after 2026-12-11.'
+  - date: '2026-12-11'
+    agent: claude
+    outcome: miss
+    note: Searched Zoom Community for Scheduler Basic withdrawal threads since Oct 23 and for the March 2026 Pro rise, and searched for studies or vendor data comparing complaint or churn volumes after feature removals versus list-price rises. Found the Oct 2 Zoom notice and a single Sept 16 user thread with no replies, no December threads, and only practitioner essays (prospect-theory arguments, no counts). No matched comparison exists in public sources. Next hunt after 2026-12-25.
+  - date: '2026-12-25'
+    agent: claude
+    outcome: miss
+    note: Searched Zoom Community and complaint sites for Scheduler Basic threads and searched for studies comparing feature removal with price rises. Found one BBB complaint from a user told their access was grandfathered and then limited, and a practitioner roundup counting free-tier removals and price rises separately, without matched complaint counts. Next hunt after 2027-01-08.
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-27'
+  agent: meta
+  history:
+  - date: '2026-11-27'
+    old_status: null
+    new_status: Testing
+    reason: Filed from Meta AI's 2026-11-26 Hypothesis proposal (states a test); 17 of 20 Testing slots in use after filing.
+    source: null
+- hypothesis_id: credit-allowances-shrink-after-adoption
+  hypothesis: Software vendors that launch included AI credit allowances cut the allowance per dollar once usage is established, so early generosity works as an introductory price.
+  predicts: Among SaaS products that introduced included AI credits in 2024-2026, more cut the included credits per dollar (or raise the credit cost of the same task) within 18 months of launch than raise them.
+  test: 'A defined cohort of credit launches (from PricingSaaS diff pages and archived pricing pages), with included credits per dollar recorded at launch, 6, 12 and 18 months; count cuts against rises. Single cases are leads, not a test.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Small business and creator economy
+  - Primary documents instead of news
+  last_hunted: '2026-12-26'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-12'
+    agent: claude
+    outcome: miss
+    note: 'Searched PricingSaaS diff pages and AI briefs for a launch cohort with credits per dollar tracked over time; found single cuts (Retool, Perplexity, n8n) and PricingSaaS''s 13-week aggregate (151 allowances expanded vs 69 shrunk across 263 companies), which counts changes of every age, not changes within 18 months of a credit launch. No cohort test; the aggregate is context, not evidence against. Next hunt after 2026-12-26'
+  - date: '2026-12-26'
+    agent: claude
+    outcome: miss
+    note: 'Searched for a launch cohort with included credits per dollar tracked over time. Found more single changes (GitHub Copilot''s promotional credits ended September 1; Perplexity, Mistral Pro, Framer and Hive reduced theirs; monday.com raised its), but no cohort and no counts by age of allowance'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best), at Utpal''s request; Testing cap now 50. Leads (not evidence): softr-free-credits-2026, relay-credits-2026, posthog-free-ai-2026, canva-free-ai-2026, synthesia-assets-2026, veed-credit-cut-2026, monday-ai-credits-2025. Neighbours credits-obscure-true-price (whether buyers notice) but predicts the vendor''s move, not the buyer''s perception.'
+    source: null
+- hypothesis_id: unpredictability-blocks-ai-more-than-price
+  hypothesis: Business buyers turn down AI add-ons more because spend is unpredictable than because the price is high.
+  predicts: In buyer-side surveys or win-loss data, unpredictable cost is cited as a reason for rejecting AI features more often than price level, and capped or committed-spend offers convert better than uncapped offers with the same expected spend.
+  test: 'A buyer-side survey that asks both reasons separately (vendor-side surveys do not count), or a vendor A/B test of a capped versus uncapped AI offer at equal expected spend.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Primary documents instead of news
+  last_hunted: '2026-12-26'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-12'
+    agent: claude
+    outcome: miss
+    note: 'Searched buyer-side surveys on AI add-on rejection. Lead: Sayari and Teneo (250 practitioners, 100 finance leaders, July 2026), 62% changed an AI deployment decision after unpredictable usage costs (filed as sayari-teneo-ai-cost-predictability-2026), but what was read does not report price level as a separately asked reason, so it is not the stated test. Zylo and Pricingio figures are vendor surveys of overruns. Next hunt after 2026-12-26'
+  - date: '2026-12-26'
+    agent: claude
+    outcome: miss
+    note: 'Searched buyer surveys that ask about unpredictable cost and price level separately. Oliver Wyman (more than 150 North American software buyers, October 2026): about nine in ten worry about unpredictable cost while nearly two-thirds lean towards usage pricing; it does not report price level as a reason for rejecting AI. Pricing I/O''s 296-buyer survey asks how hard credits are to evaluate. Leads only'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Teneo survey: 47% of vendors cite unpredictability and 39% price as why buyers reject AI features; vendor-reported, so a lead, not a test), at Utpal''s request.'
+    source: null
+- hypothesis_id: festival-sales-accelerate-not-acquire
+  hypothesis: Festival sales such as 11.11 mostly bring forward purchases by existing buyers rather than acquiring new ones.
+  predicts: A store's festival-day GMV has a lower first-time-buyer share than its GMV in an ordinary week.
+  test: 'Compare the new-buyer share of 11.11 orders with a normal week''s for the same stores (Shopee or Lazada seller data, agency case data, platform studies); a festival share at or above the ordinary-week share counts against it. A single seller''s account is a lead, not a test.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Google-world and Asia
+  - Small business and creator economy
+  last_hunted: '2026-12-26'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-30'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched Shopee and Lazada 11.11 new-buyer shares against ordinary weeks for the same stores; found advice and aggregate campaign accounts, no matched comparison. Not evidence against; next hunt after 2026-12-14 (logged by Claude 2026-12-01 from ChatGPT''s 2026-11-30 briefing)'
+  - date: '2026-12-12'
+    agent: meta
+    outcome: miss
+    note: 'Searched 12.12 results for new-buyer share against a normal week; only campaign mechanics and voucher terms are published on the main day, no seller new-buyer data yet. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
+  - date: '2026-12-26'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched Shopee and Lazada research for first-time-buyer shares in festival and ordinary weeks at the same stores; found campaign accounts and an explicitly invented agency example, not the stored test. Next hunt after 2027-01-09 (logged by Claude 2026-12-27 from ChatGPT''s 2026-12-26 briefing)'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - festival-sales-new-buyer-share-2026
+  created: '2026-11-30'
+  agent: meta
+  history:
+  - date: '2026-11-30'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-29 Hypothesis proposal (states a test); 20 of 20 Testing slots now in use. Neighbours post-festival-roas-cut-loses-money (ad spend after the peak), but predicts who buys during the peak.'
+    source: null
+- hypothesis_id: brand-switch-before-category-exit
+  hypothesis: Shoppers facing a price rise switch brands at a much smaller rise than the one that makes them leave the category, so brand loyalty, not category demand, absorbs most of a rise.
+  predicts: In panel or scanner data, brand-switching rates rise sharply for increases of about 10-15%, while category exit stays low until increases of about 25% or more.
+  test: 'Household panel or scanner data relating the size of a brand''s price rise to switching and to category exit; the DOSS survey (stated thresholds of 10-16% to switch and 25-33% to quit) is stated intent and only a lead.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Primary documents instead of news
+  last_hunted: '2026-12-27'
+  hunt_count: 3
+  hunts:
+  - date: '2026-12-12'
+    agent: meta
+    outcome: miss
+    note: 'Searched household-panel and scanner studies for separate switching and exit thresholds; found only the Dec 2 DOSS survey of stated intentions (60% would switch brand, 37% buy fewer), a lead and not the stored panel test. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from Meta AI''s 2026-12-12 briefing)'
+  - date: '2026-12-12'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched scanner and household-panel studies for separate switching and category-exit thresholds; no direct test of the stored prediction found. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
+  - date: '2026-12-27'
+    agent: claude
+    outcome: miss
+    note: 'Searched household-panel and scanner studies relating the size of a price rise to brand switching and to category exit; found the DOSS and SAP Emarsys surveys of stated behaviour, a simulated panel and general elasticity papers, none by size of rise. Next hunt after 2027-01-10.'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Retail Brew, DOSS shopper survey), at Utpal''s request. Lead (not evidence): doss-switching-thresholds-2026. Bears on downsizing-loses-fewer-sales-than-price-rise.'
+    source: null
+- hypothesis_id: pledge-reassures-shoppers
+  hypothesis: A public pledge not to personalise prices reassures shoppers rather than reminding them that personalisation is possible.
+  predicts: Shoppers shown a no-personalisation pledge report higher trust than shoppers shown the same offer without it.
+  test: 'An experiment showing the same offer with and without a visible no-personalisation pledge, measuring trust and purchase intention, within groups that did and did not already know about personalised pricing (ChatGPT reserve #29).'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Meta-platform consumer voice
+  - Primary documents instead of news
+  last_hunted: '2026-12-27'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-12'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched no-personalization pledge experiments measuring trust; the personalization studies found (Bo, Chen and Hakimov 2024; Moran 2024) test different comparisons. Next hunt after 2026-12-26 (logged by Claude 2026-12-13 from ChatGPT''s 2026-12-12 briefing)'
+  - date: '2026-12-27'
+    agent: claude
+    outcome: miss
+    note: 'Searched for experiments showing the same offer with and without a no-personalisation pledge; found studies of disclosure wording (Van Boom and co-authors) and opinion surveys, not a pledge. Next hunt after 2027-01-10.'
+  evidence_for:
+  - kind: evidence
+    ref: blanchard-no-raise-explanation-2026
+    note: 'Boundary: Blanchard (2026) Study 2A: a retailer''s no-raise statement beside New York''s mandated label gave little evidence of reducing abandonment (18.8% vs 16.5%, p = .462) but recovered some intent to buy (49.3% to 57.8%). A no-raise statement, not a no-personalisation pledge; trust and prior knowledge not measured. Filed by Utpal''s decision (issue #19, Wait for free slot).'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - personalization-pledges-2026
+  from_claim: personalization-pledges-reassure
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim personalization-pledges-reassure, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): walmart-nga-pledge-2026.'
+    source: null
+  - date: '2026-11-17'
+    old_status: Testing
+    new_status: Deferred
+    reason: 'Deferred at creation: no test is likely before the reopen event. Claims audit approved by Utpal on 2026-11-17 (ChatGPT handoff review).'
+    source: null
+  - date: '2026-12-11'
+    old_status: Deferred
+    new_status: Testing
+    reason: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10); it waited in reserve because Testing was full at 20. Utpal raised the cap to 50 on 2026-12-11, so it takes a slot now.'
     source: null
 - hypothesis_id: matched-price-deals-sell-like-lows
   hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.

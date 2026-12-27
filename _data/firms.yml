@@ -7,6 +7,7 @@
   name: Microsoft
   sector: Enterprise software and cloud
   case_ids:
+  - microsoft-365-personal-perks-2026
   - microsoft-copilot-credit-pack-2027
   - microsoft-365-e5-net-discounts-2026
   - microsoft-dynamics-sales-2024
@@ -31,6 +32,7 @@
   name: OpenAI
   sector: AI products
   case_ids:
+  - ai-labs-holiday-usage-2026
   - openai-chatgpt-ads-2026
   - openai-instant-checkout-fee-2026
   - lab-api-credits-bundled-2026
@@ -135,6 +137,7 @@
   name: Anthropic
   sector: AI products
   case_ids:
+  - ai-labs-holiday-usage-2026
   - lab-api-credits-bundled-2026
   - anthropic-credit-expiry-2026
   - anthropic-long-context-flat-2026
@@ -150,6 +153,7 @@
   name: xAI
   sector: AI products
   case_ids:
+  - ai-labs-holiday-usage-2026
   - xai-x-subscription-2026
   - xai-grok-bot-limits-2026
   aliases:

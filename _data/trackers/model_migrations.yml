@@ -8,11 +8,14 @@
   new_customers: Covered activations
   existing_customers: Covered plan modifications; no refund verified.
   first_bill_timing: Compliance deadline, not observed billing
-  status: Regulatory direction; compliance unverified
-  next_check: '2026-12-27'
+  status: Fees removed from carrier pages as reported; bills unverified
+  next_check: '2027-01-27'
   question: Have fees ceased without replacement charges?
   source: https://crtc.gc.ca/eng/archive/2026/2026-307.htm
   updates:
+    - date: '2026-12-27'
+      note: 'Deadline day. MobileSyrup (Dec 21) reports Bell and Virgin Plus no longer list the $40 handling fee, Rogers and Fido removed the $40 setup fee, and Telus dropped its $15 SIM fee. Rogers'' support site still lists a device service charge on the optional purchase of a device. No ruling on that wording and no customer bills seen.'
+      source: https://mobilesyrup.com/2026/12/21/bell-rogers-drop-device-fee-ahead-crtc-deadline/
     - date: '2026-12-26'
       note: Read indexed primary decision; direct fetch failed. Optional services, shipping and qualifying replacement SIM fees distinguished. No customer bills checked.
       source: https://crtc.gc.ca/eng/archive/2026/2026-307.htm

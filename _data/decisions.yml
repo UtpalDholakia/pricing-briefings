@@ -7,6 +7,22 @@
 
 # ---- Friday review 2026-12-25 (Claude): new queue items without a recommendation.
 - kind: hypothesis
+  ref: festival-sales-accelerate-not-acquire
+  recommendation: Defer
+  note: 'Three hunts, no evidence: only campaign accounts and advice turn up. Reopen when a platform, agency or study publishes new-buyer shares for the same stores in festival and ordinary weeks.'
+  date: '2026-12-27'
+  agent: claude
+  decided: null
+  decision: null
+- kind: hypothesis
+  ref: brand-switch-before-category-exit
+  recommendation: Defer
+  note: 'Three hunts, no evidence: only surveys of stated intentions turn up. Reopen when a household-panel or scanner study reports switching and category exit by size of price rise.'
+  date: '2026-12-27'
+  agent: claude
+  decided: null
+  decision: null
+- kind: hypothesis
   ref: feature-withdrawal-louder-than-price-rise
   recommendation: Defer
   note: Three hunts found scattered complaints but no counts, and the grandfathering of existing users weakens the Zoom comparison. Defer, reopening when a study or vendor dataset compares complaints after a feature removal and a matched price rise.

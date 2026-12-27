@@ -1,4 +1,22 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: backus-ebay-ai-bargaining-2026
+  case_id: backus-ebay-ai-bargaining-2026
+  date: 2026-12
+  mechanism: Knowledge of past market behaviour improves bargaining more than general model capability
+  mechanism_codes: []
+  comparison: A small agent trained on eBay bargaining data, against frontier LLMs and against human traders
+  design: Agents bargain against a simulated market built from a model tuned on about one million sessions
+  setting: eBay Best Offer negotiations
+  outcome: Surplus earned as buyer and as seller; deals closed
+  result_kind: Simulation
+  result: The trained small agent outperforms every frontier model tested and the human benchmark on both sides; frontier models are about level with human sellers. Without training, the same small model is the weakest agent
+  boundary: Simulated counterparties, not live trades; one platform; why human sellers walk away more often is not tested here
+  source: https://arxiv.org/abs/2612.31168
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read, tables not seen.
+  digest: '2026-12-27'
+  agent: claude
+  last_checked: '2026-12-27'
+  follow_up_date: null
 - id: sokolova-visible-memory-left-digit-study1
   case_id: sokolova-left-digit-evaluation-2020
   date: '2020-06-17'

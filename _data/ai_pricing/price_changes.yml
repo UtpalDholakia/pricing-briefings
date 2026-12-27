@@ -1,5 +1,59 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-25'
+  provider: OpenAI
+  provider_slug: openai
+  product_or_model: Codex (paid ChatGPT plans)
+  case_id: ai-labs-holiday-usage-2026
+  change_type: allowance-rise
+  what_changed: Codex usage limits reset on Dec 25, with further resets announced for Dec 26 and 27; plan prices unchanged
+  old_value: Normal plan limits
+  new_value: Repeated one-off resets, no published schedule
+  magnitude_pct: null
+  magnitude_note: Temporary change in included usage, not in price
+  mechanism: usage-tier
+  announced: true
+  announced_date: '2026-12-25'
+  source: https://www.macobserver.com/news/openai-may-reset-codex-usage-limits-every-day-during-the-holidays/
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Press reports of posts on X by the Codex lead. Eligible plans and the exact number of resets not confirmed.
+- date: '2026-12-22'
+  provider: xAI
+  provider_slug: xai
+  product_or_model: Grok Bot (within The X Subscription)
+  case_id: ai-labs-holiday-usage-2026
+  change_type: allowance-rise
+  what_changed: Weekly limits doubled through Jan 4, 2027; prices unchanged
+  old_value: Normal plan limits
+  new_value: Double the usual weekly limit, temporary
+  magnitude_pct: null
+  magnitude_note: Temporary change in included usage, not in price
+  mechanism: usage-tier
+  announced: true
+  announced_date: '2026-12-22'
+  source: https://teslanorth.com/2026/12/22/grok-bot-double-weekly-usage-holidays/
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Press reports of a post on X. The post says all users; the graphic reportedly says individual plans.
+- date: '2026-12-21'
+  provider: Anthropic
+  provider_slug: anthropic
+  product_or_model: Claude Pro, Max, Ultra, Team and seat-based Enterprise
+  case_id: ai-labs-holiday-usage-2026
+  change_type: allowance-rise
+  what_changed: Usage counts at half rate toward plan limits through Jan 3, 2027 (4pm PT); prices unchanged. API and usage credits reported as excluded
+  old_value: Normal plan limits
+  new_value: Usage counted at half rate, temporary
+  magnitude_pct: null
+  magnitude_note: Temporary change in included usage, not in price
+  mechanism: flat-subscription
+  announced: true
+  announced_date: '2026-12-21'
+  source: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Dates and plans from indexed text of the Claude Help Center page.
 - date: '2026-12-22'
   provider: Mistral
   provider_slug: mistral

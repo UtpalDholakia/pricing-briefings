@@ -1,5 +1,70 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: malaysia-medical-premium-cap-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-31'
+  sector: Healthcare
+  firm_or_place: Malaysia (medical insurance and takaful; Bank Negara Malaysia)
+  change: Interim measures in force since December 2024, which keep annual premium rises below 10% for at least 80% of affected policyholders, end on December 31, 2026. A standard base plan, MediAsas Teras (RM100,000 annual limit, RM500 deductible under age 60), launches in January 2027
+  magnitude_pct: null
+  magnitude_note: No 2027 premium changes published; MediAsas premiums are indicative only
+  who_pays: Private medical policyholders
+  explanation: The finance ministry said extending the measures would threaten the long-term sustainability of health insurance
+  reaction: null
+  outcome: Ongoing
+  source: https://codeblue.galencentre.org/2026/11/insurers-faced-losses-on-some-medical-plans-after-years-without-repricing-bnm/
+  related_source: https://asianmoneyguide.com/best-medical-card-malaysia
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Cap terms confirmed in CodeBlue and The Edge; plan terms in several guides.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-31'
+- case_id: saudi-utility-tariffs-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Saudi Arabia (residential electricity and water)
+  change: Electricity up to 6,000 kWh a month rises from 18 to 21 halalas per kWh, with a fixed monthly charge of SAR 70 to 100 by breaker size replacing the old meter fee. The first water band rises from SAR 0.10 to SAR 1.00 per cubic metre, for up to 15 cubic metres a month
+  price_before: 0.18
+  price_after: 0.21
+  currency: SAR
+  price_basis: residential electricity, first band, per kWh, before VAT
+  magnitude_pct: 16.7
+  magnitude_note: Electricity unit rate only, not the bill; the first water band rises tenfold
+  who_pays: All households
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  source: https://saudigazette.com.sa/article/665754/saudi-arabia/saudi-arabia-announces-revised-electricity-water-and-wastewater-tariffs-effective-january-1-2027
+  related_source: https://smartwatermagazine.com/news/newsroom/saudi-arabia-to-raise-household-water-rates-from-january-2027
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The old 18-halala rate is Meta AI's figure. A SAR 500 monthly allowance for some Saudi households is reported, but who qualifies was not confirmed.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-31'
+- case_id: india-platinum-cancer-drug-ceilings-2026
+  mechanism_codes:
+  - dual-entitlement
+  date: 2026-06
+  sector: Healthcare
+  firm_or_place: India, National Pharmaceutical Pricing Authority (carboplatin and cisplatin injections)
+  change: Ceiling prices raised in June 2026 after reported shortages, the government told the Rajya Sabha on December 22
+  magnitude_pct: null
+  magnitude_note: The size was not stated in the reply. Press figures of about 50% could not be tied to the 2026 order
+  who_pays: Cancer patients and hospitals
+  explanation: Shortages and higher costs of active ingredients threatened supply
+  reaction: null
+  outcome: Held
+  outcome_note: In force since June 2026. Contrast with india-cancer-drug-margin-cap-2026, where the same regulator cut margins
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353043&lang=1&reg=3
+  related_source: https://medicaldialogues.in/news/industry/pharma/nppa-approved-higher-price-ceilings-for-cancer-drugs-carboplatin-cisplatin-centre-tells-parliament-186088
+  digest: '2026-12-26'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-26 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The government release was not read directly; confirmed in Medical Dialogues.
+  last_checked: '2026-12-27'
+  follow_up_date: null
 - case_id: us-military-childcare-2027
   mechanism_codes:
   - reference-price

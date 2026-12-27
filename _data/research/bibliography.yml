@@ -1044,3 +1044,24 @@
   - vassilikopoulou-ai-human-drip-betrayal-2026
   added: '2026-12-26'
   agent: claude
+- bib_id: backus-bergemann-ghili-2026
+  citation: 'Backus, Bergemann, Ghili, He, Hu, Isufaj, Mekel-Bobrov, Nus, Wen & Yang (2026), "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay", arXiv preprint 2612.31168'
+  title: 'General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay'
+  authors:
+  - Matt Backus
+  - Dirk Bergemann
+  - Soheil Ghili
+  - Jianliang He
+  - Xinyang Hu
+  - Ralvi Isufaj
+  - Nitzan Mekel-Bobrov
+  - Alex Nus
+  - Bruce Wen
+  - Zhuoran Yang
+  year: 2026
+  doi: null
+  url: https://arxiv.org/abs/2612.31168
+  evidence_ids:
+  - backus-ebay-ai-bargaining-2026
+  added: '2026-12-27'
+  agent: claude

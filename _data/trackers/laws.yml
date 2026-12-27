@@ -1,5 +1,26 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: crtc-wireless-activation-fees-2026
+  mechanism_codes:
+  - partitioned-pricing
+  - drip-pricing
+  jurisdiction: Canada (CRTC)
+  topic: Wireless activation and modification fees
+  approach: Ban on activation and plan-modification fees
+  scope: Telecom Decision CRTC 2026-307 (Nov 27, 2026) found Bell's $40 device handling charge, Rogers' $40 device setup charge and Telus's $15 SIM fee prohibited and ordered them to end by Dec 27, 2026
+  carve_outs: Truly optional services, hardware shipping and replacement SIMs
+  status: In force
+  status_note: Rogers' $40 charge began June 16, 2026, just after the activation-fee ban. By Dec 21 all three fees were reported gone, but Rogers' support site still listed a device service charge on the optional purchase of a device
+  effective: '2026-12-27'
+  enforcement: No fines or refunds ordered; the CRTC says it is ready to start enforcement at once if carriers miss the deadline
+  source: https://crtc.gc.ca/eng/archive/2026/2026-307.htm
+  related_source: https://mobilesyrup.com/2026/12/21/bell-rogers-drop-device-fee-ahead-crtc-deadline/
+  updated: '2026-12-27'
+  digest: '2026-12-27'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-27'
+  follow_up_date: '2027-01-27'
 - case_id: uk-ticket-resale-cap-2026
   mechanism_codes:
   - reference-price
