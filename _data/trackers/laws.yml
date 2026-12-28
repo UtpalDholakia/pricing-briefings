@@ -1,5 +1,45 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-surveillance-pricing-laws-2026
+  mechanism_codes:
+  - personalization-fairness
+  jurisdiction: Virginia
+  topic: Surveillance pricing
+  approach: Ban on using personal data to set individualised prices by algorithm
+  scope: SB 838 (Sen. Russet Perry) goes beyond grocery stores. HB 121 (Del. Karen Keys-Gamarra), carried over from 2026, is still in committee
+  carve_outs: Not confirmed; the sponsor expects industries to ask for exemptions
+  status: Proposed
+  status_note: The session convenes January 13, 2027; SB 838 goes to Senate Commerce and Labor
+  effective: null
+  enforcement: Not confirmed
+  source: https://virginiamercury.com/2026/12/28/virginia-lawmakers-push-to-crack-down-on-surveillance-pricing/
+  related_source: https://lis.virginia.gov/bill-details/20271/SB838
+  updated: '2026-12-28'
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text not read.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
+- case_id: nh-toll-ezpass-double-2027
+  mechanism_codes:
+  - personalization-fairness
+  jurisdiction: New Hampshire
+  topic: Road tolls
+  approach: Double tolls for drivers without a funded state E-ZPass account
+  scope: 'Car tolls without a funded New Hampshire account double from January 1, 2027: Hampton $2 to $4, Hooksett and Bedford $1 to $2, Dover and Rochester $0.75 to $1.50'
+  carve_outs: Funded New Hampshire accounts keep current rates; free transponders from December 1, 2026 to late June 2027
+  status: Enacted
+  status_note: Lawmakers overrode the governor's veto
+  effective: '2027-01-01'
+  enforcement: Charged at the toll plaza
+  source: https://www.nhpr.org/nh-news/2026-12-28/out-of-state-drivers-tolls-increase-ezpass-highways-newhampshire-nh-2027
+  related_source: https://calculatingdistance.com/toll-road-costs-2027/
+  updated: '2026-12-28'
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. '
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
 - case_id: crtc-wireless-activation-fees-2026
   mechanism_codes:
   - partitioned-pricing

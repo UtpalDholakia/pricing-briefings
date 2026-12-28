@@ -175,6 +175,7 @@
   name: Atlassian
   sector: Enterprise software
   case_ids:
+  - trello-list-rise-2027
   - atlassian-usage-billing-2026
   - atlassian-jira-premium-2026
   aliases:

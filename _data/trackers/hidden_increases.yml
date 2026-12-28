@@ -1,5 +1,43 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: data-purl-black-friday-2026
+  mechanism_codes:
+  - reference-price
+  - transaction-utility
+  date: '2026-12-24'
+  kind: Inflated reference price
+  product: Black Friday markdowns at US online retailers (Data Purl panel)
+  change: Advertised cuts averaged 36.2% against the 'was' price, but 18.4% against what the same products sold for in August. The measured saving was 25.2% in 2017
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: An average gap between two reference prices, not a price rise
+  industry: Retail (online)
+  geography: United States
+  source: https://data-purl.com/holiday
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Vendor data and method, not independently checked. August can itself include sale prices, which would shrink the measured saving.
+  last_checked: '2026-12-28'
+  follow_up_date: null
+- case_id: retail-restocking-fees-2026
+  mechanism_codes:
+  - partitioned-pricing
+  - mental-accounting
+  date: '2026-12-26'
+  kind: Fee
+  product: Holiday gift returns at US retailers
+  change: Best Buy deducts 15% on some opened items (cameras, camcorders, drones, projectors) and a flat $45 on opened phones and some tablets and smartwatches. Todd Snyder deducts $7, waived for store credit or an in-store return
+  unit_price_effect: null
+  magnitude_pct: null
+  industry: Retail
+  geography: United States
+  source: https://www.ksl.com/article/51654649/returning-a-gift-that-could-cost-you
+  related_source: https://www.ctvnews.ca/lifestyle/article/returning-a-gift-that-could-cost-you/
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. CNN story read in syndicated copies. When each fee was introduced is not stated, so these are current fees, not dated increases. Best Buy did not say whether opened but unused gifts are charged.
+  last_checked: '2026-12-28'
+  follow_up_date: null
 - case_id: bofa-balance-assist-fee-2026
   mechanism_codes:
   - reference-price

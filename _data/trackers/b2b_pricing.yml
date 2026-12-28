@@ -2,6 +2,106 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: github-copilot-code-review-payer-2026
+  related_case_id: github-copilot-usage-2026
+  mechanism_codes:
+  - mental-accounting
+  - subscription-inertia
+  date: '2026-11-25'
+  firm: GitHub
+  product: Copilot code review (Copilot Business and Enterprise)
+  change: From December 30, 2026, where no billing choice has been saved, reviews for licensed members are charged to the organization's AI Credits instead of each member's quota. Saved choices stay. Accounts without AI Credits paid usage are set to Member
+  old_price: Drawn from the member's included quota; the review fails when it runs out
+  new_price: Charged to the organization's AI Credits unless an administrator selects Member
+  effective: '2026-12-30'
+  announced: '2026-11-25'
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: No price changes; the payer changes. GitHub says it can increase organization spending
+  source: https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/
+  related_source: https://github.com/orgs/community/discussions/214526
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Budget complaint is one administrator's feature request.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-30'
+- case_id: trello-list-rise-2027
+  related_case_id: null
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-23'
+  firm: Atlassian
+  product: Trello Standard and Premium
+  change: Standard rises from $5 to $6 and Premium from $10 to $12 per user a month on annual billing; monthly billing rises from $6 to $7.50 and from $12.50 to $15. Applies at the first renewal on or after February 1, 2027
+  old_price: Standard $5, Premium $10 (annual billing)
+  new_price: Standard $6, Premium $12 (annual billing)
+  price_before: 5
+  price_after: 6
+  currency: USD
+  price_basis: Standard, one user, monthly, billed annually
+  effective: '2027-02-01'
+  announced: null
+  mechanism: seat-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 20.0
+  magnitude_note: Monthly Standard rises 25.0%; both Premium rates rise 20.0%
+  source: https://littleiapps.com/pricing/trello-price-increase-2027-team-costs-february/
+  related_source: https://www.thetechbag.com/blog/trello-price-increase-20-25-percent-1-february
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices agree across several guides, one quoting Atlassian's support page. Announcement date not found; the entry is dated by the report.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-02-15'
+- case_id: redress-renewal-uplift-benchmarks-2026
+  related_case_id: null
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-03'
+  firm: IBM, Adobe, Workday and Microsoft (Redress Compliance benchmark)
+  product: Enterprise software renewals
+  change: 'Opening renewal uplifts reported by a buyer-side consultancy: IBM 18-32% without a cap, Adobe 10-18%, Workday 8-14%, Microsoft 6-14%. Written caps are reported to hold Microsoft to 3-5%'
+  old_price: Prior contract term
+  new_price: Opening quote, before negotiation
+  effective: null
+  announced: null
+  mechanism: seat-based
+  price_type: quote
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: Ranges, not raw figures
+  source: https://redresscompliance.com/renewal-uplift-benchmarks
+  related_source: https://redresscompliance.com/software-benchmark-index
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Redress sells negotiation services, and its pages disagree: another gives IBM 8-12% uncapped and Microsoft 5-8%. Contracts mix seat and other units; seat-based is the closest value.'
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
+- case_id: bothelp-tariffs-2027
+  related_case_id: null
+  mechanism_codes:
+  - usage-anxiety
+  date: '2027-01-01'
+  firm: BotHelp
+  product: BotHelp chatbot builder
+  change: From January 1, 2027 plans are priced by active subscribers, with limits on AI tokens. A Creator plan keeps unlimited subscribers on one Instagram channel for 1,999 roubles a month with 150,000 tokens
+  old_price: Unlimited tariff available
+  new_price: Start plan from 1,999 roubles a month for up to 1,000 active subscribers
+  effective: '2027-01-01'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  source: https://help.bothelp.io/en/new-prices-2027/
+  related_source: https://bothelp.io/ru/blog/skolko-stoit-razrabotka-chat-bota
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Date and rouble prices confirmed on BotHelp's Russian pages; the dollar prices and the smaller prepayment discounts in Meta AI's post were not found, so they are not recorded.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
 - case_id: lookback-quote-only-plans-2026
   related_case_id: null
   mechanism_codes:

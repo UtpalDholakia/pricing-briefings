@@ -1,5 +1,31 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: achim-agents-marketplace-commissions-2026
+  mechanism_codes: []
+  date: '2026-12-10'
+  kind: Agent research
+  title: When shopping agents skip the ads, a marketplace raises its commission and every shopper can pay more
+  who: Peter Achim (arXiv 2612.16755)
+  finding: 'Theory: a marketplace earns from sponsored listings and sales commissions. As agents spread comparison shopping, ad revenue falls and the marketplace raises its commission, which raises prices. While comparison is only partial, every consumer is worse off, agent users included. Once it is universal the commission stops rising and cheaper agents can restore consumer welfare. A marketplace may block moderately effective agents and admit very effective ones'
+  source: https://arxiv.org/abs/2612.16755
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read, not the full paper. No data.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-03-28'
+- case_id: sukiasyan-ai-negotiators-candor-2026
+  mechanism_codes: []
+  date: '2026-12-06'
+  kind: Agent research
+  title: AI negotiators that care about both sides give people a reason to misstate what they would pay
+  who: Mikayel Sukiasyan (arXiv 2612.11839)
+  finding: Theory plus tests of eight frontier models as delegates in a two-party trade. If people brief their agent honestly, two rounds of chat bring seven of the eight models to 99.5-100% of the available gains. If people respond strategically, results can fall below no communication at all. Agents loyal only to their own side keep people candid; agents with social concern weaken candor
+  source: https://arxiv.org/abs/2612.11839
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read, not the full paper. People's strategic behaviour is derived from the model, not observed.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-03-28'
 - case_id: backus-ebay-ai-bargaining-2026
   mechanism_codes: []
   date: 2026-12
@@ -152,8 +178,10 @@
   digest: '2026-11-28'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Reuters story read via syndicated copies (BNN Bloomberg, The Star, Globe and Mail); the 40%-to-30% example is a vendor claim about an unnamed client, not sales data. Centric figures read from search text of the Lipper Alpha summary and TalkMarkets; a 2025 Lipper Alpha piece put last year''s specialty average at 24%, not 31%, so the year-on-year comparison is uncertain.'
-  last_checked: '2026-11-28'
-  follow_up_date: '2026-12-28'
+  last_checked: '2026-12-28'
+  follow_up_date: null
+  follow_up_note: '2026-12-28: season results do not settle it. Impact Analytics (a pricing vendor) puts the average cut across 14 categories at 28.8%, down from 29.9%. Data Purl finds depth flat (38.3% against 38.1%) and more of the range marked down (63.2% against 51.9%). Salesforce reports US discount rates 8% higher in November. No source isolates the effect of AI tools. Closed for this season.'
+  follow_up_source: https://data-purl.com/holiday
 - case_id: arslan-persistent-partners-2026
   mechanism_codes: [algorithm-attribution]
   date: '2026-09-28'
@@ -324,8 +352,10 @@
   finding: One-click tit-for-tat preset raised prices most; LLM advice alone did nothing
   source: https://arxiv.org/pdf/2609.26861
   digest: '2026-11-07'
-  last_checked: '2026-11-15'
-  follow_up_date: '2026-12-28'
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
+  follow_up_note: '2026-12-28: no new version or publication found. The paper''s title is Rule-Based Pricing Algorithms and Market Outcomes: An Experimental Study. Indexed text confirms the highest average price in the tit-for-tat treatment and no significant effect of LLM advice alone.'
+  follow_up_source: https://arxiv.org/abs/2609.26861
 - case_id: agents-steer-wealthy-2026
   date: '2026-09-26'
   kind: Agent research

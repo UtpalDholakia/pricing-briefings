@@ -1,5 +1,84 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: grant-pud-rates-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2026-12-15'
+  sector: Energy
+  firm_or_place: Grant County PUD (Washington State)
+  change: 'From April 1, 2027: residential and irrigation +3.4%, general service +3.3%, large general service +11.7%, industrial +9.1%, agricultural food processing +9.2%, large industrial +2.2%, EV fast charging +13.9%. Two new classes for data centres'
+  magnitude_pct: 3.4
+  magnitude_note: Residential customers
+  who_pays: Large users and EV charging take the biggest rises; core customers the smallest among most classes
+  explanation: The cost of growing demand, budgeted at about $16.9 million in 2026 and $186 million in 2030, falls mainly on the classes that drive it
+  reaction: null
+  outcome: Ongoing
+  source: https://columbiabasinherald.com/news/2026/dec/26/grant-county-pud-commissioners-approve-2027-rates/
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Data-centre rates not confirmed.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-04-15'
+- case_id: berkeley-rent-ceiling-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2027-01-01'
+  sector: Housing
+  firm_or_place: Berkeley, California (rent-stabilised units)
+  change: Rent ceilings may rise 2.5% from January 1, 2027. A landlord who has not paid the 0.6% deposit interest cannot take the increase, and after January 31 the tenant may deduct 10% of the deposit
+  magnitude_pct: 2.5
+  magnitude_note: Maximum allowed rise set by formula
+  who_pays: Tenants in covered units
+  explanation: Annual formula tied to regional inflation
+  reaction: null
+  outcome: Ongoing
+  source: https://rentboard.berkeleyca.gov/elected-rent-board/news/2027-aga-published-and-2026-security-deposit-interest-payment
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: 'Filed from Meta AI''s 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. '
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
+- case_id: new-england-premiums-2027
+  mechanism_codes: []
+  date: '2027-01-01'
+  sector: Healthcare
+  firm_or_place: New England state insurance regulators (individual market)
+  change: 'Approved average rises for 2027: Maine 14.8%, Rhode Island 12.4%, Connecticut 11.3%, Massachusetts 10.8% (individual and small group merged), Vermont 2.2% (Blue Cross) and 3.9% (MVP)'
+  magnitude_pct: null
+  magnitude_note: Several state averages; see aca-2027-premiums-2026 for the national figure
+  who_pays: People who buy their own cover, before subsidies
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  source: https://www.beckershospitalreview.com/finance/5-states-finalize-2027-aca-rates/
+  related_source: https://savesmartne.com/price-changes
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. One tracker lists Connecticut at 11.2%.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
+- case_id: ma-basic-service-rates-2027
+  mechanism_codes: []
+  date: '2027-02-01'
+  sector: Energy
+  firm_or_place: Eversource, eastern Massachusetts (residential basic service)
+  change: Supply rate falls from 17.323 to 15.576 cents per kWh for six months from February 1, 2027. National Grid falls from 17.185 to 16.077 cents (-6.4%)
+  price_before: 0.17323
+  price_after: 0.15576
+  currency: USD
+  price_basis: residential basic service supply, per kWh
+  magnitude_pct: -10.1
+  who_pays: Residential basic service customers
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  source: https://fallriverreporter.com/south-coast-eversource-national-grid-customers-to-see-drop-in-electric-supply-rates-next-year/
+  related_source: https://savesmartne.com/price-changes
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Supply only; delivery charges not checked.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-02-15'
 - case_id: malaysia-medical-premium-cap-2026
   mechanism_codes:
   - reference-price

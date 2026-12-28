@@ -1,4 +1,60 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: data-purl-black-friday-real-saving-2026
+  case_id: data-purl-black-friday-2026
+  date: '2026-12-24'
+  mechanism: A discount shown against a 'was' price looks larger than the fall from the price recently charged
+  mechanism_codes:
+  - reference-price
+  - transaction-utility
+  comparison: Black Friday week price against the advertised 'was' price, and against the same product's August selling price
+  design: Vendor price tracking, same products matched between August and Black Friday week
+  setting: US online retailers, 2017-2026
+  outcome: Average percentage saving
+  result_kind: Observational
+  result: 36.2% off the was price, 18.4% off the August price (25.2% in 2017). The median retailer had 63.2% of its range marked down (51.9% in 2025), at an average cut of 38.3% (38.1% in 2025)
+  boundary: Vendor panel and method. An average saving, not the share of deals that are not discounts. August prices may include sales. Online shelf prices only
+  source: https://data-purl.com/holiday
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Panel of 35 retailers present every season is stated for the breadth series; whether the August comparison uses the same panel was not confirmed.
+  last_checked: '2026-12-28'
+  follow_up_date: null
+- id: achim-agents-marketplace-commissions-2026
+  case_id: achim-agents-marketplace-commissions-2026
+  date: '2026-12-10'
+  mechanism: A platform replaces lost advertising revenue with a higher commission, which sellers pass into prices
+  mechanism_codes: []
+  comparison: Marketplace equilibrium with cheaper, more widely used shopping agents, against little comparison shopping
+  design: Theoretical model
+  setting: A marketplace earning from sponsored listings and commissions
+  outcome: Commission, prices and consumer welfare
+  result_kind: Model
+  result: With partial comparison the commission and prices rise and every consumer is worse off; after comparison becomes universal, cheaper agents can restore consumer welfare
+  boundary: No data; one common commission set by one marketplace
+  source: https://arxiv.org/abs/2612.16755
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read.
+  last_checked: '2026-12-28'
+  follow_up_date: null
+- id: sukiasyan-ai-negotiators-candor-2026
+  case_id: sukiasyan-ai-negotiators-candor-2026
+  date: '2026-12-06'
+  mechanism: People shade what they tell an agent when the price depends on what the agent learns
+  mechanism_codes: []
+  comparison: AI delegates briefed candidly against delegates briefed strategically
+  design: Delegation model plus simulated trades with eight frontier models
+  setting: Two-party trade with private values
+  outcome: Share of available gains from trade realised
+  result_kind: Simulation
+  result: Seven of eight models reach 99.5-100% with candid briefing; under strategic reporting welfare can fall below the no-talk benchmark
+  boundary: No human participants; strategic reporting is derived, not observed
+  source: https://arxiv.org/abs/2612.11839
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Unreviewed preprint; abstract and excerpts read.
+  last_checked: '2026-12-28'
+  follow_up_date: null
 - id: han-sales-bump-promotion-types
   case_id: han-promotion-decomposition-2026
   date: '2026-06'

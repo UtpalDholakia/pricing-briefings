@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-28'
+  question_id: return-fee-waived-for-credit-2026
+  question: Does charging a small return fee that is waived for store credit move more shoppers to store credit than offering a bonus of the same size on the credit, and does it cost more goodwill?
+  context: Todd Snyder deducts $7 from a refund but waives it for store credit or an in-store return (retail-restocking-fees-2026). Testable by randomising a $7 fee on cash refunds against a $7 bonus on credit, and by comparing buyers with gift recipients, who never saw the policy.
+  digest: '2026-12-28'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-27'
   question_id: temporary-allowance-reference-point-2026
   question: When a subscription temporarily gives more usage at the same price, does the return to the normal allowance feel like a cut, and does announcing the end date in advance prevent that?

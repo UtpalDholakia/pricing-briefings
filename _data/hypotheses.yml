@@ -3,34 +3,6 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: inferred-outcomes-draw-disputes
-  hypothesis: Outcome-priced AI agents that bill outcomes the vendor infers (such as customer silence counted as a resolution) draw more billing disputes than those that bill outcomes the customer confirms.
-  predicts: Per 1,000 reviews or community posts, complaints about being charged for outcomes that did not happen are more frequent for vendors that bill inferred outcomes than for vendors that bill confirmed ones.
-  test: 'Compare billing-complaint rates in G2 reviews, vendor community forums and refund-policy changes for agents that bill inferred outcomes (Intercom Fin''s assumed resolutions) and agents that require a confirmed outcome, over the same period.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-13'
-  hunt_count: 1
-  hunts:
-  - date: '2026-12-13'
-    agent: claude
-    outcome: miss
-    note: 'Searched Intercom community, G2 roundups and review sites for billing complaints about assumed resolutions, and for confirmed-outcome vendors to compare. Found leads only: an Intercom community thread in which a user audited 40 Fin conversations, judged 12.5% truly resolved and reported being billed for 16, and Intercom staff saying a reply after an assumed resolution removes it from the bill (thread about 18 months old). Most other sources are competitors'' reviews. No complaint-rate comparison between inferred- and confirmed-outcome vendors. Not evidence either way. Next hunt after 2026-12-27'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-12-11'
-  agent: claude
-  history:
-  - date: '2026-12-11'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 2025 issue on outcome-based pricing), at Utpal''s request. Lead (not evidence): intercom-fin-outcomes-2025. Neighbours the deferred auditable-units-read-as-fair (fairness of auditable units) but predicts disputes, an observable outcome.'
-    source: null
 - hypothesis_id: allowance-framing-beats-limit
   hypothesis: Calling a usage cap an allowance rather than a limit makes the same cap feel fairer and draws fewer complaints.
   predicts: Customers shown a cap described as an allowance rate it fairer and complain or churn less than customers shown the identical cap described as a limit.
@@ -62,38 +34,6 @@
     old_status: null
     new_status: Testing
     reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
-    source: null
-- hypothesis_id: renewal-rises-arrive-as-repackaging
-  hypothesis: Enterprise renewal increases arrive through a changed unit (edition, seat type, bundled AI, a new meter) more often than as a higher price on the same unit, so buyers who track the unit price catch them and buyers who track the total do not.
-  predicts: In a sample of 2026 enterprise software renewals, more than half of the increases are delivered through a changed unit rather than a higher list price on an unchanged unit.
-  test: 'Code each 2026 vendor change in Cledara''s renewal table and Redress Compliance''s December 2026 brief (and the b2b_pricing tracker) by delivery mechanism, same unit repriced versus changed unit; a share above half supports it, a share below half counts against it.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - B2B and enterprise pricing
-  last_hunted: '2026-12-13'
-  hunt_count: 2
-  hunts:
-  - date: '2026-11-29'
-    agent: claude
-    outcome: miss
-    note: 'Inconclusive. Coded the 2026 rises in b2b_pricing.yml: 7 of 12 arrive through a changed unit (credits removed or metered, SKU or plan migration, usage billing) and 5 as a higher price on the same unit (IBM, Cisco, Zoom, Azure, Power Apps), ServiceNow mixed and left out. The tracker is selected by newsworthiness, which favours unit changes, and the coding is Claude''s own; Cledara''s table and Redress''s brief could not be opened. Next hunt after 2026-12-13.'
-  - date: '2026-12-13'
-    agent: claude
-    outcome: miss
-    note: 'Searched again for Cledara''s renewal table and Redress Compliance''s December brief (still not readable in this session) and for any coded sample of 2026 renewals. Found secondary figures on the size of AI-bundling renewal uplifts (Tropic data cited as 20-37%) and forced-SKU-migration accounts, which measure the size of rises, not the share delivered through a changed unit. No new coded sample; the Nov 29 tracker coding (7 of 12 via changed unit) stays inconclusive because the tracker is selected by newsworthiness. Next hunt after 2026-12-27'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - renewal-repackaging-detection-2026
-  created: '2026-11-29'
-  agent: meta
-  history:
-  - date: '2026-11-29'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
     source: null
 - hypothesis_id: surcharge-bans-shift-costs
   hypothesis: Banning a surcharge shifts the cost elsewhere (higher base prices, new fees) rather than removing it.
@@ -957,6 +897,74 @@
     old_status: Deferred
     new_status: Testing
     reason: 'Utpal chose Open slot on 2026-12-03 (issues #9 and #10); it waited in reserve because Testing was full at 20. Utpal raised the cap to 50 on 2026-12-11, so it takes a slot now.'
+    source: null
+- hypothesis_id: inferred-outcomes-draw-disputes
+  hypothesis: Outcome-priced AI agents that bill outcomes the vendor infers (such as customer silence counted as a resolution) draw more billing disputes than those that bill outcomes the customer confirms.
+  predicts: Per 1,000 reviews or community posts, complaints about being charged for outcomes that did not happen are more frequent for vendors that bill inferred outcomes than for vendors that bill confirmed ones.
+  test: 'Compare billing-complaint rates in G2 reviews, vendor community forums and refund-policy changes for agents that bill inferred outcomes (Intercom Fin''s assumed resolutions) and agents that require a confirmed outcome, over the same period.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-28'
+  hunt_count: 2
+  hunts:
+  - date: '2026-12-13'
+    agent: claude
+    outcome: miss
+    note: 'Searched Intercom community, G2 roundups and review sites for billing complaints about assumed resolutions, and for confirmed-outcome vendors to compare. Found leads only: an Intercom community thread in which a user audited 40 Fin conversations, judged 12.5% truly resolved and reported being billed for 16, and Intercom staff saying a reply after an assumed resolution removes it from the bill (thread about 18 months old). Most other sources are competitors'' reviews. No complaint-rate comparison between inferred- and confirmed-outcome vendors. Not evidence either way. Next hunt after 2026-12-27'
+  - date: '2026-12-28'
+    agent: claude
+    outcome: miss
+    note: Searched again for billing-complaint rates at agents that bill inferred outcomes against agents that bill confirmed ones (Intercom, Zendesk, Decagon, Sierra). Found the same Intercom community thread, Intercom's 48-hour reversal rule, and competitors' posts. One says Intercom announced in May 2025 that a teammate reply would stop the charge and withdrew it two weeks later. No complaint counts for either group. Next hunt after 2027-01-11.
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best, Mar 2025 issue on outcome-based pricing), at Utpal''s request. Lead (not evidence): intercom-fin-outcomes-2025. Neighbours the deferred auditable-units-read-as-fair (fairness of auditable units) but predicts disputes, an observable outcome.'
+    source: null
+- hypothesis_id: renewal-rises-arrive-as-repackaging
+  hypothesis: Enterprise renewal increases arrive through a changed unit (edition, seat type, bundled AI, a new meter) more often than as a higher price on the same unit, so buyers who track the unit price catch them and buyers who track the total do not.
+  predicts: In a sample of 2026 enterprise software renewals, more than half of the increases are delivered through a changed unit rather than a higher list price on an unchanged unit.
+  test: 'Code each 2026 vendor change in Cledara''s renewal table and Redress Compliance''s December 2026 brief (and the b2b_pricing tracker) by delivery mechanism, same unit repriced versus changed unit; a share above half supports it, a share below half counts against it.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - B2B and enterprise pricing
+  last_hunted: '2026-12-28'
+  hunt_count: 3
+  hunts:
+  - date: '2026-11-29'
+    agent: claude
+    outcome: miss
+    note: 'Inconclusive. Coded the 2026 rises in b2b_pricing.yml: 7 of 12 arrive through a changed unit (credits removed or metered, SKU or plan migration, usage billing) and 5 as a higher price on the same unit (IBM, Cisco, Zoom, Azure, Power Apps), ServiceNow mixed and left out. The tracker is selected by newsworthiness, which favours unit changes, and the coding is Claude''s own; Cledara''s table and Redress''s brief could not be opened. Next hunt after 2026-12-13.'
+  - date: '2026-12-13'
+    agent: claude
+    outcome: miss
+    note: 'Searched again for Cledara''s renewal table and Redress Compliance''s December brief (still not readable in this session) and for any coded sample of 2026 renewals. Found secondary figures on the size of AI-bundling renewal uplifts (Tropic data cited as 20-37%) and forced-SKU-migration accounts, which measure the size of rises, not the share delivered through a changed unit. No new coded sample; the Nov 29 tracker coding (7 of 12 via changed unit) stays inconclusive because the tracker is selected by newsworthiness. Next hunt after 2026-12-27'
+  - date: '2026-12-28'
+    agent: claude
+    outcome: miss
+    note: Inconclusive. Read parts of Cledara's 14-vendor table in search text. It says the largest jumps come from plan restructures (Canva's old Teams plan, Microsoft's frontline plans), and it lists seat-structure changes at HubSpot and Figma, but Microsoft 365, Salesforce and Atlassian rises are list-price changes. Five of the 14 rows were not visible, and the table covers rises since 2022, not a sample of 2026 renewals. Third hunt with no evidence; Defer recommended. Next hunt after 2027-01-11.
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - renewal-repackaging-detection-2026
+  created: '2026-11-29'
+  agent: meta
+  history:
+  - date: '2026-11-29'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
     source: null
 - hypothesis_id: matched-price-deals-sell-like-lows
   hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.

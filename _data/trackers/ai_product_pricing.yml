@@ -1,5 +1,28 @@
 # Tracker: ai_product_pricing. How AI products themselves are priced.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: friend-pendant-subscription-2026
+  mechanism_codes:
+  - dual-entitlement
+  - motive-attribution
+  - reference-price
+  date: '2026-12-22'
+  kind: AI product pricing
+  title: Friend moves its AI pendant from a $249 purchase to $999 a month and cites inference costs
+  who: Friend (Avi Schiffmann)
+  finding: The pendant sold for $129 at launch and $249 from July 2026, both one-time prices. It now comes with the service, replacements and upgrades for $999 a month. The web-only plan rises from $9.99 to $199 a month after 50 free messages. The founder puts inference at $500 to $900 a month per active user. Existing owners get three months free. Friend reports about 5,000 users, a couple of hundred with a pendant
+  price_before: 9.99
+  price_after: 199
+  currency: USD
+  price_basis: web-only plan, one month
+  magnitude_pct: 1892.0
+  magnitude_note: Web plan only. The pendant moved from a purchase to a subscription, so its two prices are not comparable
+  source: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+  related_source: https://techbytes.app/posts/friends-ai-pendant-is-now-999-per-month/
+  digest: '2026-12-27'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-27 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Meta AI's post describes $249 as a monthly package price; coverage describes it as a one-time hardware price. Inference cost is the founder's claim, not verified.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
 - case_id: ai-labs-holiday-usage-2026
   mechanism_codes:
   - reference-price

@@ -1,5 +1,28 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: rocket-money-ftc-savings-claims-2026
+  mechanism_codes:
+  - reference-price
+  - subscription-inertia
+  story: 'FTC and five states v Rocket Money: $27.5 million over an advertised average saving that left out people who saved nothing'
+  status: Open
+  started: '2026-12-10'
+  next_milestone: Confirmed entry of the order and a refund process
+  milestone_date: null
+  why_it_matters: The advertised saving was the reference point that justified a paid plan; the case asks who belongs in an average
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-10'
+    note: Complaint and proposed order filed. The FTC says advertised average savings of $630 to $740 a year left out users who saved nothing, the vast majority. Users who joined from May 2020 to May 2025 averaged under $200 a year, and 5.6% saved more than $700. It also alleges confusing enrolment and up to 15 screens to cancel. $25 million is for consumers and $2.5 million for the states. Rocket Money neither admits nor denies the allegations
+    source: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions
+  source: https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf
+  related_source: https://ppc.land/rocket-money-agrees-to-pay-27-5m-as-ftc-says-most-users-saved-nothing/
+  digest: '2026-12-28'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. One refund-information site says a judge signed the order on December 21; not confirmed.
+  last_checked: '2026-12-28'
+  follow_up_date: '2027-01-27'
 - case_id: shutterstock-subscription-fees-2026
   mechanism_codes:
   - drip-pricing

@@ -1250,7 +1250,7 @@
   - transaction-utility
   test: Repeat the price-history measurement in a second market and a second year.
   created: '2026-11-17'
-  last_updated: '2026-12-11'
+  last_updated: '2026-12-28'
   evidence_for:
   - kind: tracker
     ref: shoprime-black-friday-index-2026
@@ -1289,6 +1289,9 @@
     ref: courts-tt-black-friday-2026
     note: 'Context: one Trinidad retailer raised a mixer''s regular ticket from $349 to $499 before a 40% off promotion; the seller says newer stock cost more. A single instance, not a share of deals, so not counted on any measure.'
   evidence_against:
+  - kind: evidence
+    ref: data-purl-black-friday-real-saving-2026
+    note: 'Boundary (vendor data, US 2026): the average saving was 18.4% against August prices, about half the 36.2% on the tag. An average size of saving, not a share of deals, so not counted on A or B; it suggests real but overstated discounts.'
   - kind: evidence
     ref: eu-cpc-black-friday-sweep-2025
     note: 'Context, measure C: about 30% of 314 traders had irregular discounts under the 30-day rule. A share of traders, not of products, so not counted on A or B.'

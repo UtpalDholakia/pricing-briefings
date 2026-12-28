@@ -1065,3 +1065,27 @@
   - backus-ebay-ai-bargaining-2026
   added: '2026-12-27'
   agent: claude
+- bib_id: achim-2026-shopping-agents
+  citation: Achim (2026), "Shopping Agents and the Monetization of Marketplaces", arXiv preprint 2612.16755
+  title: Shopping Agents and the Monetization of Marketplaces
+  authors:
+  - Peter Achim
+  year: 2026
+  doi: null
+  url: https://arxiv.org/abs/2612.16755
+  evidence_ids:
+  - achim-agents-marketplace-commissions-2026
+  added: '2026-12-28'
+  agent: claude
+- bib_id: sukiasyan-2026-ai-negotiators
+  citation: Sukiasyan (2026), "When Better AI Negotiators Make Worse Markets", arXiv preprint 2612.11839
+  title: When Better AI Negotiators Make Worse Markets
+  authors:
+  - Mikayel Sukiasyan
+  year: 2026
+  doi: null
+  url: https://arxiv.org/abs/2612.11839
+  evidence_ids:
+  - sukiasyan-ai-negotiators-candor-2026
+  added: '2026-12-28'
+  agent: claude
