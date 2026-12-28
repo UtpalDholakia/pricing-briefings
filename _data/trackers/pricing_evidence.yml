@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: bombaij-rpp-discount-interaction
+  case_id: bombaij-reward-program-promotions-2026
+  date: '2026-01-19'
+  mechanism: Reward progress competes with attention to cash savings
+  mechanism_codes: []
+  comparison: Incremental bonus-stamp/collectible promotion lift across discount depths
+  design: Observational brand-sales model; over 800 promotions, 26 programs, six retailers
+  setting: Dutch groceries
+  outcome: Brand sales
+  result_kind: Observational
+  result: Additional reward-promotion lift declines as concurrent discounts deepen; negative synergy reported, p<.001.
+  boundary: Not randomized; mechanism suggested, not established experimentally; no profit comparison.
+  source: https://journals.sagepub.com/doi/10.1177/00222429261417962
+  verification_note: Abstract, introduction and results/Figure 4 discussion read; not entire paper or supplement.
+  digest: '2026-12-28'
+  agent: chatgpt
+  last_checked: '2026-12-28'
+  follow_up_date: null
+- id: mstrmnd-furniture-points-discounts-2026
+  case_id: mstrmnd-reward-economics-2026
+  date: '2026-12'
+  mechanism: Deferred reward realization
+  mechanism_codes: []
+  comparison: Two different furniture programs, points versus immediate discounts
+  design: Vendor activity exports, nonrandom descriptive comparison
+  setting: Furniture retail
+  outcome: Logged reward values divided by positive purchase value
+  result_kind: Descriptive
+  result: 'Points issued 3.75%, redeemed 1.61%; other retailer discounts 3.22%; redeemed/issued 43%.'
+  boundary: Unmatched cohorts, no reconciled liabilities or refund netting; no causal profitability inference.
+  source: https://mstrmnd.co.uk/research/loyalty-programme-reward-cost
+  verification_note: Primary table/methods/limits read. No separate test-account register. Not lifetime breakage or audited costs.
+  digest: '2026-12-28'
+  agent: chatgpt
+  last_checked: '2026-12-28'
+  follow_up_date: null
 - id: data-purl-black-friday-real-saving-2026
   case_id: data-purl-black-friday-2026
   date: '2026-12-24'
