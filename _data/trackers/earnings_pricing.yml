@@ -8,6 +8,150 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "tgt-fy2025-q4"
+  ticker: "TGT"
+  company: "Target"
+  period: "FY2025 Q4"
+  period_end: "2026-01-31"
+  call_date: "2026-03-03"
+  case_id: null
+  price_metric_label: "Average transaction amount"
+  metric_family: "ticket"
+  price_effect_pct: 0.4
+  volume_effect_pct: -2.9
+  organic_growth_pct: null
+  metric_note: "Comparable average transaction amount rose 0.4%; comparable transaction count fell 2.9%. Average transaction amount reflects basket and product mix as well as prices."
+  price_signal: "cutting"
+  price_actions:
+    - "Lowered prices on 3,000 frequently purchased items in the US during Q4; size not stated."
+  guidance: "Management said it would seek opportunities to bring more value through lower prices."
+  explanation_category: "Lower list price"
+  explanation: "Management said lower prices and differentiation help deliver value to budget-conscious guests."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: 3
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.sec.gov/Archives/edgar/data/27419/000002741926000012/a2025q4ex-99.htm"
+    - type: "transcript"
+      url: "https://corporate.target.com/getmedia/5cee0409-4109-4619-a932-6f445031426b/Target-Corporation-2026-Financial-Community-Meeting.pdf"
+  verification_note: null
+  digest: "2026-12-29"
+  agent: "chatgpt"
+  last_checked: "2026-12-29"
+- id: "lng-2025-q4"
+  ticker: "LNG"
+  company: "Cheniere Energy"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-26"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management discussed liquefaction fee economics as a dollar range, but did not state a quarterly percentage change."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: "Management said it remained comfortable with a $2.50 to $3 range for liquefaction fees and was contracting comfortably above its midpoint."
+  explanation_category: "Value / quality"
+  explanation: "Management attributed the economics of its contracts to counterparties valuing reliability and performance."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "fees"
+  pricing_questions: 2
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://lngir.cheniere.com/_assets/_296f4d1a7992d8a3720aaaf584d1aa6b/cheniere/news/2026-02-26_Cheniere_Reports_Fourth_Quarter_and_Full_Year_333.pdf"
+    - type: "transcript"
+      url: "https://stockanalysis.com/stocks/lng/transcripts/394045-q4-2025/"
+  verification_note: "Fee range concerns current commercial contracting commentary; the unit and a period-specific percentage change were not recorded from the call."
+  digest: "2026-12-29"
+  agent: "chatgpt"
+  last_checked: "2026-12-29"
+- id: "plnt-2025-q4"
+  ticker: "PLNT"
+  company: "Planet Fitness"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-24"
+  case_id: null
+  price_metric_label: "average monthly dues per member"
+  metric_family: "per-customer"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "The annual report states average monthly dues per member of $19.51 in 2025; no quarterly percentage change was stated in the materials reviewed."
+  price_signal: "raising"
+  price_actions: []
+  guidance: "Management planned a Black Card price increase after the 2026 peak join season; it did not state the size."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "none-seen"
+  elasticity_note: "Management reported 1.1 million net new members in 2025, up 10%, during the first full year after the Classic Card price lift; full-year attrition was within historical norms."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "membership"
+  pricing_questions: 4
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.planetfitness.com/investors/press-releases/press-release-details/2026/Planet-Fitness-Inc--Announces-Fourth-Quarter-and-Year-End-2025-Results/default.aspx"
+    - type: "filing"
+      url: "https://s2.q4cdn.com/945805771/files/doc_financials/2026/453972_P40887_PF_2025-AR_PROOF_rev1_MS.pdf"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/02/24/planet-fitness-plnt-q4-2025-earnings-transcript/"
+  verification_note: "Pricing outlook and historical attrition are as management described them on February 24; the dues figure is annual rather than a Q4-only measure."
+  digest: "2026-12-29"
+  agent: "chatgpt"
+  last_checked: "2026-12-29"
+- id: "lyv-2025-q4"
+  ticker: "LYV"
+  company: "Live Nation Entertainment"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-02-19"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "The company said US get-in prices for 2025 held flat versus 2024; it did not give a Q4-only price change."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "fees"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-26-000007/0001335258-26-000007.pdf"
+  verification_note: "The available transcript page could not be opened and no transcript or analyst Q&A was read; get-in pricing commentary covers the full year, not Q4 alone."
+  digest: "2026-12-29"
+  agent: "chatgpt"
+  last_checked: "2026-12-29"
 - id: "nesn-2025-q4"
   ticker: "NESN"
   company: "Nestlé"
