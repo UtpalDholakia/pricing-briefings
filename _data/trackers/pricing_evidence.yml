@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: booking-randomization-interference-2026
+  case_id: booking-pricing-experiment-interference-2026
+  date: '2026-12-17'
+  mechanism: Cross-arm exposure changes measured price response
+  mechanism_codes: []
+  comparison: Cookie/device versus search-query randomization
+  design: Two simultaneous pricing experiments, repeated measurement
+  setting: Booking.com
+  outcome: Relative transaction uplift
+  result_kind: Field experiment
+  result: Cookie/device design reports about 2 percentage points larger measured uplift in both runs; statistically significant.
+  boundary: Relative interference, not bias-free effect; sample sizes and exact intervals unavailable.
+  source: https://booking.ai/measuring-the-difference-in-interference-level-between-two-online-experiment-randomization-5edfbc355e3f
+  verification_note: Primary methods/results read. Illustrative +2%/-2% price treatments are not verified actual doses. Not independently replicated.
+  digest: '2026-12-29'
+  agent: chatgpt
+  last_checked: '2026-12-29'
+  follow_up_date: null
+- id: evangelidis-compensatory-benefit-fairness
+  case_id: evangelidis-magnitude-fairness-2026
+  date: null
+  mechanism: Compensation framing at equal final unit prices
+  mechanism_codes: []
+  comparison: Large unfavorable change with versus without small compensatory benefits, final unit prices held equal
+  design: Experiments reported in seminar abstract; four preregistered studies overall
+  setting: Marketplace price/package changes
+  outcome: Perceived fairness
+  result_kind: Experiment
+  result: Compensatory benefits can improve fairness; effect size unknown.
+  boundary: Stated judgments, not purchases; populations and individual-study details unavailable.
+  source: https://www.bschool.cuhk.edu.hk/events/magnitude-sensitivity-in-marketplace-fairness-judgments/
+  verification_note: Institutional abstract only, seminar dated December 4, 2026. Study publication date and peer-review status unverified.
+  digest: '2026-12-29'
+  agent: chatgpt
+  last_checked: '2026-12-29'
+  follow_up_date: null
 - id: wang-bnpl-constraint-during-repayment-2026
   case_id: wang-bnpl-financial-constraint-2026
   date: '2026-11-11'
