@@ -1,5 +1,28 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: us-cinema-film-level-pricing-2026
+  mechanism_codes:
+  - reference-price
+  - dual-entitlement
+  story: 'US cinemas charge different prices for different films on ordinary screens (Avengers: Doomsday and Dune: Part Three)'
+  status: Open
+  started: '2026-12-08'
+  next_milestone: Chain comments or data showing whether film-level prices last beyond the opening weekend
+  milestone_date: null
+  why_it_matters: A visible gap between two films gives shoppers a comparison that a price rise across the board does not
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2026-12-08'
+    note: 'Bloomberg, using EntTelligence data: standard-screen tickets for Avengers averaged about $1 more than for Dune at the December 18 opening. At one Regal in Indianapolis the prices were $25.99 and $22.49 for showings 15 minutes apart. More prime evening showings and some 3D screenings in the ''standard'' category explain part of the average gap'
+    source: https://www.bloomberg.com/news/articles/2026-12-08/movie-theaters-test-dynamic-pricing-to-fuel-500-million-weekend
+  source: https://www.bloomberg.com/news/articles/2026-12-08/movie-theaters-test-dynamic-pricing-to-fuel-500-million-weekend
+  related_source: https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-dune-3s-different-164436471.html
+  digest: '2026-12-29'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bloomberg read through syndicated and secondary text. No chain statement found.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
 - case_id: rocket-money-ftc-savings-claims-2026
   mechanism_codes:
   - reference-price
@@ -406,14 +429,18 @@
   story: 'Consumer antitrust suits alleging that franchisors use shared pricing software and point-of-sale data to coordinate franchisee menu prices (McDonald''s, Wendy''s, Denny''s)'
   status: Open
   started: '2026-10-02'
-  next_milestone: Defendants' motions to dismiss in either case
+  next_milestone: Consolidated complaint and McDonald's response, then motions to dismiss in the Wendy's and Denny's cases
   milestone_date: null
   why_it_matters: 'Tests whether a franchisor''s pricing engine counts as a hub coordinating independent sellers; the Wendy''s complaint cites the company''s own 2024 talk of dynamic pricing as evidence that prices are set centrally, so a seller''s words about pricing become evidence'
-  last_checked: '2026-12-12'
-  follow_up_date: '2026-12-29'
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-09'
+    note: 'Judge Thomas Durkin (N.D. Ill.) named Fegan Scott interim class counsel for the McDonald''s cases, choosing one firm over a three-firm proposal he said would likely raise costs (sources give Dec 8 or 9). In November he had merged four suits into In re McDonald''s Menu Pricing Antitrust Litigation, No. 1:26-cv-12149. One of them, Rossi (filed Oct 15), also names Deloitte Consulting, alleging that it built the pricing tool. No ruling on the merits. No new filing found in the Wendy''s or Denny''s cases'
+    source: https://www.courtlistener.com/docket/74913771/thomas-v-mcdonalds-usa-llc/
+    related_source: https://news.bloomberglaw.com/antitrust/mcdonalds-ai-price-fixing-litigation-to-be-led-by-chicago-firm
   - date: '2026-12-04'
     note: 'Third chain sued: a proposed consumer class action in federal court in South Carolina (reported as Everhart v. Denny''s, filed Dec 4) alleges Denny''s coordinated franchisee prices through Revenue Management Solutions'' Price Studio software, adopted in May 2023, and says Denny''s prices rose 7.5% in 2023 after the switch (plaintiffs'' figure). Sherman Act s.1 claim, treble damages and an injunction sought; sources disagree on whether RMS is a named defendant. No Denny''s response found'
     source: https://www.nrn.com/family-dining/denny-s-accused-of-using-ai-tool-to-fix-prices-in-antitrust-lawsuit
@@ -428,7 +455,7 @@
     source: https://www.classaction.org/news/mcdonalds-facing-antitrust-lawsuit-over-alleged-use-of-algorithm-to-set-optimized-menu-prices-nationwide
   digest: '2026-11-29'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. 2026-12-12: Denny''s update read from search-indexed text of NRN (Dec 9), Tageskarte and AllAboutLawyer; the case name, filing date and defendant list rest on AllAboutLawyer and were not checked against the docket. 2026-12-06: Cavallaro update filed from Meta AI''s 2026-12-05 suggestion; only ClaimDepot (search text) confirms the filing, and the court and docket number rest on Meta AI''s sources (Revscale Media). Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
+  verification_note: '2026-12-29: consolidation and lead counsel read from search-indexed text; the docket itself was not opened. Direct page fetches were blocked in this run (session network); read from search-indexed text of KING 5, CBS News, Complex, Open Class Actions, ClassAction.org and NRN coverage. 2026-12-12: Denny''s update read from search-indexed text of NRN (Dec 9), Tageskarte and AllAboutLawyer; the case name, filing date and defendant list rest on AllAboutLawyer and were not checked against the docket. 2026-12-06: Cavallaro update filed from Meta AI''s 2026-12-05 suggestion; only ClaimDepot (search text) confirms the filing, and the court and docket number rest on Meta AI''s sources (Revscale Media). Allegations are unproven; the Wendy''s class period is reported differently across sources (conduct 2016-2022; one source gives purchases since Jan 1, 2022).'
 - case_id: mta-fare-toll-2027
   story: New York MTA's next fare and toll increase (4% yield target for March 2027)
   status: Open

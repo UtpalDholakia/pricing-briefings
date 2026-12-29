@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-29'
+  question_id: bnpl-repayment-repeat-purchase-2026
+  question: Does selling on a payment plan lower what the same customer buys from the same retailer while the plan is being repaid, and does that offset the extra sale?
+  context: 'Wang, Katz, Kan and Sussman find that paying monthly makes people feel more constrained and cuts their other discretionary spending (wang-bnpl-financial-constraint-2026). Testable with retailer transaction data: compare repeat purchases during the repayment months for customers randomly offered a plan at checkout and customers who were not.'
+  digest: '2026-12-29'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-28'
   question_id: return-fee-waived-for-credit-2026
   question: Does charging a small return fee that is waived for store credit move more shoppers to store credit than offering a bonus of the same size on the credit, and does it cost more goodwill?

@@ -1,5 +1,90 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: tohoku-intl-tuition-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2025-11-28'
+  sector: Tuition
+  firm_or_place: Tohoku University (Japan)
+  change: Annual tuition for international undergraduate and master's students entering from April 2027 rises from JPY 535,800 to JPY 900,000. Current and doctoral students keep the old rate; Japanese students are unaffected
+  price_before: 535800
+  price_after: 900000
+  currency: JPY
+  price_basis: annual tuition, new international undergraduate or master's student
+  magnitude_pct: 68.0
+  who_pays: New international students only
+  explanation: Funds better support for international students and new scholarships
+  reaction: Tokyo Shimbun reports puzzled students
+  outcome: Ongoing
+  outcome_note: Takes effect April 2027. Reported as the first nationality-based tuition at a Japanese national university since the 2024 rule change
+  source: https://news.yahoo.co.jp/articles/a9f62ca80b3a8ef27d2f11bec24af2b2b7e50622
+  related_source: https://www.tokyo-np.co.jp/article/454065
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The rise was announced in November 2025, so it is not new this month. Tsukuba's JPY 608,800 was not confirmed and is not recorded.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-04-15'
+- case_id: india-lpg-under-recovery-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-28'
+  sector: Energy
+  firm_or_place: India (state oil companies, domestic LPG)
+  change: Retail price held at INR 942 per 14.2 kg cylinder in Delhi since June 2026, while the under-recovery rose from INR 190.35 in August to INR 339.40 in November
+  magnitude_pct: null
+  magnitude_note: The consumer price has not moved; the figures are the gap to the market price
+  who_pays: State oil companies for now; accumulated under-recoveries passed INR 74,000 crore by November 30
+  explanation: Written reply by the petroleum ministry to the Rajya Sabha
+  reaction: null
+  outcome: Ongoing
+  source: https://www.aninews.in/news/business/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-rs-339-per-cylinder-in-november-govt20261228141855/
+  related_source: https://www.businesstoday.in/india/story/lpg-price-outlook-2027-your-rs942-cylinder-could-cost-rs1281-without-price-protection-heres-why-576194-2026-12-29
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
+- case_id: curacao-electricity-2027
+  mechanism_codes: []
+  date: '2026-12-17'
+  sector: Energy
+  firm_or_place: Curaçao (regulated electricity and water tariffs)
+  change: From January 1, 2027 electricity for households using up to 250 kWh rises from 0.6373 to 0.6625 guilders per kWh. Water up to 9 cubic metres falls from 8.6513 to 8.6385 guilders per cubic metre
+  price_before: 0.6373
+  price_after: 0.6625
+  currency: XCG
+  price_basis: household electricity, first band (up to 250 kWh), per kWh
+  magnitude_pct: 4.0
+  who_pays: All customers
+  explanation: A correction for November costs outweighs lower expected fuel costs in January
+  reaction: null
+  outcome: Ongoing
+  source: https://nu.cw/2026/12/17/brandstof-en-water-voor-tweede-maand-op-rij-goedkoper-elektriciteit-duurder/
+  related_source: https://www.curacao.nu/nieuws/economie/100006/stroom-wordt-duurder-op-curacao-water-fractie-goedkoper
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The fuel component and the end of free business waste dumping were not confirmed.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
+- case_id: upng-fees-2027
+  mechanism_codes:
+  - dual-entitlement
+  date: '2026-12-28'
+  sector: Tuition
+  firm_or_place: University of Papua New Guinea
+  change: The 2027 fee structure asks corporate sponsors for a higher contribution than individual students, and residential fees rise about 10%
+  magnitude_pct: null
+  magnitude_note: About 10% is an approximate figure for residential fees only
+  who_pays: Corporate sponsors pay more than individual students
+  explanation: Rising operating costs
+  reaction: null
+  outcome: Ongoing
+  source: https://www.upng.ac.pg/admissions/2027-fee-structure-faqs
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Meta AI read K3,585 to K4,500 for most students and K9,000 for sponsored students in the FAQ; those amounts did not appear in the search text, so they are not recorded as raw figures.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-02-15'
 - case_id: grant-pud-rates-2027
   mechanism_codes:
   - dual-entitlement

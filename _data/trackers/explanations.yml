@@ -1,5 +1,31 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: orange-copper-landline-2027
+  mechanism_codes:
+  - motive-attribution
+  - dual-entitlement
+  - reference-price
+  date: '2027-01-18'
+  firm: Orange (France)
+  change: Basic landline on the copper network rises EUR 2 a month from January 18, 2027 (overseas departments February 4). The same line on fibre stays at EUR 21.96
+  explanation: Orange cites the need to maintain the quality of the switched telephone network, and says the rise is not linked to the copper shutdown
+  category: Cost
+  reaction: French trade press points out that copper closes in 2,148 communes on January 31, 13 days after the rise
+  outcome: Ongoing
+  outcome_note: Second EUR 2 rise in about a year (EUR 23.96 before January 2026). The line can be cancelled at any time without a fee
+  outcome_date: null
+  price_before: 25.96
+  price_after: 27.96
+  currency: EUR
+  price_basis: basic copper landline without a call package, one month, mainland France
+  magnitude_pct: 7.7
+  source: https://www.clubic.com/actualite-645583-orange-augmentation-telephone-fixe-cuivre-18-janvier-2027.html
+  related_source: https://livebox-news.com/actualite/2026/hausse-abonnement-telephonique-orange-27-96-euros
+  digest: '2026-12-29'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Dated to the day the rise takes effect; the announcement date was not found. Orange's own notice not read.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-02-01'
 - case_id: illinois-tollway-rise-2027
   mechanism_codes:
   - dual-entitlement

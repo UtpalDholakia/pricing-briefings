@@ -1089,3 +1089,19 @@
   - sukiasyan-ai-negotiators-candor-2026
   added: '2026-12-28'
   agent: claude
+- bib_id: wang-2026-buy-now-pain-later
+  citation: 'Wang, Katz, Kan and Sussman (2026), "Buy now, pain later: the impact of borrowing on perceived financial constraint and monetary outlays", Marketing Letters 37'
+  title: 'Buy now, pain later: the impact of borrowing on perceived financial constraint and monetary outlays'
+  authors:
+  - Jiabi Wang
+  - Daniel Katz
+  - Kan
+  - Abigail B. Sussman
+  year: 2026
+  doi: 10.1007/s11002-026-09844-3
+  url: https://link.springer.com/article/10.1007/s11002-026-09844-3
+  evidence_ids:
+  - wang-bnpl-constraint-during-repayment-2026
+  - wang-bnpl-other-spending-2026
+  added: '2026-12-29'
+  agent: claude

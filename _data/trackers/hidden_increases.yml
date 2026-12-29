@@ -1,5 +1,44 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: fleetcor-unauthorized-fees-2026
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-12-15'
+  kind: Fee
+  product: FleetCor (Corpay) fuel cards for small businesses
+  change: The FTC finalised an order under which FleetCor and its CEO pay $100 million over fees customers had not agreed to. The complaint alleged late fees on bills paid on time, fees that began only after several billing cycles, and invoices that did not disclose them
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: The FTC puts the fees at hundreds of millions of dollars across tens of thousands of customers
+  industry: Payments (B2B)
+  geography: United States
+  source: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees
+  related_source: https://www.recordinglaw.com/news/ftc-fleetcor-corpay-hidden-fee-settlement/
+  digest: '2026-12-29'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. A federal court granted the FTC summary judgment on all counts in 2023. Refund eligibility and amounts not published.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-03-15'
+- case_id: sg-kiosk-platform-fee-default-2026
+  mechanism_codes:
+  - drip-pricing
+  - partitioned-pricing
+  date: '2026-12-27'
+  kind: Fee
+  product: Self-order kiosk at a fast-food outlet in Singapore (chain not named in the report)
+  change: A S$0.40 platform fee was added to a S$19.80 order. Another user says it can be switched off by a small toggle that is on by default
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: No earlier price stated; one receipt
+  industry: Restaurants
+  geography: Singapore
+  source: https://theindependent.sg/fast-food-kiosk-now-charge-additional-platform-fee-diner-puzzled-by-extra-s-0-40-charge
+  related_source: https://www.redhot.sg/fast-food-kiosk-now-charge-additional-platform-fee-diner-puzzled-by-extra-s-0-40-charge-754858.html
+  digest: '2026-12-29'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Rests on one Reddit post and its comments; no company statement found.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
 - case_id: data-purl-black-friday-2026
   mechanism_codes:
   - reference-price

@@ -3,38 +3,6 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: allowance-framing-beats-limit
-  hypothesis: Calling a usage cap an allowance rather than a limit makes the same cap feel fairer and draws fewer complaints.
-  predicts: Customers shown a cap described as an allowance rate it fairer and complain or churn less than customers shown the identical cap described as a limit.
-  test: 'A framing experiment (or a vendor A/B test) holding the cap and price constant and varying only the word, measuring perceived fairness, upgrade intent and complaints.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Small business and creator economy
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-13'
-  hunt_count: 2
-  hunts:
-  - date: '2026-12-13'
-    agent: meta
-    outcome: miss
-    note: 'Searched for experiments comparing included-allowance against limit framing for credits; found practitioner guidance and pricing-page advice, no controlled test. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
-  - date: '2026-12-13'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched allowance-versus-limit wording experiments with identical caps and fairness outcomes; no direct test (the Mukherjee less-than/no-more-than study is a different comparison). Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-12-11'
-  agent: claude
-  history:
-  - date: '2026-12-11'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
-    source: null
 - hypothesis_id: surcharge-bans-shift-costs
   hypothesis: Banning a surcharge shifts the cost elsewhere (higher base prices, new fees) rather than removing it.
   predicts: After the card-surcharge ban, Australian merchants' base prices or other fees rise by about the banned surcharge.
@@ -965,6 +933,42 @@
     old_status: null
     new_status: Testing
     reason: 'Filed from Meta AI''s 2026-11-28 Hypothesis proposal (states a test); 19 of 20 Testing slots in use after filing. Neighbours renewal-uplifts-destroy-value (outcome of uplifts) but predicts the delivery mechanism, not the outcome.'
+    source: null
+- hypothesis_id: allowance-framing-beats-limit
+  hypothesis: Calling a usage cap an allowance rather than a limit makes the same cap feel fairer and draws fewer complaints.
+  predicts: Customers shown a cap described as an allowance rate it fairer and complain or churn less than customers shown the identical cap described as a limit.
+  test: 'A framing experiment (or a vendor A/B test) holding the cap and price constant and varying only the word, measuring perceived fairness, upgrade intent and complaints.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Small business and creator economy
+  - Meta-platform consumer voice
+  last_hunted: '2026-12-28'
+  hunt_count: 3
+  hunts:
+  - date: '2026-12-13'
+    agent: meta
+    outcome: miss
+    note: 'Searched for experiments comparing included-allowance against limit framing for credits; found practitioner guidance and pricing-page advice, no controlled test. Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from Meta AI''s 2026-12-13 briefing)'
+  - date: '2026-12-13'
+    agent: chatgpt
+    outcome: miss
+    note: 'Searched allowance-versus-limit wording experiments with identical caps and fairness outcomes; no direct test (the Mukherjee less-than/no-more-than study is a different comparison). Next hunt after 2026-12-27 (logged by Claude 2026-12-14 from ChatGPT''s 2026-12-13 briefing)'
+  - date: '2026-12-28'
+    agent: meta
+    outcome: miss
+    note: 'Searched allowance-versus-limit framing experiments on fairness and churn; found practitioner writing on token budgets and an unrelated price-controls experiment, no test of one cap under two names. Third hunt with no evidence; Defer recommended. Next hunt after 2027-01-11 (logged by Claude 2026-12-29 from Meta AI''s 2026-12-28 briefing)'
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-12-11'
+  agent: claude
+  history:
+  - date: '2026-12-11'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
     source: null
 - hypothesis_id: matched-price-deals-sell-like-lows
   hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.

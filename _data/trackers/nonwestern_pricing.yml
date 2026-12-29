@@ -1,5 +1,60 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: grab-singapore-platform-fee-2027
+  mechanism_codes:
+  - partitioned-pricing
+  - dual-entitlement
+  - price-change-communication
+  date: '2026-12-22'
+  country: Singapore
+  language: English
+  firm_or_place: Grab Singapore
+  change: From January 1, 2027 the platform and partner fee rises from S$1.20 to S$1.40 a ride, and from S$0.60 to S$0.70 a delivery order
+  context: Grab ties the rise to higher mandatory pension (CPF) contributions for platform workers. It is the third yearly rise in a row citing the same law. ComfortDelGro's Zig raises its fee by 30 to 40 cents the same day, to S$1.30 to S$1.70, for the same reason
+  price_before: 1.2
+  price_after: 1.4
+  currency: SGD
+  price_basis: platform and partner fee, one ride
+  magnitude_pct: 16.7
+  source: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/grab-rides-deliveries-in-singapore-to-cost-more-from-january-2027-as-platform-and-partner-fee-goes-up
+  related_source: https://goodyfeed.com/comfortdelgros-zig-to-increase-platform-fees-by-up-to-40-cents-from-1-january-2027/
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
+- case_id: south-africa-bank-fees-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-12-23'
+  country: South Africa
+  language: English
+  firm_or_place: Standard Bank and Nedbank
+  change: From January 1, 2027 Standard Bank's MyMo account rises from R7.50 to R8 a month and Nedbank's MiGoals from R8 to R9. Nedbank cash withdrawals rise from R12 to R13 per R1,000, and PayShap to an account costs R8
+  context: The changes make cash dearer relative to phone payments
+  source: https://personal.nedbank.co.za/content/dam/nedbank/pdfs/rates-and-fees/everyday-banking-fees-2027.pdf
+  related_source: https://statuscheck.co.za/standard-bank-nedbank-fees-2027/
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Nedbank figures seen in its 2027 guide. Standard Bank's cash fee and Nedbank's old R10 PayShap fee rest on Meta AI's source.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
+- case_id: shopee-id-free-shipping-xtra-2026
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2026-12-01'
+  country: Indonesia
+  language: Indonesian
+  firm_or_place: Shopee Indonesia (Gratis Ongkir XTRA)
+  change: Seller fee for the free-shipping programme rose on December 1, 2026 for sellers outside Shopee Mall and reaches Mall sellers on January 1, 2027. The cap per item goes from Rp40,000 to Rp60,000 for regular sizes, and rates run from about 1.5% to 11% by category
+  context: Charged on every completed order, even when the buyer does not use the voucher. The separate admin fee did not change
+  source: https://www.komunitasmea.web.id/gratis-ongkir-xtra-desember-2026/
+  related_source: https://seller.shopee.co.id/edu/article/27370
+  digest: '2026-12-28'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-28 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Sources differ on category rates. The advertising discount and its 4% spend threshold were not confirmed.
+  last_checked: '2026-12-29'
+  follow_up_date: '2027-01-28'
 - case_id: cathay-fuel-surcharge-2027
   mechanism_codes:
   - partitioned-pricing
@@ -902,7 +957,9 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Google''s own rate card not read; country list for Dec 31 disputed.'
-  last_checked: '2026-11-20'
+  last_checked: '2026-12-29'
+  follow_up_note: '2026-12-29 (Meta AI''s 2026-12-28 suggestion): South Korea on December 31, 2026 is confirmed in several sources, some of which list Japan for the same date. The Korean billing fee is still reported as not announced, so the 5% is not confirmed there'
+  follow_up_source: https://dev.to/younkyum/koreas-dec-31-google-play-10-fee-doing-the-real-math-22m2
   follow_up_date: '2027-01-05'
 - case_id: india-cancer-drug-margin-cap-2026
   mechanism_codes: [dual-entitlement]

@@ -1,4 +1,44 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: wang-bnpl-constraint-during-repayment-2026
+  case_id: wang-bnpl-financial-constraint-2026
+  date: '2026-11-11'
+  mechanism: Borrowing raises perceived financial constraint while the plan is being repaid
+  mechanism_codes:
+  - mental-accounting
+  - pain-of-paying
+  comparison: Paying by payment plan versus paying the full price upfront, judged during the repayment period
+  design: Experiment
+  setting: Payment plan compared with upfront payment; population not seen
+  outcome: Perceived financial constraint
+  result_kind: Experimental
+  result: Constraint is higher on the payment plan during repayment, although most participants in a supplemental study predicted it would feel lower.
+  boundary: Perception, not account data; effect size not seen.
+  source: https://link.springer.com/article/10.1007/s11002-026-09844-3
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and study summaries only; sample sizes and effect sizes not seen. Author lists differ between indexes.
+  digest: '2026-12-29'
+  agent: claude
+  last_checked: '2026-12-29'
+  follow_up_date: null
+- id: wang-bnpl-other-spending-2026
+  case_id: wang-bnpl-financial-constraint-2026
+  date: '2026-11-11'
+  mechanism: Borrowing raises perceived financial constraint while the plan is being repaid
+  mechanism_codes:
+  - mental-accounting
+  - pain-of-paying
+  comparison: Paying monthly versus paying upfront, with wealth and savings held equal
+  design: Experiment
+  setting: Payment plan compared with upfront payment; population not seen
+  outcome: Discretionary spending on other things
+  result_kind: Experimental
+  result: Paying monthly reduces other discretionary spending, and perceived constraint mediates the effect.
+  boundary: No purchase records seen; the setting is hypothetical as far as the search text shows. Says nothing about whether the plan sells more of the focal item.
+  source: https://link.springer.com/article/10.1007/s11002-026-09844-3
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and study summaries only; sample sizes and effect sizes not seen. Author lists differ between indexes.
+  digest: '2026-12-29'
+  agent: claude
+  last_checked: '2026-12-29'
+  follow_up_date: null
 - id: bombaij-rpp-discount-interaction
   case_id: bombaij-reward-program-promotions-2026
   date: '2026-01-19'

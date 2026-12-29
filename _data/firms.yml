@@ -284,3 +284,31 @@
   - Mistral AI (Vibe)
   first_seen: '2026-11-20'
   notes: 'Pro plan terms trimmed in November and December 2026 (API credits, folders, student offer), then a $74.99 Max plan added December 22.'
+- firm_id: grab
+  name: Grab
+  sector: Ride-hailing and delivery platform
+  case_ids:
+  - grab-singapore-platform-fee-2027
+  - grab-malaysia-service-fee-2026
+  - grab-vietnam-fees-2026
+  aliases:
+  - Grab Singapore
+  - Grab Malaysia (GrabCar driver-partners)
+  - Grab Vietnam
+  first_seen: '2026-11-06'
+  notes: 'Added at three entries: driver and passenger platform fees in Malaysia, Vietnam and Singapore.'
+- firm_id: shopee
+  name: Shopee
+  sector: Online marketplace
+  case_ids:
+  - shopee-id-free-shipping-xtra-2026
+  - shopee-ph-spike-day-fee-2026
+  - sea-shopee-take-rate-2026
+  - shopee-11-11-sg-2026
+  aliases:
+  - Shopee Indonesia (Gratis Ongkir XTRA)
+  - Shopee Philippines (Mega Discount Voucher programme)
+  - Shopee (Sea Limited)
+  - Shopee Singapore (11.11 Big Sale)
+  first_seen: '2026-01-01'
+  notes: Seller programme fees in the Philippines and Indonesia, take rates, and 11.11 sales figures.

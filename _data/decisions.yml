@@ -7,6 +7,14 @@
 
 # ---- Friday review 2026-12-25 (Claude): new queue items without a recommendation.
 - kind: hypothesis
+  ref: allowance-framing-beats-limit
+  recommendation: Defer
+  note: Three hunts by two agents found advice but no test that gives one cap two names. Reopen when a framing experiment or a vendor A/B test is published. It would also be cheap to test directly.
+  date: '2026-12-29'
+  agent: claude
+  decided: null
+  decision: null
+- kind: hypothesis
   ref: renewal-rises-arrive-as-repackaging
   recommendation: Defer
   note: 'Three hunts, no countable sample: vendor tables mix years and cannot be read in full here. Reopen when a procurement firm publishes 2026 renewals coded by how the increase was delivered, or the full Cledara table can be read.'
