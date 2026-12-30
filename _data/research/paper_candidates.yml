@@ -187,7 +187,7 @@
   touches:
   - {kind: claim, ref: threshold-beats-cap-low-only}
   tier: A
-  reason: 'The only evidence behind an Open, Medium-confidence claim, and it has never been read in full here. The claim''s confidence note and the threshold-versus-cap row credit it with field conversion, but its one field study (TikTok ads, $5 trigger) measured clicks; the high-trigger reversal seems to rest on purchase intentions. A full reading would settle whether Medium confidence stands. It is the claim''s source, not a replication. Open access (CC BY-NC); JCR 53(2), 369-389. The web appendices still have to be located. 2026-12-23 weekly run: full text not readable in this session. The repository host and the publisher are outside the session network, and the page reader returned only the first third of the PDF verbatim (introduction to Study 1 and the results table), with no file a checker could use; the web appendix was not reached. That part confirms Study 1 measured click-through (1.38% threshold vs 1.25% capped, 127,443 viewers). Utpal can upload the PDF and web appendix for a chat session.'
+  reason: 'The only evidence behind an Open, Medium-confidence claim, and it has never been read in full here. The claim''s confidence note and the threshold-versus-cap row credit it with field conversion, but its one field study (TikTok ads, $5 trigger) measured clicks; the high-trigger reversal seems to rest on purchase intentions. A full reading would settle whether Medium confidence stands. It is the claim''s source, not a replication. Open access (CC BY-NC); JCR 53(2), 369-389. The web appendices still have to be located. 2026-12-23 weekly run: full text not readable in this session. The repository host and the publisher are outside the session network, and the page reader returned only the first third of the PDF verbatim (introduction to Study 1 and the results table), with no file a checker could use; the web appendix was not reached. That part confirms Study 1 measured click-through (1.38% threshold vs 1.25% capped, 127,443 viewers). Utpal can upload the PDF and web appendix for a chat session. Retried in the weekly paper-notes run of 2026-12-30, the page reader needed a permission no one was present to give, and the session network refuses the host, so the full text was again not read.'
   proposed_by: chatgpt
   proposed_on: '2026-12-16'
   expires_on: '2027-03-16'
@@ -201,7 +201,7 @@
   touches:
   - {kind: claim, ref: downsizing-loses-fewer-sales-than-price-rise}
   tier: A
-  reason: 'Randomized grocery prices gave an average elasticity of -0.31 against -2.02 from ordinary scanner data. Two of the direct tests behind this claim compare size and price responses in scanner data, so the paper could change whether they count as strong enough for Supported, which the claim leaves to Utpal. It does not test downsizing. Full text not read on 2026-12-16: the MSI report PDF returned an error, and the copy on the Econometric Society site, linked by Marginal Revolution, needed a fetch permission this run did not have. Title as on the later version; the 2024 MSI title says Cannot Reproduce. Retried 2026-12-23: the MSI and Marginal Revolution pages could not be opened (page reader needed a permission no one was present to give).'
+  reason: 'Randomized grocery prices gave an average elasticity of -0.31 against -2.02 from ordinary scanner data. Two of the direct tests behind this claim compare size and price responses in scanner data, so the paper could change whether they count as strong enough for Supported, which the claim leaves to Utpal. It does not test downsizing. Full text not read on 2026-12-16: the MSI report PDF returned an error, and the copy on the Econometric Society site, linked by Marginal Revolution, needed a fetch permission this run did not have. Title as on the later version; the 2024 MSI title says Cannot Reproduce. Retried 2026-12-23: the MSI and Marginal Revolution pages could not be opened (page reader needed a permission no one was present to give). Retried in the weekly paper-notes run of 2026-12-30, the page reader needed a permission no one was present to give, and the session network refuses the host, so the full text was again not read.'
   proposed_by: meta
   proposed_on: '2026-12-16'
   expires_on: '2027-03-16'
@@ -233,8 +233,24 @@
   - kind: claim
     ref: tolerance-is-learned
   tier: A
-  reason: Randomized base prices on more than 800 vending machines, then common discounts. The result runs against one open claim and partly supports another, so a full reading could change either verdict. It would also settle why the profit gain is 28% in the abstract and 6% on the author's page. The PDF is public, but the host is blocked from this session (retried in the weekly paper-notes run of 2026-12-23, the record page could not be opened).
+  reason: Randomized base prices on more than 800 vending machines, then common discounts. The result runs against one open claim and partly supports another, so a full reading could change either verdict. It would also settle why the profit gain is 28% in the abstract and 6% on the author's page. The PDF is public, but the host is blocked from this session (retried in the weekly paper-notes run of 2026-12-23, the record page could not be opened). Retried in the weekly paper-notes run of 2026-12-30, the page reader needed a permission no one was present to give, and the session network refuses the host, so the full text was again not read.
   proposed_by: claude
   proposed_on: '2026-12-23'
   expires_on: '2027-03-23'
+  status: waiting-text
+# Filed by the weekly run of 2026-12-30, from papers featured in the briefings of Dec 22-30.
+- candidate_id: bai-2025-tariff-shrinkflation
+  title: Tariff pass-through and shrinkflation (working title; exact title not confirmed)
+  authors: [Bai, Jaccard, Stumpner]
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5985094
+  access_route: abstract-only
+  touches:
+  - {kind: claim, ref: magic-price-points-force-shrink}
+  - {kind: claim, ref: downsizing-loses-fewer-sales-than-price-rise}
+  tier: A
+  reason: 'Barcode-level tariff exposure matched to scanner data: pass-through of the US-China tariffs is 14% within barcodes but 44% per unit weight, mostly through a shift to smaller-package barcodes (evidence row bai-jaccard-stumpner-tariff-shrinkflation-2026, from the SSRN abstract). The stored test of magic-price-points-force-shrink asks for pack-size series under a common cost shock for products pinned at price points versus free to reprice; if the full text splits shrink by price point, it is a direct test and could move that Open claim. Context for downsizing-loses-fewer-sales-than-price-rise. Featured in Claude''s 2026-12-22 digest. Not opened in the 2026-12-30 run (SSRN and the page reader were unavailable), so the title and author first names are unconfirmed; figures differ across versions. Utpal can upload the PDF.'
+  proposed_by: claude
+  proposed_on: '2026-12-30'
+  expires_on: '2027-03-30'
   status: waiting-text
