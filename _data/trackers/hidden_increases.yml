@@ -1,5 +1,45 @@
 # Tracker: hidden_increases. Shrinkflation, upsizing with a markup, unbundling, inflated reference prices and fees.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: puffy-perpetual-sale-2026
+  mechanism_codes:
+  - scarcity-urgency
+  - reference-price
+  date: '2026-08-28'
+  kind: Inflated reference price
+  product: Puffy mattresses sold online (California orders)
+  change: Class action over countdown-clock sales that allegedly never ended and crossed-out list prices that allegedly were not genuine. Puffy agreed to pay $110 for each discounted California order placed July 29, 2021 to August 28, 2026, in cash if claimed by January 5, 2027, otherwise store credit. It denies wrongdoing
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: About 17,467 orders by the latest count, down from an estimate of about 21,500; reported totals range from $2.4 million to $2.9 million
+  industry: Online retail (mattresses)
+  geography: United States (California)
+  source: https://ppc.land/puffys-mattress-sale-allegedly-never-ended-the-bill-is-110-an-order/
+  related_source: https://angeion-public.s3.amazonaws.com/www.californiamattresspricingsettlement.com/docs/Settlement_Agreement_and_Release.pdf
+  digest: '2026-12-30'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Webb v. Puffy LLC, San Diego Superior Court, preliminary approval only. Dated to the end of the class period; the filing and approval dates were not confirmed. Settlement contains no injunction.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-02-19'
+- case_id: shopify-tax-threshold-2027
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  date: '2027-01-01'
+  kind: Fee
+  product: Shopify Tax per-order fee (stores created before May 13, 2026)
+  change: The free allowance stops resetting each year. Fees were waived on the first $100,000 of global sales per calendar year; from January 1, 2027 the waiver covers the first $100,000 of lifetime sales. Fee rates and annual caps do not change
+  unit_price_effect: null
+  magnitude_pct: null
+  magnitude_note: 'One outside estimate: about $350 more in 2027 for a US store selling over $100,000 a year'
+  industry: E-commerce software
+  geography: Global
+  source: https://help.shopify.com/en/manual/taxes/shopify-tax/pricing
+  related_source: https://community.shopify.com/t/shopify-tax-free-discount-stops-resetting-on-jan-1-2027-what-changes-for-older-stores/719194
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Threshold change confirmed on the Shopify Help Center.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
 - case_id: fleetcor-unauthorized-fees-2026
   mechanism_codes:
   - partitioned-pricing
@@ -882,8 +922,10 @@
   digest: '2026-11-21'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-21 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Seller Central notice itself not read; the 3.5% fuel and logistics surcharge was not confirmed.'
-  last_checked: '2026-11-22'
+  last_checked: '2026-12-30'
   follow_up_date: '2027-01-15'
+  follow_up_note: '2026-12-30 (Meta AI''s 2026-12-29 suggestion): averages by band confirmed from seller guides: small standard items over $50 up $0.70, $10-$50 up $0.40; large standard over $50 up $0.47. The December 10 rate-card correction Meta AI reports was not found in other sources'
+  follow_up_source: https://adigitalboom.com/marketing/amazon-fba-fees-2027/
 - case_id: meta-one-link-limit-2026
   mechanism_codes: [partitioned-pricing, bundling]
   date: '2026-09-15'

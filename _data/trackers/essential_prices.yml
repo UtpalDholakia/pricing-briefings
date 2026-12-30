@@ -1,5 +1,49 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: fpl-isaias-storm-charge-2027
+  mechanism_codes:
+  - partitioned-pricing
+  - dual-entitlement
+  date: '2026-12-01'
+  sector: Energy
+  firm_or_place: Florida Power & Light (Florida)
+  change: Regulators approved a temporary storm charge of $3.48 a month per 1,000 kWh for January-December 2027, to recover about $352.9 million after Hurricane Isaias, including $75 million to rebuild the storm reserve. FPL puts the typical 1,000 kWh bill at $141.87 in January
+  magnitude_pct: null
+  who_pays: All FPL customers, although the storm hit Northwest Florida
+  explanation: Storm restoration costs and the storm reserve; FPL stresses that the bill is lower than it had projected for 2027
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Runs through December 2027
+  source: https://washingtoncounty.news/2026/12/08/fpl-storm-recovery-fee-approved-2027-electric-bills-lower-than-previously-projected/
+  related_source: https://ameliaundertow.com/stories/fpl-yulee-callahan-electric-bills-january-2027-up-5-10-per-1000-kwh-hurricane-isaias-destin-storm-charge-3-48-fuel-down/
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The before-tax comparison in Meta AI's post ($133.10 to $138.20) appears in one local report and was not confirmed, so no before and after prices are recorded.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-03-01'
+- case_id: nd-wsi-fee-schedule-2027
+  mechanism_codes: []
+  date: '2026-12-14'
+  sector: Healthcare
+  firm_or_place: North Dakota Workforce Safety & Insurance
+  change: 'Workers'' compensation fee schedule for 2027: medical provider conversion factor up 2.6% to $85; outpatient hospital factor $192.83'
+  price_before: 82.85
+  price_after: 85
+  currency: USD
+  price_basis: medical provider conversion factor
+  magnitude_pct: 2.6
+  who_pays: The state workers' compensation insurer
+  explanation: Annual index-based update
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Takes effect January 1, 2027
+  source: https://www.workforcesafety.com/news/updated-fee-schedule-effective-january-1-2027
+  related_source: https://www.workforcesafety.com/news/wsi-fee-schedule-2026-updates
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The notice text seen does not name the schedule beside the $85 factor; matched to the 2026 medical provider factor of $82.85. The inpatient base rate, laboratory and dental figures were not confirmed.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-12-15'
 - case_id: tohoku-intl-tuition-2027
   mechanism_codes:
   - dual-entitlement

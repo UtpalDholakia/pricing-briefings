@@ -3,102 +3,6 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: surcharge-bans-shift-costs
-  hypothesis: Banning a surcharge shifts the cost elsewhere (higher base prices, new fees) rather than removing it.
-  predicts: After the card-surcharge ban, Australian merchants' base prices or other fees rise by about the banned surcharge.
-  test: A matched panel of Australian merchants' prices and fees since the card-surcharge ban, tracking differences in merchant payment costs (interchange caps fell at the same time); a raw before-and-after will not isolate the effect.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Primary documents instead of news
-  - Outside the US/UK/EU
-  last_hunted: '2026-12-16'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-18'
-    agent: claude
-    outcome: miss
-    note: Searched post-Oct 1 Australian price data for merchants that had surcharged; found only raw before-and-after cafe data (17% of tracked cafes up about 49c, 79% unchanged; Hey You/Westpac about 1 in 10 up), filed as pricing_evidence au-surcharge-ban-cafe-prices. No matched panel and interchange caps fell the same day, so inconclusive and not evidence. Next hunt after 2026-12-02.
-  - date: '2026-12-02'
-    agent: claude
-    outcome: miss
-    note: 'Searched for post-ban Australian merchant price or fee panels (RBA releases, merchant-cost reports, November coverage of surcharge-ban effects); found only explainers and merchant guides restating the Oct 1 ban and the same-day interchange cuts, no matched panel and no RBA price data. Next hunt after 2026-12-16.'
-  - date: '2026-12-16'
-    agent: claude
-    outcome: miss
-    note: 'Searched for post-ban Australian merchant price panels and RBA or ABS data (December 2026); found regional press reports (The Land, Farm Online) of retailers lifting prices on hardware, fuel, pharmacy and grocery lines, and the RBA''s own estimate of a one-off 0.1 point inflation effect, but no matched panel separating the ban from the same-day interchange cuts. Large acquirers must publish how much of the interchange cut reached merchant fees from Jan 30, 2027, which would supply the cost side of the test. Next hunt after 2026-12-30.'
-  evidence_for:
-  - kind: evidence
-    ref: eca-surcharge-ban-global-addon-2025
-    note: 'EU auditors: under the surcharge ban merchants fold payment fees into prices as a global add-on; no price data.'
-  - kind: evidence
-    ref: rba-surcharge-ban-expectation-2026
-    note: RBA expects merchants to fold payment costs into headline prices; an expectation, published before the ban.
-  - kind: evidence
-    ref: bundeskartellamt-paypal-surcharge-2026
-    note: 'German regulator: under PayPal''s no-surcharge rule, costs fall on all customers through general prices; preliminary.'
-  - kind: evidence
-    ref: uk-card-surcharge-ban-just-eat-service-charge-2018
-    note: 'UK 2018: Just Eat swapped a 50p card fee for a 50p fee on all orders; others renamed card fees.'
-  - kind: evidence
-    ref: delaney-kearney-guaranteed-tuition-fees-2016
-    note: 'Illinois tuition freeze: required fees and out-of-state tuition rose. A price freeze, by analogy.'
-  - kind: evidence
-    ref: fca-gipp-price-walking-ban-evaluation-2025
-    note: 'UK insurance: ban on renewal prices above new-customer prices closed the gap mainly by raising new-customer prices. By analogy.'
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: tariff-refund-expectations
-  hypothesis: When a seller justifies a price rise by naming a specific cost, buyers expect the price to fall when that cost is refunded, more than after an unspecified cost increase.
-  predicts: Buyers expect a larger price cut when a refunded cost had been named in the original price rise than after an unspecified rise, and larger still when the rise was labelled a temporary surcharge.
-  test: 'Consumer surveys, complaints or seller responses as tariff refunds are paid; an experiment varying the justification (named tariff, temporary surcharge, unspecified cost) and then announcing the refund, holding amount and rationale constant (ChatGPT reserve #25 folded in).'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Primary documents instead of news
-  - B2B and enterprise pricing
-  last_hunted: '2026-12-16'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-18'
-    agent: claude
-    outcome: miss
-    note: Searched consumer surveys, complaints and seller responses as refunds are paid; found ProPublica's Nov 16 finding that at least nine firms put refunds into bonuses (filed on tariff-refunds-2026) and a Groundwork/Data for Progress poll in which 72% of voters do not trust firms to cut prices after refunds. Neither compares named-cost with unspecified-cost rises, so no test of the prediction. Next hunt after 2026-12-02.
-  - date: '2026-12-02'
-    agent: claude
-    outcome: miss
-    note: 'Searched for consumer surveys, complaints or experiments on expected price cuts after tariff refunds, by type of justification; found firm-side surveys only (Atlanta Fed, Aug 2026: 14.8% of firms plan to cut prices and 17.2% to give rebates; CNBC CFO Council) and the known 72% no-trust poll, none comparing a named-cost with an unspecified rise. Atlanta Fed survey filed as an update on tariff-refunds-2026. Next hunt after 2026-12-16.'
-  - date: '2026-12-16'
-    agent: claude
-    outcome: miss
-    note: 'Searched for consumer surveys, complaints or experiments on expected price cuts after tariff refunds, by type of justification; found seller responses only: Costco''s Dec 10 call ($489 million recovered, most put into lower prices on high-volume items; filed as an update on tariff-refunds-2026) and the earlier CFO, Atlanta Fed and 72% no-trust polls. Nothing compares buyers'' expectations after a named-cost rise with an unspecified rise. Next hunt after 2026-12-30.'
-  evidence_for: []
-  evidence_against:
-  - kind: evidence
-    ref: kahneman-knetsch-thaler-dual-entitlement-1986
-    note: 'Indirect prior against the strong form: only 53% thought a firm whose costs fell should cut its price.'
-  related_claim: null
-  related_questions:
-  - tariff-refund-expectations-2026
-  - reference-price-after-cost-reversal-2026
-  from_claim: tariff-refund-entitlement
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim tariff-refund-entitlement, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): tariff-refunds-2026.'
-    source: null
 - hypothesis_id: one-tap-approval-dulls-pain
   hypothesis: Approving an agent's purchase with one biometric tap reduces the pain of paying relative to manual checkout.
   predicts: Spending is higher and post-purchase regret no lower with one-tap approval than with manual checkout of the same purchase.
@@ -969,6 +873,113 @@
     old_status: null
     new_status: Testing
     reason: 'Filed from the 2026-12-11 email audit (Good Better Best on Canva''s choice of AI "allowances"), at Utpal''s request. Lead (not evidence): canva-ai-allowances-2026.'
+    source: null
+- hypothesis_id: surcharge-bans-shift-costs
+  hypothesis: Banning a surcharge shifts the cost elsewhere (higher base prices, new fees) rather than removing it.
+  predicts: After the card-surcharge ban, Australian merchants' base prices or other fees rise by about the banned surcharge.
+  test: A matched panel of Australian merchants' prices and fees since the card-surcharge ban, tracking differences in merchant payment costs (interchange caps fell at the same time); a raw before-and-after will not isolate the effect.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - Outside the US/UK/EU
+  last_hunted: '2026-12-30'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-18'
+    agent: claude
+    outcome: miss
+    note: Searched post-Oct 1 Australian price data for merchants that had surcharged; found only raw before-and-after cafe data (17% of tracked cafes up about 49c, 79% unchanged; Hey You/Westpac about 1 in 10 up), filed as pricing_evidence au-surcharge-ban-cafe-prices. No matched panel and interchange caps fell the same day, so inconclusive and not evidence. Next hunt after 2026-12-02.
+  - date: '2026-12-02'
+    agent: claude
+    outcome: miss
+    note: 'Searched for post-ban Australian merchant price or fee panels (RBA releases, merchant-cost reports, November coverage of surcharge-ban effects); found only explainers and merchant guides restating the Oct 1 ban and the same-day interchange cuts, no matched panel and no RBA price data. Next hunt after 2026-12-16.'
+  - date: '2026-12-16'
+    agent: claude
+    outcome: miss
+    note: 'Searched for post-ban Australian merchant price panels and RBA or ABS data (December 2026); found regional press reports (The Land, Farm Online) of retailers lifting prices on hardware, fuel, pharmacy and grocery lines, and the RBA''s own estimate of a one-off 0.1 point inflation effect, but no matched panel separating the ban from the same-day interchange cuts. Large acquirers must publish how much of the interchange cut reached merchant fees from Jan 30, 2027, which would supply the cost side of the test. Next hunt after 2026-12-30.'
+  - date: '2026-12-30'
+    agent: claude
+    outcome: hit
+    note: 'GoCardless survey (December 2026, 410 small firms in NSW and Victoria): 49% raised prices at least partly to cover card fees; 80% of former surchargers had or planned to. Filed as au-surcharge-ban-sme-survey-2026. A partial test only: self-report, no size of rise, no control, and a sponsor that sells an alternative to cards. The prediction that prices rise by about the surcharge stays untested, so no graduation proposed. Acquirer data on merchant fees are due from Jan 30, 2027.'
+  evidence_for:
+  - kind: evidence
+    ref: eca-surcharge-ban-global-addon-2025
+    note: 'EU auditors: under the surcharge ban merchants fold payment fees into prices as a global add-on; no price data.'
+  - kind: evidence
+    ref: rba-surcharge-ban-expectation-2026
+    note: RBA expects merchants to fold payment costs into headline prices; an expectation, published before the ban.
+  - kind: evidence
+    ref: bundeskartellamt-paypal-surcharge-2026
+    note: 'German regulator: under PayPal''s no-surcharge rule, costs fall on all customers through general prices; preliminary.'
+  - kind: evidence
+    ref: uk-card-surcharge-ban-just-eat-service-charge-2018
+    note: 'UK 2018: Just Eat swapped a 50p card fee for a 50p fee on all orders; others renamed card fees.'
+  - kind: evidence
+    ref: delaney-kearney-guaranteed-tuition-fees-2016
+    note: 'Illinois tuition freeze: required fees and out-of-state tuition rose. A price freeze, by analogy.'
+  - kind: evidence
+    ref: fca-gipp-price-walking-ban-evaluation-2025
+    note: 'UK insurance: ban on renewal prices above new-customer prices closed the gap mainly by raising new-customer prices. By analogy.'
+  - kind: evidence
+    ref: au-surcharge-ban-sme-survey-2026
+    note: 'Partial test: 49% of 410 small Australian firms say they raised prices at least partly to cover card fees after the ban; no size of rise and no control.'
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: tariff-refund-expectations
+  hypothesis: When a seller justifies a price rise by naming a specific cost, buyers expect the price to fall when that cost is refunded, more than after an unspecified cost increase.
+  predicts: Buyers expect a larger price cut when a refunded cost had been named in the original price rise than after an unspecified rise, and larger still when the rise was labelled a temporary surcharge.
+  test: 'Consumer surveys, complaints or seller responses as tariff refunds are paid; an experiment varying the justification (named tariff, temporary surcharge, unspecified cost) and then announcing the refund, holding amount and rationale constant (ChatGPT reserve #25 folded in).'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - B2B and enterprise pricing
+  last_hunted: '2026-12-30'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-18'
+    agent: claude
+    outcome: miss
+    note: Searched consumer surveys, complaints and seller responses as refunds are paid; found ProPublica's Nov 16 finding that at least nine firms put refunds into bonuses (filed on tariff-refunds-2026) and a Groundwork/Data for Progress poll in which 72% of voters do not trust firms to cut prices after refunds. Neither compares named-cost with unspecified-cost rises, so no test of the prediction. Next hunt after 2026-12-02.
+  - date: '2026-12-02'
+    agent: claude
+    outcome: miss
+    note: 'Searched for consumer surveys, complaints or experiments on expected price cuts after tariff refunds, by type of justification; found firm-side surveys only (Atlanta Fed, Aug 2026: 14.8% of firms plan to cut prices and 17.2% to give rebates; CNBC CFO Council) and the known 72% no-trust poll, none comparing a named-cost with an unspecified rise. Atlanta Fed survey filed as an update on tariff-refunds-2026. Next hunt after 2026-12-16.'
+  - date: '2026-12-16'
+    agent: claude
+    outcome: miss
+    note: 'Searched for consumer surveys, complaints or experiments on expected price cuts after tariff refunds, by type of justification; found seller responses only: Costco''s Dec 10 call ($489 million recovered, most put into lower prices on high-volume items; filed as an update on tariff-refunds-2026) and the earlier CFO, Atlanta Fed and 72% no-trust polls. Nothing compares buyers'' expectations after a named-cost rise with an unspecified rise. Next hunt after 2026-12-30.'
+  - date: '2026-12-30'
+    agent: claude
+    outcome: miss
+    note: 'Searched for consumer surveys and experiments on expected price cuts after tariff refunds, by type of justification; found seller behaviour only: a Richmond Fed brief (Dec 23) in which 11 of 69 firms put any refund toward prices or rebates (filed on tariff-refunds-2026). Nothing compares buyers'' expectations after a named-cost rise with an unspecified one. Next hunt after 2027-01-13.'
+  evidence_for: []
+  evidence_against:
+  - kind: evidence
+    ref: kahneman-knetsch-thaler-dual-entitlement-1986
+    note: 'Indirect prior against the strong form: only 53% thought a firm whose costs fell should cut its price.'
+  related_claim: null
+  related_questions:
+  - tariff-refund-expectations-2026
+  - reference-price-after-cost-reversal-2026
+  from_claim: tariff-refund-entitlement
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim tariff-refund-entitlement, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): tariff-refunds-2026.'
     source: null
 - hypothesis_id: matched-price-deals-sell-like-lows
   hypothesis: Shoppers buy a Black Friday deal at the same rate whether its price is the year's lowest or only matches an earlier price, because few check price history and the "was" price does the work.

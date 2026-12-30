@@ -283,8 +283,10 @@
   digest: null
   agent: claude
   verification_note: 'Filed from the 2026-12-11 email audit (Good Better Best, Jun 19 and Nov 13, 2026 issues). Structure, no-markup pass-through, BYOK and automation costs confirmed on Linear''s AI credits doc and changelog (search-indexed text); the 20-minute to 5-minute switch and per-size rates are from UsagePricing captures; the Jun 11 launch date is newsletter summary only. Newsletter-only figures (NRR 177%, $100M ARR, agents creating 50% of work) are not recorded.'
-  last_checked: '2026-12-11'
-  follow_up_date: '2027-01-10'
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
+  follow_up_note: '2026-12-30: the pricing page moved Code Intelligence on Business and Enterprise from Included to Usage-based between the Dec 21 and Dec 28 captures (PricingSaaS). Linear''s docs say it charges sandbox time only, usually a few cents a query. No Linear announcement of the change found; Business stays at $16 a user a month, billed yearly'
+  follow_up_source: https://pricingsaas.com/companies/linear/diffs/2026W53
 - case_id: lovable-credit-split-2026
   mechanism_codes: [unit-price-processing, quantity-insensitivity, mental-accounting]
   date: '2026-06-13'

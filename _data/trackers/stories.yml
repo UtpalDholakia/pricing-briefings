@@ -546,11 +546,14 @@
   next_milestone: FTC response to the senators' Nov 11 letter; Logitech class action (N.D. Cal.)
   milestone_date: null
   why_it_matters: A cost-based justification turned into an implied promise; tests whether consumers expect prices to fall when the cited cost is refunded
-  last_checked: '2026-12-24'
+  last_checked: '2026-12-30'
   follow_up_date: '2027-01-15'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-23'
+    note: 'Richmond Fed Economic Brief 26-42 (fourth-quarter CFO Survey): 11 of 69 firms used or plan to use any refund for lower prices or customer rebates; 43 put all of it into cash, debt repayment or both. Average split: 42.6% cash, 34.5% debt, about 8.5% prices and rebates. Refunds reached about $130.9 billion through November'
+    source: https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-42
   - date: '2026-12-14'
     note: 'The federal multidistrict panel declines to combine consumer suits against different retailers (In re Retailer Tariff Litigation, MDL 3202), because pass-through and refunds must be shown firm by firm. Separately, an Oregon magistrate judge recommends dismissing claims against On, reasoning that keeping a refund is not enough without a misrepresentation or defect'
     source: https://www.retailconsumerproductslaw.com/2026/12/two-consumer-tariff-refund-class-action-decisions-signal-momentum-for-defendants/
@@ -845,11 +848,14 @@
   next_milestone: New unfair-trading law
   milestone_date: '2027-07-01'
   why_it_matters: 'Natural experiment: surcharge for card vs discount for cash'
-  last_checked: '2026-11-15'
+  last_checked: '2026-12-30'
   follow_up_date: '2027-07-01'
   closed_date: null
   outcome_summary: null
   updates:
+  - date: '2026-12-30'
+    note: 'GoCardless survey of 410 small firms in NSW and Victoria: 49% raised prices at least partly to cover card fees (hospitality 70%); 80% of former surchargers had or planned to. Small Flat White tracker, September to October: 20% of 3,731 cafes raised prices, typically by 50c, 72% held; the average across all is up 6c (1.4%)'
+    source: https://insidesmallbusiness.com.au/finance/cashflow/one-in-two-smes-are-raising-prices-to-cover-card-surcharge-ban
   - date: '2026-10-14'
     note: Queensland supermarket cash transactions up ~30% with 2% cash discount
     source: https://www.smartcompany.com.au/finance/qld-supermarket-cash-up-30-percent-after-discount-card-surcharge-ban/

@@ -1,4 +1,63 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: au-surcharge-ban-sme-survey-2026
+  case_id: au-card-surcharge-ban-2026
+  date: '2026-12-01'
+  mechanism: Moving a banned card surcharge into the base price
+  mechanism_codes:
+  - partitioned-pricing
+  - motive-attribution
+  comparison: Share of small firms that say they raised prices after the ban at least partly to cover card fees, by sector and by whether they used to surcharge
+  design: Self-report survey, early December 2026
+  setting: 410 owners and decision-makers at firms under 200 staff, New South Wales and Victoria; commissioned by GoCardless
+  outcome: Self-reported price rises
+  result_kind: Descriptive
+  result: 49% had raised prices at least partly to cover card fees (hospitality 70%, retail 55%). Among firms that used to surcharge, 80% had raised prices or planned to. 24% had introduced discounts for bank transfer or direct debit
+  boundary: Self-report, no control and no size of rise, so it cannot show that prices rose by about the banned surcharge. The 80% mixes done and planned. GoCardless sells bank payments that compete with cards. Interchange caps fell on the same date.
+  source: https://insidesmallbusiness.com.au/finance/cashflow/one-in-two-smes-are-raising-prices-to-cover-card-surcharge-ban
+  related_source: https://itbrief.com.au/story/nsw-victoria-small-firms-lift-prices-after-card-ban
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Exact field dates and questionnaire not found; dated to the month.
+  digest: '2026-12-30'
+  agent: claude
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-30'
+- id: farronato-consent-obstruction-2026
+  case_id: farronato-consent-design-2026
+  date: '2026-12-29'
+  mechanism: Hiding an option behind an extra click versus changing how it looks
+  mechanism_codes: []
+  comparison: Consent banners that hide an option behind a click, or only change visual emphasis, versus a neutral banner
+  design: Framed field experiment with a browser extension that randomised banners during normal browsing, plus a structural model
+  setting: Cookie consent (Farronato, Fradkin and Lin; NBER w34025, arXiv 2612.47146)
+  outcome: Consent choice and modelled consumer welfare
+  result_kind: Context-dependent
+  result: Hiding an option behind an extra click shifted choices substantially; purely visual changes had small effects. Without manipulation, users accepted all cookies more than half the time. Many dismissed the banner without choosing, so defaults matter
+  boundary: Privacy choices, not prices or fees; carry-over to optional fees or cancellation screens is untested. Effect sizes and sample size not read.
+  source: https://arxiv.org/abs/2612.47146
+  related_source: https://www.nber.org/system/files/working_papers/w34025/w34025.pdf
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and excerpts only. First issued as an NBER paper in July 2025; an author's page lists a May 2026 version as accepted at Management Science.
+  digest: '2026-12-30'
+  agent: claude
+  last_checked: '2026-12-30'
+  follow_up_date: null
+- id: israel-pass-through-by-popularity-2026
+  case_id: israel-pass-through-study-2026
+  date: '2026-12-29'
+  mechanism: 'Attention: pass-through of cost rises and falls by product popularity'
+  mechanism_codes:
+  - dual-entitlement
+  comparison: Share of wholesale rises versus falls passed to shelf prices in the same month, low-selling versus popular products
+  design: Observational study by the Israel Competition Authority (preliminary)
+  setting: Two Israeli retail chains, 16 large suppliers, thousands of products, 2019-2023
+  outcome: Same-month pass-through
+  result_kind: Context-dependent
+  result: 'For low-selling products at one chain, about 56% of wholesale rises and 48% of falls were passed on in the month; the other chain showed a smaller gap (about two points, per Meta AI). Meta AI reports no clear asymmetry across the full sample. Example: a 10.7% wholesale rise became 5.9% on popular basmati rice and 10.4% on slow-selling corn flour'
+  boundary: Same-month pass-through only, preliminary, and data end in 2023. Attention is an interpretation, not measured.
+  source: https://en.globes.co.il/en/article-competition-authority-probes-retail-chains-pricing-1001569375
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The full-sample null and the two-point gap were not seen in the search text.
+  digest: '2026-12-29'
+  agent: meta
+  last_checked: '2026-12-30'
+  follow_up_date: null
 - id: booking-randomization-interference-2026
   case_id: booking-pricing-experiment-interference-2026
   date: '2026-12-17'

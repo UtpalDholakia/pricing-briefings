@@ -1,5 +1,18 @@
 # Tracker: ai_agents. AI shopping agents and pricing agents: research, firm policy, surveys, opinion.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: han-buyer-agents-pricing-monoculture-2026
+  mechanism_codes: []
+  date: '2026-12-25'
+  kind: Agent research
+  title: A buyer agent that rewords its request can lower quotes from sellers sharing one AI model
+  who: Xiaoli Han, Jianxin Wang, Xiaolin Xu and Donghao Zhu (arXiv 2612.41794; accepted to Findings of AAMAS 2027)
+  finding: 'Theory: when sellers take price advice from the same foundation model, their high quotes arrive together, so comparing sellers helps the buyer less. A buyer agent that searches over wordings before asking for binding quotes, without changing verified facts, weakens the model''s drift toward high prices, more so the more sellers it reaches. If effective enough it removes the stable high-price outcome. The model provider can respond by normalising prompts'
+  source: https://arxiv.org/abs/2612.41794
+  digest: '2026-12-30'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and excerpts read, not the full paper; posting date approximate. No price effects in numbers seen.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-03-30'
 - case_id: achim-agents-marketplace-commissions-2026
   mechanism_codes: []
   date: '2026-12-10'

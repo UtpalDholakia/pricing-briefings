@@ -1,5 +1,80 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: lindt-price-cuts-2026
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  - price-quality-inference
+  date: '2026-09-29'
+  firm: Lindt & Sprüngli
+  change: Recommended prices for Christmas chocolate cut in Germany (125 g Santa from EUR 5.99 to EUR 5.49; flavoured versions from EUR 6.99 to EUR 5.49). The CEO says prices will come down across the board from January 2027; size not given
+  explanation: Cheaper cocoa allows lower price points; cuts made in some key markets in August showed a direct link to volume
+  category: Lower list price
+  reaction: Shares fell as much as 8.7% on the day; a Vontobel analyst said its pricing power is being tested
+  outcome: Ongoing
+  outcome_note: First-half 2026 prices rose 11.8% on average and volume/mix fell 7.5%. The 2026 organic sales growth forecast was cut from 4-6% to 0-2% on the same day
+  outcome_date: null
+  price_before: 5.99
+  price_after: 5.49
+  currency: EUR
+  price_basis: recommended retail price, classic 125 g chocolate Santa, Germany
+  magnitude_pct: -8.3
+  source: https://www.swissinfo.ch/eng/lindt-to-cut-prices-as-chocolate-demand-wanes-in-key-markets/92135636
+  related_source: https://www.watson.de/leben/verbraucherschutz/308743668-endlich-guenstigere-schoko-weihnachtsmaenner-hersteller-gehen-in-unterschiedliche-richtungen
+  digest: '2026-12-30'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Lindt's own release announces no price cut; the January plan comes from the CEO's media call, and one report words it as under consideration. Recommended prices, not shelf prices.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-19'
+- case_id: saskatoon-transit-fares-2027
+  mechanism_codes:
+  - personalization-fairness
+  - social-norms
+  date: '2027-01-01'
+  firm: Saskatoon Transit (Canada)
+  change: 'Second of two council-approved rises: adult single fare from C$3.25 to C$3.50 and adult monthly pass from C$91 to C$100. High school and senior fares rise about 5%. Low-income and discounted social-services passes are frozen, and children to Grade 8 still ride free'
+  explanation: The city protects the affordability of equity-based fares by loading the rise on adult riders
+  category: Restraint
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Passes bought December 15-31 for January activation already pay the new rate
+  outcome_date: null
+  price_before: 91
+  price_after: 100
+  currency: CAD
+  price_basis: adult one-month pass
+  magnitude_pct: 9.9
+  source: https://saskatoontransit.ca/2027Fares
+  related_source: https://polarisnews.ca/article/saskatoon-transit-fares-rise-january-1-2027-second-of-two-council-approved-increases-d0ab9f.html
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Single fares confirmed on the city page; the C$100 pass price comes from a fare tracker and news coverage.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
+- case_id: paris-transit-fares-2027
+  mechanism_codes:
+  - personalization-fairness
+  date: '2026-12-09'
+  firm: Île-de-France Mobilités (Paris)
+  change: From January 1, 2027 the metro-train-RER ticket goes from EUR 2.55 to EUR 2.60, the bus-tram ticket to EUR 2.10 and the monthly Navigo pass from EUR 90.80 to EUR 93.40. The airport ticket goes to EUR 14.90 (from EUR 14, per Meta AI)
+  explanation: Average rise of 2.8%, held to a ceiling of inflation plus one point
+  category: Restraint
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Takes effect January 1, 2027
+  outcome_date: null
+  price_before: 90.8
+  price_after: 93.4
+  currency: EUR
+  price_basis: monthly Navigo pass, all zones
+  magnitude_pct: 2.9
+  source: https://www.cnews.fr/france/2026-11-30/transports-en-ile-de-france-voici-les-nouveaux-tarifs-du-navigo-des-le-1er
+  related_source: https://onepress.co.kr/index.php/briefing/2026-12-24-paris-ticket-fares-en/
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The EUR 14.90 airport ticket was found in one French source; the EUR 14 starting price and the rule on unused app tickets were not separately confirmed.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
 - case_id: orange-copper-landline-2027
   mechanism_codes:
   - motive-attribution
@@ -998,13 +1073,14 @@
   category: Refusal to cut
   reaction: Earnings calls
   outcome: Held
-  outcome_note: No shelf-price cuts; promotions and pack changes instead
+  outcome_note: 'No shelf-price cuts; promotions and pack changes instead. Dec 30, 2026: no list-price cut found at either firm, while cocoa averaged about $5,340 a tonne in November, less than half its late-2024 peak. Lindt has cut some prices (lindt-price-cuts-2026)'
   outcome_date: null
   magnitude_pct: null
   source: https://www.fool.com/earnings/call-transcripts/2026/10/29/hershey-hsy-q3-2026-earnings-call-transcript/
   digest: '2026-10-31'
-  last_checked: '2026-11-30'
-  follow_up_date: '2026-12-30'
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
+  follow_up_source: https://cocoaexplained.com/chocolate-prices-2027/
 - case_id: chipotle-pricing-restraint-2026
   date: '2026-10-29'
   firm: Chipotle

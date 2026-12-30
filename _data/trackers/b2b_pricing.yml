@@ -2,6 +2,30 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: building-products-price-letters-2027
+  mechanism_codes:
+  - price-change-communication
+  - social-norms
+  date: '2026-12-22'
+  firm: Building-products manufacturers (PriceLetter sample)
+  product: Manufacturer price-increase letters taking effect in 2027
+  change: '162 price changes for 2027 on file, with a median stated rise of 6%. Examples: Owens Corning insulation 6% and Oldcastle about 4-6%, both effective January 4, 2027'
+  old_price: null
+  new_price: null
+  effective: 2027-01
+  announced: '2026'
+  mechanism: flat
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: Median stated rise 6%; announced figures, often worded as up to, not net prices
+  source: https://www.quanzar.com/supplier-price-increase/
+  related_source: https://priceletter.com/charts
+  digest: '2026-12-29'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-29 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 162 count and the category medians rest on Quanzar as read by Meta AI. PriceLetter's own chart gives a 6% median across all rises with a stated percentage from January 2025 to June 2027.
+  last_checked: '2026-12-30'
+  follow_up_date: '2027-01-29'
 - case_id: github-copilot-code-review-payer-2026
   related_case_id: github-copilot-usage-2026
   mechanism_codes:

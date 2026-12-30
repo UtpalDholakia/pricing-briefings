@@ -1105,3 +1105,17 @@
   - wang-bnpl-other-spending-2026
   added: '2026-12-29'
   agent: claude
+- bib_id: farronato-2025-designing-consent
+  citation: 'Farronato, Fradkin and Lin (2025), "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing", NBER Working Paper 34025; arXiv 2612.47146'
+  title: 'Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing'
+  authors:
+  - Chiara Farronato
+  - Andrey Fradkin
+  - Tesary Lin
+  year: 2025
+  doi: null
+  url: https://arxiv.org/abs/2612.47146
+  evidence_ids:
+  - farronato-consent-obstruction-2026
+  added: '2026-12-30'
+  agent: claude
