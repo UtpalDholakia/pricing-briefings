@@ -8,6 +8,154 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "dg-fy2025-q4"
+  ticker: "DG"
+  company: "Dollar General"
+  period: "FY2025 Q4"
+  period_end: "2026-01-30"
+  call_date: "2026-03-12"
+  case_id: null
+  price_metric_label: "average basket size"
+  metric_family: "ticket"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Average basket size rose, driven by higher average unit retail price per item and partly offset by fewer items; no percentage was stated. The earlier row labels the measure average transaction amount."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: "Management aims to keep prices within 3–4 percentage points of mass retailers."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: "Management reported fewer items per basket and growth in customer traffic, without attributing the item decline to price."
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-strong-fourth-quarter-and-fiscal-year-2025-results/629cb739-9b2d-457e-b99b-c6d0c2bcb90a"
+    - type: "transcript"
+      url: "https://stockanalysis.com/stocks/dg/transcripts/484328-q4-2026/"
+  verification_note: "The call transcript labels the results fourth quarter 2025 despite the website heading Q4 2026. The entire Q&A was not assessed, so the question count is null."
+  digest: "2026-12-30"
+  agent: "chatgpt"
+  last_checked: "2026-12-30"
+- id: "petr4-2025-q4"
+  ticker: "PETR4"
+  company: "Petrobras"
+  period: "2025 Q4"
+  period_end: "2025-12-31"
+  call_date: "2026-03-06"
+  case_id: null
+  price_metric_label: "Natural gas sales price - Brazil (US$/MMBtu)"
+  metric_family: "unit-revenue"
+  price_effect_pct: -9.3
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Brazil natural gas sales price in US dollars fell 9.3% year over year; this is a unit price rather than the watch-list hint on diesel and gasoline price policy."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "filing"
+      url: "https://www.sec.gov/Archives/edgar/data/1119639/000129281426000696/pbrrmf4q25usd_6k.htm"
+    - type: "filing"
+      url: "https://www.sec.gov/Archives/edgar/data/1119639/000129281426000497/pbr20260225_6k.htm"
+  verification_note: "Results report and call announcement read; public transcript pages could not be opened, so no transcript or Q&A was read."
+  digest: "2026-12-30"
+  agent: "chatgpt"
+  last_checked: "2026-12-30"
+- id: "cost-fy2026-q2"
+  ticker: "COST"
+  company: "Costco"
+  period: "FY2026 Q2"
+  period_end: "2026-02-15"
+  call_date: "2026-03-05"
+  case_id: "tariff-refunds-2026"
+  price_metric_label: "average ticket or transaction"
+  metric_family: "ticket"
+  price_effect_pct: 4.2
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Worldwide average ticket includes changes in basket and mix; it rose 3.5% excluding gasoline price deflation and foreign exchange."
+  price_signal: "cutting"
+  price_actions:
+    - "Reduced Kirkland Signature butter from $13.89 to $8.49"
+    - "Reduced 12-count organic coconut water from $12.79 to $10.99"
+    - "Reduced organic seaweed from $10.99 to $9.99"
+    - "Reduced 2-liter Italian olive oil from $29.99 to $24.99"
+  guidance: "Management said tariff refunds would be returned to members."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: "Worldwide traffic or shopping frequency rose 3.1%."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "tariff-pass-through"
+    - "membership"
+    - "credits"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Second-Quarter-and-Year-to-Date-Operating-Results-for-Fiscal-2026-and-February-Sales-Results/default.aspx"
+    - type: "transcript"
+      url: "https://stockanalysis.com/stocks/cost/transcripts/529905-q2-2026/"
+  verification_note: "The transcript was read in part; the entire Q&A was not assessed, so the question count is null."
+  digest: "2026-12-30"
+  agent: "chatgpt"
+  last_checked: "2026-12-30"
+- id: "crm-fy2026-q4"
+  ticker: "CRM"
+  company: "Salesforce"
+  period: "FY2026 Q4"
+  period_end: "2026-01-31"
+  call_date: "2026-02-25"
+  case_id: "salesforce-agentforce-flex-2025"
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management discussed Agentforce monetization through premium packages, seats and credits without stating a price effect."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "credits"
+  pricing_questions: 1
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://s205.q4cdn.com/626266368/files/doc_financials/2026/q4/CRM-Q4-FY26-Earnings-Press-Release.pdf"
+    - type: "transcript"
+      url: "https://docs.publicnow.com/viewDoc?filename=43187%5CEXT%5C4FE544F67A3D9D8EED384C2072E20EC53ED0614F_D1BA8E69F2509962BF462F6F8C8E2BB84252B8FC.PDF"
+  verification_note: null
+  digest: "2026-12-30"
+  agent: "chatgpt"
+  last_checked: "2026-12-30"
 - id: "tgt-fy2025-q4"
   ticker: "TGT"
   company: "Target"
