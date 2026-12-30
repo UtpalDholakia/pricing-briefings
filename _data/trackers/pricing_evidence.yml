@@ -1,4 +1,58 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: kim-free-versus-zero-wording-2026
+  case_id: kim-free-bundle-framing-2026
+  date: '2026-10'
+  mechanism: Free versus numeric-zero framing
+  mechanism_codes: [bundling]
+  comparison: Study 2B bundle-location by free/$0 wording interaction
+  design: Randomized 2x2 hypothetical hotel evaluation
+  setting: 261 US MTurk adults
+  outcome: Relative hotel preference, seven-point scale
+  result_kind: Experiment
+  result: 'Interaction F(1,257)=3.79, p=.053, eta-squared=.015; suggestive, not significant at .05.'
+  boundary: Not bookings; separate within-frame significance is not an interaction test.
+  source: https://www.sciencedirect.com/science/article/pii/S0278431926002483
+  verification_note: Publisher abstract and selected methods/results read, especially section 5.2; not a full-paper audit.
+  digest: '2026-12-30'
+  agent: chatgpt
+  last_checked: '2026-12-30'
+  follow_up_date: null
+- id: guntermann-chan-us-origin-complementarity-2026
+  case_id: empirical-intelligence-chips-origin-2026
+  date: '2026-12-03'
+  mechanism: Origin attributes valued jointly
+  mechanism_codes: []
+  comparison: US-manufacturing premium with US versus Canadian potatoes
+  design: Choice-based conjoint with market simulation
+  setting: 501 US chip shoppers, 14 tasks, four products plus none, eight-ounce bags
+  outcome: Modeled willingness to pay
+  result_kind: Experiment
+  result: 'Manufacturing premium $0.36 with US potatoes versus $0.19 with Canadian potatoes, averaged across five brands.'
+  boundary: Hypothetical choices with fully disclosed origin; no observed purchases or formal interaction test reported. Commercial report, not peer reviewed.
+  source: https://empiricalintel.com/reports/buy-american.pdf
+  verification_note: Public report methods and results read, PDF pages 4-6; authors Eric Guntermann and Eugene Y. Chan.
+  digest: '2026-12-30'
+  agent: chatgpt
+  last_checked: '2026-12-30'
+  follow_up_date: null
+- id: akker-contactless-pin-pain-null-2026
+  case_id: akker-payment-recall-2026
+  date: '2026-12-08'
+  mechanism: Lower payment friction need not reduce reported payment pain
+  mechanism_codes: [pain-of-paying]
+  comparison: Contactless versus PIN-verified debit payment, Study 2
+  design: Randomized grocery field experiment with post-assignment exclusions
+  setting: UK; 3544 assigned, 1042 retained across three arms
+  outcome: Self-reported payment pain, zero-to-one scale
+  result_kind: Field experiment
+  result: 'Direct contrast -0.006, 95% CI [-0.038, 0.027], p=.735; no detected difference.'
+  boundary: Uneven retention and GBP45 ceiling; not biometric agent approval, regret or a controlled spending comparison.
+  source: https://onlinelibrary.wiley.com/doi/full/10.1002/cb.70287
+  verification_note: Publisher abstract and selected methods/results read, particularly sections 5.1 and 5.2.3; not a full-paper audit.
+  digest: '2026-12-30'
+  agent: chatgpt
+  last_checked: '2026-12-30'
+  follow_up_date: null
 - id: au-surcharge-ban-sme-survey-2026
   case_id: au-card-surcharge-ban-2026
   date: '2026-12-01'
