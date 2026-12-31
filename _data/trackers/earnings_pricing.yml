@@ -8,6 +8,160 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "chwy-fy2025-q4"
+  ticker: "CHWY"
+  company: "Chewy"
+  period: "FY2025 Q4"
+  period_end: "2026-02-01"
+  call_date: "2026-03-25"
+  case_id: null
+  price_metric_label: "net sales per active customer"
+  metric_family: "per-customer"
+  price_effect_pct: 4
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Approximately 4% year over year on a comparable basis, excluding the extra prior-year week. The trailing four-quarter customer spending measure includes changes in frequency and mix as well as price."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "membership"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Fiscal-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx"
+    - type: "presentation"
+      url: "https://fortune.com/company-assets/916/quartr/slides-317ac-2026-03-25.pdf"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/06/02/chewy-chwy-q4-2025-earnings-transcript/"
+  verification_note: "Prepared remarks and portions of the public Q&A were read; the full Q&A was not assessed, so its question count is null."
+  digest: "2026-12-31"
+  agent: "chatgpt"
+  last_checked: "2026-12-31"
+- id: "gis-fy2026-q3"
+  ticker: "GIS"
+  company: "General Mills"
+  period: "FY2026 Q3"
+  period_end: "2026-02-22"
+  call_date: "2026-03-18"
+  case_id: null
+  price_metric_label: "Organic Price/Mix"
+  metric_family: "price-mix"
+  price_effect_pct: -1
+  volume_effect_pct: -2
+  organic_growth_pct: -3
+  metric_note: "Organic price/mix combines price realization and product mix; organic volume and price/mix are stated contributions to organic net sales growth. North America Retail Nielsen-measured price/mix was down 1.6 points in the presentation."
+  price_signal: "cutting"
+  price_actions:
+    - "Adjusted base shelf prices across a large portion of the U.S. retail portfolio to address competitive price gaps and price cliffs"
+  guidance: "Management expects the price/mix headwind to stabilize and return to price/mix growth in fiscal 2027 as it laps price investments."
+  explanation_category: "Lower list price"
+  explanation: "Management lowered base shelf prices to improve competitiveness and rebuild volume."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: "Management attributed improvement in base volume to base price adjustments; the presentation reports a 5-point improvement versus the fiscal 2025 trend across North America Retail."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "pack-price-architecture"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Reports-Fiscal-2026-Third-quarter-Results-and-Reaffirms-Full-year-Outlook/default.aspx"
+    - type: "presentation"
+      url: "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q3/F26-Q3-Earnings-Slides-For-Website.pdf"
+    - type: "prepared-remarks"
+      url: "https://s29.q4cdn.com/993087495/files/doc_financials/2026/q3/F26-Q3-Earnings-Transcript-For-Website.pdf"
+    - type: "transcript"
+      url: "https://www.fool.com/earnings/call-transcripts/2026/03/18/general-mills-gis-q3-2026-earnings-transcript/"
+  verification_note: "Company presentation and prepared remarks plus portions of the public Q&A were read; the full Q&A was not assessed, so its question count is null. A Roic AI transcript page could not be opened."
+  digest: "2026-12-31"
+  agent: "chatgpt"
+  last_checked: "2026-12-31"
+- id: "dltr-fy2025-q4"
+  ticker: "DLTR"
+  company: "Dollar Tree"
+  period: "FY2025 Q4"
+  period_end: "2026-01-31"
+  call_date: "2026-03-16"
+  case_id: null
+  price_metric_label: "average ticket"
+  metric_family: "ticket"
+  price_effect_pct: 6.3
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Average ticket reflects both item prices and basket composition; management reported average unit retail of approximately $1.51 versus $1.34 a year earlier."
+  price_signal: "raising"
+  price_actions:
+    - "Made targeted price adjustments in 2025 in response to tariffs"
+    - "Introduced more price points and expanded the multi-price assortment in U.S. stores"
+  guidance: "Management expects continued multi-price expansion and a more balanced contribution from traffic and ticket in fiscal 2026."
+  explanation_category: "Cost"
+  explanation: "Management said targeted pricing actions helped manage tariff-related cost increases while preserving customer value."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "some"
+  elasticity_note: "Same-store traffic fell 1.2%; management said past pricing resets temporarily shift same-store sales composition between traffic and ticket, while saying it saw no customer resistance to multi-price."
+  promo_signal: "increasing"
+  hidden_signals:
+    - "tariff-pass-through"
+    - "pack-price-architecture"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://corporate.dollartree.com/investors/news-events/press-releases/detail/303/dollar-tree-inc-reports-fourth-quarter-and-full-year-2025"
+    - type: "transcript"
+      url: "https://earningscalls.dev/transcripts/dollar-tree-inc_dltr_earnings_call_transcript_2026-03-16"
+  verification_note: "Prepared remarks and portions of the public Q&A were read; the full Q&A was not assessed, so its question count is null."
+  digest: "2026-12-31"
+  agent: "chatgpt"
+  last_checked: "2026-12-31"
+- id: "adbe-fy2026-q1"
+  ticker: "ADBE"
+  company: "Adobe"
+  period: "FY2026 Q1"
+  period_end: "2026-02-27"
+  call_date: "2026-03-12"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management discussed Creative Cloud Pro and Firefly credit packs without stating a quarterly price effect or ARPU change."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: null
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "credits"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.sec.gov/Archives/edgar/data/796343/000079634326000048/adbeex991q126.htm"
+    - type: "transcript"
+      url: "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q1fy26-transcript.pdf"
+  verification_note: "Company transcript was read in part; the full Q&A was not assessed, so its question count is null."
+  digest: "2026-12-31"
+  agent: "chatgpt"
+  last_checked: "2026-12-31"
 - id: "dg-fy2025-q4"
   ticker: "DG"
   company: "Dollar General"
