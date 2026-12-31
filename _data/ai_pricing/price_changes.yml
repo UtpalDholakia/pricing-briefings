@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2026-12-01'
+  provider: OpenAI
+  provider_slug: openai
+  product_or_model: GPT-5.6 Sol
+  case_id: openai-gpt56-sol-promo-2026
+  change_type: price-rise
+  what_changed: 'Promotional price ended: input $4 to $5 and output $20 to $30 per 1M tokens, the price before the promotion. The newer GPT-6.2 Sol is listed at $2 / $10'
+  old_value: $4.00 input / $20.00 output per 1M tokens
+  new_value: $5.00 input / $30.00 output per 1M tokens
+  magnitude_pct: null
+  magnitude_note: Input +25%, output +50%; no single figure recorded
+  mechanism: per-token
+  announced: true
+  announced_date: null
+  source: https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing
+  related_source: https://github.com/pydantic/genai-prices/pull/1032
+  digest: '2026-12-31'
+  agent: claude
+  verification_note: Read from the indexed text of OpenAI's help-center rate card (Enterprise, USD), which says the promotion has ended; the page could not be opened, so no snapshot was taken. The December 1 date and the API price come from third-party trackers. Check at the 2027-01-01 snapshot.
 - date: '2026-12-25'
   provider: OpenAI
   provider_slug: openai

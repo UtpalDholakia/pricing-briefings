@@ -1119,3 +1119,17 @@
   - farronato-consent-obstruction-2026
   added: '2026-12-30'
   agent: claude
+- bib_id: yuen-2026-smartphone-purchase
+  citation: Yuen, Townsend and Tsiros (2026), "When and Why Consumers Avoid Purchase on Smartphones", Journal of Marketing
+  title: When and Why Consumers Avoid Purchase on Smartphones
+  authors:
+  - Vincentia Yuen
+  - Claudia Townsend
+  - Michael Tsiros
+  year: 2026
+  doi: 10.1177/00222429261488054
+  url: https://journals.sagepub.com/doi/10.1177/00222429261488054
+  evidence_ids:
+  - yuen-smartphone-purchase-avoidance-2026
+  added: '2026-12-31'
+  agent: claude

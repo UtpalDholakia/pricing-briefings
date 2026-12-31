@@ -646,8 +646,10 @@
   digest: '2026-11-28'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Promotional rate and end dates consistent across the model page''s search text, an OpenAI developer-forum post and the GitHub pull request; the date the extension was announced was not found, so no price_changes.yml entry is logged. Read the model page at the Dec 1 snapshot. Follow-up 2026-12-01: fresh search found no announcement of what Sol costs after Nov 30; search-indexed text of OpenAI''s model page still shows $4/$20 with no expiry, and coverage says OpenAI has not said whether the price reverts. OpenAI pages could not be opened (host not reachable from this session).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: null
+  follow_up_source: https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing
+  follow_up_note: '2026-12-31: the promotion has ended. OpenAI''s help-center rate card (search-indexed) says so and lists GPT-5.6 Sol at $5 input / $30 output per 1M tokens, the pre-promotion price; third-party trackers date the return to December 1. Logged in price_changes.yml. Resolved.'
 - case_id: xai-grok-bot-limits-2026
   mechanism_codes: [usage-anxiety, dual-entitlement, price-change-communication]
   date: '2026-11-01'
@@ -749,8 +751,10 @@
   digest: '2026-11-24'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Based on a third-party tracker comparing an Internet Archive capture (Nov 17) with its own reading (Nov 20); Mistral''s own page and any statement not read. Not logged in price_changes.yml until confirmed on the Dec 1 snapshot. Follow-up 2026-12-01: fresh search found no Mistral statement; search-indexed text of the pricing page still shows $25.5 a month in API credits on Pro, conflicting with the Nov 20 reading. Mistral''s page not opened (fetch blocked); unresolved.'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_source: https://agentdeals.dev/vendor/mistral-ai
+  follow_up_note: '2026-12-31: no Mistral statement found. Third-party trackers say the pricing page has shown no dollar amount since November 20, while the docs still promise an unspecified monthly allowance. Mistral''s page not opened.'
 - case_id: qwen4-max-launch-2026
   mechanism_codes: [reference-price]
   date: '2026-11-16'
@@ -778,8 +782,9 @@
   digest: '2026-11-23'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); rates read from search-indexed text of OpenAI''s own pricing, model and launch pages. The pricing page also shows $16/$80 and $48/$240 rows for Astra, consistent with the 2x Fast and 6x Ultrafast multipliers; not confirmed row by row. Follow-up 2026-12-01: fresh search found no change to the speed tiers; one third-party guide lists Ultrafast at $24/$120 (3x) through Feb 28, 2027, consistent with the entry. OpenAI pages not opened (fetch blocked).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-03-01'
+  follow_up_note: '2026-12-31: no change to the speed tiers found. Next step is the reported Ultrafast rise from 3x to 6x on March 1, 2027.'
 - case_id: clickup-ai-credits-2026
   mechanism_codes: [bundling, mental-accounting, usage-anxiety]
   date: '2026-11-02'
@@ -837,8 +842,9 @@
   digest: '2026-11-21'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-21 suggestion. Only secondary sources citing Google''s pricing page were read (direct fetch blocked), so no price_changes.yml entry; read Google''s page at the 2026-12-01 snapshot. Follow-up 2026-12-01: fresh search found no change; $3/$15 consistent across sources; Batch/Flex $1.50/$7.50 still third-party only (one source says Google had not published them at launch). Google''s page not opened (fetch blocked).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-12'
+  follow_up_note: '2026-12-31: still reported at $3/$15 by several third-party pages; the December rise did not touch it. Cache-write charge due January 12 (gemini-4-cache-write-2027).'
 - case_id: singles-day-ai-tokens-2026
   mechanism_codes: [mental-accounting]
   date: '2026-11-11'
@@ -881,8 +887,10 @@
   digest: '2026-11-20'
   agent: claude
   verification_note: 'Rates read from search-indexed text of Anthropic''s pricing and model docs (direct fetch blocked); several third-party pages agree. Read the provider page at the 2026-12-01 snapshot. Follow-up 2026-12-01: fresh search found no change; third-party pages still give $8/$40 and $16/$80 fast mode. Anthropic''s page not opened (fetch blocked).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: null
+  follow_up_source: https://platform.claude.com/docs/en/about-claude/pricing
+  follow_up_note: '2026-12-31: confirmed on Anthropic''s own pricing page, opened today: $8/$40, cache reads $0.20, fast mode $16/$80, batch $4/$20. Unchanged. Follow-up closed; future checks run through the monthly snapshots.'
 - case_id: gemini-flash-jan-2027
   mechanism_codes: [reference-price]
   date: '2026-11-10'
@@ -895,8 +903,10 @@
   digest: '2026-11-19'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-19 suggestion. Only secondary sources seen (Google''s page not read; fetch blocked), so no price_changes.yml entry; the Dec 1 reroute could not be confirmed. Read the provider page in the Dec 1 snapshot. Follow-up 2026-12-01: fresh search found no new announcement; several sources say Googles pricing page lists the Jan 1, 2027 rates; sources still disagree on whether 3.7 Flash is affected. The Dec 1 reroute was not confirmed. Google''s page not opened (fetch blocked).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-01'
+  follow_up_source: https://dawloom.com/blog/gemini-api-price-increase/
+  follow_up_note: '2026-12-31: several third-party pages citing Google''s price table still give the January 1 doubling for 3.8 Flash and 3.6 Flash ($0.75/$3.75 to $1.50/$7.50). Google''s page could not be opened. Check whether it took effect at the January 1 snapshot.'
 - case_id: gemini-carbon-intro-2026
   mechanism_codes: [reference-price]
   date: '2026-11-10'
@@ -909,8 +919,10 @@
   digest: '2026-11-18'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-18 suggestion. Claude could not open Google''s pricing page or the cited source (fetch blocked), so nothing was logged in the AI pricing database; read the provider page in the Dec 1 snapshot. Follow-up 2026-12-01: fresh search found no confirmation that $4/$20 took effect on Dec 1; sources still disagree on whether Carbon''s introductory period was dated. Google''s page not opened (fetch blocked).'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-01'
+  follow_up_source: https://opentools.ai/news/gemini-4-models-compared-carbon-argon-neon-hydrogen
+  follow_up_note: '2026-12-31: several third-party guides now list Carbon at $4/$20 since December 1, so the introductory price is reported as ended. Google''s page could not be opened, so nothing is logged in price_changes.yml.'
 - case_id: slack-slackbot-cap-2026
   mechanism_codes: [usage-anxiety, mental-accounting]
   date: '2026-11-11'
@@ -980,8 +992,10 @@
   agent: meta
   verification_note: 'Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up. Follow-up 2026-12-01: fresh search found no confirmation that the $4/$20 rate is live; the Nov 30 end date still rests on one report, others say no end date was published. Google''s page not opened (fetch blocked); read it at the Dec snapshot. Claude''s later search the same day found MIXED (headline: the introductory price ends on November 30) and a developer tool''s Dec 1 changelog (PlayCode) saying Argon now runs at $4/$20, so the rise is reported as live by third parties; Google''s own page still not read, so no price_changes.yml entry.'
   related_source: https://mixed-news.com/en/gemini-4-argon-generally-available-introductory-price-ends-november-30/
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-01'
+  follow_up_source: https://opentools.ai/news/gemini-4-models-compared-carbon-argon-neon-hydrogen
+  follow_up_note: '2026-12-31: the $4/$20 rate is reported as live by several third-party guides. One reports that Google shut Argon down on the Gemini API on December 15 and reroutes requests to Carbon; another says Google Cloud still sells it. Not confirmed on Google''s page.'
 - case_id: resolution-definition-2026
   date: '2026-11'
   kind: AI product pricing

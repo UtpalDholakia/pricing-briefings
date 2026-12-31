@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2026-12-31'
+  question_id: luxury-cost-leak-fairness-2026
+  question: When luxury buyers learn that a material cost fell while the price rose, do they judge the price less fair than buyers of ordinary goods do, or do they discount the cost because they never thought it set the price?
+  context: Gucci's chief executive was recorded saying a bag's price rose from just over EUR 1,700 to EUR 2,300 while its leather cost halved (gucci-marmont-price-2026). Testable by varying product type (luxury or ordinary), the direction of the cost change, and whether the seller or an outsider reveals it.
+  digest: '2026-12-31'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2026-12-30'
   question_id: surcharge-ban-round-jumps-2026
   question: When a small percentage fee must be folded into the price, do round price steps make a few sellers raise prices by far more than the fee while most leave them alone?

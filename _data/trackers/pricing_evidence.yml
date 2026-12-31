@@ -1,4 +1,62 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: futurum-ai-seat-preference-2026
+  case_id: futurum-ai-pricing-preference-2026
+  date: '2026-12-18'
+  mechanism: Buyer preference for seat, usage or outcome pricing of AI
+  mechanism_codes:
+  - usage-anxiety
+  comparison: 'Preferred pricing for separately billed AI: per seat vs consumption vs outcome, and the same question for core software'
+  design: Two waves of a decision-maker survey, January and July 2026
+  setting: Futurum enterprise applications survey, second half of 2026 (N=833); the AI question covers buyers whose vendors bill generative AI separately
+  outcome: Stated preference
+  result_kind: Descriptive
+  result: For separately billed AI, 42.3% prefer seats, 36.6% consumption and 21.1% outcomes. In January consumption led with 42.9%. For core software, seats come last at 12.6%
+  boundary: Stated preference, not retention or satisfaction. The subgroup size was not found. The surveys do not ask why preferences moved; the explanation (unforecastable bills) is the analyst's. Consumption and outcome together still exceed seats.
+  source: https://futurumgroup.com/insights/agentic-workflows-shipped-in-2026-and-ai-buyers-went-back-to-seats/
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  digest: '2026-12-31'
+  agent: claude
+  last_checked: '2026-12-31'
+  follow_up_date: null
+- id: g2-agent-pricing-fairness-2026
+  case_id: g2-ai-agents-report-2026
+  date: '2026-10-14'
+  mechanism: Buyer judgment of which pricing is fairest for AI agents
+  mechanism_codes:
+  - usage-anxiety
+  comparison: 'Fairest pricing for AI agents: pay-as-you-go vs outcome vs fixed vs per seat'
+  design: Survey, July 2026, compared with 2025
+  setting: 1,019 B2B decision-makers (G2)
+  outcome: Stated fairness judgment
+  result_kind: Descriptive
+  result: 57% call pay-as-you-go the fairest (38% in 2025); outcome pricing 19%; per seat 9%. 46% of agent buyers report higher operating costs than expected
+  boundary: Stated judgment about agents, not retention or satisfaction. Pay-as-you-go includes billing per completed task. Shares as reported do not add to 100, so the questions may overlap.
+  source: https://sell.g2.com/g2-2026-ai-agents-insight-report
+  related_source: https://www.saastr.com/g2s-2026-ai-agents-report-only-9-of-buyers-think-seat-pricing-is-fair-57-want-usage-based-and-74-will-shop-you-at-renewal/
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Figures from summaries of the report.
+  digest: '2026-12-31'
+  agent: claude
+  last_checked: '2026-12-31'
+  follow_up_date: null
+- id: yuen-smartphone-purchase-avoidance-2026
+  case_id: yuen-smartphone-purchase-avoidance-2026
+  date: 2026-11
+  mechanism: Lower perceived thoughtfulness of decisions made on a phone
+  mechanism_codes: []
+  comparison: Shopping on a smartphone vs a computer
+  design: Pilot, nine controlled experiments, retailer sales data and a field experiment
+  setting: Yuen, Townsend and Tsiros, Journal of Marketing (2026)
+  outcome: Purchase likelihood, confidence and decision quality
+  result_kind: Experiment
+  result: Phone users feel they have thought less carefully, expect worse decisions and are less likely to buy, although their decisions are no worse. The effect weakens for choices that need little thought
+  boundary: Not a price manipulation. Effect sizes and the field-experiment result were not read.
+  source: https://journals.sagepub.com/doi/10.1177/00222429261488054
+  related_source: https://news.miami.edu/mbs/stories/2026/11/why-shopping-on-your-phone-can-make-you-second-guess-a-purchase.html
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and university summary only.
+  digest: '2026-12-31'
+  agent: claude
+  last_checked: '2026-12-31'
+  follow_up_date: null
 - id: kim-free-versus-zero-wording-2026
   case_id: kim-free-bundle-framing-2026
   date: '2026-10'

@@ -1,5 +1,99 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gabon-fuel-2027
+  mechanism_codes:
+  - price-change-communication
+  - dual-entitlement
+  date: '2026-12-10'
+  sector: Energy
+  firm_or_place: Gabon (government-set pump prices)
+  change: From January 1, 2027 petrol rises from 595 to 795 CFA francs a litre and diesel from 575 to 775 (+34.8%). Bottled gas stays at 4,950 francs and electricity tariffs are held
+  price_before: 595
+  price_after: 795
+  currency: XAF
+  price_basis: petrol, one litre at the pump
+  magnitude_pct: 33.6
+  who_pays: Drivers and transport users; the state still covers part of the cost
+  explanation: The cost of fuel subsidies and higher world prices
+  reaction: Transport operators are preparing fare rises; SOS Consommateurs Gabon asks for social safeguards
+  outcome: Ongoing
+  outcome_note: Takes effect January 1, 2027
+  source: https://www.gabonreview.com/gabon-le-litre-dessence-a-795-fcfa-et-le-gasoil-a-775-fcfa-des-janvier-2027/
+  related_source: https://nexusenergy.africa/news/auto-gabonese-government-outlines-accompanying-measures-ahead-of-fuel-price-increase
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Prices confirmed in several Gabonese outlets. The remaining subsidy per litre (265 and 535 francs) is Meta AI's reading; one outlet's unsubsidised costs of about 1,060 and 1,310 francs are consistent with it.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
+- case_id: uruguay-ute-ose-2027
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-24'
+  sector: Energy
+  firm_or_place: Uruguay (UTE electricity)
+  change: UTE rises 4.6% on average from January 1, 2027, but its cheapest plan, Consumo Básico Residencial, rises from 633.90 to 703 pesos for 100 kWh. The simple residential plan rises 4.2%. The basic plan is closed to new customers
+  price_before: 633.9
+  price_after: 703
+  currency: UYU
+  price_basis: basic residential plan, 100 kWh a month
+  magnitude_pct: 10.9
+  who_pays: Low-use households already on the basic plan
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Takes effect January 1, 2027
+  source: https://www.montevideo.com.uy/Noticias/UTE-anuncio-que-la-tarifa-de-consumo-basico-residencial-aumenta-casi-el-11--los-detalles-uc987126
+  related_source: https://www.uruguaydigital365.com/tarifas-ute-ose-enero-2027-cargos-luz-agua/
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Electricity figures confirmed. The water utility's 8.5% is reported by one outlet beside an earlier 6.5% proposal, so it is not recorded as a price change.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
+- case_id: senegal-energy-subsidy-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-21'
+  sector: Energy
+  firm_or_place: Senegal (energy subsidies and fuel prices)
+  change: The 2027 budget cuts energy subsidies from 790.3 to 477 billion CFA francs under an IMF programme approved December 21, 2026, with monthly fuel-price reviews planned by decree. No new price is announced
+  magnitude_pct: null
+  magnitude_note: The subsidy budget falls about 40%; that is not a price change
+  who_pays: Fuel and electricity users, once prices are reviewed
+  explanation: IMF programme and budget pressure
+  reaction: null
+  outcome: Ongoing
+  outcome_note: A social electricity tariff is promised, but its threshold, price and start date are not known
+  source: https://senego.com/budget-2027-3133-milliards-de-subventions-en-moins-decret-mensuel-sur-les-carburants_2038551.html
+  related_source: https://nairaenergies.com/news/senegal-energy-subsidies-cut-477bn-cfa-2027-imf-social-tariff/
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Subsidy figures confirmed in several outlets. The current pump prices Meta AI cites were not checked.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
+- case_id: cunima-tuition-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-29'
+  sector: Tuition
+  firm_or_place: Catholic University of Malawi
+  change: Undergraduate tuition rises 30% from January 2027, announced December 29, 2026. Law goes from K1.2 million to K1.56 million. Local postgraduate fees stay at K2.1 million
+  price_before: 1200000
+  price_after: 1560000
+  currency: MWK
+  price_basis: bachelor of laws tuition, 2026 prospectus vs 2027 schedule
+  magnitude_pct: 30.0
+  who_pays: Undergraduate and diploma students
+  explanation: Rising cost of goods and services
+  reaction: null
+  outcome: Ongoing
+  outcome_note: Follows a 15% rise in January 2026, as reported
+  source: https://www.malawivoice.com/2026/12/29/cunima-announces-new-tuition-for-2027/
+  related_source: https://thetruthmw.com/2026/12/29/catholic-university-of-malawi-announces-30-percent-tuition-fee-increase/
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in Malawi Voice and Maravi Post, which give the amounts missing from the report Meta AI read.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
 - case_id: fpl-isaias-storm-charge-2027
   mechanism_codes:
   - partitioned-pricing
@@ -918,8 +1012,10 @@
   digest: '2026-11-30'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-30 suggestion. Direct page fetches were blocked in this run (session network). The October figure ($9.25) is confirmed from search-indexed text reproducing the BLS series; the April $9.723 record and the futures figures are from Meta AI''s source only.'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_source: https://craftyourhappyplace.com/grocery-prices-eggs-beef-coffee-bls/
+  follow_up_note: '2026-12-31: the BLS average for November 2026 is reported at $9.329 a pound, 0.9% above October''s $9.249 and 0.8% above a year earlier, so the shelf price has stopped falling. Read from secondary sites, not BLS. The next release is due in January.'
 - case_id: us-rent-listing-cuts-nov-2026
   mechanism_codes: [reference-price]
   date: '2026-11'
@@ -937,8 +1033,10 @@
   digest: '2026-11-30'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-11-30 suggestion. The source could not be opened or confirmed in this run (session network; nothing in search results); figures as reported by Meta AI. Treat as unverified.'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_source: https://www.zillow.com/research/november-2026-rent-report/
+  follow_up_note: '2026-12-31: no December figure for asking-rent cuts on single-unit listings. Zillow says 40.9% of its rental listings offered a concession in November, a 20-month high: landlords discount through free weeks and waived fees as well as asking rents. A different measure, not comparable with the 30%.'
 - case_id: kenya-epra-fuel-hold-nov-2026
   mechanism_codes: [reference-price]
   date: '2026-11-14'
@@ -1262,10 +1360,10 @@
   source: https://news.mynavi.jp/article/20261106-5268845/
   digest: '2026-11-15'
   agent: meta
-  last_checked: '2026-12-05'
-  follow_up_date: '2027-01-05'
-  follow_up_note: 'Dec 5 (from Meta AI''s Dec 4 suggestion, checked in search): Teikoku Databank counts 167 items raised in December 2026, down from 217 a year earlier (the first year-on-year fall in six months; average rise 11%); 20,368 items for 2026; more than 4,000 rises already scheduled for January-April 2027'
-  follow_up_source: https://news.web.nhk/newsweb/na/nd-20261130de83487
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-29'
+  follow_up_note: 'Dec 5 (from Meta AI''s Dec 4 suggestion, checked in search): Teikoku Databank counts 167 items raised in December 2026, down from 217 a year earlier (the first year-on-year fall in six months; average rise 11%); 20,368 items for 2026; more than 4,000 rises already scheduled for January-April 2027 2026-12-31: (from Meta AI''s Dec 30 suggestion) Teikoku Databank''s December 29 count has 4,445 items rising in January-March 2027, about three times the 1,493 of a year earlier, and 4,919 through April. Only 474 fall in April, when the consumption tax on food is due to be cut; the firm says makers moved rises forward.'
+  follow_up_source: https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/
 - case_id: fsu-tuition-2026
   date: '2026-11-13'
   sector: Tuition

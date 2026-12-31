@@ -1,5 +1,40 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: china-import-tariffs-2027
+  mechanism_codes: []
+  date: '2026-12-28'
+  country: China
+  language: Chinese (official plan; English trade press)
+  firm_or_place: China (Customs Tariff Commission)
+  change: From January 1, 2027 provisional import tariffs below the standard rate apply to 936 products, against 935 in 2026. Some goods, including LCD glass substrates, lose their reduced rate and return to the standard one
+  context: Most of the 936 rates carry over, so the number is not a count of new cuts. An import tariff is not a shelf price; nothing in the plan requires savings to be passed on
+  source: https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/
+  related_source: https://olachina.org/china-import-tariff-cuts-2027
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The 936 count, the date and the LCD glass change are confirmed. The product-level rates and the count of 19 dropped items are Meta AI's reading of the annexes and were not checked.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-03-31'
+- case_id: ghana-fuel-floor-digital-vat-2027
+  mechanism_codes: []
+  date: '2026-12-29'
+  country: Ghana
+  language: English
+  firm_or_place: Ghana (National Petroleum Authority; Ghana Revenue Authority)
+  change: Minimum petrol price cut from GHS 12.44 to 12.24 a litre and diesel from 15.97 to 15.14 for January 1-15, 2027. From January, payment firms deduct 20% VAT and levies on foreign digital services at the point of payment
+  context: A price floor, not a pump price; one outlet found petrol at about GHS 12.77. The digital tax covers streaming, cloud storage and online games
+  price_before: 12.44
+  price_after: 12.24
+  currency: GHS
+  price_basis: minimum permitted petrol price, one litre
+  magnitude_pct: -1.6
+  source: https://3news.com/business/energy/fuel-price-floors-january-1-2027
+  related_source: https://www.adomonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/
+  digest: '2026-12-30'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-30 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in several Ghanaian outlets.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
 - case_id: grab-singapore-platform-fee-2027
   mechanism_codes:
   - partitioned-pricing
@@ -261,8 +296,10 @@
   digest: '2026-12-22'
   agent: meta
   verification_note: Filed from Meta AI's 2026-12-22 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. City fares confirmed; the provincial bus, toll, rent and electricity figures were not checked.
-  last_checked: '2026-12-23'
-  follow_up_date: '2027-01-22'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-31'
+  follow_up_source: https://www.bloomberglinea.com/latinoamerica/argentina/subte-y-colectivos-en-caba-en-enero-de-2027-cuanto-costara-el-boleto-con-el-aumento-del-35/
+  follow_up_note: '2026-12-31: (from Meta AI''s Dec 30 suggestion) both rise 3.5% on January 1, 2027: subway 1,966 to 2,034 pesos, minimum bus fare to about 1,031 (sources give 1,031.48 and 1,031.71). The 4.28% provincial rise was not confirmed.'
 - case_id: nothing-phone-4a-india-2026
   mechanism_codes: [dual-entitlement, reference-price]
   date: '2026-12-17'
@@ -598,10 +635,10 @@
   digest: '2026-12-09'
   agent: meta
   verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network). The direction of the change is confirmed in search-indexed text of ChatMaxima; Meta''s own January 2027 India figures were not found, so Meta AI''s numbers (USD $0.0118 to $0.0090; UAE marketing ₹4.2114 to ₹5.5279, about +31%) are not recorded.'
-  last_checked: '2026-12-18'
+  last_checked: '2026-12-31'
   follow_up_date: '2027-01-09'
-  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): YCloud''s summary of the Jan 1, 2027 card confirms USD utility, authentication and service rates for Colombia rising from $0.0008 to $0.0020 (+150%) with Colombia marketing unchanged, and lower USD rates for India and Indonesia. The India $0.0090 and Indonesia $0.0327 marketing figures were not seen in search text.'
-  follow_up_source: https://www.ycloud.com/blog/whatsapp-api-message-pricing-update-effective-january-1-2027
+  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): YCloud''s summary of the Jan 1, 2027 card confirms USD utility, authentication and service rates for Colombia rising from $0.0008 to $0.0020 (+150%) with Colombia marketing unchanged, and lower USD rates for India and Indonesia. The India $0.0090 and Indonesia $0.0327 marketing figures were not seen in search text. 2026-12-31: (from Meta AI''s Dec 30 suggestion) one reseller, WATI, is measured at 42% to 80% above Meta''s US and UK rates by a competitor''s review; other comparisons put its markup near 20%. Unresolved. Meta''s own Business Agent is confirmed at $2.00 per million tokens, about 4 to 5 cents a reply.'
+  follow_up_source: https://www.getmacha.com/blog/wati-pricing-explained
 - case_id: grab-malaysia-service-fee-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-11-27'

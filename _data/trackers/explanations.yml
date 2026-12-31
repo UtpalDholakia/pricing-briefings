@@ -1,5 +1,51 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: whirlpool-price-rises-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-10-27'
+  firm: Whirlpool
+  change: US prices up about 7% from December 3, 2026 (Canada from November 1), the third major rise of the year. It combines higher minimum advertised prices, promotional minimums in some cases, and higher prices to retailers
+  explanation: Margin expansion is the stated priority. The chief executive says the June and July rises aimed very high and were partly corrected in the third quarter
+  category: Capacity / market
+  reaction: An analyst said rivals had not announced similar summer rises; the chief executive said he saw competitors' prices move in October
+  outcome: Ongoing
+  outcome_note: 'Category is the closest fit: no allowed value covers a margin target. The company says the rises are largely sticking'
+  outcome_date: null
+  magnitude_pct: 7
+  magnitude_note: Announced average, not raw before-and-after prices
+  source: https://www.fool.com/earnings/call-transcripts/2026/10/27/whirlpool-whr-q3-2026-earnings-call-transcript/
+  related_source: https://finance.yahoo.com/real-estate/articles/whirlpool-delivers-bad-news-customers-163200212.html
+  digest: '2026-12-31'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Transcript versions differ in wording. Shelf prices after December 3 were not checked.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+- case_id: pacer-fee-2027
+  mechanism_codes:
+  - dual-entitlement
+  - mental-accounting
+  date: '2026-06-26'
+  firm: US federal judiciary (PACER court records)
+  change: Fee per page rises from 10 to 12 cents on January 1, 2027 for five years. The quarterly amount below which nothing is owed rises from $30 to $40
+  explanation: A temporary rise to pay for a new case management system, estimated at $800 million
+  category: Cost
+  reaction: Free Law Project says the fees should be abolished instead
+  outcome: Ongoing
+  outcome_note: Takes effect January 1, 2027
+  outcome_date: null
+  price_before: 0.1
+  price_after: 0.12
+  currency: USD
+  price_basis: one page of a court record
+  magnitude_pct: 20.0
+  source: https://www.cafc.uscourts.gov/pacer-fee-increase-effective-january-1-2027/
+  related_source: https://free.law/2026/10/21/pacer-fee-increase-2027-federal-court-records-should-be-free/
+  digest: '2026-12-31'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The announcement date is that of the PACER notice.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-04-30'
 - case_id: lindt-price-cuts-2026
   mechanism_codes:
   - reference-price
@@ -1063,8 +1109,9 @@
   magnitude_pct: null
   source: https://thenewstack.io/openai-token-pricing-reversal
   digest: '2026-11-01'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: null
+  follow_up_note: '2026-12-31: token pricing remains and no renewed per-job plan was found. Outcome-based deals for some large clients were reported in August. Closed.'
 - case_id: hershey-mondelez-cocoa-2026
   date: '2026-10-31'
   firm: Hershey; Mondelez

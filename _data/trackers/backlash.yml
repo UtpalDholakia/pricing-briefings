@@ -1,5 +1,28 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gucci-marmont-price-2026
+  mechanism_codes:
+  - dual-entitlement
+  - motive-attribution
+  - price-quality-inference
+  date: '2026-12-24'
+  firm: Gucci (Kering)
+  change: A leaked video of a December 4 staff meeting shows Gucci's chief executive saying the GG Marmont bag went from just over EUR 1,700 to EUR 2,300 while the leather cost halved, from EUR 80 to EUR 40 a square foot
+  framing: Apology for the wording. Bellettini says the remark was about an earlier version of the bag, that leather is one part of the price, and that the current version uses better leather at the same price
+  backlash: Consumer group Codacons filed a complaint with Italy's competition authority on December 24; wide international coverage; Kering shares fell
+  reversed: Pending
+  reversal_note: No price cut announced. A filed complaint is not an investigation; none had been reported
+  days_to_reversal: null
+  outcome_date: null
+  magnitude_pct: null
+  magnitude_note: Reported as about 35%; the starting price is only given as just over EUR 1,700
+  source: https://www.bnnbloomberg.ca/business/2026/12/30/gucci-faces-backlash-after-executives-say-customers-were-ripped-off-and-milked-like-cows/
+  related_source: https://www.ilpost.it/2026/12/30/video-gucci-de-meo-bellettini-kering/
+  digest: '2026-12-31'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The case is dated to the complaint; the date of the price rise itself was not found. The video was published only in part. One Italian outlet questions the leather figures.
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
 - case_id: amazon-prime-de-price-rise-2022
   mechanism_codes:
   - price-change-communication
@@ -254,8 +277,9 @@
   digest: '2026-11-22'
   agent: claude
   verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The $200-to-$600 rise is a single fan account; face value vs resale not separated in coverage.'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_note: '2026-12-31: no news. No price statement from Netflix or AEG and no price change found.'
 - case_id: valve-cs2-sticker-pricing-2026
   mechanism_codes: [reference-price, personalization-fairness, scarcity-urgency]
   date: '2026-05-22'
@@ -305,8 +329,9 @@
   magnitude_pct: null
   source: https://www.ticketnews.com/2026/11/noah-kahan-presale-prices-resale-caps-2027/
   digest: '2026-11-11'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_note: '2026-12-31: no price change or statement found; December coverage is about resale prices.'
 - case_id: earls-admin-fee-2026
   date: '2026-11-09'
   firm: Earls Kitchen + Bar (Denver)
@@ -320,8 +345,9 @@
   magnitude_pct: null
   source: https://www.wfmd.com/2026/11/09/restaurant-admin-fees-spark-backlash-as-diners-question-what-theyre-paying-for/
   digest: '2026-11-10'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_note: '2026-12-31: no news on whether the fee was kept or dropped.'
 - case_id: duffys-operations-charge-2026
   date: '2026-11-09'
   firm: Duffy's (Florida)
@@ -382,8 +408,9 @@
   magnitude_pct: null
   source: https://www.foxnews.com/travel/cruise-passengers-criticize-new-program-identifying-early-tippers-board
   digest: '2026-11-04'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_note: '2026-12-31: no report that the pilot has ended or been expanded. Latest coverage is from early November, when Carnival said it was listening to feedback.'
 - case_id: car-feature-subscriptions-2026
   date: '2026-11-04'
   firm: Automakers (VW, Subaru)
@@ -492,8 +519,9 @@
   magnitude_pct: null
   source: https://hoodline.com/2026/10/downtown-la-rooftop-spot-uca-terraza-slammed-over-surcharge-on-top-of-mandatory-tip
   digest: '2026-10-20'
-  last_checked: '2026-12-01'
-  follow_up_date: '2026-12-31'
+  last_checked: '2026-12-31'
+  follow_up_date: '2027-01-30'
+  follow_up_note: '2026-12-31: no change to the fee found. One review says the 5% can be taken off on request; undated, so not treated as a reversal.'
 - case_id: uniqlo-socks-2026
   date: 2026-10
   firm: Uniqlo (Japan)
