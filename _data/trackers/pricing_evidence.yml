@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: liu-short-video-markups-2026
+  case_id: china-short-video-markups-2026
+  date: '2026-12-27'
+  mechanism: Price-bearing visibility may intensify competition
+  mechanism_codes: []
+  comparison: Higher versus lower reported short-video marketing intensity within firms
+  design: Observational firm panel with fixed effects and robustness checks
+  setting: Chinese listed consumer-goods manufacturers, 2013-2024
+  outcome: Estimated manufacturer markups
+  result_kind: Observational
+  result: Greater marketing intensity is associated with lower markups; no numerical effect recorded here.
+  boundary: Annual-report text proxies marketing effort, not achieved exposure. Not randomized; lower manufacturer markup need not lower consumer prices.
+  source: https://www.sciencedirect.com/science/article/pii/S0313592626006442
+  verification_note: Publisher abstract and introduction/method excerpts read through fresh search-indexed text; direct article fetch failed. Not a full-paper audit.
+  digest: '2026-12-31'
+  agent: chatgpt
+  last_checked: '2026-12-31'
+  follow_up_date: null
+- id: omnia-post-black-friday-prices-2025
+  case_id: omnia-holiday-price-rebound-2025
+  date: '2026-12-07'
+  mechanism: Promotional low as a possible reference point
+  mechanism_codes: [reference-price]
+  comparison: Same-product price indexes on New Year's Eve versus Black Friday 2025
+  design: Descriptive vendor price tracking, customer assortments
+  setting: Germany and Netherlands, three categories; approximately 60000 products tracked in the underlying report
+  outcome: Average posted-price index change
+  result_kind: Descriptive
+  result: Electronics +2.5%, health/beauty +2.6%, sporting goods +2.4%.
+  boundary: Not 2026 outcomes, representative-market estimates or customer reference-price measurements. No sales or demand effect established.
+  source: https://www.omniaretail.com/blog/holiday-pricing-data-report-2026
+  verification_note: Primary report methods and comparison table read. Publication update December 7, 2026; observations November-December 2025.
+  digest: '2026-12-31'
+  agent: chatgpt
+  last_checked: '2026-12-31'
+  follow_up_date: null
 - id: futurum-ai-seat-preference-2026
   case_id: futurum-ai-pricing-preference-2026
   date: '2026-12-18'
