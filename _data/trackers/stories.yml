@@ -1,5 +1,27 @@
 # Tracker: stories. Ongoing stories; keep updates dated and close stories when they resolve.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: gumroad-tax-inclusive-2027
+  mechanism_codes:
+  - partitioned-pricing
+  story: Gumroad moves VAT and GST inside the listed price for buyers outside the US and Canada
+  status: Open
+  started: 2026-12
+  next_milestone: The change takes effect
+  milestone_date: '2027-02-01'
+  why_it_matters: The same tax moves from the buyer's checkout to the seller's margin, unless the seller raises the listed price
+  closed_date: null
+  outcome_summary: null
+  updates:
+  - date: '2027-01-01'
+    note: Gumroad's help page says tax on new sales will be included in the listed price from February 1, 2027. Code changes in its public repository describe a per-seller switch instead, on for new accounts and off for existing ones. Which version applies is not settled
+    source: https://github.com/antiwork/gumroad/pull/10160
+  source: https://gumroad.com/help/article/66-gumroads-fees
+  related_source: https://feefacts.com/fee-changes/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-01'
 - case_id: us-cinema-film-level-pricing-2026
   mechanism_codes:
   - reference-price
@@ -172,26 +194,31 @@
   last_checked: '2026-12-22'
   follow_up_date: '2027-01-21'
 - case_id: delta-ai-fare-lawsuit-2026
-  mechanism_codes: [personalization-fairness, algorithm-attribution]
+  mechanism_codes:
+  - personalization-fairness
+  - algorithm-attribution
   story: 'Forman v. Delta Air Lines (N.D. Ga., No. 1:26-cv-07320): eight customers allege Delta feeds customer profiles to Fetcherr and Sabre AI tools that set the fares each person sees, breaching its contract of carriage and privacy policy'
   status: Open
   started: '2026-12-01'
-  next_milestone: 'Defendants'' response to the complaint (motion to dismiss likely); class not certified'
+  next_milestone: Defendants' response to the complaint (motion to dismiss likely); class not certified
   milestone_date: null
-  why_it_matters: 'The first US damages case to put individualized fares to proof. Delta says no fare product it has used, tests or plans targets individuals with prices based on personal data; plaintiffs cite an investor remark about a price available to you, the individual. Discovery, if it comes, would show what the pricing inputs actually are'
-  last_checked: '2026-12-18'
-  follow_up_date: '2027-01-17'
+  why_it_matters: The first US damages case to put individualized fares to proof. Delta says no fare product it has used, tests or plans targets individuals with prices based on personal data; plaintiffs cite an investor remark about a price available to you, the individual. Discovery, if it comes, would show what the pricing inputs actually are
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-31'
   closed_date: null
   outcome_summary: null
   updates:
   - date: '2026-12-01'
-    note: 'Complaint filed against Delta, Fetcherr and Sabre; claims under the contract of carriage, the privacy policy and state privacy and computer laws (CA, PA, FL, NY, GA). Delta denies using personal data to individualize fares; no response filed as of Dec 7'
+    note: Complaint filed against Delta, Fetcherr and Sabre; claims under the contract of carriage, the privacy policy and state privacy and computer laws (CA, PA, FL, NY, GA). Delta denies using personal data to individualize fares; no response filed as of Dec 7
     source: https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/
+  - date: '2026-12-22'
+    note: 'Second suit: Levine v. Delta, Fetcherr and Sabre (S.D. Fla., Miami). It adds wiretap and Florida consumer-protection claims, proposes a class that includes people who searched without buying, and alleges that fare data was shared among airlines. The complaint gives no before-and-after fares. Delta denies individualized pricing'
+    source: https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/
   source: https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/
   related_source: https://www.atlantanewsfirst.com/2026/12/08/class-action-lawsuit-claims-delta-uses-ai-price-customers-tickets-differently/
   digest: '2026-12-18'
   agent: claude
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Case number from OpenClassActions; the complaint itself was not read.'
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Case number from OpenClassActions; the complaint itself was not read.
 - case_id: etsy-ai-terms-2026
   mechanism_codes: [dual-entitlement]
   story: 'Etsy''s revised terms let Etsy and its partners train AI on seller listing content under the existing perpetual licence, with no clear opt-out, effective Dec 16, 2026'
@@ -520,25 +547,28 @@
   story: Microsoft's 2027 price calendar
   status: Open
   started: '2026-09-09'
-  next_milestone: Power Apps Premium list price rise and local-currency realignment take effect
-  milestone_date: '2027-01-01'
+  next_milestone: Azure regional price rises take effect (February 1); first renewals at the new Power Apps price
+  milestone_date: '2027-02-01'
   why_it_matters: 'One vendor stacking list-price rises, an annual currency reset and a move to metered AI billing in one quarter: a test of how B2B buyers read bundled price changes'
-  last_checked: '2026-11-17'
-  follow_up_date: '2027-01-05'
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-01'
   closed_date: null
   outcome_summary: null
   updates:
   - date: '2026-09-09'
-    note: 'Power Apps Premium $20 to $22 per user per month, 2,000-seat plan $12 to $14, from Jan 1, 2027; first list-price rise in over five years; existing terms keep their price to renewal'
+    note: Power Apps Premium $20 to $22 per user per month, 2,000-seat plan $12 to $14, from Jan 1, 2027; first list-price rise in over five years; existing terms keep their price to renewal
     source: https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update
   - date: '2026-11-06'
-    note: 'Copilot Business usage-based billing expected on by default for new CSP purchases in Jan-Mar 2027 (dates and caps differ across sources)'
+    note: Copilot Business usage-based billing expected on by default for new CSP purchases in Jan-Mar 2027 (dates and caps differ across sources)
     source: https://www.2tolead.com/insights/microsoft-365-copilot-licensing-changes-december-2026
   - date: '2026-11-15'
     note: 'Annual local-currency realignment: India +15.7%, New Zealand +10%, China up to -8.5%, Australia and Norway cut, from Jan 1'
     source: https://theregister.com/off-prem/2026/11/15/microsoft-lifts-indian-cloud-prices-by-15-percent-cuts-costs-in-china/5309993
+  - date: '2027-01-01'
+    note: Power Apps Premium moves to $22 (2,000-seat tier $14) for terms starting today, per the message-center notice; existing terms keep their price to the end. Local-currency amounts were not found
+    source: https://mc.merill.net/message/MC1592076
   digest: '2026-11-17'
-  verification_note: 'Azure rises of 8-17% from Feb 1, 2027 (Meta AI, via luby.co) not independently confirmed today. Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.'
+  verification_note: Azure rises of 8-17% from Feb 1, 2027 (Meta AI, via luby.co) not independently confirmed today. Direct page fetches were blocked in this run (session network); details read from search-indexed text of the cited pages. Recheck at follow-up.
 - case_id: tariff-refunds-2026
   story: Who gets the tariff refunds after tariff-justified price rises
   status: Open
@@ -818,11 +848,11 @@
   story: UK CMA drip-pricing and delivery-fee enforcement
   status: Open
   started: '2026-10-14'
-  next_milestone: New subscription-contracts regime
-  milestone_date: '2027-01-01'
+  next_milestone: Next viagogo update (spring 2027) and end of the initial phase of three drip-pricing investigations (April 2027)
+  milestone_date: null
   why_it_matters: First jurisdiction fining all-in-price violations at scale; shipping fees now covered
-  last_checked: '2026-11-22'
-  follow_up_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-31'
   closed_date: null
   outcome_summary: null
   updates:
@@ -841,6 +871,9 @@
   - date: '2026-11-18'
     note: 'Three new drip-pricing investigations: Bannatyne Health Club (joining fees and facility charges added later in sign-up), Secret Escapes (ATOL fees, local taxes, resort fees, component prices rising in booking) and Caledonian Travel (per-person indicative prices, supplements); initial phase to April 2027; no finding of breach'
     source: https://www.gov.uk/government/news/travel-and-leisure-businesses-investigated-over-pricing-practices
+  - date: '2027-01-01'
+    note: The subscription-contracts regime starts today, for contracts entered into from January 1, 2027 (case uk-subscription-contracts-2027). The CMA blog of December 30 tells traders of every size to comply now
+    source: https://competitionandmarkets.blog.gov.uk/2026/12/30/does-your-business-follow-the-new-subscription-rules/
 - case_id: au-card-surcharge-ban-2026
   story: Australia card-surcharge ban
   status: Open

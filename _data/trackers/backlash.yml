@@ -1,5 +1,30 @@
 # Tracker: backlash. Price backlash and whether the seller reversed.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: pret-club-subscription-2027
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  date: '2024-07-18'
+  firm: Pret A Manger (UK)
+  change: Club Pret moved from GBP 30 a month for up to five free drinks a day to GBP 5 a month for half-price drinks, with the fee due to double to GBP 10 at the end of March 2025
+  framing: The old deal was described as too good to be true
+  backlash: Press reports describe subscriber anger and cancellations
+  reversed: 'Yes'
+  reversal_note: Refers to the planned rise to GBP 10, dropped by February 13, 2025 before it was charged; the move away from free drinks stayed. A smaller rise to GBP 6.95 follows on January 11, 2027 (explanations tracker, same case)
+  days_to_reversal: null
+  outcome_date: '2025-02-13'
+  price_before: 5
+  price_after: 10
+  currency: GBP
+  price_basis: Club Pret, one month, planned fee
+  magnitude_pct: 100.0
+  source: https://www.retail-systems.com/rs/Pret_Reverses_Decision_On_Coffee_Subscription_Price_Hike.php
+  related_source: https://www.thegrocer.co.uk/news/pret-a-manger-drops-coffee-subscription-cost-following-backlash/700955.article
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. February 13 is the date of the press reports; the exact day Pret told members is not known, so days_to_reversal is blank.
+  last_checked: '2027-01-01'
+  follow_up_date: null
 - case_id: gucci-marmont-price-2026
   mechanism_codes:
   - dual-entitlement
@@ -497,14 +522,14 @@
   framing: Promoter-set tiers
   backlash: Fans compared with last year's prices
   reversed: Partial
-  reversal_note: 'Repriced; front-standing tier scrapped. 2026-11-23: no further change found; UK face values now £85 standing and £95/£75/£55 seats before fees; North American dates went on sale Nov 17-19 and no new price complaints were found in search. Treated as resolved'
+  reversal_note: 'Repriced; front-standing tier scrapped. 2026-11-23: no further change found; UK face values now £85 standing and £95/£75/£55 seats before fees; North American dates went on sale Nov 17-19 and no new price complaints were found in search. Treated as resolved. 2027-01-01: the change was announced by October 27, before the first presale on October 28, so the higher prices were not charged'
   follow_up_source: https://www.ticketnews.com/2026/11/sam-fender-2027-north-american-tour/
   days_to_reversal: null
-  outcome_date: null
+  outcome_date: '2026-10-27'
   magnitude_pct: null
   source: https://britbrief.co.uk/entertainment/music/sam-fender-cuts-ticket-prices-and-removes-front-standing.html
   digest: '2026-10-27'
-  last_checked: '2026-11-23'
+  last_checked: '2027-01-01'
   follow_up_date: null
 - case_id: uca-terraza-fees-2026
   date: '2026-10-20'
@@ -523,17 +548,22 @@
   follow_up_date: '2027-01-30'
   follow_up_note: '2026-12-31: no change to the fee found. One review says the 5% can be taken off on request; undated, so not treated as a reversal.'
 - case_id: uniqlo-socks-2026
-  date: 2026-10
+  date: '2026-10-16'
   firm: Uniqlo (Japan)
-  change: Basic sock price increase
+  change: Basic 50-colour socks to rise from 290 to 390 yen, and the four-pairs-for-990-yen bundle to end, announced October 16, 2026 with other clothing rises
   framing: null
   backlash: Customer backlash (October increase)
   reversed: 'Yes'
-  reversal_note: Within weeks
-  days_to_reversal: null
-  outcome_date: null
-  magnitude_pct: null
+  reversal_note: 'Cancelled October 27, before the rises took effect (reported for November 10), so never charged. Rises on other clothing went ahead. Corrected 2027-01-01: dates and amounts added'
+  days_to_reversal: 11
+  outcome_date: '2026-10-27'
+  magnitude_pct: 34.5
   source: https://www.malaymail.com/news/money/2026/11/09/in-japan-raising-prices-isnt-just-business-its-something-to-apologise-for/242444
   digest: '2026-11-10'
-  last_checked: '2026-11-15'
+  last_checked: '2027-01-01'
   follow_up_date: null
+  price_before: 290
+  price_after: 390
+  currency: JPY
+  price_basis: shelf price, one pair of 50-colour socks, announced rise
+  follow_up_source: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/29/uniqlo-scraps-price-rise-on-us2-socks-after-japan-shopper-outcry

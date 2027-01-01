@@ -1,5 +1,26 @@
 # Tracker: laws. Pricing laws and rules by jurisdiction.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: uk-subscription-contracts-2027
+  mechanism_codes:
+  - subscription-inertia
+  - price-change-communication
+  jurisdiction: United Kingdom (DMCC Act 2024)
+  topic: Subscription contracts (reminders, cooling-off, easy exit)
+  approach: Disclosure, scheduled reminders and cooling-off rights
+  scope: Contracts entered into from January 1, 2027. Reminders about every six months on rolling weekly or monthly contracts, before a renewal of 12 months or more, and before a free or discounted period ends. 14-day cooling-off at the start, and again when a trial or discount ends or a contract renews for 12 months or more
+  carve_outs: Contracts signed before January 1, 2027, even if they renew later; some charitable, cultural and heritage memberships
+  status: In force
+  status_note: Consumer Subscription Contracts (Cancellation and Information) Regulations 2026, SI 2026/1275, made December 3, 2026. The start was moved forward from spring 2027
+  effective: '2027-01-01'
+  enforcement: CMA directly; fines of up to 10% of worldwide turnover
+  source: https://www.legislation.gov.uk/uksi/2026/1275/made
+  related_source: https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Regulation and CMA guidance not opened in full. The estimate of 9.7 million unwanted subscriptions costing about GBP 1.6 billion a year is the government's.
+  last_checked: '2027-01-01'
+  updated: '2027-01-01'
+  follow_up_date: '2027-04-01'
 - case_id: us-surveillance-pricing-laws-2026
   mechanism_codes:
   - personalization-fairness
@@ -141,24 +162,27 @@
   last_checked: '2026-12-17'
   follow_up_date: '2027-01-16'
 - case_id: louisiana-click-to-cancel-2027
-  mechanism_codes: [subscription-inertia, price-change-communication]
+  mechanism_codes:
+  - subscription-inertia
+  - price-change-communication
   jurisdiction: Louisiana
   topic: Automatic renewal and cancellation (Click-to-Cancel Act)
   approach: 'Disclosure and cancellation: renewal or trial-conversion notices at least three days before the charge, stating the renewal terms, the amount to be charged and how to cancel; a cost-effective, timely and easy-to-use cancellation mechanism (not specifically online)'
-  scope: 'HB 750 (2026 Regular Session), Act 830, R.S. 51:3301-3305; businesses offering automatic renewal contracts to Louisiana consumers'
-  carve_outs: 'Banks and certain rental-purchase agreements among the exclusions; a small-business threshold is reported but was not confirmed'
-  status: Enacted
-  status_note: 'Signed by the Governor June 9, 2026 as Act 830; effective Jan 1, 2027. Law-firm summaries note that despite its name it does not require online cancellation'
+  scope: HB 750 (2026 Regular Session), Act 830, R.S. 51:3301-3305; businesses offering automatic renewal contracts to Louisiana consumers
+  carve_outs: Banks and certain rental-purchase agreements among the exclusions; a small-business threshold is reported but was not confirmed
+  status: In force
+  status_note: Signed by the Governor June 9, 2026 as Act 830; effective Jan 1, 2027. Law-firm summaries note that despite its name it does not require online cancellation
   effective: '2027-01-01'
-  enforcement: 'Attorney General; civil penalty of up to $500 per violation (per the enrolled digest)'
+  enforcement: Attorney General; civil penalty of up to $500 per violation (per the enrolled digest)
   source: https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB750&sbi=y
   related_source: https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/summer-2026-autorenewal-roundup-nyc-and-louisiana-enact-new-regulatory-requirements
-  updated: '2026-12-14'
+  updated: '2027-01-01'
   agent: claude
   digest: '2026-12-14'
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the Louisiana Legislature bill page and R.S. 51:3322-3323, Kelley Drye and Regulatory Oversight (Troutman). Restitution provisions and the small-business threshold not verified against the enrolled text.'
-  last_checked: '2026-12-14'
-  follow_up_date: '2027-01-04'
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the Louisiana Legislature bill page and R.S. 51:3322-3323, Kelley Drye and Regulatory Oversight (Troutman). Restitution provisions and the small-business threshold not verified against the enrolled text.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-01'
+  follow_up_note: '2027-01-01: effective date reached, as enacted; no enforcement found'
 - case_id: dc-resale-act-2027
   mechanism_codes: [reference-price, dual-entitlement]
   jurisdiction: District of Columbia
@@ -336,20 +360,22 @@
   jurisdiction: Illinois
   topic: All-in pricing (mandatory fees in the advertised price)
   approach: Disclosure mandate
-  scope: 'HB 228 amends the Consumer Fraud and Deceptive Business Practices Act: advertising or offering a price that leaves out mandatory fees or surcharges (service, processing and convenience fees, surcharges, mandatory gratuities) is a deceptive practice. A fee is mandatory if it must be paid to complete the purchase and is not reasonably avoidable. Excluded fees must be disclosed (nature, purpose, amount) before the buyer consents'
-  carve_outs: 'Government taxes and fees; optional upgrades and voluntary tips; shipping actually incurred; broadband, cable and satellite TV providers exempted (reported)'
-  status: Enacted
-  status_note: 'Signed by Gov. Pritzker on June 25, 2026 in a consumer-protection package (with a ghost-ticketing ban, HB 4984, effective immediately); takes effect Jan 1, 2027. Separately, Public Act 104-0479 requires landlords to list all non-optional fees on the first page of new residential leases from Jan 1, 2027. Public Act number for HB 228 not confirmed'
+  scope: 'HB 228 amends the Consumer Fraud and Deceptive Business Practices Act: advertising or offering a price that leaves out mandatory fees or surcharges (service, processing and convenience fees, surcharges, mandatory gratuities) is a deceptive practice. A fee is mandatory if it must be paid to complete the purchase and is not reasonably avoidable. Excluded fees must be disclosed (nature, purpose,
+    amount) before the buyer consents'
+  carve_outs: Government taxes and fees; optional upgrades and voluntary tips; shipping actually incurred; broadband, cable and satellite TV providers exempted (reported)
+  status: In force
+  status_note: Signed by Gov. Pritzker on June 25, 2026 in a consumer-protection package (with a ghost-ticketing ban, HB 4984, effective immediately); takes effect Jan 1, 2027. Separately, Public Act 104-0479 requires landlords to list all non-optional fees on the first page of new residential leases from Jan 1, 2027. Public Act number for HB 228 not confirmed
   effective: '2027-01-01'
   enforcement: Illinois Attorney General under the Consumer Fraud Act
   source: https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/junk-fees-summer-2026-roundup-part-1-illinois-nyc-and-dc
   related_source: https://chicago.suntimes.com/springfield/2026/06/25/illinois-junk-fee-tickets-law-bots-pritzker
-  updated: '2026-12-02'
+  updated: '2027-01-01'
   agent: claude
   digest: '2026-12-02'
-  verification_note: 'Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text on ilga.gov not opened; the ISP and cable exemption is from Broadband Breakfast coverage and was not checked in the bill text.'
-  last_checked: '2026-12-02'
-  follow_up_date: '2027-01-15'
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Bill text on ilga.gov not opened; the ISP and cable exemption is from Broadband Breakfast coverage and was not checked in the bill text.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-01'
+  follow_up_note: '2027-01-01: effective date reached, as enacted; no enforcement found'
 - case_id: kftc-delivery-mfn-fines-2026
   jurisdiction: South Korea
   topic: Platform most-favoured-nation clauses (food delivery apps)

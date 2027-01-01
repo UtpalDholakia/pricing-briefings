@@ -3,95 +3,30 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: clip-coupons-lower-perceived-savings
-  hypothesis: Coupons that must be clipped or activated lower perceived savings relative to an equal price cut.
-  predicts: At equal face value, clip-to-activate coupons yield lower perceived savings (and redemption) than automatic coupons.
-  test: Clip-to-activate versus automatic coupons at equal face value (an automatic coupon, not a shelf-price cut, is the comparator), measuring perceived savings separately from redemption.
+- hypothesis_id: unbilled-rises-get-withdrawn
+  hypothesis: A publicly criticised price rise is more likely to be withdrawn before customers have been charged it than after.
+  predicts: Among price rises of similar size that draw press coverage of complaints, a larger share is withdrawn in full before the effective date than within the same number of days after it.
+  test: A sample drawn by announcement, not by outcome (for example, every consumer price rise reported by one news source in a year), coding complaint coverage, effective date and later withdrawal. The backlash-tracker cases that suggested this idea cannot be used to test it.
   status: Testing
   confidence: Low
   lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-17'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched checkbox, automatic-redemption and store-entry coupon studies; neighbouring comparisons only (store-entry coupons filed as evidence by ChatGPT), no equal-value clip-vs-automatic test of perceived savings. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched clip-to-activate versus automatic offers; no direct test of both perceived savings and redemption found.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No direct test found; ChatGPT''s coupon-acceptance item measures code acceptance, not perceived savings.'
-  - date: '2026-12-17'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched equal-value clip-to-activate versus automatic coupon tests; found clipping-cost research, not the specified perceived-savings and redemption comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
+  - Primary documents instead of news
+  - B2B and enterprise pricing
+  last_hunted: null
+  hunt_count: 0
+  hunts: []
   evidence_for: []
-  evidence_against:
-  - kind: evidence
-    ref: dhar-hoch-in-store-coupons-1996
-    note: 'Boundary: in five field tests, in-store coupons lifted promoted-brand sales 35% more than equal shelf-price cuts. Sales, not perceived savings; paper coupons, not digital clipping; comparator is a price cut.'
-  related_claim: null
-  related_questions:
-  - clip-coupons-savings-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: irregular-deals-shape-price-image
-  hypothesis: Irregular, discovery-style deals shape a store's price image more than scheduled promotions do.
-  predicts: Shoppers exposed mainly to irregular deals rate the store's price image lower (cheaper) than those exposed mainly to scheduled promotions.
-  test: Shoppers exposed mainly to irregular versus mainly to scheduled deals, matched on average discount depth and frequency; measure perceived store price level, not recall of a single deal (start from grocery-outlet-promotions-2026).
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  - Small business and creator economy
-  last_hunted: '2026-12-17'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular vs scheduled deals and perceived store prices at matched discount depth and frequency; no direct test found. Next hunt after 2026-12-03.'
-  - date: '2026-12-03'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular versus scheduled promotions and store price image; no matched-depth, matched-frequency test found.'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No direct test found in Meta AI''s lanes.'
-  - date: '2026-12-17'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched irregular versus scheduled promotions at matched depth and frequency; found frequency and depth studies, not the specified schedule comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).'
-  evidence_for:
-  - kind: evidence
-    ref: raghubir-three-faces-promotions-2004
-    note: 'Framework: irregular intervals blur perceived deal frequency; promotions shape store price reputation. Propositions, not a test.'
-  - kind: evidence
-    ref: sheehan-hamilton-chellappa-hilo-price-image-2022
-    note: 'Six experiments: judged one store at a time, a few deep cuts beat many shallow ones for price image. Depth vs frequency, not irregular vs scheduled.'
   evidence_against: []
   related_claim: null
   related_questions:
-  - irregular-deals-price-image-2026
-  created: '2026-11-17'
-  agent: meta
+  - unbilled-rise-objection-timing-2026
+  created: '2027-01-01'
+  agent: claude
   history:
-  - date: '2026-11-17'
+  - date: '2027-01-01'
     old_status: null
     new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
+    reason: 'Filed from the January 2027 deep dive draft. Leads (not evidence): uniqlo-socks-2026, burry-substack-2026, chatgpt-pro-allowance-2026, pret-club-subscription-2027. Narrower than claim sellers-reverse-under-public-backlash, which is about publicity, not timing.'
     source: null
 - hypothesis_id: churn-is-about-options
   hypothesis: Subscription churn after a price rise comes as much from missing pause or downgrade options as from price sensitivity.
@@ -181,56 +116,6 @@
     old_status: null
     new_status: Testing
     reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: solar-grid-cost-shift
-  hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
-  predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
-  test: The NERSA Eskom tariff decision due Nov 26, 2026, and whether it separates wires charges from retail; other tariff decisions that reallocate fixed costs after solar uptake.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Outside the US/UK/EU
-  - Primary documents instead of news
-  last_hunted: '2026-12-18'
-  hunt_count: 4
-  hunts:
-  - date: '2026-11-19'
-    agent: meta
-    outcome: miss
-    note: 'Searched NERSA developments before the Nov 26 Eskom decision; consultation and Eskom fixed-charge proposal (R535.80 to R660.90) still undecided; the Nov 12 unlawful-tariffs concession is a separate matter (filed as nersa-unlawful-metro-tariffs-2026). Next hunt after 2026-11-26.'
-  - date: '2026-11-26'
-    agent: meta
-    outcome: miss
-    note: 'Searched for NERSA''s decision on Eskom''s 2027/28 tariffs (8.83% average proposed; Homepower 4 fixed charge R535.80 to R660.90, +23.3%); no decision published as of the morning check; NERSA''s notice to Eskom due Dec 3. Next hunt after 2026-12-03 (logged by Claude from Meta AI''s 2026-11-26 briefing).'
-  - date: '2026-12-03'
-    agent: meta
-    outcome: miss
-    note: 'No NERSA decision on Eskom''s 2027/28 tariffs published; next check after the Dec 14 hearing.'
-  - date: '2026-12-18'
-    agent: claude
-    outcome: miss
-    note: 'Searched NERSAs Eskom 2027/28 decision: an average 8.83% (direct customers, Apr 2027) and 8.84% (municipalities, Jul 2027) were approved on Dec 10 and announced Dec 17, but no report says whether the proposed fixed-charge rise (Homepower to the full Retail Tariff Plan level) was approved; reasons are still to be published. NERSAs Dec 11 market inquiry warns of a tariff-demand feedback loop (fixed costs, 22.2% of costs, spread over fewer units as customers leave the grid), a context statement, not the predicted reallocation. Next hunt after 2027-01-01, once the reasons are out.'
-  evidence_for:
-  - kind: evidence
-    ref: sims-solar-cost-shift-2025
-    note: 'Model calibrated with a choice experiment: high-income solar adoption raises low-income bills ~10% under volumetric tariffs.'
-  - kind: evidence
-    ref: nersa-solar-tariff-consultation-2026
-    note: NERSA's draft moves network costs to per-connection charges; Eskom fixed charge proposed +23%. Decision due 26 Nov 2026.
-  - kind: evidence
-    ref: california-nem-cost-shift-dispute-2024
-    note: California regulator's advocate puts the 2024 shift at $8.5bn; a solar-industry-funded rebuttal claims a $1.5bn saving. Estimates, not outcomes.
-  evidence_against: []
-  related_claim: null
-  related_questions: []
-  from_claim: solar-shifts-grid-costs
-  created: '2026-11-17'
-  agent: claude
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
     source: null
 - hypothesis_id: fairness-judged-by-worst-hit
   hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
@@ -856,6 +741,104 @@
     new_status: Testing
     reason: 'Created from claim tariff-refund-entitlement, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): tariff-refunds-2026.'
     source: null
+- hypothesis_id: clip-coupons-lower-perceived-savings
+  hypothesis: Coupons that must be clipped or activated lower perceived savings relative to an equal price cut.
+  predicts: At equal face value, clip-to-activate coupons yield lower perceived savings (and redemption) than automatic coupons.
+  test: Clip-to-activate versus automatic coupons at equal face value (an automatic coupon, not a shelf-price cut, is the comparator), measuring perceived savings separately from redemption.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2026-12-31'
+  hunt_count: 5
+  hunts:
+  - date: '2026-11-19'
+    agent: chatgpt
+    outcome: miss
+    note: Searched checkbox, automatic-redemption and store-entry coupon studies; neighbouring comparisons only (store-entry coupons filed as evidence by ChatGPT), no equal-value clip-vs-automatic test of perceived savings. Next hunt after 2026-12-03.
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: Searched clip-to-activate versus automatic offers; no direct test of both perceived savings and redemption found.
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: No direct test found; ChatGPT's coupon-acceptance item measures code acceptance, not perceived savings.
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: Searched equal-value clip-to-activate versus automatic coupon tests; found clipping-cost research, not the specified perceived-savings and redemption comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).
+  - date: '2026-12-31'
+    agent: chatgpt
+    outcome: miss
+    note: Searched equal-value activation versus automatic coupons. Found a Kroger design case and earlier promo-code research, without the stored comparison or a perceived-savings measure (logged by Claude). Next hunt after 2027-01-14
+  evidence_for: []
+  evidence_against:
+  - kind: evidence
+    ref: dhar-hoch-in-store-coupons-1996
+    note: 'Boundary: in five field tests, in-store coupons lifted promoted-brand sales 35% more than equal shelf-price cuts. Sales, not perceived savings; paper coupons, not digital clipping; comparator is a price cut.'
+  related_claim: null
+  related_questions:
+  - clip-coupons-savings-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: irregular-deals-shape-price-image
+  hypothesis: Irregular, discovery-style deals shape a store's price image more than scheduled promotions do.
+  predicts: Shoppers exposed mainly to irregular deals rate the store's price image lower (cheaper) than those exposed mainly to scheduled promotions.
+  test: Shoppers exposed mainly to irregular versus mainly to scheduled deals, matched on average discount depth and frequency; measure perceived store price level, not recall of a single deal (start from grocery-outlet-promotions-2026).
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  - Small business and creator economy
+  last_hunted: '2026-12-31'
+  hunt_count: 5
+  hunts:
+  - date: '2026-11-19'
+    agent: chatgpt
+    outcome: miss
+    note: Searched irregular vs scheduled deals and perceived store prices at matched discount depth and frequency; no direct test found. Next hunt after 2026-12-03.
+  - date: '2026-12-03'
+    agent: chatgpt
+    outcome: miss
+    note: Searched irregular versus scheduled promotions and store price image; no matched-depth, matched-frequency test found.
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: No direct test found in Meta AI's lanes.
+  - date: '2026-12-17'
+    agent: chatgpt
+    outcome: miss
+    note: Searched irregular versus scheduled promotions at matched depth and frequency; found frequency and depth studies, not the specified schedule comparison. Next hunt after 2026-12-31 (logged by Claude from ChatGPTs 2026-12-17 briefing).
+  - date: '2026-12-31'
+    agent: chatgpt
+    outcome: miss
+    note: Searched irregular versus scheduled promotions at matched depth and frequency. Found timing and predictability research, not the store price-image test (logged by Claude). Next hunt after 2027-01-14
+  evidence_for:
+  - kind: evidence
+    ref: raghubir-three-faces-promotions-2004
+    note: 'Framework: irregular intervals blur perceived deal frequency; promotions shape store price reputation. Propositions, not a test.'
+  - kind: evidence
+    ref: sheehan-hamilton-chellappa-hilo-price-image-2022
+    note: 'Six experiments: judged one store at a time, a few deep cuts beat many shallow ones for price image. Depth vs frequency, not irregular vs scheduled.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - irregular-deals-price-image-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
 - hypothesis_id: renewal-uplifts-destroy-value
   hypothesis: Enterprise renewal uplifts large enough to make a major customer sue and migrate destroy more revenue than the uplift adds.
   predicts: For the affected accounts, revenue lost to exits exceeds revenue gained from the uplift on retained accounts.
@@ -964,6 +947,61 @@
     old_status: null
     new_status: Testing
     reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
+    source: null
+- hypothesis_id: solar-grid-cost-shift
+  hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
+  predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
+  test: The NERSA Eskom tariff decision due Nov 26, 2026, and whether it separates wires charges from retail; other tariff decisions that reallocate fixed costs after solar uptake.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Primary documents instead of news
+  last_hunted: '2027-01-01'
+  hunt_count: 5
+  hunts:
+  - date: '2026-11-19'
+    agent: meta
+    outcome: miss
+    note: Searched NERSA developments before the Nov 26 Eskom decision; consultation and Eskom fixed-charge proposal (R535.80 to R660.90) still undecided; the Nov 12 unlawful-tariffs concession is a separate matter (filed as nersa-unlawful-metro-tariffs-2026). Next hunt after 2026-11-26.
+  - date: '2026-11-26'
+    agent: meta
+    outcome: miss
+    note: Searched for NERSA's decision on Eskom's 2027/28 tariffs (8.83% average proposed; Homepower 4 fixed charge R535.80 to R660.90, +23.3%); no decision published as of the morning check; NERSA's notice to Eskom due Dec 3. Next hunt after 2026-12-03 (logged by Claude from Meta AI's 2026-11-26 briefing).
+  - date: '2026-12-03'
+    agent: meta
+    outcome: miss
+    note: No NERSA decision on Eskom's 2027/28 tariffs published; next check after the Dec 14 hearing.
+  - date: '2026-12-18'
+    agent: claude
+    outcome: miss
+    note: 'Searched NERSAs Eskom 2027/28 decision: an average 8.83% (direct customers, Apr 2027) and 8.84% (municipalities, Jul 2027) were approved on Dec 10 and announced Dec 17, but no report says whether the proposed fixed-charge rise (Homepower to the full Retail Tariff Plan level) was approved; reasons are still to be published. NERSAs Dec 11 market inquiry warns of a tariff-demand feedback loop
+      (fixed costs, 22.2% of costs, spread over fewer units as customers leave the grid), a context statement, not the predicted reallocation. Next hunt after 2027-01-01, once the reasons are out.'
+  - date: '2027-01-01'
+    agent: claude
+    outcome: miss
+    note: Searched for NERSA's reasons and the approved 2027/28 fixed charges. NERSA's statement confirms only the 8.83% and 8.84% averages; approved schedules and reasons were not found. The Homepower 4 charge of R660.90 is still the consultation figure. Next hunt after 2027-01-15
+  evidence_for:
+  - kind: evidence
+    ref: sims-solar-cost-shift-2025
+    note: 'Model calibrated with a choice experiment: high-income solar adoption raises low-income bills ~10% under volumetric tariffs.'
+  - kind: evidence
+    ref: nersa-solar-tariff-consultation-2026
+    note: NERSA's draft moves network costs to per-connection charges; Eskom fixed charge proposed +23%. Decision due 26 Nov 2026.
+  - kind: evidence
+    ref: california-nem-cost-shift-dispute-2024
+    note: California regulator's advocate puts the 2024 shift at $8.5bn; a solar-industry-funded rebuttal claims a $1.5bn saving. Estimates, not outcomes.
+  evidence_against: []
+  related_claim: null
+  related_questions: []
+  from_claim: solar-shifts-grid-costs
+  created: '2026-11-17'
+  agent: claude
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
     source: null
 - hypothesis_id: labour-cost-fairer-than-material
   hypothesis: A price rise blamed on labour costs is judged fairer than the same rise blamed on material costs.

@@ -2,6 +2,79 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: activecampaign-ai-credits-2026
+  mechanism_codes:
+  - usage-anxiety
+  - reference-price
+  date: '2026-12-10'
+  firm: ActiveCampaign
+  product: Email plans, included Active Intelligence credits
+  change: In October 2026 the redesigned pricing page gave every plan 500 AI credits. By December 10 it listed 10 on Starter and 50 on Plus; Pro and Enterprise kept 500. Extra credits come in packs of 100 from $10 a month and do not carry over
+  old_price: 500 credits included on every plan
+  new_price: 10 (Starter), 50 (Plus), 500 (Pro and Enterprise)
+  effective: 2026-12
+  announced: null
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  qty_before: 500
+  qty_after: 10
+  qty_unit: AI credits included (Starter plan)
+  magnitude_pct: null
+  magnitude_note: An allowance change (Starter -98%, Plus -90% in credits), not a plan-price change
+  source: https://www.usagepricing.com/blueprint/activity/activecampaign-2026-10-23-ai-credits-every-plan
+  related_source: https://saleshive.com/vendors/activecampaign
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Inferred from two dated third-party readings of the page. No ActiveCampaign announcement was found, and the day of the change is not known (one report of PricingSaaS data gives November 23).
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-31'
+- case_id: upwork-client-fee-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: 2026-12
+  firm: Upwork
+  product: Client Marketplace Fee, Basic plan
+  change: For new contracts from January 14, 2027 the client fee rises from 5% to 7% by card and other methods and from 3% to 5% by US bank transfer. Existing contracts keep their fee
+  old_price: 5% (card), 3% (bank transfer)
+  new_price: 7% (card), 5% (bank transfer)
+  effective: '2027-01-14'
+  announced: 2026-12
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: 40.0
+  magnitude_note: Card rate, 5% to 7%, computed on the fee rate
+  source: https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee
+  related_source: https://feefacts.com/fee-changes/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Confirmed in Upwork's Help Center text.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-14'
+- case_id: tiktok-shop-high-value-tier-2026
+  mechanism_codes:
+  - reference-price
+  date: '2026-12-31'
+  firm: TikTok Shop (US)
+  product: Referral fee on high-value orders
+  change: The 2.9% rate on the part of an order above $1,500, $3,000 or $4,500 (by category) was due to end on December 31, 2026, leaving the standard 6% (5% for some categories) on the whole amount
+  old_price: 2.9% above the category threshold
+  new_price: 6% or 5% on the full amount
+  effective: '2027-01-01'
+  announced: null
+  mechanism: usage-based
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: 'Example reported: $238 to $300 on a $5,000 order'
+  source: https://www.chargeflow.io/blog/tiktok-shop-seller-fees
+  related_source: https://marginexact.com/guides/tiktok-shop-fees-2027-us-sellers/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Several guides agree on the end date; an extension cannot be ruled out.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-31'
 - case_id: building-products-price-letters-2027
   mechanism_codes:
   - price-change-communication

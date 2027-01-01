@@ -1,5 +1,21 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: argentina-rent-index-2027
+  mechanism_codes:
+  - reference-price
+  date: '2027-01-01'
+  country: Argentina
+  language: Spanish
+  firm_or_place: Tenancies indexed to the ICL; private health plans
+  change: Contracts adjusted by the ICL on January 1, 2027 rise 6.02% (quarterly), 8.39% (four-monthly), 13.14% (half-yearly) or 31.81% (yearly). Private health plans rise 1.77% to 2.95%
+  context: November inflation was 1.5%. Meta AI reports that new leases are flat or softer, which was not checked
+  source: https://www.cronista.com/economia-politica/alquileres-transporte-prepagas-y-tarifas-uno-por-uno-todos-los-aumentos-confirmados-para-enero-de-2027/
+  related_source: https://informadora.com/argentina/economia/2026/12/30/aumentos-enero-2027-alquileres-colectivos-prepagas-luz-gas/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. One outlet gives 38.48% without naming the period.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-28'
 - case_id: china-import-tariffs-2027
   mechanism_codes: []
   date: '2026-12-28'

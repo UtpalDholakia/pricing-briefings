@@ -1,5 +1,52 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: pret-club-subscription-2027
+  mechanism_codes:
+  - reference-price
+  - dual-entitlement
+  date: 2026-12
+  firm: Pret A Manger (UK)
+  change: Club Pret rises from GBP 5 to GBP 6.95 a month at the first payment on or after January 11, 2027; the offer of 50% off up to five drinks a day is unchanged
+  explanation: Rising costs of running a hospitality business; Pret adds that the GBP 5 price had been held for more than two years
+  category: Cost
+  reaction: Coverage calls the rise large; no count of complaints or cancellations found
+  outcome: Ongoing
+  outcome_note: Takes effect January 11, 2027
+  outcome_date: null
+  price_before: 5
+  price_after: 6.95
+  currency: GBP
+  price_basis: Club Pret subscription, one month
+  magnitude_pct: 39.0
+  source: https://www.pret.co.uk/en-GB/legal
+  related_source: https://www.aol.co.uk/articles/pret-manger-confirms-huge-increase-151914000.html
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-10'
+- case_id: netgear-switch-prices-2026
+  mechanism_codes:
+  - social-norms
+  - motive-attribution
+  date: 2026-12
+  firm: Netgear
+  change: Business switches rose about 10% earlier in 2026, with a further rise of about 10%
+  explanation: Memory-chip costs. The chief executive told investors that rises are happening across the board, which gives the company cover
+  category: Cost
+  reaction: The company says customers have not pushed back
+  outcome: Ongoing
+  outcome_note: Company statement; no volume data
+  outcome_date: null
+  magnitude_pct: null
+  magnitude_note: Two rises of about 10% each, as reported
+  source: https://www.fox29.com/news/companies-plan-2027-price-hikes-americans-keep-paying
+  related_source: https://www.consumeraffairs.com/news/companies-keep-raising-prices-because-consumers-keep-paying-123026.html
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Syndicated reports of a Wall Street Journal article; the original and the conference transcript were not read.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-02-15'
 - case_id: whirlpool-price-rises-2026
   mechanism_codes:
   - reference-price

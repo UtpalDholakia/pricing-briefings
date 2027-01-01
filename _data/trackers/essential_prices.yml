@@ -1,5 +1,65 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: malaysia-electricity-relief-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2026-12-31'
+  sector: Energy
+  firm_or_place: Peninsular Malaysia (household electricity)
+  change: Relief for homes using up to 800 kWh a month (no fuel adjustment, RM10 retail charge or sales tax) ran to December 31, 2026. No 2027 threshold was found; reports say it returns to 600 kWh unless extended
+  magnitude_pct: null
+  who_pays: Homes using 601 to 800 kWh a month, if the line returns to 600
+  explanation: A tiered fuel adjustment based on cost causation is under study
+  reaction: null
+  outcome: Ongoing
+  outcome_note: 2027 threshold not yet found
+  source: https://paultan.org/2026/12/08/working-paper-for-tiered-afa-from-2027-almost-done-upping-limit-from-600-to-800-kwh-costs-rm248m-est/
+  related_source: https://www.caribroker.com/article/electricity-bill-january-2027-malaysia/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The RM33 to RM48 estimate is Meta AI's reading and was not checked.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-15'
+- case_id: israel-household-tariffs-2027
+  mechanism_codes: []
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Israel (electricity, water and municipal tax)
+  change: From January 1, 2027 electricity rises 2.17% (about NIS 8.6 a month for an average home), water 5.8% and the general arnona rate 3.05%
+  magnitude_pct: 2.2
+  magnitude_note: Electricity only, stated as 2.17%
+  who_pays: Households
+  explanation: null
+  reaction: null
+  outcome: Ongoing
+  outcome_note: In effect from January 1, 2027
+  source: https://www.israelnationalnews.com/news/437798
+  related_source: https://joinvesty.com/es/news/israel-household-bills-water-electricity-arnona-january-2027
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The three rates are confirmed in several outlets; an earlier report gave 2.3% for water. The per-person water allowance was not checked.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-01-31'
+- case_id: spain-gas-tur-2027
+  mechanism_codes: []
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Spain (regulated gas tariff, TUR)
+  change: The regulated tariff rises 8.5% on average before tax from January 1, 2027; the variable charge rises 10.3% to 11.5% by band, and communal heating 10.8% to 14.5%
+  magnitude_pct: 8.5
+  magnitude_note: Stated average before tax
+  who_pays: Households on the regulated tariff
+  explanation: Raw-material cost, with the pass-through capped at 15%
+  reaction: null
+  outcome: Ongoing
+  outcome_note: First quarter of 2027
+  source: https://www.caloryfrio.com/noticias/actualidad/tur-gas-natural-precios-enero-2027-boe.html
+  related_source: https://elfolio.es/que-sube-de-precio-en-enero-de-2027/
+  digest: '2026-12-31'
+  agent: meta
+  verification_note: Filed from Meta AI's 2026-12-31 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The change in electricity VAT was not confirmed and is not recorded.
+  last_checked: '2027-01-01'
+  follow_up_date: '2027-04-01'
 - case_id: gabon-fuel-2027
   mechanism_codes:
   - price-change-communication

@@ -10,7 +10,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: tried openai.com/api/pricing, platform.openai.com/docs/pricing and developers.openai.com/api/docs/pricing; none could be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). Not confirmed; no price recorded.'
+  notes: '2026-12-01: tried openai.com/api/pricing, platform.openai.com/docs/pricing and developers.openai.com/api/docs/pricing; none could be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). Not confirmed; no price recorded. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: Anthropic
   provider_slug: anthropic
   pricing_page: https://platform.claude.com/docs/en/about-claude/pricing
@@ -21,7 +21,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: true
-  notes: 'Verified 2026-12-01: API pricing read directly from platform.claude.com/docs/en/about-claude/pricing (HTTP 200); context windows from the models overview page; subscription plans from https://claude.com/pricing (www.anthropic.com/pricing serves the same plans, canonical claude.com/pricing).'
+  notes: 'Verified 2026-12-01: API pricing read directly from platform.claude.com/docs/en/about-claude/pricing (HTTP 200); context windows from the models overview page; subscription plans from https://claude.com/pricing (www.anthropic.com/pricing serves the same plans, canonical claude.com/pricing). 2027-01-01: API and plan pages read directly again (HTTP 200).'
 - provider: Google (Gemini)
   provider_slug: google
   pricing_page: https://ai.google.dev/gemini-api/docs/pricing
@@ -32,7 +32,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: Meta (Llama API)
   provider_slug: meta
   pricing_page: https://llama.developer.meta.com/
@@ -42,7 +42,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: tried llama.developer.meta.com and www.llama.com/products/llama-api; neither could be opened (curl: proxy CONNECT 403). Whether Meta publishes a public Llama API price page is still unconfirmed; no price recorded.'
+  notes: '2026-12-01: tried llama.developer.meta.com and www.llama.com/products/llama-api; neither could be opened (curl: proxy CONNECT 403). Whether Meta publishes a public Llama API price page is still unconfirmed; no price recorded. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: Mistral
   provider_slug: mistral
   pricing_page: https://mistral.ai/pricing
@@ -52,7 +52,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: xAI
   provider_slug: xai
   pricing_page: https://docs.x.ai/docs/models
@@ -62,7 +62,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: DeepSeek
   provider_slug: deepseek
   pricing_page: https://api-docs.deepseek.com/quick_start/pricing
@@ -72,7 +72,7 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed. 2027-01-01: still blocked from this session; no price recorded.'
 - provider: Cohere
   provider_slug: cohere
   pricing_page: https://cohere.com/pricing
@@ -82,4 +82,4 @@
   currency: USD
   added: '2026-11-15'
   pricing_page_verified: false
-  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed.'
+  notes: '2026-12-01: page could not be opened from this session (curl: proxy CONNECT 403; WebFetch: host not resolvable, outside the session''s allowed network domains). URL is a candidate, not confirmed. No price recorded; retry when the host is allowed. 2027-01-01: still blocked from this session; no price recorded.'

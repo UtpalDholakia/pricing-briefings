@@ -6,6 +6,102 @@
 # and leaves the row here as the record. Never delete a row. Newest first.
 
 # ---- Friday review 2026-12-25 (Claude): new queue items without a recommendation.
+- kind: dive
+  ref: 2027-01-why-sellers-reverse
+  recommendation: Approve
+  note: The pattern is clear in 21 settled cases, and the draft states the selection problem. Check first that you accept how Canva and Squarespace are coded.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: objector-only-reversal-fairness-2026
+  recommendation: Keep
+  note: Testable in a vignette, and the January dive adds cases where only some customers got relief.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: discount-wording-disclosure-2026
+  recommendation: Keep
+  note: The first study is hypothetical and borderline (p=.058 and .043), so a field test would add something.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: zero-platform-take-channel-fee-2026
+  recommendation: Keep
+  note: Posted creator prices by channel could be collected and compared.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: removed-volume-discount-top-up-size-2026
+  recommendation: Dead end
+  note: Needs private top-up data that vendors do not publish.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: averaged-commission-cap-trip-mix-2026
+  recommendation: Dead end
+  note: Needs trip-level platform data, and it is a question about drivers more than buyers.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: agent-demand-curves-validity-2026
+  recommendation: Keep
+  note: 'Could become a hypothesis with a clear test: compare agent demand curves with real purchase responses to the same price changes.'
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: app-coupon-access-rule-2027
+  recommendation: Keep
+  note: The Illinois rule has just taken effect, so evidence could appear this year.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: used-seat-cost-ai-commitment-2026
+  recommendation: Keep
+  note: 'A cheap framing experiment: cost per used seat against cost per licensed seat.'
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: content-licence-as-price-2026
+  recommendation: Dead end
+  note: No price is involved, and exit by reason cannot be observed.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: disclosure-deepens-naive-exploitation-2026
+  recommendation: Keep
+  note: Illinois gives a dated before-and-after case for fee levels.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
+- kind: question
+  ref: pre-tax-cut-price-rise-capture-2026
+  recommendation: Keep
+  note: Worth holding until the date of the Japanese tax cut is settled.
+  date: '2027-01-01'
+  agent: claude
+  decided: null
+  decision: null
 - kind: hypothesis
   ref: allowance-framing-beats-limit
   recommendation: Defer

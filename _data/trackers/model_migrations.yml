@@ -288,25 +288,28 @@
       source: "https://www.clay.com/pricing"
   digest: "2026-12-10"
   agent: "chatgpt"
-- id: "copilot-fusion-ga-promotion"
-  case_id: "copilot-fusion-ga-promotion-2026"
-  offer: "GitHub Copilot Fusion"
-  announced: "2026-12-07"
-  from_model: "Research preview; earlier billing terms not reconstructed."
-  to_model: "Generally available; standard rates for each underlying model used, with 30% off model costs on paid plans through December 31."
-  new_customers: "All Copilot plans; paid plans eligible for promotion."
-  existing_customers: "Same published availability; administrator model controls."
-  first_bill_timing: "Usage billing; discount through December 31, 2026. Actual invoices unverified."
-  status: "Terms published"
-  next_check: "2027-01-01"
-  question: "Does the discount expire or extend, and what rates are then published?"
-  source: "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+- id: copilot-fusion-ga-promotion
+  case_id: copilot-fusion-ga-promotion-2026
+  offer: GitHub Copilot Fusion
+  announced: '2026-12-07'
+  from_model: Research preview; earlier billing terms not reconstructed.
+  to_model: Generally available; standard rates for each underlying model used, with 30% off model costs on paid plans through December 31.
+  new_customers: All Copilot plans; paid plans eligible for promotion.
+  existing_customers: Same published availability; administrator model controls.
+  first_bill_timing: Usage billing; discount through December 31, 2026. Actual invoices unverified.
+  status: Promotion ended as published; billing outcome unverified
+  next_check: '2027-01-31'
+  question: Does the discount expire or extend, and what rates are then published?
+  source: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
   updates:
-    - date: "2026-12-09"
-      note: "Announcement checked. Benchmark list-price costs exclude subscriptions and promotions; not customer bills."
-      source: "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-  digest: "2026-12-09"
-  agent: "chatgpt"
+  - date: '2027-01-01'
+    note: GitHub's billing docs (indexed text) still give December 31, 2026 as the end of the 30% discount; no extension found. Model calls return to each model's standard rate, and Fusion itself carries no fee. No customer bills seen.
+    source: https://docs.github.com/copilot/concepts/billing/usage-based-billing-for-individuals
+  - date: '2026-12-09'
+    note: Announcement checked. Benchmark list-price costs exclude subscriptions and promotions; not customer bills.
+    source: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+  digest: '2026-12-09'
+  agent: chatgpt
 - id: "ncl-fare-types-cruisefirst-sunset"
   case_id: "ncl-fare-types-cruisefirst-2026"
   offer: "Norwegian Cruise Line fare structure and CruiseFirst"

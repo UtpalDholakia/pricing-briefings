@@ -1,4 +1,43 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: kim-bnpl-presence-status-2026
+  case_id: kim-bnpl-presence-status-2026
+  date: 2026-09
+  mechanism: Lower perceived exclusivity inferred from who else can buy
+  mechanism_codes:
+  - price-quality-inference
+  comparison: Product offered with vs without a buy now, pay later option
+  design: Experiments and a field experiment (numbers not read)
+  setting: Kim, Bak, Kim and Kim, SSRN 7812019 (2026)
+  outcome: Perceived brand status and downstream choice
+  result_kind: Experiment
+  result: Showing the option lowers perceived brand status even for people who do not use it, because they infer that more buyers can afford the product and it feels less exclusive
+  boundary: The effect weakens when the option does not change perceived exclusivity. Effect sizes and samples not read.
+  source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812019
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract only; unreviewed preprint.
+  digest: '2027-01-01'
+  agent: claude
+  last_checked: '2027-01-01'
+  follow_up_date: null
+- id: liu-prepayment-breakage-2026
+  case_id: liu-prepayment-breakage-2026
+  date: 2026-03
+  mechanism: Breakage of prepaid balances
+  mechanism_codes:
+  - mental-accounting
+  comparison: Value of unused prepaid credit vs cost of the bonus given for prepaying
+  design: Transaction data on more than 4 million consumers, with a counterfactual analysis
+  setting: Restaurant prepayment programme; Liu, Zhang and Zou, NBER Working Paper 34918 (2026)
+  outcome: Share of prepaid value never used; merchant gain; spending
+  result_kind: Observational
+  result: About 40% of prepaid value is never used, and merchants recover much more from it than the bonus costs them. Joining raises spending only modestly
+  boundary: One type of programme (restaurant credit with a bonus). The escrow remedy is a model result.
+  source: https://www.nber.org/papers/w34918
+  related_source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6375359
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract only; unreviewed working paper.
+  digest: '2027-01-01'
+  agent: claude
+  last_checked: '2027-01-01'
+  follow_up_date: null
 - id: liu-short-video-markups-2026
   case_id: china-short-video-markups-2026
   date: '2026-12-27'

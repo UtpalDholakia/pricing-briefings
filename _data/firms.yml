@@ -312,3 +312,39 @@
   - Shopee Singapore (11.11 Big Sale)
   first_seen: '2026-01-01'
   notes: Seller programme fees in the Philippines and Indonesia, take rates, and 11.11 sales figures.
+- firm_id: github
+  name: GitHub
+  sector: Developer software
+  case_ids:
+  - github-copilot-access-2026
+  - github-copilot-code-review-payer-2026
+  - github-copilot-usage-2026
+  - copilot-fusion-ga-promotion-2026
+  aliases:
+  - GitHub (Microsoft)
+  - GitHub
+  - GitHub Copilot Fusion
+  first_seen: '2026-04-27'
+  notes: 'Copilot billing: metered access, code-review payer change, Fusion promotion.'
+- firm_id: adobe
+  name: Adobe
+  sector: Creative and marketing software
+  case_ids:
+  - adobe-agent-pricing-2026
+  - adobe-etla-renewals-2026
+  aliases:
+  - Adobe (Commerce Business Agent, part of its CX Enterprise line)
+  - Adobe
+  - Adobe Creative Cloud Pro (all apps)
+  first_seen: '2026-06-01'
+  notes: Enterprise renewals, agent pricing and the Creative Cloud basket profile.
+- firm_id: costco
+  name: Costco
+  sector: Retail (membership)
+  case_ids:
+  - tariff-refunds-2026
+  aliases:
+  - Costco
+  - Costco Gold Star membership
+  first_seen: '2026-08-24'
+  notes: Tariff refunds turned into price cuts; membership fee is a basket profile.

@@ -1,0 +1,76 @@
+# AI pricing database: snapshot of 2027-01-01 (monthly). Never edit in place; see README.md.
+snapshot_date: '2027-01-01'
+checked_by: claude
+notes: Partial monthly snapshot. Only Anthropic's pages could be opened (platform.claude.com and claude.com, HTTP 200). The other seven providers' hosts are outside this session's allowed network domains, so no price is recorded for them; none was copied from search results, news or the last snapshot. Standard (non-batch, global-inference) rates; cached_input_price is the cache-read rate.
+not_read:
+- provider: OpenAI
+  tried:
+  - https://openai.com/api/pricing/
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: Google (Gemini)
+  tried:
+  - https://ai.google.dev/gemini-api/docs/pricing
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: Meta (Llama API)
+  tried:
+  - https://llama.developer.meta.com/
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: Mistral
+  tried:
+  - https://mistral.ai/pricing
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: xAI
+  tried:
+  - https://docs.x.ai/docs/models
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: DeepSeek
+  tried:
+  - https://api-docs.deepseek.com/quick_start/pricing
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+- provider: Cohere
+  tried:
+  - https://cohere.com/pricing
+  failure: 'curl: proxy CONNECT 403 (host not allowed in the session network settings)'
+models:
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Fable 5.2
+  model_slug: claude-fable-5-2
+  mechanism: per-token
+  input_price: 8
+  output_price: 40
+  cached_input_price: 0.2
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2027-01-01'
+  case_id: claude-fable-5-2-pricing-2026
+  note: Unchanged since 2026-12-01. Cache writes $10 / $16; batch $4 / $20; fast mode $16 / $80.
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Opus 5.6
+  model_slug: claude-opus-5-6
+  mechanism: per-token
+  input_price: 4
+  output_price: 20
+  cached_input_price: 0.2
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2027-01-01'
+  case_id: claude-5-6-pricing-2026
+  note: Unchanged since 2026-12-22; same price as Opus 5.5 in the 2026-12-01 snapshot. Cache writes $5 / $8; fast mode $8 / $40.
+- provider: Anthropic
+  provider_slug: anthropic
+  model: Claude Sonnet 5.6
+  model_slug: claude-sonnet-5-6
+  mechanism: per-token
+  input_price: 2
+  output_price: 10
+  cached_input_price: 0.1
+  unit: USD per 1M tokens
+  context_window_tokens: 1000000
+  source: https://platform.claude.com/docs/en/about-claude/pricing
+  source_checked: '2027-01-01'
+  case_id: claude-5-6-pricing-2026
+  note: 'Unchanged since 2026-12-22; same price as Sonnet 5.5 in the 2026-12-01 snapshot. Cache writes $2.50 / $4. Not recorded (3-model cap): Claude Haiku 5.5 at $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 above.'

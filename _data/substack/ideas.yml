@@ -24,8 +24,8 @@
   idea_slug: saas-shrinkflation
   theme: B2B pricing
   source_type: utpal
-  source_ref: "Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'"
-  question: 'Do software firms cut included allowances, credits and free tiers at an unchanged price the way packaged-goods firms cut ounces, and do buyers notice less than they would notice a price rise?'
+  source_ref: Claude project 'Improve and maintain the Github repository', chat on the Good Better Best, Retail Brew and Marketing Brew email audit (Dec 11, 2026); project doc 'claude/email-audit-2026-12-item-notes.md'
+  question: Do software firms cut included allowances, credits and free tiers at an unchanged price the way packaged-goods firms cut ounces, and do buyers notice less than they would notice a price rise?
   question_ref: null
   case_ids:
   - apollo-credit-cut-2023
@@ -40,6 +40,7 @@
   - descript-bonus-credits-2026
   - n8n-credit-unit-2026
   - helply-seat-cut-2026
+  - activecampaign-ai-credits-2026
   status: idea
   priority: Medium
   owner: null
@@ -48,7 +49,9 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Builds on What Consumers Get Wrong About Shrinkflation (Jul 18, 2023, https://thepricingconundrum.substack.com/p/what-consumers-get-wrong-about-shrinkflation) and Why Shrinkflation Works So Well (Nov 17, 2023, https://thepricingconundrum.substack.com/p/why-shrinkflation-works-so-well-and). New: those pieces are about packaged goods; the 2023-2026 software cases (Apollo cutting credits 75% while cutting the price 20%, free AI credits cut from 500 to 5 at Softr and 200 to 20 at Canva, n8n redefining its unit before cutting it) carry the argument to abstract units that buyers cannot weigh. Good Better Best used the term "SaaS shrinkflation" in July 2023. Pairs with hypothesis credit-allowances-shrink-after-adoption. From the 2026-12-11 email audit. 2026-12-23: Helply (Dec 20) is the cleanest case so far: base prices unchanged, included seats on Team halved from 10 to 5, and extra seats up from $49 to $79.'
+  notes: 'Builds on What Consumers Get Wrong About Shrinkflation (Jul 18, 2023, https://thepricingconundrum.substack.com/p/what-consumers-get-wrong-about-shrinkflation) and Why Shrinkflation Works So Well (Nov 17, 2023, https://thepricingconundrum.substack.com/p/why-shrinkflation-works-so-well-and). New: those pieces are about packaged goods; the 2023-2026 software cases (Apollo cutting credits 75%
+    while cutting the price 20%, free AI credits cut from 500 to 5 at Softr and 200 to 20 at Canva, n8n redefining its unit before cutting it) carry the argument to abstract units that buyers cannot weigh. Good Better Best used the term "SaaS shrinkflation" in July 2023. Pairs with hypothesis credit-allowances-shrink-after-adoption. From the 2026-12-11 email audit. 2026-12-23: Helply (Dec 20) is the
+    cleanest case so far: base prices unchanged, included seats on Team halved from 10 to 5, and extra seats up from $49 to $79. 2027-01-01: ActiveCampaign listed 500 AI credits on every plan in October and 10 on Starter by December 10.'
 - created: '2026-12-11'
   idea: 'When the outcome is guessed: billing for results the vendor infers'
   idea_slug: inferred-outcomes
@@ -964,6 +967,8 @@
   - chatgpt-pro-allowance-2026
   - amazon-prime-de-price-rise-2022
   - vodafone-de-change-clause-2026
+  - pret-club-subscription-2027
+  - valve-cs2-sticker-pricing-2026
   status: outlining
   priority: High
   owner: null
@@ -972,7 +977,8 @@
   published_url: null
   published_date: null
   revisit_date: null
-  notes: 'Backlash tracker on 2026-11-15: 7 of 11 resolved cases reversed at least partly (5 Yes, 2 Partial, 4 No). Needs more resolved cases before the counts carry weight. 2026-11-16: ChatGPT Pro corrected from Partial to Yes (cut cancelled within days of the backlash), so 7 of 11 is now 6 Yes, 1 Partial, 4 No. 2026-12-22: two German cases add a type of reversal the essay could separate out: reversal ordered by a court rather than won by backlash. After losing in court, Amazon (Prime) and Vodafone both restored the old price going forward for some customers and refunded nothing on their own initiative.'
+  notes: 'Backlash tracker on 2026-11-15: 7 of 11 resolved cases reversed at least partly (5 Yes, 2 Partial, 4 No). Needs more resolved cases before the counts carry weight. 2026-11-16: ChatGPT Pro corrected from Partial to Yes (cut cancelled within days of the backlash), so 7 of 11 is now 6 Yes, 1 Partial, 4 No. 2026-12-22: two German cases add a type of reversal the essay could separate out: reversal
+    ordered by a court rather than won by backlash. After losing in court, Amazon (Prime) and Vodafone both restored the old price going forward for some customers and refunded nothing on their own initiative. 2027-01-01: January deep dive drafted (_cases/2027-01-why-sellers-reverse.md). It argues that timing matters most: criticised rises are withdrawn before they are charged and rarely undone afterwards.'
 - created: '2026-11-15'
   idea: Who bears the cost when an AI agent shops for you?
   idea_slug: ai-agent-shopper-cost

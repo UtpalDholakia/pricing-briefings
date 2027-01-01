@@ -1133,3 +1133,32 @@
   - yuen-smartphone-purchase-avoidance-2026
   added: '2026-12-31'
   agent: claude
+- bib_id: kim-2026-bnpl-presence
+  citation: 'Kim, Bak, Kim and Kim (2026), "Buy Now, Pay Later (BNPL): The Unintentional Cost of the Mere Presence of BNPL on Consumers'' Product Perception", SSRN 7812019'
+  title: 'Buy Now, Pay Later (BNPL): The Unintentional Cost of the Mere Presence of BNPL on Consumers'' Product Perception'
+  authors:
+  - Kyu Ree Kim
+  - Hyuna Bak
+  - Yanghee Kim
+  - Jong Yeob Kim
+  year: 2026
+  doi: null
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7812019
+  evidence_ids:
+  - kim-bnpl-presence-status-2026
+  added: '2027-01-01'
+  agent: claude
+- bib_id: liu-2026-prepayment
+  citation: 'Liu, Zhang and Zou (2026), "Pay Now, Buy Never: The Economics of Consumer Prepayment Schemes", NBER Working Paper 34918'
+  title: 'Pay Now, Buy Never: The Economics of Consumer Prepayment Schemes'
+  authors:
+  - Yixuan Liu
+  - Hua Zhang
+  - Eric Zou
+  year: 2026
+  doi: null
+  url: https://www.nber.org/papers/w34918
+  evidence_ids:
+  - liu-prepayment-breakage-2026
+  added: '2027-01-01'
+  agent: claude

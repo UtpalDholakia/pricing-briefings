@@ -1,5 +1,24 @@
 # AI pricing database: change log. Newest first. One entry per price or structure change, logged when found with a source.
 # change_type values and rules: AGENTS.md section 8.
+- date: '2027-01-01'
+  provider: Google
+  provider_slug: google
+  product_or_model: Gemini 3.8 Flash (Gemini API and Google Cloud, standard tier)
+  case_id: gemini-flash-jan-2027
+  change_type: price-rise
+  what_changed: 'Introductory price ended: input $0.75 to $1.50 and output $3.75 to $7.50 per 1M tokens. Batch and cached input double too'
+  old_value: $0.75 input / $3.75 output per 1M tokens
+  new_value: $1.50 input / $7.50 output per 1M tokens
+  magnitude_pct: 100
+  magnitude_note: computed from the provider's stated rates
+  mechanism: per-token
+  announced: true
+  announced_date: null
+  source: https://cloud.google.com/model-garden/pricing
+  related_source: https://aistudio.google.com/docs/pricing
+  digest: '2027-01-01'
+  agent: claude
+  verification_note: Read from search-indexed text of Google's own pricing and model pages, which state both rates and the January 1 date. The pages could not be opened, so no snapshot row was taken. Reports differ on which other Flash models are covered (3.6 or 3.7).
 - date: '2026-12-01'
   provider: OpenAI
   provider_slug: openai

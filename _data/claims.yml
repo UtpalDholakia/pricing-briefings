@@ -66,12 +66,13 @@
   claim: Sellers reverse a price rise at least partly when the backlash is public, attributable and covered beyond the seller's own channels.
   status: Contested
   confidence: Low
-  confidence_note: 'Reversal types kept apart: price rolled back (Uniqlo, ChatGPT Pro allowance, Amazon refunds), fees or terms changed (OpenAI per-job, Unity, Instacart), proposal withdrawn (Burry, Xbox, Wendy''s, Coca-Cola). Only rollbacks of live prices test the claim directly. Held despite wide coverage: Starlink, Sony, Netflix (price kept). The case collection cannot show that publicity predicts reversal without comparable price changes that drew little or no coverage; the backlash tracker would need to code coverage for every case.'
+  confidence_note: 'Reversal types kept apart: price rolled back (ChatGPT Pro allowance, Amazon refunds), fees or terms changed (OpenAI per-job, Unity, Instacart), proposal withdrawn (Uniqlo, Pret, Burry, Xbox, Wendy''s, Coca-Cola). Only rollbacks of live prices test the claim directly. Held despite wide coverage: Starlink, Sony, Netflix (price kept). The case collection cannot show that publicity predicts
+    reversal without comparable price changes that drew little or no coverage; the backlash tracker would need to code coverage for every case.'
   mechanism_codes:
   - price-change-communication
   - motive-attribution
   created: '2026-11-17'
-  last_updated: '2026-12-11'
+  last_updated: '2027-01-01'
   evidence_for:
   - kind: tracker
     ref: plan-b-net-zero-guarantee-2026
@@ -87,7 +88,7 @@
     note: 'Proposal withdrawn: a planned rise was cancelled before taking effect.'
   - kind: tracker
     ref: uniqlo-socks-2026
-    note: 'Price rolled back: a live increase was reversed after customer backlash.'
+    note: 'Proposal withdrawn: the announced rise (290 to 390 yen) was cancelled after 11 days, before it was charged. Corrected 2027-01-01; previously described as a live increase that was rolled back.'
   - kind: tracker
     ref: openai-per-job-pricing-2026
     note: 'Fees or terms changed: the per-job pricing model was dropped after customer objections.'
@@ -115,6 +116,9 @@
   - kind: tracker
     ref: cursor-credit-pool-2025
     note: 'Context (partial reversal): after public complaints about the June 2025 Pro change, Cursor apologised, refunded unexpected charges and clarified pricing; the new structure stayed. Added 2026-12-11 from the email audit.'
+  - kind: tracker
+    ref: pret-club-subscription-2027
+    note: 'Context (proposal withdrawn): Pret dropped a planned doubling of its Club Pret fee after coverage of subscriber backlash, before it was charged. Added 2027-01-01.'
   evidence_against:
   - kind: tracker
     ref: starlink-congestion-2026
@@ -135,7 +139,8 @@
     ref: elf-tariff-dollar-2025
     note: 'Boundary: e.l.f.''s partial walk-back of its $1 tariff rise followed falling unit sales, not prominent backlash. Added 2026-12-11 from the email audit.'
   related_questions: []
-  related_dives: []
+  related_dives:
+  - 2027-01-why-sellers-reverse
   status_history:
   - date: '2026-11-17'
     old_status: null

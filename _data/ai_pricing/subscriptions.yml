@@ -8,14 +8,15 @@
   mechanism: flat-subscription
   price_monthly_usd: 200
   allowance: null
-  allowance_note: 'Corrected 2026-11-16. The planned cut from 20x to 10x Plus usage was cancelled around Oct 30 after backlash, and OpenAI reportedly doubled Work and Codex allowances on the other Pro tiers (see price_changes.yml). Coverage gives no current multiple, so allowance stays null until the provider page is read.'
+  allowance_note: Corrected 2026-11-16. The planned cut from 20x to 10x Plus usage was cancelled around Oct 30 after backlash, and OpenAI reportedly doubled Work and Codex allowances on the other Pro tiers (see price_changes.yml). Coverage gives no current multiple, so allowance stays null until the provider page is read.
   allowance_previous: 20x Plus usage
   allowance_changed: '2026-10-30'
   unit: USD per month
   source: https://openai.com/chatgpt/pricing/
   source_checked: null
   case_id: chatgpt-pro-allowance-2026
-  verification_note: 'Seeded from tracker facts (news coverage). 2026-12-01 snapshot: openai.com/chatgpt/pricing and chatgpt.com/pricing could not be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable in this session), so price and allowance are still unconfirmed and source_checked stays null.'
+  verification_note: 'Seeded from tracker facts (news coverage). 2026-12-01 snapshot: openai.com/chatgpt/pricing and chatgpt.com/pricing could not be opened (curl: proxy CONNECT 403; WebFetch: host not resolvable in this session), so price and allowance are still unconfirmed and source_checked stays null. 2027-01-01 snapshot: still blocked. Indexed text of OpenAI''s help page (About ChatGPT Pro tiers)
+    lists Pro 100, Pro 200 and Pro 500 with a shared weekly allowance, no 5-hour limit and no stated multiple of Plus; not a direct read, so source_checked stays null.'
 - provider: Anthropic
   provider_slug: anthropic
   product: Claude Pro
@@ -29,9 +30,9 @@
   allowance_changed: null
   unit: USD per month
   source: https://claude.com/pricing
-  source_checked: '2026-12-01'
+  source_checked: '2027-01-01'
   case_id: anthropic-claude-plans-2026
-  verification_note: Read directly from claude.com/pricing (and the identical plan block on www.anthropic.com/pricing) on 2026-12-01. Prices exclude tax.
+  verification_note: 'Read directly from claude.com/pricing (and the identical plan block on www.anthropic.com/pricing) on 2026-12-01. Prices exclude tax. Re-read directly on 2027-01-01: unchanged.'
 - provider: Anthropic
   provider_slug: anthropic
   product: Claude Max
@@ -44,9 +45,9 @@
   allowance_changed: null
   unit: USD per month
   source: https://claude.com/pricing
-  source_checked: '2026-12-01'
+  source_checked: '2027-01-01'
   case_id: anthropic-claude-plans-2026
-  verification_note: Read directly from claude.com/pricing on 2026-12-01. Only one Max price ($100) is shown on the page. Prices exclude tax.
+  verification_note: 'Read directly from claude.com/pricing on 2026-12-01. Only one Max price ($100) is shown on the page. Prices exclude tax. Re-read directly on 2027-01-01: unchanged.'
 - provider: Anthropic
   provider_slug: anthropic
   product: Claude Ultra
@@ -59,9 +60,9 @@
   allowance_changed: null
   unit: USD per month
   source: https://claude.com/pricing
-  source_checked: '2026-12-01'
+  source_checked: '2027-01-01'
   case_id: anthropic-claude-plans-2026
-  verification_note: Read directly from claude.com/pricing on 2026-12-01. Launch date of the Ultra tier not shown on the page and not logged. Prices exclude tax.
+  verification_note: 'Read directly from claude.com/pricing on 2026-12-01. Launch date of the Ultra tier not shown on the page and not logged. Prices exclude tax. Re-read directly on 2027-01-01: unchanged.'
 - provider: Anthropic
   provider_slug: anthropic
   product: Claude Team (Standard seat)
@@ -70,14 +71,15 @@
   price_monthly_usd: 25
   price_annual_usd: 240
   allowance: More usage than Pro; team shares up to $500 a month in pooled API credits
-  allowance_note: 'Page: Standard seat "All Claude features, plus more usage than Pro", $20 per seat a month billed annually ($240 a year) or $25 billed monthly; Team plan for 2 to 150 seats; "Up to $500 per month in pooled API credits" (footnote text not captured). No usage multiple and no per-seat credit amount stated on the page. API credits first seen on the page Oct 15, 2026 (see price_changes.yml, lab-api-credits-bundled-2026).'
+  allowance_note: 'Page: Standard seat "All Claude features, plus more usage than Pro", $20 per seat a month billed annually ($240 a year) or $25 billed monthly; Team plan for 2 to 150 seats; "Up to $500 per month in pooled API credits" (footnote text not captured). No usage multiple and no per-seat credit amount stated on the page. API credits first seen on the page Oct 15, 2026 (see price_changes.yml,
+    lab-api-credits-bundled-2026).'
   allowance_previous: null
   allowance_changed: null
   unit: USD per seat per month
   source: https://claude.com/pricing
-  source_checked: '2026-12-11'
+  source_checked: '2027-01-01'
   case_id: anthropic-claude-plans-2026
-  verification_note: Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax.
+  verification_note: 'Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax. Re-read directly on 2027-01-01: unchanged.'
 - provider: Anthropic
   provider_slug: anthropic
   product: Claude Team (Premium seat)
@@ -91,6 +93,6 @@
   allowance_changed: null
   unit: USD per seat per month
   source: https://claude.com/pricing
-  source_checked: '2026-12-11'
+  source_checked: '2027-01-01'
   case_id: anthropic-claude-plans-2026
-  verification_note: Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax.
+  verification_note: 'Read from claude.com/pricing on 2026-12-11 (WebFetch copy retrieved that day). Added from the 2026-12-11 email audit. Prices exclude tax. Re-read directly on 2027-01-01: unchanged.'
