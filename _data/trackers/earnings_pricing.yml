@@ -8,6 +8,153 @@
 #   promo_signal: increasing / stable / decreasing / not-discussed
 #   explanation_category: the explanations.yml categories (AGENTS.md 6.2), or null
 #   source_type: transcript / prepared-remarks / press-release / filing / presentation
+- id: "fast-2026-q1"
+  ticker: "FAST"
+  company: "Fastenal"
+  period: "2026 Q1"
+  period_end: "2026-03-31"
+  call_date: "2026-04-13"
+  case_id: null
+  price_metric_label: "impact of product pricing on net sales"
+  metric_family: "price-only"
+  price_effect_pct: 3.5
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management stated approximately 3.5% year-over-year pricing realization; the release states approximately 350 basis points of pricing impact on net sales."
+  price_signal: "raising"
+  price_actions:
+    - "Implemented pricing actions during the first quarter, which management said lagged cost increases"
+  guidance: "Management said it would manage toward price/cost neutrality."
+  explanation_category: "Cost"
+  explanation: "Management cited inflation and tariff-related cost increases in discussing its pricing actions."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: "Management said some customer conversations and pricing actions took longer amid tariff uncertainty."
+  promo_signal: "not-discussed"
+  hidden_signals:
+    - "tariff-pass-through"
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investor.fastenal.com/news/news-details/2026/Fastenal-Company-Reports-2026-First-Quarter-Earnings/default.aspx"
+    - type: "transcript"
+      url: "https://www.roic.ai/quote/XETR-FAS/transcripts/2026-year/1-quarter"
+  verification_note: "The prepared remarks and part of the Q&A were read; the full Q&A was not assessed, so the question count is null."
+  digest: "2027-01-01"
+  agent: "chatgpt"
+  last_checked: "2027-01-01"
+- id: "9983-fy2026-q2"
+  ticker: "9983"
+  company: "Fast Retailing (Uniqlo)"
+  period: "FY2026 Q2"
+  period_end: "2026-02-28"
+  call_date: "2026-04-09"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "No group-wide quarterly price effect was stated. The company reported first-half results and separately discussed second-quarter discounting in Japan."
+  price_signal: "cutting"
+  price_actions:
+    - "Increased discounting of UNIQLO Japan winter inventory in the second quarter"
+  guidance: "Management expects tighter discount sales in Canada and improved discounting rates in Europe for fiscal 2026."
+  explanation_category: "Capacity / market"
+  explanation: "Management attributed higher Japan discounting to clearing winter inventory."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "increasing"
+  hidden_signals: []
+  pricing_questions: 0
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://www.fastretailing.com/eng/ir/news/2604091800.html"
+    - type: "presentation"
+      url: "https://www.fastretailing.com/eng/ir/library/pdf/20260409_results_en.pdf"
+    - type: "transcript"
+      url: "https://www.fastretailing.com/eng/ir/library/faq20260409.html"
+  verification_note: "The company publishes an edited analyst Q&A for the first half. The pricing action and promotion signal refer specifically to Japan in the second quarter."
+  digest: "2027-01-01"
+  agent: "chatgpt"
+  last_checked: "2027-01-01"
+- id: "dal-2026-q1"
+  ticker: "DAL"
+  company: "Delta Air Lines"
+  period: "2026 Q1"
+  period_end: "2026-03-31"
+  call_date: "2026-04-08"
+  case_id: null
+  price_metric_label: "TRASM, adjusted"
+  metric_family: "unit-revenue"
+  price_effect_pct: 8.2
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Adjusted total revenue per available seat mile is a unit-revenue measure, not a pure fare measure; management said maintenance, repair and overhaul contributed 1.6 points."
+  price_signal: "not-discussed"
+  price_actions: []
+  guidance: "Management expected total revenue growth in the low teens on flat capacity and to recapture 40% to 50% of the June-quarter fuel headwind."
+  explanation_category: null
+  explanation: null
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "none-seen"
+  elasticity_note: "Asked about higher-fare elasticity, management reported broadly strong bookings, with some weakness in European point-of-sale demand and Mexico leisure."
+  promo_signal: "not-discussed"
+  hidden_signals: []
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-March-Quarter-2026-Financial-Results/default.aspx"
+    - type: "transcript"
+      url: "https://s2.q4cdn.com/181345880/files/doc_events/2026/Apr/08/CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q1-2026-Earnings-Call-8-April-2026-10_00-AM-ET.pdf"
+  verification_note: "The prepared remarks and part of the Q&A were read; the full Q&A was not assessed, so the question count is null. An analyst referred to industry fare and bag-fee increases; no company-specific change is inferred from that question."
+  digest: "2027-01-01"
+  agent: "chatgpt"
+  last_checked: "2027-01-01"
+- id: "nke-fy2026-q3"
+  ticker: "NKE"
+  company: "Nike"
+  period: "FY2026 Q3"
+  period_end: "2026-02-28"
+  call_date: "2026-03-31"
+  case_id: null
+  price_metric_label: null
+  metric_family: "none"
+  price_effect_pct: null
+  volume_effect_pct: null
+  organic_growth_pct: null
+  metric_note: "Management discussed discounting and full-price realization without stating a company-wide percentage price effect."
+  price_signal: "mixed"
+  price_actions:
+    - "Increased end-of-season promotions on Nike Digital in EMEA"
+    - "Removed discounts from key styles on digital platforms in Greater China"
+  guidance: "Management plans to reduce near-term sell-in and clean up the Greater China digital channel to align supply with full-price demand."
+  explanation_category: "Capacity / market"
+  explanation: "Management increased EMEA promotions to manage inventory and removed discounts from key China styles to improve full-price realization."
+  quote: null
+  quote_speaker: null
+  elasticity_signal: "not-discussed"
+  elasticity_note: null
+  promo_signal: "increasing"
+  hidden_signals: []
+  pricing_questions: null
+  mechanism_codes: []
+  sources:
+    - type: "press-release"
+      url: "https://investors.nike.com/news-events/press-releases/detail/564/nike-inc-reports-fiscal-2026-third-quarter-results"
+    - type: "transcript"
+      url: "https://investors.nike.com/_assets/_2c86d5d1c2b6809bd27c7d3e14494e54/nike/db/938/9406/webcast_transcript/NIKE-Inc-Q3FY26-OFFICIAL-Transcript.pdf"
+  verification_note: "The prepared remarks and part of the Q&A were read; the full Q&A was not assessed, so the question count is null. Promotion direction is higher in EMEA; some Greater China styles were pulled off discount."
+  digest: "2027-01-01"
+  agent: "chatgpt"
+  last_checked: "2027-01-01"
 - id: "chwy-fy2025-q4"
   ticker: "CHWY"
   company: "Chewy"
