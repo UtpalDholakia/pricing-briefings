@@ -1,4 +1,42 @@
 # One row per announced transition. Append follow-ups; don't infer an observed bill from a schedule.
+- id: aquasonic-account-discount-migration
+  case_id: aquasonic-membership-correction-2027
+  offer: AquaSonic legacy, FamilyPass and HeroPass monthly memberships
+  announced: null
+  from_model: Legacy/promotional rates and vehicle discounts; historical bills unavailable.
+  to_model: Account discounts, consistent FamilyPass plans, affected ProWash HeroPass moved to UltimaWash.
+  new_customers: Current eligibility rules
+  existing_customers: January renewals; FoundersClub exempt.
+  first_bill_timing: January renewal; bills unobserved.
+  status: Published effective terms; billing outcomes unverified
+  next_check: '2027-02-01'
+  question: Are cohort eligibility and discount changes clarified after January renewals?
+  source: https://www.aquasoniccarwash.com/terms-conditions/
+  updates:
+    - date: '2027-01-01'
+      note: January notice and program rules read. Header dated December 1, 2026; announcement date unknown. No comparable prior bill.
+      source: https://www.aquasoniccarwash.com/terms-conditions/
+  digest: '2027-01-01'
+  agent: chatgpt
+- id: betterunite-legacy-modular-migration
+  case_id: betterunite-modular-pricing-2027
+  offer: BetterUnite nonprofit platform
+  announced: null
+  from_model: Packages and legacy 2% pay-as-you-go
+  to_model: Modules; legacy fee becomes 3%, modular fee 2.5%, buydowns retained.
+  new_customers: Account-specific offers
+  existing_customers: Paid-plan price/features preserved; legacy fee changes January 1. Modular or 1% buydown options.
+  first_bill_timing: January transaction fees; paid-plan billing at renewal. Transactions unobserved.
+  status: Published effective terms; transactions unverified
+  next_check: '2027-02-01'
+  question: Are fee calculations and legacy-account transition outcomes documented publicly?
+  source: https://kb.betterunite.com/moving-to-modular-pricing
+  updates:
+    - date: '2027-01-01'
+      note: Cohort rules read. Paid-plan 2.5% fee unchanged. One-time and recurring transactions covered.
+      source: https://kb.betterunite.com/moving-to-modular-pricing
+  digest: '2027-01-01'
+  agent: chatgpt
 - id: crtc-wireless-activation-fees-2026
   case_id: crtc-wireless-activation-fees-2026
   offer: Canadian wireless activation-related fees
