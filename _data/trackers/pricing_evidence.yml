@@ -1,4 +1,40 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: byrne-refinancing-reminder-2026
+  case_id: ireland-refinancing-reminders-2026
+  date: '2026-11-30'
+  mechanism: Attention to existing savings opportunities
+  mechanism_codes: []
+  comparison: Most effective reminder-letter and disclosure treatment versus comparison group
+  design: Field experiment
+  setting: 12000 Irish households in overall experiment
+  outcome: Mortgage refinancing
+  result_kind: Field experiment
+  result: '8.9% to 15.7%, +6.8 percentage points; approximately +76% relative. Disclosure-design-only effects small.'
+  boundary: Abstract does not disclose arm sizes or precise reminder components; not subscription paid retention or universal reminder effectiveness.
+  source: https://onlinelibrary.wiley.com/doi/10.1111/jofi.70102
+  verification_note: Publisher abstract and publication date read; not full text.
+  digest: '2027-01-01'
+  agent: chatgpt
+  last_checked: '2027-01-01'
+  follow_up_date: null
+- id: andrade-expected-cost-pass-through-2026
+  case_id: us-firm-expected-cost-pricing-2026
+  date: '2026-12'
+  mechanism: Anticipated costs enter current price resets
+  mechanism_codes: []
+  comparison: Realized and expected cost-change contributions to price adjustments
+  design: Business survey, instrumental-variable estimates using perceived tariff exposure
+  setting: US small and medium businesses, 2025 Q3 survey wave
+  outcome: Price-reset pass-through coefficients
+  result_kind: Observational
+  result: Baseline coefficients 0.68 for realized costs and 0.43 for expected future costs; distinct inputs, not additive shares.
+  boundary: Causal reading depends on instrument assumptions; no consumer acceptance measure. Publication date differs from survey date.
+  source: https://www.sciencedirect.com/science/article/pii/S0304393226000905
+  verification_note: Primary abstract and selected introduction/method/results read; not full-paper audit.
+  digest: '2027-01-01'
+  agent: chatgpt
+  last_checked: '2027-01-01'
+  follow_up_date: null
 - id: kim-bnpl-presence-status-2026
   case_id: kim-bnpl-presence-status-2026
   date: 2026-09
