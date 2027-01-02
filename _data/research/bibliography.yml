@@ -1162,3 +1162,30 @@
   - liu-prepayment-breakage-2026
   added: '2027-01-01'
   agent: claude
+- bib_id: gorodnichenko-talavera-wu-2026
+  citation: 'Gorodnichenko, Talavera and Wu (2026), "The Price of Luck: Cultural Superstitions and Price Setting", NBER Working Paper 36205'
+  title: 'The Price of Luck: Cultural Superstitions and Price Setting'
+  authors:
+  - Yuriy Gorodnichenko
+  - Oleksandr Talavera
+  - Wu
+  year: 2026
+  doi: null
+  url: https://www.nber.org/papers/w36205
+  evidence_ids:
+  - gorodnichenko-lucky-prices-2026
+  added: '2027-01-02'
+  agent: claude
+- bib_id: gutmann-sangani-2026
+  citation: Gutmann and Sangani (2026), "Pricing Off Accounting Costs", NBER Working Paper 36188
+  title: Pricing Off Accounting Costs
+  authors:
+  - Michel Gutmann
+  - Kunal Sangani
+  year: 2026
+  doi: null
+  url: https://www.nber.org/papers/w36188
+  evidence_ids:
+  - gutmann-accounting-cost-pricing-2026
+  added: '2027-01-02'
+  agent: claude

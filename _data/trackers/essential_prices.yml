@@ -1,5 +1,89 @@
 # Tracker: essential_prices. Price changes for essentials: energy, tuition, healthcare, housing, food.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: honduras-electricity-q1-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Honduras (CREE, ENEE tariff)
+  change: Average electricity tariff up 15% for January to March 2027, with part of the cost deferred to later periods. Support measures exempt some customers
+  magnitude_pct: 15.0
+  magnitude_note: Average tariff, as stated; individual bills differ
+  who_pays: Customers outside the support measures; the government funds the rest
+  explanation: Generation costs not passed on in earlier quarters
+  reaction: null
+  outcome: Ongoing
+  outcome_note: In effect January 1 to March 31, 2027
+  source: https://www.elheraldo.hn/economia/anuncian-aumento-15-tarifa-energia-electrica-honduras-2027-KF33059506
+  related_source: https://dinero.hn/cree-aprueba-alza-del-15-a-tarifa-electrica-a-partir-del-1-de-enero-con-subsidio-parcial/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The per-kWh rates, the 43.96% full-cost figure and the 500 kWh limit are from Meta AI and were not confirmed.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-04-01'
+- case_id: costa-rica-electricity-2027
+  mechanism_codes:
+  - price-change-communication
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Costa Rica (Aresep)
+  change: Residential electricity rises between 1.32% and 17.23% depending on the distributor, through December 31, 2027. Coopealfaroruiz customers pay 17.2% more and ICE customers 12.3%
+  magnitude_pct: null
+  magnitude_note: A range across distributors, not one figure
+  who_pays: Households, by distributor
+  explanation: Fuel-fired generation as El Nino cuts rainfall. The regulator put half of the outstanding cost into 2027 and half into 2028
+  reaction: null
+  outcome: Ongoing
+  outcome_note: In effect from January 1, 2027
+  source: https://semanariouniversidad.com/pais/tarifas-de-electricidad-subiran-entre-un-13-y-un-172-a-partir-del-1-de-enero-de-2027-dependiendo-del-proveedor-del-servicio/
+  related_source: https://ticojournal.com/es/costa-rica-alza-tarifas-electricas-enero/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. That ESPH is the distributor with the 1.32% rise was not confirmed.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-04-02'
+- case_id: south-africa-medical-schemes-2027
+  mechanism_codes:
+  - reference-price
+  date: '2027-01-01'
+  sector: Healthcare
+  firm_or_place: South African medical schemes (Discovery, Bonitas, Bestmed)
+  change: Weighted average contributions rise 8.2% at Discovery Health, 8.7% at Bonitas and 7.35% at Bestmed, against a regulator guideline of 3.8%
+  magnitude_pct: null
+  magnitude_note: Several schemes; no single figure
+  who_pays: Scheme members
+  explanation: Schemes that exceed the guideline must justify it to the regulator
+  reaction: The Board of Healthcare Funders says the guideline creates unrealistic expectations
+  outcome: Ongoing
+  outcome_note: In effect from January 1, 2027
+  source: https://www.moonstone.co.za/bonitas-raises-contributions-by-8-7-as-new-service-model-takes-shape/
+  related_source: https://www.businessday.co.za/news/health/2026-09-23-medical-scheme-association-challenges-regulators-2027-fee-hike-guidance/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Meta AI's 8.9% for Fedhealth was not confirmed.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-04-02'
+- case_id: itaipu-tariff-2027
+  mechanism_codes:
+  - reference-price
+  date: '2027-01-01'
+  sector: Energy
+  firm_or_place: Itaipu dam (Paraguay and Brazil)
+  change: The 2024 understanding that set $19.28 per kW-month ended on December 31, 2026 with no successor reported. Brazil approved a provisional $12.76 for its own market; Paraguay had asked to keep the old rate for another year
+  magnitude_pct: null
+  magnitude_note: The two prices are not like for like, so no percentage is recorded
+  who_pays: Power buyers in both countries; public spending in Paraguay
+  explanation: The 2024 text says the price should move to cost after 2026
+  reaction: null
+  outcome: Ongoing
+  outcome_note: No agreed 2027 tariff found as of January 2, 2027
+  source: https://www.ultimahora.com/itaipu-que-dice-el-entendimiento-de-2024-sobre-la-tarifa-desde-2027
+  related_source: https://petersworld.org/itaipu-tariff-paraguay-brazil-no-deal-2027/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The latest independent report seen is from December 28. That each side will pay what it believes is due comes from Meta AI's source only.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-02-01'
 - case_id: malaysia-electricity-relief-2027
   mechanism_codes:
   - price-change-communication
@@ -969,24 +1053,33 @@
   last_checked: '2026-12-09'
   follow_up_date: '2027-01-08'
 - case_id: uedcl-distribution-tariff-2027
-  mechanism_codes: [partitioned-pricing, price-change-communication]
+  mechanism_codes:
+  - partitioned-pricing
+  - price-change-communication
   date: '2026-12-04'
   sector: Energy
   firm_or_place: Uganda Electricity Distribution Company Limited (UEDCL), before the Electricity Regulatory Authority
-  change: 'At the regulator''s Dec 4, 2026 hearing on 2027 tariffs, UEDCL is reported to have proposed raising its distribution charge from UGX 87 to UGX 99.60 per kWh (about 14.5%); its managing director then said distribution is only about 20% of the end-user tariff, so the proposal is not a 14% rise in bills, and that ERA could approve a rise, no change or a cut'
-  magnitude_pct: null
-  magnitude_note: 'Figures from Meta AI''s source only (not confirmed); the effect on the final bill depends on pass-through and was not stated as a number'
-  who_pays: 'Ugandan electricity customers, if ERA passes the distribution rise through'
+  change: At the regulator's Dec 4, 2026 hearing on 2027 tariffs, UEDCL is reported to have proposed raising its distribution charge from UGX 87 to UGX 99.60 per kWh (about 14.5%); its managing director then said distribution is only about 20% of the end-user tariff, so the proposal is not a 14% rise in bills, and that ERA could approve a rise, no change or a cut
+  magnitude_pct: 11.0
+  magnitude_note: The final household price, not UEDCL's requested distribution charge
+  who_pays: Ugandan electricity customers, if ERA passes the distribution rise through
   explanation: 'Network investment: a reported USD 134.4 million 2027 capital programme after customers grew from 1.6 million to 2.7 million in five years'
-  reaction: 'The company itself issued a clarification of the headline percentage; no count'
-  outcome: Ongoing
-  outcome_note: 'ERA decision on 2027 tariffs pending'
+  reaction: The company itself issued a clarification of the headline percentage; no count
+  outcome: Held
+  outcome_note: ERA raised the standard domestic price from UGX 779.4 to 865.2 per kWh (+11.0%) for January to March 2027 and kept the social tariff. What it allowed for the distribution charge itself was not found
   source: https://softpower.ug/uedcl-clarifies-proposed-14-tariff-increase-does-not-mean-higher-power-bills/
   digest: '2026-12-08'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-12-08 suggestion. The source could not be opened (host blocked by the session network) and no indexed copy of the figures was found; the hearing process and ERA''s role were confirmed in other coverage. Filed once here rather than also in nonwestern_pricing.'
-  last_checked: '2026-12-09'
-  follow_up_date: '2027-01-08'
+  verification_note: Filed from Meta AI's 2026-12-08 suggestion. The source could not be opened (host blocked by the session network) and no indexed copy of the figures was found; the hearing process and ERA's role were confirmed in other coverage. Filed once here rather than also in nonwestern_pricing.
+  last_checked: '2027-01-02'
+  follow_up_date: null
+  outcome_date: '2027-01-01'
+  price_before: 779.4
+  price_after: 865.2
+  currency: UGX
+  price_basis: standard domestic tariff, one kWh, end-user price
+  follow_up_source: https://afreeque.com/en/news/uganda-raises-household-electricity-tariffs-by-11
+  related_source: https://dailyexpress.co.ug/2027/01/02/households-manufacturers-face-higher-power-bills-as-new-era-tariffs-take-effect/
 - case_id: cscu-tuition-2027
   mechanism_codes: [dual-entitlement, price-change-communication]
   date: '2026-12-03'

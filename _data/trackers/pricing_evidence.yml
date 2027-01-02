@@ -1,4 +1,42 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: gorodnichenko-lucky-prices-2026
+  case_id: gorodnichenko-lucky-prices-2026
+  date: 2026-12
+  mechanism: Culturally lucky digits in prices
+  mechanism_codes: []
+  comparison: Prices containing the lucky digit 8 vs other prices, in China vs the United States and United Kingdom
+  design: Analysis of online shopping-platform price data
+  setting: Online shopping platforms in China, the US and the UK; Gorodnichenko, Talavera and Wu, NBER Working Paper 36205 (also CEPR DP22342)
+  outcome: Chance of a price change; size of cuts; estimated profit
+  result_kind: Observational
+  result: In China, prices with lucky 8s are about 1 to 4 percentage points less likely to be changed. When they are cut, the cuts are larger and the new price is more likely to contain an 8. Estimated profit gain of about 0.1% to 2.0%, depending on price level. No such pattern in the US or UK
+  boundary: Seller behaviour; shopper response is inferred, not tested. The profit figure is an estimate.
+  source: https://www.nber.org/papers/w36205
+  related_source: https://cepr.org/publications/dp22342
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract only; unreviewed working paper.
+  digest: '2027-01-02'
+  agent: claude
+  last_checked: '2027-01-02'
+  follow_up_date: null
+- id: gutmann-accounting-cost-pricing-2026
+  case_id: gutmann-accounting-cost-pricing-2026
+  date: 2026-12
+  mechanism: Prices set from costs already paid rather than replacement costs
+  mechanism_codes: []
+  comparison: Accounting (historical) cost vs current replacement cost as the basis for prices
+  design: Airline case study, a firm survey run with the Atlanta Fed, industry pass-through data and a quantitative model
+  setting: US airlines and firms; Gutmann and Sangani, NBER Working Paper 36188 (2026)
+  outcome: Speed of cost pass-through to prices; cost measures firms report using
+  result_kind: Observational
+  result: Firms report using backward-looking accounting costs when setting prices. Airline fares reflect gains and losses on fuel hedges, and firms report passing on fixed-cost changes at rates similar to variable-cost changes. Industries with slower inventory turnover respond more slowly to cost shocks
+  boundary: The share of firms and the pass-through rates were not seen. Does not measure what buyers think of these prices.
+  source: https://www.nber.org/papers/w36188
+  related_source: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6570478
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Abstract and excerpts only; unreviewed working paper.
+  digest: '2027-01-02'
+  agent: claude
+  last_checked: '2027-01-02'
+  follow_up_date: null
 - id: byrne-refinancing-reminder-2026
   case_id: ireland-refinancing-reminders-2026
   date: '2026-11-30'

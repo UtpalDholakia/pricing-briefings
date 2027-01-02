@@ -1,5 +1,81 @@
 # Tracker: nonwestern_pricing. Pricing outside the US/UK/EU, preferably from local-language sources.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: klia-ekspres-fare-2027
+  mechanism_codes:
+  - reference-price
+  - price-change-communication
+  date: '2027-01-01'
+  country: Malaysia
+  language: English (Malaysian press)
+  firm_or_place: Express Rail Link (KLIA Ekspres)
+  change: The standard adult one-way fare rises from RM55 to RM65, the first change in over a decade. A 15% online discount through January brings it back to about RM55
+  context: The return fare is RM118. Tickets at the old fare could be bought until December 31 for travel up to six months ahead
+  price_before: 55
+  price_after: 65
+  currency: MYR
+  price_basis: standard adult one-way fare, KL Sentral to KLIA
+  magnitude_pct: 18.2
+  source: https://soyacincau.com/2026/12/29/klia-ekspres-and-klia-transit-fares-are-going-up-in-2027-heres-how-you-can-save/
+  related_source: https://perkjolt.com/answers/klia-ekspres-fare-increase-2027/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Reports put the discounted fare at RM55.25 or RM55.30.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-02-05'
+- case_id: vietnam-ielts-vat-2027
+  mechanism_codes:
+  - partitioned-pricing
+  - price-change-communication
+  date: '2027-01-01'
+  country: Vietnam
+  language: Vietnamese
+  firm_or_place: IDP (IELTS test)
+  change: The standard IELTS fee rises from 4,664,000 to 4,750,000 dong because VAT returns from 8% to 10%. The fee before tax is almost unchanged
+  context: Candidates who booked and paid before January 1 keep the old fee, even for 2027 test dates
+  price_before: 4664000
+  price_after: 4750000
+  currency: VND
+  price_basis: standard IELTS test fee, including VAT
+  magnitude_pct: 1.8
+  source: https://vnexpress.net/le-phi-thi-ielts-o-viet-nam-tu-nam-2027-tang-nhu-the-nao-5162009.html
+  related_source: https://lclingua.com/news/ielts-costs-more-in-vietnam-from-january-1-and-its-the-tax-that-moved/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2027-01-02'
+  follow_up_date: null
+- case_id: airasia-carbon-surcharge-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2027-01-15'
+  country: Malaysia
+  language: English (Malaysian press)
+  firm_or_place: AirAsia group airlines
+  change: 'A mandatory carbon surcharge applies to international flights from January 15, 2027: RM2 to RM6 on short-haul flights and RM5 to RM15 on AirAsia X, doubled for flatbed seats and shown as its own line at booking'
+  context: Linked to the mandatory phase of the CORSIA offsetting scheme, which began January 1, 2027
+  source: https://newsroom.airasia.com/news/airasia-introduces-carbon-surcharge-on-international-flights-from-15-jan-2027
+  related_source: https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-02-15'
+- case_id: tng-ewallet-merchant-fee-2027
+  mechanism_codes:
+  - partitioned-pricing
+  date: '2027-01-01'
+  country: Malaysia
+  language: English (Malaysian press)
+  firm_or_place: Touch 'n Go eWallet (TNG Digital)
+  change: Merchants pay 0.5% on QR payments from January 1, 2027. Those receiving RM4,000 or less a month get the fee back, and merchants may not add a QR or eWallet surcharge
+  context: The government said it will not dictate e-wallet merchant rates; some merchants are considering a return to cash
+  source: https://www.malaymail.com/news/malaysia/2027/01/01/new-year-new-rates-heres-how-qr-payment-fees-are-changing-for-malaysian-merchants-starting-today/249088
+  related_source: https://thesun.my/news/liew-govt-will-not-dictate-e-wallet-mdr-rates/
+  digest: '2027-01-01'
+  agent: meta
+  verification_note: Filed from Meta AI's 2027-01-01 suggestion. Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-02-15'
 - case_id: argentina-rent-index-2027
   mechanism_codes:
   - reference-price
@@ -639,22 +715,23 @@
   last_checked: '2026-12-11'
   follow_up_date: '2027-01-10'
 - case_id: whatsapp-rate-card-2027
-  mechanism_codes: [reference-price]
+  mechanism_codes:
+  - reference-price
   date: '2026-12-09'
   country: India
   language: English (Indian trade press)
   firm_or_place: Meta (WhatsApp Business Platform rate cards)
   change: 'From Jan 1, 2027 Meta aligns its USD and INR rate cards: the USD price for messages to India comes down to match the rupee price (lowering marketing costs for dollar-billed senders messaging India), and rupee prices for other countries rise to match their dollar prices. The INR marketing rate for India is reported unchanged at about ₹0.8631 a message'
-  context: 'Meta changes WhatsApp rates only on Jan 1, Apr 1, Jul 1 and Oct 1 with at least a month''s notice; the October 2026 card added a charge of about ₹0.115 per delivered service and utility message in India. A currency-of-billing price difference, not a change in what Indian businesses pay at home'
+  context: Meta changes WhatsApp rates only on Jan 1, Apr 1, Jul 1 and Oct 1 with at least a month's notice; the October 2026 card added a charge of about ₹0.115 per delivered service and utility message in India. A currency-of-billing price difference, not a change in what Indian businesses pay at home
   source: https://chatmaxima.com/blog/whatsapp-api-pricing-january-2027/
   related_source: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
   digest: '2026-12-09'
   agent: meta
-  verification_note: 'Filed from Meta AI''s 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network). The direction of the change is confirmed in search-indexed text of ChatMaxima; Meta''s own January 2027 India figures were not found, so Meta AI''s numbers (USD $0.0118 to $0.0090; UAE marketing ₹4.2114 to ₹5.5279, about +31%) are not recorded.'
-  last_checked: '2026-12-31'
-  follow_up_date: '2027-01-09'
-  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): YCloud''s summary of the Jan 1, 2027 card confirms USD utility, authentication and service rates for Colombia rising from $0.0008 to $0.0020 (+150%) with Colombia marketing unchanged, and lower USD rates for India and Indonesia. The India $0.0090 and Indonesia $0.0327 marketing figures were not seen in search text. 2026-12-31: (from Meta AI''s Dec 30 suggestion) one reseller, WATI, is measured at 42% to 80% above Meta''s US and UK rates by a competitor''s review; other comparisons put its markup near 20%. Unresolved. Meta''s own Business Agent is confirmed at $2.00 per million tokens, about 4 to 5 cents a reply.'
-  follow_up_source: https://www.getmacha.com/blog/wati-pricing-explained
+  verification_note: Filed from Meta AI's 2026-12-09 suggestion. Direct page fetches were blocked in this run (session network). The direction of the change is confirmed in search-indexed text of ChatMaxima; Meta's own January 2027 India figures were not found, so Meta AI's numbers (USD $0.0118 to $0.0090; UAE marketing ₹4.2114 to ₹5.5279, about +31%) are not recorded.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-04-01'
+  follow_up_note: '2026-12-18 (Meta AI''s 2026-12-17 suggestion): YCloud''s summary of the Jan 1, 2027 card confirms USD utility, authentication and service rates for Colombia rising from $0.0008 to $0.0020 (+150%) with Colombia marketing unchanged, and lower USD rates for India and Indonesia. The India $0.0090 and Indonesia $0.0327 marketing figures were not seen in search text. 2026-12-31: (from Meta AI''s Dec 30 suggestion) one reseller, WATI, is measured at 42% to 80% above Meta''s US and UK rates by a competitor''s review; other comparisons put its markup near 20%. Unresolved. Meta''s own Business Agent is confirmed at $2.00 per million tokens, about 4 to 5 cents a reply. 2027-01-02 (Meta AI''s 2027-01-01 suggestion): third-party readings of Meta''s card now confirm the USD rates: India marketing $0.0118 to $0.0090 and utility, authentication and service $0.0014 to $0.0012; Indonesia marketing $0.0411 to $0.0327. Most other countries cost about 31% more on the rupee card.'
+  follow_up_source: https://wha.tools/blog/whatsapp-api-pricing-january-2027
 - case_id: grab-malaysia-service-fee-2026
   mechanism_codes: [partitioned-pricing, price-change-communication]
   date: '2026-11-27'

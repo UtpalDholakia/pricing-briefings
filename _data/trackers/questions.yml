@@ -1,5 +1,14 @@
 # Tracker: questions. Open research questions with status and priority.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- date: '2027-01-02'
+  question_id: prior-price-rule-conditional-offers-2027
+  question: When a law fixes the "was" price at the lowest price of the past 30 days, do sellers cut less deeply, or do they move discounts into offers the rule may not reach, such as bank-card, coupon and personalised deals?
+  context: India applied this rule to online sellers from January 1, 2027 (india-ecommerce-rules-2027). Testable with daily price histories before and after, comparing posted cuts with conditional offers on the same products.
+  digest: '2027-01-02'
+  agent: claude
+  status: Open
+  priority: Medium
+  answered_by: null
 - date: '2027-01-01'
   question_id: unbilled-rise-objection-timing-2026
   question: Do customers object more effectively to a price rise before it is charged than after, holding its size constant, and does a longer notice period therefore raise the chance that the seller withdraws it?

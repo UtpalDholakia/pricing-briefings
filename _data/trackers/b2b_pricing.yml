@@ -2,6 +2,31 @@
 # Newest first. Common fields follow AGENTS.md section 6 (case_id, last_checked, follow_up_date, agent, verification_note).
 # mechanism: seat-based / usage-based / credits / flat / outcome-based. price_type: list / net / quote.
 # net_disclosed: false unless the source states what buyers actually pay after negotiation.
+- case_id: microsoft-dynamics-agent-billing-2027
+  mechanism_codes:
+  - usage-anxiety
+  - mental-accounting
+  related_case_id: microsoft-2027-prices
+  date: '2026-12-03'
+  firm: Microsoft
+  product: Dynamics 365 agents and AI features (Copilot Credits)
+  change: Copilot Credit use will vary with the complexity of each task instead of a fixed charge per action. Business Central and ERP agents move in January 2027 and CRM agents in February. Estimates for the Payables Agent run from 70-75 credits for a short invoice from a known vendor to 150-300 for a long or unclear one
+  old_price: Fixed credits per action
+  new_price: Variable; Payables Agent estimated at 70 to 300 credits per invoice
+  effective: 2027-01
+  announced: '2026-12-03'
+  mechanism: credits
+  price_type: list
+  net_disclosed: false
+  magnitude_pct: null
+  magnitude_note: At the $0.01 pay-as-you-go rate, about $0.70 to $3.00 an invoice. The price of a credit does not change
+  source: https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits
+  related_source: https://www.datastudios.org/post/dynamics-365-finance-agents-copilot-credits-billing-january-2027
+  digest: '2027-01-02'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. Payables figures agree across partner sites; Microsoft's own table was not seen in full. Partners give January 4 as the start, which was not confirmed on Microsoft's notice.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-02-05'
 - case_id: activecampaign-ai-credits-2026
   mechanism_codes:
   - usage-anxiety

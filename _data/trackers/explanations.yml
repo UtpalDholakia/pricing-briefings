@@ -1,5 +1,27 @@
 # Tracker: explanations. How sellers explain price changes.
 # Newest first. Field rules and allowed values: AGENTS.md section 6.
+- case_id: stellantis-us-prices-2027
+  mechanism_codes:
+  - reference-price
+  - dual-entitlement
+  date: '2026-12-18'
+  firm: Stellantis (US)
+  change: Reported plan to raise US vehicle prices by at least 2% from January 2027. The company has not confirmed it, and it is not known whether list prices, destination fees or equipment would change
+  explanation: Reports attribute it to memory-chip costs, as AI firms buy up supply
+  category: Cost
+  reaction: 'Press notes heavy dealer stock: 180 days of supply at Jeep and 162 at Ram in November, against an industry average of 92'
+  outcome: Ongoing
+  outcome_note: Plan reported by Bloomberg, unconfirmed
+  outcome_date: null
+  magnitude_pct: null
+  magnitude_note: '"At least 2%" is a floor, not a figure'
+  source: https://www.autoguide.com/auto/industry-news-2/stellantis-price-hikes-may-make-january-a-costly-time-to-buy-44643523
+  related_source: https://247wallst.com/investing/2026/12/20/ai-is-now-raising-car-prices-stellantis-plans-u-s-hikes-in-january/
+  digest: '2027-01-02'
+  agent: claude
+  verification_note: Direct page fetches were blocked in this run (session network); read from search-indexed text of the cited pages. The Bloomberg report itself was not seen.
+  last_checked: '2027-01-02'
+  follow_up_date: '2027-01-22'
 - case_id: pret-club-subscription-2027
   mechanism_codes:
   - reference-price

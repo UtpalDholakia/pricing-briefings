@@ -3,166 +3,6 @@
 # status: Testing / Deferred / Graduated / Dead (Deferred: kept in reserve, not hunted, needs reopen_when). confidence: High / Medium / Low (strength of the prior, not a verdict). At most 50 Testing (hypothesis_testing_cap in _config.yml; raised from 20 on 2026-12-11).
 # Every hunt is logged (hit or miss). Graduation creates a new claim_id in claims.yml; a hypothesis is never renamed or deleted.
 # Seeded 2026-11-17 by Claude from Muse's 48 candidates under Spec F: 14 listed seeds plus 3 moved from the claims list at seeding.
-- hypothesis_id: unbilled-rises-get-withdrawn
-  hypothesis: A publicly criticised price rise is more likely to be withdrawn before customers have been charged it than after.
-  predicts: Among price rises of similar size that draw press coverage of complaints, a larger share is withdrawn in full before the effective date than within the same number of days after it.
-  test: A sample drawn by announcement, not by outcome (for example, every consumer price rise reported by one news source in a year), coding complaint coverage, effective date and later withdrawal. The backlash-tracker cases that suggested this idea cannot be used to test it.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Primary documents instead of news
-  - B2B and enterprise pricing
-  last_hunted: null
-  hunt_count: 0
-  hunts: []
-  evidence_for: []
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - unbilled-rise-objection-timing-2026
-  created: '2027-01-01'
-  agent: claude
-  history:
-  - date: '2027-01-01'
-    old_status: null
-    new_status: Testing
-    reason: 'Filed from the January 2027 deep dive draft. Leads (not evidence): uniqlo-socks-2026, burry-substack-2026, chatgpt-pro-allowance-2026, pret-club-subscription-2027. Narrower than claim sellers-reverse-under-public-backlash, which is about publicity, not timing.'
-    source: null
-- hypothesis_id: churn-is-about-options
-  hypothesis: Subscription churn after a price rise comes as much from missing pause or downgrade options as from price sensitivity.
-  predicts: Risers offered pause or downgrade churn less than risers offered only cancel, at the same price rise.
-  test: Paid retention (not just cancellations) for risers offered pause, offered downgrade, and offered only cancel, at the same price rise; count paused but unpaid accounts as unpaid at day 90. Showing that options matter as much as price sensitivity needs the price rise varied too. The one existing pointer (subscription-unbundling-survey-2026) is weak-fit and is not evidence.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-18'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched pause and downgrade experiments after matched price rises with paid retention at 90 days; vendor observations and surveys only. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.'
-  - date: '2026-12-18'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched matched price-rise tests of pause, downgrade and cancel-only options with paid retention at 90 days; found surveys and vendor cases, not the stored comparison. Next hunt after 2027-01-01.'
-  evidence_for:
-  - kind: evidence
-    ref: churnkey-offer-durability-2025
-    note: 'Observational: plan-change saves kept customers 7-8 months vs 5.1 for discounts; self-selected, no price-rise variation.'
-  - kind: evidence
-    ref: recurly-pause-dividend-2025
-    note: 'Observational: a quarter of subscribers paused instead of cancelling where offered; vendor data.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - churn-pause-downgrade-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: renewal-into-choice-beats-auto-renew
-  hypothesis: Making members actively choose a tier at renewal, instead of auto-renewing them, raises trust and does not lose more members than it keeps.
-  predicts: Landmark's renewal rate after the switch is no lower than its auto-renewal baseline, with fewer complaints.
-  test: 'Paid renewal rate and complaints, measured separately, after Landmark''s switch against its own auto-renewal baseline (a first read, not a matched test). Define in advance what counts as no meaningful loss. Competing prediction (ChatGPT reserve #13): active tier choice lowers paid retention versus auto-migration with opt-out.'
-  status: Testing
-  confidence: Low
-  lanes:
-  - Industries the others ignore
-  last_hunted: '2026-12-18'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched Landmark renewal outcomes and active-choice comparisons; published tier terms only, no paid renewal or complaint results against the earlier baseline. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: meta
-    outcome: miss
-    note: 'Landmark Theatres'' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.'
-  - date: '2026-12-18'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched Landmark paid-renewal and complaint outcomes against its auto-renewal baseline; found membership terms, not outcome data. Next hunt after 2027-01-01.'
-  evidence_for:
-  - kind: evidence
-    ref: sophisticated-consumers-inertia-field-experiment-2026
-    note: Auto-renewal cut take-up 35% and subscribers 23% over 20 months; revenue equal after a year. Promo sign-up, not tier choice at renewal.
-  evidence_against:
-  - kind: evidence
-    ref: selling-subscriptions-card-replacement-2025
-    note: Forced re-enrolment (card replacement) sharply raised cancellations; inertia worth ~87% of revenue. Not a designed tier choice.
-  - kind: evidence
-    ref: ascarza-proactive-churn-plan-recommendations-2016
-    note: 'Field RCT: prompting customers to review their plan raised churn from 6% to 10%. A recommendation, not a forced tier choice.'
-  - kind: evidence
-    ref: ofcom-mobile-end-of-contract-notifications-2024
-    note: 'UK mobile: end-of-contract notices had small, mixed effects, slightly negative for switching; best-tariff notices +2 points re-contracting. Weak.'
-  related_claim: null
-  related_questions: []
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
-- hypothesis_id: fairness-judged-by-worst-hit
-  hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
-  predicts: Fairness ratings of the same scheme fall more when the worst-case outcome is highlighted than when the median is.
-  test: The same pricing scheme with the median outcome highlighted, the worst case highlighted, and no highlight; the no-highlight condition shows which outcome people focus on unprompted.
-  status: Testing
-  confidence: Low
-  lanes:
-  - Outside the US/UK/EU
-  - Meta-platform consumer voice
-  last_hunted: '2026-12-19'
-  hunt_count: 3
-  hunts:
-  - date: '2026-11-20'
-    agent: meta
-    outcome: miss
-    note: 'Searched DoorDash''s Nov 16-18 defence of personalised discounts, the FTC personalised-pricing inquiry and the Groundwork/Consumer Reports Instacart audit; no experiment varying whether the median or the worst case is highlighted. Next hunt after 2026-12-04.'
-  - date: '2026-12-04'
-    agent: chatgpt
-    outcome: miss
-    note: 'Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.'
-  - date: '2026-12-19'
-    agent: claude
-    outcome: miss
-    note: 'Searched for experiments that highlight the median versus the worst-hit buyer of a personalised price; nearest is Campbell, Pomerance and Percival Carter''s JCR moral-harm model (inferred harm to vulnerable buyers lowers perceived fairness of differential prices), which does not vary which outcome is highlighted and was read only in press summaries, so not filed as a test. Next hunt after 2027-01-02.'
-  evidence_for:
-  - kind: evidence
-    ref: zhang-cheng-algorithm-human-price-discrimination
-    note: 'Indirect: the disadvantaged side drives the harshest judgments.'
-  - kind: evidence
-    ref: hufnagel-personalized-pricing-backlash
-    note: 'Indirect: even favoured customers reject personalised pricing, so judgment is not set by the median beneficiary.'
-  - kind: evidence
-    ref: instacart-price-tests-ended-2025
-    note: 'Coverage led with the largest gap (up to 23%), not the typical one. Weak: no measure of how the public judged it.'
-  evidence_against: []
-  related_claim: null
-  related_questions:
-  - personalization-worst-hit-2026
-  created: '2026-11-17'
-  agent: meta
-  history:
-  - date: '2026-11-17'
-    old_status: null
-    new_status: Testing
-    reason: Seeded from the 48-candidate list under Spec F.
-    source: null
 - hypothesis_id: zero-seat-meter-raises-ai-spend
   hypothesis: 'Removing the prepaid AI seat and metering from the first request (GitHub Copilot access) raises total AI spend per developer, because the seat price no longer anchors the budget.'
   predicts: Enterprises that move from Copilot Business or Enterprise seats to Copilot access spend more per developer in their first quarter after the move than they did on seats.
@@ -948,6 +788,81 @@
     new_status: Testing
     reason: 'Created from claim metering-beats-seats-for-ai, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): saas-credits-2026; microsoft-365-copilot-metered-2027; openai-per-job-pricing-2026.'
     source: null
+- hypothesis_id: unbilled-rises-get-withdrawn
+  hypothesis: A publicly criticised price rise is more likely to be withdrawn before customers have been charged it than after.
+  predicts: Among price rises of similar size that draw press coverage of complaints, a larger share is withdrawn in full before the effective date than within the same number of days after it.
+  test: A sample drawn by announcement, not by outcome (for example, every consumer price rise reported by one news source in a year), coding complaint coverage, effective date and later withdrawal. The backlash-tracker cases that suggested this idea cannot be used to test it.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Primary documents instead of news
+  - B2B and enterprise pricing
+  last_hunted: '2027-01-01'
+  hunt_count: 1
+  hunts:
+  - date: '2027-01-01'
+    agent: chatgpt
+    outcome: miss
+    note: Searched announcement-based samples comparing withdrawals before and after billing; found cases and advice, not the required outcome-independent sample. Next hunt after 2027-01-15.
+  evidence_for: []
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - unbilled-rise-objection-timing-2026
+  created: '2027-01-01'
+  agent: claude
+  history:
+  - date: '2027-01-01'
+    old_status: null
+    new_status: Testing
+    reason: 'Filed from the January 2027 deep dive draft. Leads (not evidence): uniqlo-socks-2026, burry-substack-2026, chatgpt-pro-allowance-2026, pret-club-subscription-2027. Narrower than claim sellers-reverse-under-public-backlash, which is about publicity, not timing.'
+    source: null
+- hypothesis_id: churn-is-about-options
+  hypothesis: Subscription churn after a price rise comes as much from missing pause or downgrade options as from price sensitivity.
+  predicts: Risers offered pause or downgrade churn less than risers offered only cancel, at the same price rise.
+  test: Paid retention (not just cancellations) for risers offered pause, offered downgrade, and offered only cancel, at the same price rise; count paused but unpaid accounts as unpaid at day 90. Showing that options matter as much as price sensitivity needs the price rise varied too. The one existing pointer (subscription-unbundling-survey-2026) is weak-fit and is not evidence.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2027-01-01'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-20'
+    agent: chatgpt
+    outcome: miss
+    note: Searched pause and downgrade experiments after matched price rises with paid retention at 90 days; vendor observations and surveys only. Next hunt after 2026-12-04.
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: Searched matched price-rise tests of pause, downgrade and cancel-only options; found surveys and vendor advice, not the required paid-retention comparison. Next hunt after 2026-12-18.
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: Searched matched price-rise tests of pause, downgrade and cancel-only options with paid retention at 90 days; found surveys and vendor cases, not the stored comparison. Next hunt after 2027-01-01.
+  - date: '2027-01-01'
+    agent: chatgpt
+    outcome: miss
+    note: Searched pause, downgrade and cancel-only comparisons at the same price rise with day-90 paid retention; survey preferences and retention advice did not meet the test. Next hunt after 2027-01-15.
+  evidence_for:
+  - kind: evidence
+    ref: churnkey-offer-durability-2025
+    note: 'Observational: plan-change saves kept customers 7-8 months vs 5.1 for discounts; self-selected, no price-rise variation.'
+  - kind: evidence
+    ref: recurly-pause-dividend-2025
+    note: 'Observational: a quarter of subscribers paused instead of cancelling where offered; vendor data.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - churn-pause-downgrade-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
 - hypothesis_id: solar-grid-cost-shift
   hypothesis: When solar homes buy less power, the fixed cost of the grid falls on remaining customers unless tariffs are redesigned.
   predicts: Regulators facing solar defection raise fixed or network charges, shifting grid costs onto customers who stay.
@@ -1002,6 +917,107 @@
     old_status: null
     new_status: Testing
     reason: 'Created from claim solar-shifts-grid-costs, superseded in the audit: its pointers show the situation, not the predicted outcome. Leads (not evidence): nersa-tariff-review-2026.'
+    source: null
+- hypothesis_id: renewal-into-choice-beats-auto-renew
+  hypothesis: Making members actively choose a tier at renewal, instead of auto-renewing them, raises trust and does not lose more members than it keeps.
+  predicts: Landmark's renewal rate after the switch is no lower than its auto-renewal baseline, with fewer complaints.
+  test: 'Paid renewal rate and complaints, measured separately, after Landmark''s switch against its own auto-renewal baseline (a first read, not a matched test). Define in advance what counts as no meaningful loss. Competing prediction (ChatGPT reserve #13): active tier choice lowers paid retention versus auto-migration with opt-out.'
+  status: Testing
+  confidence: Low
+  lanes:
+  - Industries the others ignore
+  last_hunted: '2027-01-02'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-20'
+    agent: chatgpt
+    outcome: miss
+    note: Searched Landmark renewal outcomes and active-choice comparisons; published tier terms only, no paid renewal or complaint results against the earlier baseline. Next hunt after 2026-12-04.
+  - date: '2026-12-04'
+    agent: meta
+    outcome: miss
+    note: Landmark Theatres' FAQ confirms the design (no auto-renew; members pick Free, $10 or $25 per six months at renewal), but the programme has not launched, so no renewal-rate or complaint data exist. Next hunt after 2026-12-18.
+  - date: '2026-12-18'
+    agent: chatgpt
+    outcome: miss
+    note: Searched Landmark paid-renewal and complaint outcomes against its auto-renewal baseline; found membership terms, not outcome data. Next hunt after 2027-01-01.
+  - date: '2027-01-02'
+    agent: claude
+    outcome: miss
+    note: Searched Landmark results and active-choice renewal experiments; Landmark's terms confirm no auto-renewal, with no member or renewal figures, and the nearest experiment (Miller, Sahni and Strulov-Shlain) is already filed. Next hunt after 2027-01-16.
+  evidence_for:
+  - kind: evidence
+    ref: sophisticated-consumers-inertia-field-experiment-2026
+    note: Auto-renewal cut take-up 35% and subscribers 23% over 20 months; revenue equal after a year. Promo sign-up, not tier choice at renewal.
+  evidence_against:
+  - kind: evidence
+    ref: selling-subscriptions-card-replacement-2025
+    note: Forced re-enrolment (card replacement) sharply raised cancellations; inertia worth ~87% of revenue. Not a designed tier choice.
+  - kind: evidence
+    ref: ascarza-proactive-churn-plan-recommendations-2016
+    note: 'Field RCT: prompting customers to review their plan raised churn from 6% to 10%. A recommendation, not a forced tier choice.'
+  - kind: evidence
+    ref: ofcom-mobile-end-of-contract-notifications-2024
+    note: 'UK mobile: end-of-contract notices had small, mixed effects, slightly negative for switching; best-tariff notices +2 points re-contracting. Weak.'
+  related_claim: null
+  related_questions: []
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
+    source: null
+- hypothesis_id: fairness-judged-by-worst-hit
+  hypothesis: The public judges personalised pricing by the worst-hit shopper, not by the median shopper.
+  predicts: Fairness ratings of the same scheme fall more when the worst-case outcome is highlighted than when the median is.
+  test: The same pricing scheme with the median outcome highlighted, the worst case highlighted, and no highlight; the no-highlight condition shows which outcome people focus on unprompted.
+  status: Testing
+  confidence: Low
+  lanes:
+  - Outside the US/UK/EU
+  - Meta-platform consumer voice
+  last_hunted: '2027-01-02'
+  hunt_count: 4
+  hunts:
+  - date: '2026-11-20'
+    agent: meta
+    outcome: miss
+    note: Searched DoorDash's Nov 16-18 defence of personalised discounts, the FTC personalised-pricing inquiry and the Groundwork/Consumer Reports Instacart audit; no experiment varying whether the median or the worst case is highlighted. Next hunt after 2026-12-04.
+  - date: '2026-12-04'
+    agent: chatgpt
+    outcome: miss
+    note: Searched personalized-pricing disclosures that highlight median versus worst-off outcomes; no comparison with an unprompted condition found. Next hunt after 2026-12-18.
+  - date: '2026-12-19'
+    agent: claude
+    outcome: miss
+    note: Searched for experiments that highlight the median versus the worst-hit buyer of a personalised price; nearest is Campbell, Pomerance and Percival Carter's JCR moral-harm model (inferred harm to vulnerable buyers lowers perceived fairness of differential prices), which does not vary which outcome is highlighted and was read only in press summaries, so not filed as a test. Next hunt after 2027-01-02.
+  - date: '2027-01-02'
+    agent: claude
+    outcome: miss
+    note: Searched for experiments that vary whether the average or the worst-off buyer of a personalised price is highlighted; found welfare calculations that weight worse-off buyers (Dube and Misra), not judgments by the public. Next hunt after 2027-01-16.
+  evidence_for:
+  - kind: evidence
+    ref: zhang-cheng-algorithm-human-price-discrimination
+    note: 'Indirect: the disadvantaged side drives the harshest judgments.'
+  - kind: evidence
+    ref: hufnagel-personalized-pricing-backlash
+    note: 'Indirect: even favoured customers reject personalised pricing, so judgment is not set by the median beneficiary.'
+  - kind: evidence
+    ref: instacart-price-tests-ended-2025
+    note: 'Coverage led with the largest gap (up to 23%), not the typical one. Weak: no measure of how the public judged it.'
+  evidence_against: []
+  related_claim: null
+  related_questions:
+  - personalization-worst-hit-2026
+  created: '2026-11-17'
+  agent: meta
+  history:
+  - date: '2026-11-17'
+    old_status: null
+    new_status: Testing
+    reason: Seeded from the 48-candidate list under Spec F.
     source: null
 - hypothesis_id: labour-cost-fairer-than-material
   hypothesis: A price rise blamed on labour costs is judged fairer than the same rise blamed on material costs.

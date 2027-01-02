@@ -234,8 +234,11 @@
   - mental-accounting
   - usage-anxiety
   created: '2026-11-17'
-  last_updated: '2026-12-11'
+  last_updated: '2027-01-02'
   evidence_for:
+  - kind: tracker
+    ref: microsoft-dynamics-agent-billing-2027
+    note: 'Context: from January 2027 the credits a Dynamics 365 agent uses vary with task complexity (an estimated 70 to 300 per invoice) while the price of a credit stays put. An instance of spend that is hard to predict, not a test of whether buyers misjudge it.'
   - kind: tracker
     ref: qawolf-run-credits-2026
     note: 'Context: a testing vendor reportedly raises the credits charged per mobile or desktop run from 2 to 3 while its credit price stays put, a 50% rise in run price that never appears as a price change. An instance (unconfirmed on the vendor page), not a test of whether buyers notice.'

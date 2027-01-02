@@ -20,27 +20,34 @@
       source: "https://www.cyberghostvpn.com/buy/cyberghost-vpn-3"
   digest: "2026-12-08"
   agent: "chatgpt"
-- id: "proton-pass-professional-three-seat-annual"
-  case_id: "proton-pass-professional-three-seat-2026"
-  offer: "Proton Pass Professional business plan"
-  market: "US-dollar public pricing"
-  profile: "New business, three seats, annual billing, no add-ons; posted public price."
-  currency: "USD"
-  unit: "annual plan charge for three seats, before tax"
-  next_check: "2027-01-02"
+- id: proton-pass-professional-three-seat-annual
+  case_id: proton-pass-professional-three-seat-2026
+  offer: Proton Pass Professional business plan
+  market: US-dollar public pricing
+  profile: New business, three seats, annual billing, no add-ons; posted public price.
+  currency: USD
+  unit: annual plan charge for three seats, before tax
+  next_check: '2027-01-07'
   observations:
-    - date: "2026-12-02"
-      basis: "Schedule calculation"
-      change: "baseline"
-      posted: "USD 4.99 per user monthly billed yearly; USD 59.88 yearly per user; minimum three users."
-      first_payment: "Modeled annual plan charge USD 179.64 before taxes; no checkout observed."
-      renewal: "Future renewal price and any promotion duration not verified."
-      included: "Three Pass Professional seats under published feature schedule."
-      amount: 179.64
-      note: "3 x USD 59.88; excludes taxes and add-ons. Not a verified invoice or an all-in quote."
-      source: "https://proton.me/business/pass/pricing"
-  digest: "2026-12-02"
-  agent: "chatgpt"
+  - date: '2027-01-02'
+    basis: Failed check
+    change: null
+    posted: null
+    amount: null
+    note: 'Check failed: proton.me could not be opened, and indexed listings disagree (USD 4.49, 4.85 and 4.99 per user per month) with no January 2027 date. No comparison is made.'
+    source: https://proton.me/business/pass/pricing
+  - date: '2026-12-02'
+    basis: Schedule calculation
+    change: baseline
+    posted: USD 4.99 per user monthly billed yearly; USD 59.88 yearly per user; minimum three users.
+    first_payment: Modeled annual plan charge USD 179.64 before taxes; no checkout observed.
+    renewal: Future renewal price and any promotion duration not verified.
+    included: Three Pass Professional seats under published feature schedule.
+    amount: 179.64
+    note: 3 x USD 59.88; excludes taxes and add-ons. Not a verified invoice or an all-in quote.
+    source: https://proton.me/business/pass/pricing
+  digest: '2026-12-02'
+  agent: chatgpt
 - id: "omsi-for-two-annual-new-member"
   case_id: "omsi-holiday-membership-stepdown-2026"
   offer: "OMSI for 2 annual membership"
@@ -731,25 +738,33 @@
       source: "https://www.t-mobile.com/cell-phone-plans"
   agent: "claude"
 - id: ofgem-cap-typical-dd
-  case_id: "uk-energy-cap-jan-2027"
+  case_id: uk-energy-cap-jan-2027
   basket: core
-  offer: "Ofgem default tariff cap, typical dual-fuel household"
-  market: "Great Britain"
-  profile: "Typical consumption (Ofgem's current typical domestic consumption values), gas and electricity, Direct Debit, national average"
-  currency: "GBP"
-  unit: "one year at typical use, including VAT as applied in the period"
-  why: "A regulated essential price set quarterly with a published cost breakdown: the cleanest series in the basket"
-  next_check: "2027-01-02"
+  offer: Ofgem default tariff cap, typical dual-fuel household
+  market: Great Britain
+  profile: Typical consumption (Ofgem's current typical domestic consumption values), gas and electricity, Direct Debit, national average
+  currency: GBP
+  unit: one year at typical use, including VAT as applied in the period
+  why: 'A regulated essential price set quarterly with a published cost breakdown: the cleanest series in the basket'
+  next_check: '2027-02-02'
   observations:
-    - date: "2026-11-27"
-      basis: "Posted terms"
-      change: "baseline"
-      posted: "GBP 1,723 a year for October to December 2026 (up 4% from GBP 1,663 for July to September 2026)"
-      amount: 1723
-      note: "Ofgem announced GBP 2,166 for January to March 2027 on November 25, 2026 (up 26%); read in secondary sources only, Ofgem's own letter not opened. VAT on electricity removed October 2026 to March 2027. Earlier caps (GBP 1,758 Jan-Mar 2026, GBP 1,641 Apr-Jun 2026) may be on older consumption values: check before treating them as comparable."
-      source: "https://www.ofgem.gov.uk/sites/default/files/2026-08/Summary-of-changes-to-energy-price-cap-1-October-to-31-December-2026.pdf"
-      primary_terms: "https://www.ofgem.gov.uk/energy-price-cap"
-  agent: "claude"
+  - date: '2027-01-02'
+    basis: Posted terms
+    change: comparable
+    posted: GBP 2,166 a year for January to March 2027 (up 26% from GBP 1,723)
+    amount: 2166
+    note: Ofgem's own pages state the 26% rise, read from search-indexed text because the site could not be opened. No VAT on electricity in this period, as in October to December 2026; gas still carries 5%. Ofgem publishes the April to June cap by February 23, 2027.
+    source: https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027
+    primary_terms: https://www.ofgem.gov.uk/energy-price-cap
+  - date: '2026-11-27'
+    basis: Posted terms
+    change: baseline
+    posted: GBP 1,723 a year for October to December 2026 (up 4% from GBP 1,663 for July to September 2026)
+    amount: 1723
+    note: 'Ofgem announced GBP 2,166 for January to March 2027 on November 25, 2026 (up 26%); read in secondary sources only, Ofgem''s own letter not opened. VAT on electricity removed October 2026 to March 2027. Earlier caps (GBP 1,758 Jan-Mar 2026, GBP 1,641 Apr-Jun 2026) may be on older consumption values: check before treating them as comparable.'
+    source: https://www.ofgem.gov.uk/sites/default/files/2026-08/Summary-of-changes-to-energy-price-cap-1-October-to-31-December-2026.pdf
+    primary_terms: https://www.ofgem.gov.uk/energy-price-cap
+  agent: claude
 - id: mta-subway-base-fare
   case_id: "mta-fare-toll-2027"
   basket: core
