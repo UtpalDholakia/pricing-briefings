@@ -1,4 +1,41 @@
 # One row per comparison. Keep null results and identify the outcome actually measured.
+- id: altinok-yilmaz-own-price-protection-2027
+  case_id: own-price-protection-loss-aversion-2027
+  date: '2027-01'
+  mechanism: Protection against losses from later own-price reductions
+  mechanism_codes: [reference-price]
+  comparison: Seller adoption versus non-adoption of an own-price-match refund clause
+  design: Two-period model with uncertain second-period price and loss-averse buyers
+  setting: Theoretical seller pricing problem
+  outcome: Optimal protection-policy adoption
+  result_kind: Model
+  result: Adoption optimal when buyers sufficiently loss averse under model assumptions.
+  boundary: Not a measured conversion lift, competitor-price matching or a no-price-drop promise.
+  source: https://www.sciencedirect.com/science/article/pii/S0167718726001001
+  related_source: https://research.nu.edu.kz/en/publications/best-price-provision-under-loss-aversion/
+  verification_note: Publisher and institutional indexed abstracts checked; direct fetch failed. Not full text. Earlier working-paper titles are the same research, not independent evidence.
+  digest: '2027-01-02'
+  agent: chatgpt
+  last_checked: '2027-01-02'
+  follow_up_date: null
+- id: bhanot-kenya-anchoring-boundary-2026
+  case_id: kenya-market-behavioral-biases-2026
+  date: '2026-12-09'
+  mechanism: Anchoring tested in experienced market sellers
+  mechanism_codes: [reference-price]
+  comparison: Valuation tasks testing anchors among Nairobi market sellers
+  design: Lab-in-field experiment; abstract also reports randomized seller-identity priming
+  setting: Market sellers in Nairobi, Kenya
+  outcome: Evidence of anchoring
+  result_kind: Experiment
+  result: Authors report limited anchoring evidence; sample size, effect estimate and interval unavailable in abstract.
+  boundary: Not proof of zero anchoring; exact anchor contrast not read. Experience does not establish immunity to all biases.
+  source: https://onlinelibrary.wiley.com/doi/10.1002/bdm.70101
+  verification_note: Publisher abstract and date read; not full text or replication-code audit.
+  digest: '2027-01-02'
+  agent: chatgpt
+  last_checked: '2027-01-02'
+  follow_up_date: null
 - id: gorodnichenko-lucky-prices-2026
   case_id: gorodnichenko-lucky-prices-2026
   date: 2026-12
